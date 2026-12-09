@@ -1,0 +1,172 @@
+{
+  "id": "d07",
+  "summary": "Clinical decision support delivers evidence, rules, risk estimates and retrieved knowledge to clinicians at the point of decision. It informs human judgment through reviewable recommendations and is distinct, clinically and in regulation, from autonomous medical practice.",
+  "relatedDomainIds": [
+    "d16",
+    "d19",
+    "d06",
+    "d14",
+    "d08",
+    "d25",
+    "d30",
+    "d17",
+    "d02"
+  ],
+  "technologyIds": [
+    "tech-machine-learning",
+    "tech-bayesian-modeling",
+    "tech-survival-analysis",
+    "tech-causal-inference",
+    "tech-uncertainty-quantification",
+    "tech-knowledge-graphs",
+    "tech-semantic-reasoning",
+    "tech-information-retrieval",
+    "tech-retrieval-augmented-generation",
+    "tech-large-language-models",
+    "tech-time-series-forecasting"
+  ],
+  "stakeholderIds": [
+    "stk-physicians",
+    "stk-nurses",
+    "stk-pharmacists",
+    "stk-hospitals",
+    "stk-ehr-vendors",
+    "stk-healthcare-ai-startups",
+    "stk-fda",
+    "stk-astp-onc",
+    "stk-ahrq",
+    "stk-patients-and-caregivers"
+  ],
+  "companyIds": [
+    "co-epic-systems",
+    "co-oracle-health",
+    "co-meditech",
+    "co-openevidence",
+    "co-bayesian-health",
+    "co-mayo-clinic"
+  ],
+  "standardIds": [
+    "std-hl7-fhir",
+    "std-smart-on-fhir",
+    "std-snomed-ct",
+    "std-loinc",
+    "std-rxnorm",
+    "std-icd-10-cm",
+    "std-ncpdp-script"
+  ],
+  "datasetIds": [
+    "ds-mimic-iv",
+    "ds-physionet",
+    "ds-pubmed",
+    "ds-dailymed",
+    "ds-openfda",
+    "ds-synthea",
+    "ds-umls"
+  ],
+  "regulationIds": [
+    "reg-fda-cds-guidance",
+    "reg-onc-hti-1",
+    "reg-21st-century-cures-act",
+    "reg-samd",
+    "reg-fda-medical-device-oversight",
+    "reg-eu-mdr",
+    "reg-eu-ai-act",
+    "reg-nist-ai-rmf",
+    "reg-hipaa-privacy-rule"
+  ],
+  "workflowIds": [
+    "wf-patient-care-journey",
+    "wf-electronic-prescription-lifecycle",
+    "wf-laboratory-testing-lifecycle"
+  ],
+  "keyTakeaways": [
+    "Decision support informs a decision that a licensed clinician makes and remains accountable for; tools that act without clinician interpretation are a different, device-regulated category.",
+    "Every intervention has a trigger, input data, a knowledge or inference component and an output; the 'five rights' framework guides what to deliver, to whom, in what format, through which channel and when.",
+    "Under US law, software is excluded from the device definition only if it meets all four criteria, including that the clinician can independently review the basis for its recommendations.",
+    "Prediction models must be judged on calibration and clinical utility at a decision threshold, not discrimination alone, and must be validated locally because performance often fails to transport.",
+    "Alert fatigue and automation bias are the characteristic human-factors failures; governance, tiering of alerts and monitoring of override rates are as important as the algorithms.",
+    "Evidence that decision support changes clinician behavior is stronger than evidence that it improves patient outcomes."
+  ],
+  "keyTerms": [
+    {
+      "term": "Clinical decision support",
+      "definition": "Tools that provide clinicians, staff or patients with knowledge and person-specific information, intelligently filtered and presented at appropriate times, to enhance health decisions."
+    },
+    {
+      "term": "Evidence-based medicine",
+      "definition": "The conscientious, explicit and judicious use of current best evidence, integrated with clinical expertise and patient values, in making decisions about the care of individual patients."
+    },
+    {
+      "term": "Five rights of CDS",
+      "definition": "A design framework stating that effective decision support delivers the right information, to the right person, in the right format, through the right channel, at the right time in workflow."
+    },
+    {
+      "term": "Automation bias",
+      "definition": "The tendency of people to over-rely on automated suggestions, accepting incorrect advice or failing to act when an automated system is silent."
+    },
+    {
+      "term": "CDS Hooks",
+      "definition": "An HL7 specification in which an EHR calls an external decision support service at defined workflow events and receives cards containing information, suggestions or app links."
+    },
+    {
+      "term": "Non-device CDS",
+      "definition": "In US law, clinical decision support software that meets all four criteria of section 520(o)(1)(E) of the Federal Food, Drug, and Cosmetic Act and is therefore not regulated as a medical device."
+    },
+    {
+      "term": "Clinical risk score",
+      "definition": "A formula or points system that converts a small number of patient characteristics into an estimated probability of a diagnosis or future event."
+    },
+    {
+      "term": "Predictive decision support intervention",
+      "definition": "Under the US ONC HTI-1 rule, technology that supports decision-making based on algorithms or models that derive relationships from training data, for which certified health IT must expose source attributes."
+    }
+  ],
+  "knowledgeChecks": [
+    {
+      "question": "Which statement best explains why clinical decision support is not autonomous medical practice?",
+      "options": [
+        "It uses older technology than autonomous systems",
+        "It supplies information and reviewable recommendations, while a licensed clinician makes and is accountable for the decision",
+        "It is never regulated by any agency",
+        "It only works for medication orders"
+      ],
+      "answerIndex": 1,
+      "explanation": "Decision support informs a human decision-maker who can inspect, accept or override the recommendation. Systems that produce a clinical output without clinician interpretation are regulated as medical devices with their own evidence requirements."
+    },
+    {
+      "question": "Under the US FDA's CDS guidance, which feature would by itself prevent software from qualifying as non-device CDS?",
+      "options": [
+        "It displays a clinical practice guideline",
+        "It is intended for health care professionals",
+        "It analyzes a medical image to produce its recommendation",
+        "It shows the basis for its recommendation"
+      ],
+      "answerIndex": 2,
+      "explanation": "The first statutory criterion excludes software that acquires, processes or analyzes a medical image, an IVD signal, or a pattern or signal from a signal acquisition system. All four criteria must be met."
+    },
+    {
+      "question": "A sepsis model ranks patients well (good discrimination) but predicts risks twice as high as observed. What is the problem called?",
+      "options": [
+        "Poor calibration",
+        "Label leakage",
+        "Alert fatigue",
+        "Overfitting to rare diseases"
+      ],
+      "answerIndex": 0,
+      "explanation": "Calibration is agreement between predicted probabilities and observed frequencies. A miscalibrated model misleads any decision based on a risk threshold even if its ranking is good."
+    },
+    {
+      "question": "Why do high override rates for drug-interaction alerts matter?",
+      "options": [
+        "They prove clinicians are careless",
+        "They indicate many alerts are low-value, which desensitizes users and risks important alerts being dismissed",
+        "They show the knowledge base is too small",
+        "They are required by regulation"
+      ],
+      "answerIndex": 1,
+      "explanation": "When most alerts are clinically irrelevant, users learn to dismiss them reflexively (alert fatigue). Institutions tier and suppress alerts to preserve attention for high-severity warnings."
+    }
+  ],
+  "reviewStatus": "ai-drafted-unreviewed",
+  "lastReviewedAt": null
+}

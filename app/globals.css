@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+:root {
+  --bg: #f6f8fb;
+  --surface: #ffffff;
+  --surface-2: #eef2f7;
+  --border: #d5dde8;
+  --fg: #0f1b2d;
+  --muted: #4a5a70;
+  --accent: #0f766e;
+  --accent-fg: #ffffff;
+  --accent-soft: #d9f2ee;
+  --sidebar: #0b1a30;
+  --sidebar-fg: #d7e1ee;
+  --sidebar-muted: #8fa3bd;
+  --purple: #6d28d9; --purple-soft: #ede9fe;
+  --green: #15803d;  --green-soft: #dcfce7;
+  --cyan: #0e7490;   --cyan-soft: #cffafe;
+  --blue: #1d4ed8;   --blue-soft: #dbeafe;
+  --amber: #b45309;  --amber-soft: #fef3c7;
+  --rose: #be123c;   --rose-soft: #ffe4e6;
+  --warn: #92400e; --warn-soft: #fef3c7;
+  color-scheme: light;
+}
+[data-theme="dark"] {
+  --bg: #08111f;
+  --surface: #0e1b2e;
+  --surface-2: #14253d;
+  --border: #23385a;
+  --fg: #e8eef7;
+  --muted: #9fb0c8;
+  --accent: #2dd4bf;
+  --accent-fg: #04201c;
+  --accent-soft: #0f3a38;
+  --sidebar: #060d18;
+  --sidebar-fg: #d7e1ee;
+  --sidebar-muted: #8fa3bd;
+  --purple: #c4b5fd; --purple-soft: #2e1f5e;
+  --green: #86efac;  --green-soft: #12391f;
+  --cyan: #67e8f9;   --cyan-soft: #0c3a46;
+  --blue: #93c5fd;   --blue-soft: #14306b;
+  --amber: #fcd34d;  --amber-soft: #45300a;
+  --rose: #fda4af;   --rose-soft: #4c1424;
+  --warn: #fcd34d; --warn-soft: #3b2a08;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-border: var(--border);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-fg: var(--accent-fg);
+  --color-accent-soft: var(--accent-soft);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-fg: var(--sidebar-fg);
+  --color-sidebar-muted: var(--sidebar-muted);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { background: var(--bg); color: var(--fg); font-family: var(--font-sans); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+
+/* Layer colour tokens: always paired with a text label / numeral, never colour alone. */
+.layer-purple { --lc: var(--purple); --lcs: var(--purple-soft); }
+.layer-green  { --lc: var(--green);  --lcs: var(--green-soft); }
+.layer-cyan   { --lc: var(--cyan);   --lcs: var(--cyan-soft); }
+.layer-blue   { --lc: var(--blue);   --lcs: var(--blue-soft); }
+.layer-amber  { --lc: var(--amber);  --lcs: var(--amber-soft); }
+.layer-rose   { --lc: var(--rose);   --lcs: var(--rose-soft); }
+.layer-badge { background: var(--lcs); color: var(--lc); border: 1px solid color-mix(in srgb, var(--lc) 35%, transparent); }
+.layer-rule { border-left: 4px solid var(--lc); }
+.layer-text { color: var(--lc); }
+
+@layer components {
+  .card { @apply rounded-xl border border-border bg-surface p-5; }
+  .card-link { @apply rounded-xl border border-border bg-surface p-5 transition-colors hover:border-accent block; }
+  .chip { @apply inline-flex items-center gap-1 rounded-full border border-border bg-surface-2 px-2.5 py-0.5 text-xs text-fg no-underline; }
+  a.chip:hover { @apply border-accent text-accent; }
+  .btn { @apply inline-flex items-center gap-1.5 rounded-lg border border-border bg-surface px-3 py-1.5 text-sm font-medium text-fg hover:border-accent disabled:opacity-50; }
+  .btn-primary { @apply inline-flex items-center gap-1.5 rounded-lg bg-accent px-3 py-1.5 text-sm font-semibold text-accent-fg hover:opacity-90 disabled:opacity-50; }
+  .btn[aria-pressed="true"], .btn[aria-selected="true"] { @apply border-accent bg-accent-soft text-accent; }
+  .input { @apply rounded-lg border border-border bg-surface px-3 py-1.5 text-sm text-fg placeholder:text-muted; }
+  .label { @apply text-xs font-semibold uppercase tracking-wide text-muted; }
+  .h1 { @apply text-3xl font-semibold tracking-tight text-fg; }
+  .h2 { @apply text-xl font-semibold tracking-tight text-fg; }
+  .h3 { @apply text-base font-semibold text-fg; }
+  .lede { @apply text-lg text-muted max-w-3xl; }
+  .link { @apply text-accent underline underline-offset-2 hover:opacity-80; }
+  .notice { @apply rounded-lg border border-border bg-warn-soft px-4 py-3 text-sm text-fg; }
+  .table-atlas { @apply w-full border-collapse text-sm; }
+  .table-atlas th { @apply border-b border-border bg-surface-2 px-3 py-2 text-left font-semibold; }
+  .table-atlas td { @apply border-b border-border px-3 py-2 align-top; }
+}
+
+/* Long-form article typography */
+.prose-atlas { line-height: 1.7; font-size: 1rem; max-width: 74ch; }
+.prose-atlas p { margin: 0.85em 0; }
+.prose-atlas h3 { font-size: 1.08rem; font-weight: 600; margin: 1.4em 0 0.4em; }
+.prose-atlas h4 { font-weight: 600; margin: 1.2em 0 0.3em; }
+.prose-atlas ul, .prose-atlas ol { margin: 0.8em 0; padding-left: 1.4em; }
+.prose-atlas ul { list-style: disc; } .prose-atlas ol { list-style: decimal; }
+.prose-atlas li { margin: 0.3em 0; }
+.prose-atlas a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+.prose-atlas a.cite { text-decoration: none; font-size: 0.72em; vertical-align: super; padding: 0 0.15em; font-weight: 600; }
+.prose-atlas strong { font-weight: 600; }
+.prose-atlas code { font-family: var(--font-mono); font-size: 0.88em; background: var(--surface-2); padding: 0.1em 0.35em; border-radius: 4px; }
+.prose-atlas pre { background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px; padding: 0.9em 1em; overflow-x: auto; margin: 1em 0; font-size: 0.85rem; line-height: 1.5; }
+.prose-atlas pre code { background: none; padding: 0; }
+.prose-atlas blockquote { border-left: 3px solid var(--accent); padding-left: 1em; color: var(--muted); margin: 1em 0; }
+.prose-atlas table { border-collapse: collapse; margin: 1em 0; font-size: 0.9rem; display: block; overflow-x: auto; }
+.prose-atlas th { background: var(--surface-2); text-align: left; font-weight: 600; }
+.prose-atlas th, .prose-atlas td { border: 1px solid var(--border); padding: 0.4em 0.7em; vertical-align: top; }
+.prose-atlas hr { border-color: var(--border); margin: 1.5em 0; }
+
+/* SVG diagrams inherit theme */
+.diagram { color: var(--fg); }
+.diagram text { fill: currentColor; font-family: var(--font-sans); }

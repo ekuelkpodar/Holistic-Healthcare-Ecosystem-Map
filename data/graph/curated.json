@@ -1,0 +1,4872 @@
+{
+  "nodes": [
+    {
+      "id": "gene-brca1",
+      "type": "Gene",
+      "label": "BRCA1",
+      "description": "Human gene encoding a protein involved in repair of DNA double-strand breaks by homologous recombination.",
+      "properties": {
+        "symbol": "BRCA1"
+      },
+      "domainIds": [
+        "d02",
+        "d09"
+      ],
+      "sourceIds": [
+        "ref-sys-ncbi-gene"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "gene-brca2",
+      "type": "Gene",
+      "label": "BRCA2",
+      "description": "Human gene encoding a protein required for homologous-recombination DNA repair.",
+      "properties": {
+        "symbol": "BRCA2"
+      },
+      "domainIds": [
+        "d02",
+        "d09"
+      ],
+      "sourceIds": [
+        "ref-sys-ncbi-gene"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "gene-egfr",
+      "type": "Gene",
+      "label": "EGFR",
+      "description": "Human gene encoding the epidermal growth factor receptor, a receptor tyrosine kinase.",
+      "properties": {
+        "symbol": "EGFR"
+      },
+      "domainIds": [
+        "d02",
+        "d09"
+      ],
+      "sourceIds": [
+        "ref-sys-ncbi-gene"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "gene-erbb2",
+      "type": "Gene",
+      "label": "ERBB2 (HER2)",
+      "description": "Human gene encoding the HER2 receptor tyrosine kinase; amplified in a subset of breast cancers.",
+      "properties": {
+        "symbol": "ERBB2"
+      },
+      "domainIds": [
+        "d02",
+        "d09"
+      ],
+      "sourceIds": [
+        "ref-sys-ncbi-gene"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "gene-cftr",
+      "type": "Gene",
+      "label": "CFTR",
+      "description": "Human gene encoding the cystic fibrosis transmembrane conductance regulator, a chloride and bicarbonate channel.",
+      "properties": {
+        "symbol": "CFTR"
+      },
+      "domainIds": [
+        "d02"
+      ],
+      "sourceIds": [
+        "ref-sys-ncbi-gene"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "gene-pcsk9",
+      "type": "Gene",
+      "label": "PCSK9",
+      "description": "Human gene encoding proprotein convertase subtilisin/kexin type 9, a regulator of LDL receptor levels.",
+      "properties": {
+        "symbol": "PCSK9"
+      },
+      "domainIds": [
+        "d02",
+        "d01"
+      ],
+      "sourceIds": [
+        "ref-sys-ncbi-gene"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "gene-abl1",
+      "type": "Gene",
+      "label": "ABL1",
+      "description": "Human gene encoding the ABL1 tyrosine kinase; fused to BCR by the t(9;22) translocation in chronic myeloid leukaemia.",
+      "properties": {
+        "symbol": "ABL1"
+      },
+      "domainIds": [
+        "d02",
+        "d09"
+      ],
+      "sourceIds": [
+        "ref-sys-ncbi-gene"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "gene-cyp2c19",
+      "type": "Gene",
+      "label": "CYP2C19",
+      "description": "Human gene encoding a cytochrome P450 drug-metabolising enzyme with common functional variants.",
+      "properties": {
+        "symbol": "CYP2C19"
+      },
+      "domainIds": [
+        "d02"
+      ],
+      "sourceIds": [
+        "ref-sys-ncbi-gene"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "protein-bcr-abl",
+      "type": "Protein",
+      "label": "BCR-ABL fusion protein",
+      "description": "Constitutively active tyrosine kinase produced by the BCR-ABL1 fusion gene.",
+      "properties": {},
+      "domainIds": [
+        "d01",
+        "d04"
+      ],
+      "sourceIds": [
+        "ref-sys-uniprot"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "protein-egfr",
+      "type": "Protein",
+      "label": "Epidermal growth factor receptor (EGFR)",
+      "description": "Cell-surface receptor tyrosine kinase that activates growth and survival signalling.",
+      "properties": {},
+      "domainIds": [
+        "d01",
+        "d04"
+      ],
+      "sourceIds": [
+        "ref-sys-uniprot"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "protein-her2",
+      "type": "Protein",
+      "label": "HER2 receptor",
+      "description": "Receptor tyrosine kinase of the EGFR family encoded by ERBB2.",
+      "properties": {},
+      "domainIds": [
+        "d01",
+        "d04"
+      ],
+      "sourceIds": [
+        "ref-sys-uniprot"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "protein-pcsk9",
+      "type": "Protein",
+      "label": "PCSK9 protein",
+      "description": "Secreted protein that binds the LDL receptor and promotes its degradation.",
+      "properties": {},
+      "domainIds": [
+        "d01",
+        "d04"
+      ],
+      "sourceIds": [
+        "ref-sys-uniprot"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "protein-ldl-receptor",
+      "type": "Protein",
+      "label": "LDL receptor",
+      "description": "Cell-surface receptor, abundant on liver cells, that removes LDL particles from the blood.",
+      "properties": {},
+      "domainIds": [
+        "d04"
+      ],
+      "sourceIds": [
+        "ref-sys-uniprot"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "protein-hmg-coa-reductase",
+      "type": "Protein",
+      "label": "HMG-CoA reductase",
+      "description": "Rate-limiting enzyme of cholesterol biosynthesis.",
+      "properties": {},
+      "domainIds": [
+        "d01",
+        "d04"
+      ],
+      "sourceIds": [
+        "ref-sys-uniprot"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "protein-insulin",
+      "type": "Protein",
+      "label": "Insulin",
+      "description": "Peptide hormone secreted by pancreatic beta cells that lowers blood glucose.",
+      "properties": {},
+      "domainIds": [
+        "d04"
+      ],
+      "sourceIds": [
+        "ref-sys-uniprot"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "protein-insulin-receptor",
+      "type": "Protein",
+      "label": "Insulin receptor",
+      "description": "Receptor tyrosine kinase through which insulin signals to cells.",
+      "properties": {},
+      "domainIds": [
+        "d04"
+      ],
+      "sourceIds": [
+        "ref-sys-uniprot"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "protein-ace",
+      "type": "Protein",
+      "label": "Angiotensin-converting enzyme (ACE)",
+      "description": "Enzyme that converts angiotensin I to the vasoconstrictor angiotensin II.",
+      "properties": {},
+      "domainIds": [
+        "d01",
+        "d04"
+      ],
+      "sourceIds": [
+        "ref-sys-uniprot"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "protein-cftr",
+      "type": "Protein",
+      "label": "CFTR channel protein",
+      "description": "Epithelial anion channel encoded by the CFTR gene.",
+      "properties": {},
+      "domainIds": [
+        "d01",
+        "d04"
+      ],
+      "sourceIds": [
+        "ref-sys-uniprot"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "drug-imatinib",
+      "type": "Medication",
+      "label": "Imatinib",
+      "description": "Small-molecule inhibitor of the BCR-ABL tyrosine kinase.",
+      "properties": {
+        "class": "Tyrosine kinase inhibitor"
+      },
+      "domainIds": [
+        "d25",
+        "d01"
+      ],
+      "sourceIds": [
+        "ref-sys-dailymed"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "drug-trastuzumab",
+      "type": "Medication",
+      "label": "Trastuzumab",
+      "description": "Monoclonal antibody directed against the HER2 receptor.",
+      "properties": {
+        "class": "Monoclonal antibody"
+      },
+      "domainIds": [
+        "d25",
+        "d01"
+      ],
+      "sourceIds": [
+        "ref-sys-dailymed"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "drug-osimertinib",
+      "type": "Medication",
+      "label": "Osimertinib",
+      "description": "Small-molecule inhibitor of mutant forms of the EGFR tyrosine kinase.",
+      "properties": {
+        "class": "Tyrosine kinase inhibitor"
+      },
+      "domainIds": [
+        "d25",
+        "d01"
+      ],
+      "sourceIds": [
+        "ref-sys-dailymed"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "drug-atorvastatin",
+      "type": "Medication",
+      "label": "Atorvastatin",
+      "description": "Statin that lowers LDL cholesterol by inhibiting HMG-CoA reductase.",
+      "properties": {
+        "class": "Statin (HMG-CoA reductase inhibitor)"
+      },
+      "domainIds": [
+        "d25",
+        "d01"
+      ],
+      "sourceIds": [
+        "ref-sys-dailymed"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "drug-evolocumab",
+      "type": "Medication",
+      "label": "Evolocumab",
+      "description": "Monoclonal antibody that binds circulating PCSK9.",
+      "properties": {
+        "class": "Monoclonal antibody (PCSK9 inhibitor)"
+      },
+      "domainIds": [
+        "d25",
+        "d01"
+      ],
+      "sourceIds": [
+        "ref-sys-dailymed"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "drug-metformin",
+      "type": "Medication",
+      "label": "Metformin",
+      "description": "Oral glucose-lowering medicine widely used as initial drug therapy for type 2 diabetes.",
+      "properties": {
+        "class": "Biguanide"
+      },
+      "domainIds": [
+        "d25"
+      ],
+      "sourceIds": [
+        "ref-sys-dailymed"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "drug-insulin-glargine",
+      "type": "Medication",
+      "label": "Insulin glargine",
+      "description": "Long-acting insulin analogue used to provide basal insulin.",
+      "properties": {
+        "class": "Long-acting insulin analogue"
+      },
+      "domainIds": [
+        "d25"
+      ],
+      "sourceIds": [
+        "ref-sys-dailymed"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "drug-lisinopril",
+      "type": "Medication",
+      "label": "Lisinopril",
+      "description": "Angiotensin-converting enzyme inhibitor.",
+      "properties": {
+        "class": "ACE inhibitor"
+      },
+      "domainIds": [
+        "d25"
+      ],
+      "sourceIds": [
+        "ref-sys-dailymed"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "drug-ivacaftor",
+      "type": "Medication",
+      "label": "Ivacaftor",
+      "description": "Small molecule that increases the opening probability of certain mutant CFTR channels.",
+      "properties": {
+        "class": "CFTR potentiator"
+      },
+      "domainIds": [
+        "d25",
+        "d01"
+      ],
+      "sourceIds": [
+        "ref-sys-dailymed"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "drug-clopidogrel",
+      "type": "Medication",
+      "label": "Clopidogrel",
+      "description": "Antiplatelet prodrug that requires metabolic activation, partly by CYP2C19.",
+      "properties": {
+        "class": "Antiplatelet agent (P2Y12 inhibitor prodrug)"
+      },
+      "domainIds": [
+        "d25",
+        "d02"
+      ],
+      "sourceIds": [
+        "ref-sys-dailymed"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "disease-chronic-myeloid-leukemia",
+      "type": "Disease",
+      "label": "Chronic myeloid leukaemia (CML)",
+      "description": "Blood cancer characterised by the BCR-ABL1 fusion gene in myeloid cells.",
+      "properties": {},
+      "domainIds": [
+        "d09",
+        "d02"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "disease-breast-cancer",
+      "type": "Disease",
+      "label": "Breast cancer",
+      "description": "Malignant tumour arising from breast tissue; classified in part by hormone-receptor and HER2 status.",
+      "properties": {},
+      "domainIds": [
+        "d09",
+        "d06"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "disease-non-small-cell-lung-cancer",
+      "type": "Disease",
+      "label": "Non-small cell lung cancer (NSCLC)",
+      "description": "The most common group of lung cancers; some tumours carry targetable alterations such as EGFR mutations.",
+      "properties": {},
+      "domainIds": [
+        "d09",
+        "d06"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "disease-familial-hypercholesterolemia",
+      "type": "Disease",
+      "label": "Familial hypercholesterolaemia",
+      "description": "Inherited disorder of markedly raised LDL cholesterol from birth.",
+      "properties": {},
+      "domainIds": [
+        "d09",
+        "d02"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "disease-coronary-artery-disease",
+      "type": "Disease",
+      "label": "Coronary artery disease",
+      "description": "Atherosclerotic narrowing of the arteries supplying the heart muscle.",
+      "properties": {},
+      "domainIds": [
+        "d09"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "disease-myocardial-infarction",
+      "type": "Disease",
+      "label": "Myocardial infarction",
+      "description": "Death of heart muscle caused by prolonged loss of blood supply (heart attack).",
+      "properties": {},
+      "domainIds": [
+        "d09",
+        "d14"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "disease-type-1-diabetes",
+      "type": "Disease",
+      "label": "Type 1 diabetes mellitus",
+      "description": "Diabetes caused by autoimmune destruction of insulin-producing pancreatic beta cells.",
+      "properties": {},
+      "domainIds": [
+        "d13",
+        "d27"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "disease-type-2-diabetes",
+      "type": "Disease",
+      "label": "Type 2 diabetes mellitus",
+      "description": "Diabetes characterised by insulin resistance and progressive relative insulin deficiency.",
+      "properties": {},
+      "domainIds": [
+        "d13",
+        "d27"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "disease-hypertension",
+      "type": "Disease",
+      "label": "Hypertension",
+      "description": "Persistently raised arterial blood pressure.",
+      "properties": {},
+      "domainIds": [
+        "d09",
+        "d27"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "disease-heart-failure",
+      "type": "Disease",
+      "label": "Heart failure",
+      "description": "Clinical syndrome in which the heart cannot pump enough blood to meet the body's needs at normal filling pressures.",
+      "properties": {},
+      "domainIds": [
+        "d09",
+        "d13"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "disease-cystic-fibrosis",
+      "type": "Disease",
+      "label": "Cystic fibrosis",
+      "description": "Autosomal recessive multi-organ disease caused by loss of CFTR channel function.",
+      "properties": {},
+      "domainIds": [
+        "d02"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "disease-sepsis",
+      "type": "Disease",
+      "label": "Sepsis",
+      "description": "Life-threatening organ dysfunction caused by a dysregulated host response to infection.",
+      "properties": {},
+      "domainIds": [
+        "d14"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "disease-chronic-kidney-disease",
+      "type": "Disease",
+      "label": "Chronic kidney disease (CKD)",
+      "description": "Persistent abnormality of kidney structure or function, staged in part by estimated glomerular filtration rate.",
+      "properties": {},
+      "domainIds": [
+        "d09",
+        "d11"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "pathway-mapk-signaling",
+      "type": "Biological pathway",
+      "label": "MAPK (RAS–RAF–MEK–ERK) signalling",
+      "description": "Kinase cascade relaying growth-factor signals from cell-surface receptors to the nucleus.",
+      "properties": {},
+      "domainIds": [
+        "d04"
+      ],
+      "sourceIds": [
+        "ref-sys-reactome"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "pathway-pi3k-akt-signaling",
+      "type": "Biological pathway",
+      "label": "PI3K–AKT signalling",
+      "description": "Signalling pathway promoting cell survival, growth and metabolic responses.",
+      "properties": {},
+      "domainIds": [
+        "d04"
+      ],
+      "sourceIds": [
+        "ref-sys-reactome"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "pathway-insulin-signaling",
+      "type": "Biological pathway",
+      "label": "Insulin signalling",
+      "description": "Pathway through which insulin receptor activation promotes glucose uptake and storage.",
+      "properties": {},
+      "domainIds": [
+        "d04"
+      ],
+      "sourceIds": [
+        "ref-sys-reactome"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "pathway-cholesterol-biosynthesis",
+      "type": "Biological pathway",
+      "label": "Cholesterol biosynthesis (mevalonate pathway)",
+      "description": "Metabolic pathway synthesising cholesterol from acetyl-CoA.",
+      "properties": {},
+      "domainIds": [
+        "d04"
+      ],
+      "sourceIds": [
+        "ref-sys-reactome"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "pathway-renin-angiotensin-system",
+      "type": "Biological pathway",
+      "label": "Renin–angiotensin–aldosterone system",
+      "description": "Hormonal cascade regulating blood pressure and fluid balance.",
+      "properties": {},
+      "domainIds": [
+        "d04"
+      ],
+      "sourceIds": [
+        "ref-sys-reactome"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "pathway-homologous-recombination-repair",
+      "type": "Biological pathway",
+      "label": "Homologous recombination DNA repair",
+      "description": "High-fidelity pathway for repairing DNA double-strand breaks.",
+      "properties": {},
+      "domainIds": [
+        "d04"
+      ],
+      "sourceIds": [
+        "ref-sys-reactome"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "biomarker-hba1c",
+      "type": "Biomarker",
+      "label": "Glycated haemoglobin (HbA1c)",
+      "description": "Blood measure reflecting average glucose over roughly the preceding two to three months.",
+      "properties": {},
+      "domainIds": [
+        "d06",
+        "d13"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "biomarker-ldl-cholesterol",
+      "type": "Biomarker",
+      "label": "LDL cholesterol",
+      "description": "Concentration of cholesterol carried in low-density lipoprotein particles in blood.",
+      "properties": {},
+      "domainIds": [
+        "d06",
+        "d09"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "biomarker-cardiac-troponin",
+      "type": "Biomarker",
+      "label": "Cardiac troponin",
+      "description": "Protein released into blood from injured heart muscle cells.",
+      "properties": {},
+      "domainIds": [
+        "d06",
+        "d14"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "biomarker-estimated-gfr",
+      "type": "Biomarker",
+      "label": "Estimated glomerular filtration rate (eGFR)",
+      "description": "Calculated estimate of kidney filtering function, usually derived from serum creatinine.",
+      "properties": {},
+      "domainIds": [
+        "d06",
+        "d09"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "biomarker-serum-lactate",
+      "type": "Biomarker",
+      "label": "Serum lactate",
+      "description": "Blood lactate concentration; elevation can indicate inadequate tissue oxygen delivery.",
+      "properties": {},
+      "domainIds": [
+        "d06",
+        "d14"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "biomarker-bcr-abl-transcript",
+      "type": "Biomarker",
+      "label": "BCR-ABL1 transcript level",
+      "description": "Quantitative PCR measurement of BCR-ABL1 messenger RNA in blood.",
+      "properties": {},
+      "domainIds": [
+        "d06",
+        "d02"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "biomarker-her2-status",
+      "type": "Biomarker",
+      "label": "HER2 status",
+      "description": "Tumour HER2 protein overexpression or ERBB2 gene amplification determined by pathology testing.",
+      "properties": {},
+      "domainIds": [
+        "d06",
+        "d09"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "cell-pancreatic-beta-cell",
+      "type": "Cell",
+      "label": "Pancreatic beta cell",
+      "description": "Insulin-secreting endocrine cell of the pancreatic islets.",
+      "properties": {},
+      "domainIds": [
+        "d03",
+        "d04"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "cell-cardiomyocyte",
+      "type": "Cell",
+      "label": "Cardiomyocyte",
+      "description": "Contractile muscle cell of the heart.",
+      "properties": {},
+      "domainIds": [
+        "d03",
+        "d04"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "cell-hematopoietic-stem-cell",
+      "type": "Cell",
+      "label": "Haematopoietic stem cell",
+      "description": "Bone-marrow stem cell that gives rise to all blood cell lineages.",
+      "properties": {},
+      "domainIds": [
+        "d03",
+        "d04"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "organ-heart",
+      "type": "Organ",
+      "label": "Heart",
+      "description": "Muscular organ that pumps blood through the circulation.",
+      "properties": {},
+      "domainIds": [
+        "d09",
+        "d15"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "organ-pancreas",
+      "type": "Organ",
+      "label": "Pancreas",
+      "description": "Gland with digestive (exocrine) and hormonal (endocrine) functions, including insulin secretion.",
+      "properties": {},
+      "domainIds": [
+        "d15"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "organ-kidney",
+      "type": "Organ",
+      "label": "Kidney",
+      "description": "Organ that filters blood, regulating fluid, electrolytes and waste excretion.",
+      "properties": {},
+      "domainIds": [
+        "d09",
+        "d11"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "organ-lung",
+      "type": "Organ",
+      "label": "Lung",
+      "description": "Organ of gas exchange between air and blood.",
+      "properties": {},
+      "domainIds": [
+        "d14",
+        "d15"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "symptom-chest-pain",
+      "type": "Symptom",
+      "label": "Chest pain",
+      "description": "Pain or discomfort in the chest; has many cardiac and non-cardiac causes.",
+      "properties": {},
+      "domainIds": [
+        "d07",
+        "d10"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "symptom-dyspnea",
+      "type": "Symptom",
+      "label": "Dyspnoea (shortness of breath)",
+      "description": "Subjective sensation of difficult or uncomfortable breathing.",
+      "properties": {},
+      "domainIds": [
+        "d07",
+        "d10"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "symptom-fever",
+      "type": "Symptom",
+      "label": "Fever",
+      "description": "Raised body temperature, commonly a response to infection or inflammation.",
+      "properties": {},
+      "domainIds": [
+        "d07",
+        "d10"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "procedure-electrocardiography",
+      "type": "Procedure",
+      "label": "Electrocardiography (12-lead ECG)",
+      "description": "Recording of the heart's electrical activity from skin electrodes.",
+      "properties": {},
+      "domainIds": [
+        "d06",
+        "d09"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "procedure-computed-tomography",
+      "type": "Procedure",
+      "label": "Computed tomography (CT)",
+      "description": "Cross-sectional X-ray imaging reconstructed by computer.",
+      "properties": {},
+      "domainIds": [
+        "d06"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "procedure-hemodialysis",
+      "type": "Procedure",
+      "label": "Haemodialysis",
+      "description": "Extracorporeal removal of waste products and excess fluid from blood through a dialyser.",
+      "properties": {},
+      "domainIds": [
+        "d11"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "procedure-percutaneous-coronary-intervention",
+      "type": "Procedure",
+      "label": "Percutaneous coronary intervention (PCI)",
+      "description": "Catheter-based opening of a narrowed or blocked coronary artery, usually with stent placement.",
+      "properties": {},
+      "domainIds": [
+        "d09"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "procedure-mammography",
+      "type": "Procedure",
+      "label": "Mammography",
+      "description": "X-ray imaging of the breast used for screening and diagnosis.",
+      "properties": {},
+      "domainIds": [
+        "d06",
+        "d27"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "device-pulse-oximeter",
+      "type": "Medical device",
+      "label": "Pulse oximeter",
+      "description": "Non-invasive optical sensor estimating arterial oxygen saturation and pulse rate.",
+      "properties": {},
+      "domainIds": [
+        "d11",
+        "d13"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "device-infusion-pump",
+      "type": "Medical device",
+      "label": "Infusion pump",
+      "description": "Device delivering fluids and medicines at controlled rates; 'smart' pumps check doses against a drug library.",
+      "properties": {},
+      "domainIds": [
+        "d11"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "device-continuous-glucose-monitor",
+      "type": "Medical device",
+      "label": "Continuous glucose monitor (CGM)",
+      "description": "Wearable sensor measuring glucose in interstitial fluid at frequent intervals.",
+      "properties": {},
+      "domainIds": [
+        "d13",
+        "d11"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "device-pacemaker",
+      "type": "Medical device",
+      "label": "Implantable cardiac pacemaker",
+      "description": "Implanted device that senses cardiac rhythm and delivers pacing pulses when needed.",
+      "properties": {},
+      "domainIds": [
+        "d11"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "device-mechanical-ventilator",
+      "type": "Medical device",
+      "label": "Mechanical ventilator",
+      "description": "Device that moves gas into and out of the lungs to support or replace breathing.",
+      "properties": {},
+      "domainIds": [
+        "d11",
+        "d14"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "device-ct-scanner",
+      "type": "Medical device",
+      "label": "CT scanner",
+      "description": "Imaging system that acquires computed tomography images.",
+      "properties": {},
+      "domainIds": [
+        "d11",
+        "d06"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "device-hemodialysis-machine",
+      "type": "Medical device",
+      "label": "Haemodialysis machine",
+      "description": "Machine that circulates blood and dialysis fluid through a dialyser under monitored conditions.",
+      "properties": {},
+      "domainIds": [
+        "d11"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "device-patient-monitor",
+      "type": "Medical device",
+      "label": "Multiparameter patient monitor",
+      "description": "Bedside device continuously displaying vital signs such as ECG, blood pressure and oxygen saturation.",
+      "properties": {},
+      "domainIds": [
+        "d11",
+        "d14"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "signal-spo2",
+      "type": "Physiological signal",
+      "label": "Peripheral oxygen saturation (SpO2)",
+      "description": "Estimate of arterial haemoglobin oxygen saturation obtained by pulse oximetry.",
+      "properties": {},
+      "domainIds": [
+        "d13",
+        "d14"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "signal-ecg",
+      "type": "Physiological signal",
+      "label": "Electrocardiogram (ECG) signal",
+      "description": "Time-varying voltage produced by the electrical activity of the heart.",
+      "properties": {},
+      "domainIds": [
+        "d13",
+        "d14"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "signal-heart-rate",
+      "type": "Physiological signal",
+      "label": "Heart rate",
+      "description": "Number of heartbeats per minute.",
+      "properties": {},
+      "domainIds": [
+        "d13",
+        "d14"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "signal-blood-pressure",
+      "type": "Physiological signal",
+      "label": "Arterial blood pressure",
+      "description": "Pressure of blood in the arteries, reported as systolic and diastolic values.",
+      "properties": {},
+      "domainIds": [
+        "d13",
+        "d14"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "signal-interstitial-glucose",
+      "type": "Physiological signal",
+      "label": "Interstitial glucose",
+      "description": "Glucose concentration in the fluid between cells, which tracks blood glucose with a time lag.",
+      "properties": {},
+      "domainIds": [
+        "d13",
+        "d14"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "guideline-surviving-sepsis-campaign",
+      "type": "Clinical guideline",
+      "label": "Surviving Sepsis Campaign guidelines",
+      "description": "International guidelines for the management of sepsis and septic shock, revised periodically.",
+      "properties": {},
+      "domainIds": [
+        "d07"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "guideline-ada-standards-of-care",
+      "type": "Clinical guideline",
+      "label": "ADA Standards of Care in Diabetes",
+      "description": "Annually updated clinical practice recommendations published by the American Diabetes Association.",
+      "properties": {},
+      "domainIds": [
+        "d07"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "guideline-kdigo-ckd",
+      "type": "Clinical guideline",
+      "label": "KDIGO chronic kidney disease guideline",
+      "description": "International guideline on evaluation and management of chronic kidney disease from Kidney Disease: Improving Global Outcomes.",
+      "properties": {},
+      "domainIds": [
+        "d07"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "guideline-cpic-pharmacogenetics",
+      "type": "Clinical guideline",
+      "label": "CPIC pharmacogenetic guidelines",
+      "description": "Gene–drug prescribing guidelines published by the Clinical Pharmacogenetics Implementation Consortium.",
+      "properties": {},
+      "domainIds": [
+        "d07"
+      ],
+      "sourceIds": [
+        "ref-sys-cpic"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "trial-iris",
+      "type": "Clinical trial",
+      "label": "IRIS trial",
+      "description": "Randomised trial comparing imatinib with interferon alfa plus low-dose cytarabine in newly diagnosed chronic-phase CML (reported 2003).",
+      "properties": {},
+      "domainIds": [
+        "d05",
+        "d09"
+      ],
+      "sourceIds": [
+        "ref-sys-obrien-2003-iris"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "trial-dcct",
+      "type": "Clinical trial",
+      "label": "Diabetes Control and Complications Trial (DCCT)",
+      "description": "Randomised trial of intensive versus conventional glucose control in type 1 diabetes (reported 1993).",
+      "properties": {},
+      "domainIds": [
+        "d05"
+      ],
+      "sourceIds": [
+        "ref-sys-dcct-1993"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "trial-nlst",
+      "type": "Clinical trial",
+      "label": "National Lung Screening Trial (NLST)",
+      "description": "Randomised trial comparing low-dose CT with chest radiography for lung cancer screening in high-risk adults (reported 2011).",
+      "properties": {},
+      "domainIds": [
+        "d05",
+        "d06"
+      ],
+      "sourceIds": [
+        "ref-sys-nlst-2011"
+      ],
+      "status": "curated"
+    },
+    {
+      "id": "algo-convolutional-neural-network",
+      "type": "Algorithm",
+      "label": "Convolutional neural network (CNN)",
+      "description": "Neural network architecture using learned convolutional filters, widely applied to images.",
+      "properties": {},
+      "domainIds": [
+        "d06"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "algo-transformer",
+      "type": "Algorithm",
+      "label": "Transformer architecture",
+      "description": "Neural network architecture based on attention mechanisms; the basis of large language models.",
+      "properties": {},
+      "domainIds": [
+        "d08",
+        "d19"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "algo-logistic-regression",
+      "type": "Algorithm",
+      "label": "Logistic regression",
+      "description": "Statistical model of the probability of a binary outcome as a function of predictors.",
+      "properties": {},
+      "domainIds": [
+        "d07"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "algo-cox-proportional-hazards",
+      "type": "Algorithm",
+      "label": "Cox proportional hazards model",
+      "description": "Regression model relating covariates to the hazard of an event over time.",
+      "properties": {},
+      "domainIds": [
+        "d05"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "algo-seir-model",
+      "type": "Algorithm",
+      "label": "SEIR compartmental model",
+      "description": "Epidemic model dividing a population into susceptible, exposed, infectious and recovered compartments.",
+      "properties": {},
+      "domainIds": [
+        "d26"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "algo-discrete-event-simulation",
+      "type": "Algorithm",
+      "label": "Discrete-event simulation",
+      "description": "Simulation method representing a system as a sequence of events over time, common for queueing processes.",
+      "properties": {},
+      "domainIds": [
+        "d21",
+        "d15"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "algo-probabilistic-record-linkage",
+      "type": "Algorithm",
+      "label": "Probabilistic record linkage",
+      "description": "Method for deciding whether records refer to the same entity using weighted agreement of fields.",
+      "properties": {},
+      "domainIds": [
+        "d18"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "system-ehr",
+      "type": "Software system",
+      "label": "Electronic health record (EHR) system",
+      "description": "Clinical system holding the longitudinal patient record, orders, results and documentation.",
+      "properties": {},
+      "domainIds": [
+        "d16"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "system-pacs",
+      "type": "Software system",
+      "label": "Picture archiving and communication system (PACS)",
+      "description": "System that stores, retrieves and displays medical images.",
+      "properties": {},
+      "domainIds": [
+        "d06",
+        "d17"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "system-lis",
+      "type": "Software system",
+      "label": "Laboratory information system (LIS)",
+      "description": "System managing laboratory orders, specimens, analyser interfaces and results.",
+      "properties": {},
+      "domainIds": [
+        "d06",
+        "d16"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "system-ris",
+      "type": "Software system",
+      "label": "Radiology information system (RIS)",
+      "description": "System managing imaging orders, scheduling, workflow and reports.",
+      "properties": {},
+      "domainIds": [
+        "d06",
+        "d16"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "system-interface-engine",
+      "type": "Software system",
+      "label": "Interface (integration) engine",
+      "description": "Middleware that routes and transforms messages between healthcare applications.",
+      "properties": {},
+      "domainIds": [
+        "d17"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "system-cpoe",
+      "type": "Software system",
+      "label": "Computerized provider order entry (CPOE)",
+      "description": "Application function in which clinicians enter orders electronically, usually with decision-support checks.",
+      "properties": {},
+      "domainIds": [
+        "d16",
+        "d07"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "system-pharmacy-information-system",
+      "type": "Software system",
+      "label": "Pharmacy information system",
+      "description": "System supporting verification, dispensing and inventory of medicines.",
+      "properties": {},
+      "domainIds": [
+        "d25"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "system-master-patient-index",
+      "type": "Software system",
+      "label": "Master patient index (MPI)",
+      "description": "Index linking the identifiers of the same patient across systems.",
+      "properties": {},
+      "domainIds": [
+        "d18",
+        "d17"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "system-claims-adjudication-system",
+      "type": "Software system",
+      "label": "Claims adjudication system",
+      "description": "Payer system that evaluates claims against eligibility, benefits, coding and contract rules.",
+      "properties": {},
+      "domainIds": [
+        "d24",
+        "d23"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "fin-claim",
+      "type": "Claim",
+      "label": "Healthcare claim",
+      "description": "Request for payment for services, submitted by a provider to a payer (in the US, electronically as an X12 837 transaction).",
+      "properties": {},
+      "domainIds": [
+        "d23",
+        "d24"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "fin-remittance-advice",
+      "type": "Payment",
+      "label": "Remittance advice",
+      "description": "Payer's explanation of how a claim was paid, adjusted or denied (in the US, the X12 835 transaction).",
+      "properties": {},
+      "domainIds": [
+        "d23"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "fin-payment",
+      "type": "Payment",
+      "label": "Claim payment",
+      "description": "Transfer of funds from a payer to a provider in settlement of adjudicated claims.",
+      "properties": {},
+      "domainIds": [
+        "d23"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "fin-insurance-plan",
+      "type": "Insurance plan",
+      "label": "Health insurance plan",
+      "description": "Defined set of covered benefits, cost-sharing rules and provider network offered to members.",
+      "properties": {},
+      "domainIds": [
+        "d24"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "fin-payer-provider-contract",
+      "type": "Contract",
+      "label": "Payer–provider contract",
+      "description": "Agreement setting the rates and terms under which a payer reimburses a provider.",
+      "properties": {},
+      "domainIds": [
+        "d23",
+        "d24"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "fin-fee-for-service",
+      "type": "Reimbursement model",
+      "label": "Fee-for-service",
+      "description": "Payment model in which each service is paid for separately.",
+      "properties": {},
+      "domainIds": [
+        "d23",
+        "d24"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "fin-bundled-payment",
+      "type": "Reimbursement model",
+      "label": "Bundled (episode-based) payment",
+      "description": "Payment model in which a single payment covers the services of a defined episode of care.",
+      "properties": {},
+      "domainIds": [
+        "d23",
+        "d24"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "activity-phi-disclosure",
+      "type": "Activity",
+      "label": "Disclosure of protected health information",
+      "description": "Release of individually identifiable health information outside the entity holding it (a US HIPAA concept).",
+      "properties": {},
+      "domainIds": [
+        "d30",
+        "d29"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "activity-medication-reconciliation",
+      "type": "Activity",
+      "label": "Medication reconciliation",
+      "description": "Comparing a patient's current medicines with new orders at transitions of care to resolve discrepancies.",
+      "properties": {},
+      "domainIds": [
+        "d07",
+        "d25"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "activity-triage",
+      "type": "Activity",
+      "label": "Emergency triage",
+      "description": "Sorting patients by urgency of need on arrival.",
+      "properties": {},
+      "domainIds": [
+        "d14"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "activity-prior-authorization",
+      "type": "Activity",
+      "label": "Prior authorization",
+      "description": "Payer review and approval of a service or medicine before it is provided (prominent in US insurance).",
+      "properties": {},
+      "domainIds": [
+        "d24"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "activity-medical-coding",
+      "type": "Activity",
+      "label": "Medical coding",
+      "description": "Translating clinical documentation into standard diagnosis and procedure codes.",
+      "properties": {},
+      "domainIds": [
+        "d23"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "activity-eligibility-verification",
+      "type": "Activity",
+      "label": "Eligibility verification",
+      "description": "Confirming a patient's insurance coverage and benefits before or at the time of service.",
+      "properties": {},
+      "domainIds": [
+        "d24",
+        "d23"
+      ],
+      "sourceIds": [],
+      "status": "curated"
+    },
+    {
+      "id": "synthetic-patient-001",
+      "type": "Synthetic patient",
+      "label": "Synthetic patient 001",
+      "description": "Invented adult patient with type 2 diabetes and hypertension, used to illustrate graph traversal.",
+      "properties": {
+        "synthetic": true,
+        "note": "Invented for illustration; does not represent a real person or organisation."
+      },
+      "domainIds": [
+        "d18",
+        "d16"
+      ],
+      "sourceIds": [],
+      "status": "synthetic"
+    },
+    {
+      "id": "synthetic-patient-002",
+      "type": "Synthetic patient",
+      "label": "Synthetic patient 002",
+      "description": "Invented adult patient with chronic myeloid leukaemia, used to illustrate graph traversal.",
+      "properties": {
+        "synthetic": true,
+        "note": "Invented for illustration; does not represent a real person or organisation."
+      },
+      "domainIds": [
+        "d18",
+        "d09"
+      ],
+      "sourceIds": [],
+      "status": "synthetic"
+    },
+    {
+      "id": "synthetic-hospital-a",
+      "type": "Synthetic organization",
+      "label": "Synthetic Hospital A",
+      "description": "Invented general hospital used in illustrative examples.",
+      "properties": {
+        "synthetic": true,
+        "note": "Invented for illustration; does not represent a real person or organisation."
+      },
+      "domainIds": [
+        "d21",
+        "d16"
+      ],
+      "sourceIds": [],
+      "status": "synthetic"
+    },
+    {
+      "id": "synthetic-clinic-b",
+      "type": "Synthetic organization",
+      "label": "Synthetic Clinic B",
+      "description": "Invented primary care clinic used in illustrative examples.",
+      "properties": {
+        "synthetic": true,
+        "note": "Invented for illustration; does not represent a real person or organisation."
+      },
+      "domainIds": [
+        "d16"
+      ],
+      "sourceIds": [],
+      "status": "synthetic"
+    },
+    {
+      "id": "synthetic-payer-x",
+      "type": "Synthetic organization",
+      "label": "Synthetic Payer X",
+      "description": "Invented commercial health insurer used in illustrative examples.",
+      "properties": {
+        "synthetic": true,
+        "note": "Invented for illustration; does not represent a real person or organisation."
+      },
+      "domainIds": [
+        "d24"
+      ],
+      "sourceIds": [],
+      "status": "synthetic"
+    },
+    {
+      "id": "synthetic-plan-001",
+      "type": "Insurance plan",
+      "label": "Synthetic plan 001",
+      "description": "Invented insurance plan offered by Synthetic Payer X.",
+      "properties": {
+        "synthetic": true,
+        "note": "Invented for illustration; does not represent a real person or organisation."
+      },
+      "domainIds": [
+        "d24"
+      ],
+      "sourceIds": [],
+      "status": "synthetic"
+    },
+    {
+      "id": "synthetic-claim-001",
+      "type": "Claim",
+      "label": "Synthetic claim 001",
+      "description": "Invented claim for an outpatient visit by synthetic patient 001.",
+      "properties": {
+        "synthetic": true,
+        "note": "Invented for illustration; does not represent a real person or organisation."
+      },
+      "domainIds": [
+        "d23"
+      ],
+      "sourceIds": [],
+      "status": "synthetic"
+    },
+    {
+      "id": "synthetic-payment-001",
+      "type": "Payment",
+      "label": "Synthetic payment 001",
+      "description": "Invented payment settling synthetic claim 001.",
+      "properties": {
+        "synthetic": true,
+        "note": "Invented for illustration; does not represent a real person or organisation."
+      },
+      "domainIds": [
+        "d23"
+      ],
+      "sourceIds": [],
+      "status": "synthetic"
+    }
+  ],
+  "edges": [
+    {
+      "sourceNodeId": "gene-egfr",
+      "targetNodeId": "protein-egfr",
+      "relationshipType": "RELATED_TO",
+      "description": "The EGFR gene encodes the epidermal growth factor receptor protein.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "gene-erbb2",
+      "targetNodeId": "protein-her2",
+      "relationshipType": "RELATED_TO",
+      "description": "The ERBB2 gene encodes the HER2 receptor protein.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "gene-pcsk9",
+      "targetNodeId": "protein-pcsk9",
+      "relationshipType": "RELATED_TO",
+      "description": "The PCSK9 gene encodes the PCSK9 protein.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "gene-cftr",
+      "targetNodeId": "protein-cftr",
+      "relationshipType": "RELATED_TO",
+      "description": "The CFTR gene encodes the CFTR channel protein.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "gene-abl1",
+      "targetNodeId": "protein-bcr-abl",
+      "relationshipType": "RELATED_TO",
+      "description": "The t(9;22) translocation fuses ABL1 with BCR, and the fusion gene encodes the BCR-ABL protein.",
+      "evidenceType": "factual",
+      "referenceIds": [
+        "ref-sys-rowley-1973-translocation"
+      ],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "gene-brca1",
+      "targetNodeId": "disease-breast-cancer",
+      "relationshipType": "ASSOCIATED_WITH",
+      "description": "Inherited pathogenic variants in BRCA1 are associated with substantially increased lifetime risk of breast cancer.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "gene-brca2",
+      "targetNodeId": "disease-breast-cancer",
+      "relationshipType": "ASSOCIATED_WITH",
+      "description": "Inherited pathogenic variants in BRCA2 are associated with increased lifetime risk of breast cancer.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "gene-erbb2",
+      "targetNodeId": "disease-breast-cancer",
+      "relationshipType": "ASSOCIATED_WITH",
+      "description": "ERBB2 amplification is found in a subset of breast cancers and defines the HER2-positive subtype.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "gene-egfr",
+      "targetNodeId": "disease-non-small-cell-lung-cancer",
+      "relationshipType": "ASSOCIATED_WITH",
+      "description": "Somatic activating EGFR mutations are found in a subset of non-small cell lung cancers.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "gene-cftr",
+      "targetNodeId": "disease-cystic-fibrosis",
+      "relationshipType": "ASSOCIATED_WITH",
+      "description": "Cystic fibrosis is an autosomal recessive condition in which both copies of CFTR carry pathogenic variants.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "gene-pcsk9",
+      "targetNodeId": "disease-familial-hypercholesterolemia",
+      "relationshipType": "ASSOCIATED_WITH",
+      "description": "Gain-of-function PCSK9 variants are one recognised genetic basis of familial hypercholesterolaemia.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "gene-abl1",
+      "targetNodeId": "disease-chronic-myeloid-leukemia",
+      "relationshipType": "ASSOCIATED_WITH",
+      "description": "The BCR-ABL1 fusion involving ABL1 is the defining genetic abnormality of chronic myeloid leukaemia.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "gene-brca1",
+      "targetNodeId": "pathway-homologous-recombination-repair",
+      "relationshipType": "PARTICIPATES_IN",
+      "description": "The BRCA1 gene product takes part in homologous-recombination repair of DNA double-strand breaks.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "gene-brca2",
+      "targetNodeId": "pathway-homologous-recombination-repair",
+      "relationshipType": "PARTICIPATES_IN",
+      "description": "The BRCA2 gene product is required for homologous-recombination repair.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "gene-cyp2c19",
+      "targetNodeId": "drug-clopidogrel",
+      "relationshipType": "AFFECTS",
+      "description": "The CYP2C19 enzyme contributes to converting clopidogrel to its active form, so reduced-function variants lower active-drug exposure.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "guideline-cpic-pharmacogenetics",
+      "targetNodeId": "gene-cyp2c19",
+      "relationshipType": "RELATED_TO",
+      "description": "CPIC publishes prescribing guidance for gene–drug pairs involving CYP2C19, including clopidogrel.",
+      "evidenceType": "factual",
+      "referenceIds": [
+        "ref-sys-cpic"
+      ],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "gene-brca1",
+      "targetNodeId": "d02-s3",
+      "relationshipType": "APPLIED_IN",
+      "description": "BRCA1 is a standard example in clinical genetic variant interpretation.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "ds-ncbi-gene",
+      "targetNodeId": "gene-egfr",
+      "relationshipType": "MAINTAINS",
+      "description": "NCBI Gene maintains a curated record for the human EGFR gene.",
+      "evidenceType": "factual",
+      "referenceIds": [
+        "ref-sys-ncbi-gene"
+      ],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "ds-uniprot",
+      "targetNodeId": "protein-egfr",
+      "relationshipType": "MAINTAINS",
+      "description": "UniProt maintains a curated protein record for human EGFR.",
+      "evidenceType": "factual",
+      "referenceIds": [
+        "ref-sys-uniprot"
+      ],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "ds-reactome",
+      "targetNodeId": "pathway-mapk-signaling",
+      "relationshipType": "MAINTAINS",
+      "description": "Reactome curates human MAPK-family signalling pathways.",
+      "evidenceType": "factual",
+      "referenceIds": [
+        "ref-sys-reactome"
+      ],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "protein-egfr",
+      "targetNodeId": "pathway-mapk-signaling",
+      "relationshipType": "PARTICIPATES_IN",
+      "description": "Activated EGFR signals through RAS to the MAPK cascade.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "protein-egfr",
+      "targetNodeId": "pathway-pi3k-akt-signaling",
+      "relationshipType": "PARTICIPATES_IN",
+      "description": "Activated EGFR also signals through the PI3K–AKT pathway.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "protein-her2",
+      "targetNodeId": "pathway-mapk-signaling",
+      "relationshipType": "PARTICIPATES_IN",
+      "description": "HER2-containing receptor dimers activate MAPK signalling.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "protein-bcr-abl",
+      "targetNodeId": "pathway-mapk-signaling",
+      "relationshipType": "AFFECTS",
+      "description": "The constitutively active BCR-ABL kinase persistently activates downstream pathways including RAS–MAPK.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "protein-insulin",
+      "targetNodeId": "protein-insulin-receptor",
+      "relationshipType": "TARGETS",
+      "description": "Insulin acts by binding and activating the insulin receptor.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "protein-insulin-receptor",
+      "targetNodeId": "pathway-insulin-signaling",
+      "relationshipType": "PARTICIPATES_IN",
+      "description": "The insulin receptor initiates the insulin signalling pathway.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "pathway-insulin-signaling",
+      "targetNodeId": "pathway-pi3k-akt-signaling",
+      "relationshipType": "RELATED_TO",
+      "description": "Metabolic actions of insulin are mediated largely through the PI3K–AKT branch.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "protein-hmg-coa-reductase",
+      "targetNodeId": "pathway-cholesterol-biosynthesis",
+      "relationshipType": "PARTICIPATES_IN",
+      "description": "HMG-CoA reductase catalyses the rate-limiting step of cholesterol biosynthesis.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "protein-ace",
+      "targetNodeId": "pathway-renin-angiotensin-system",
+      "relationshipType": "PARTICIPATES_IN",
+      "description": "ACE converts angiotensin I to angiotensin II within the renin–angiotensin system.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "pathway-renin-angiotensin-system",
+      "targetNodeId": "signal-blood-pressure",
+      "relationshipType": "AFFECTS",
+      "description": "Angiotensin II raises blood pressure through vasoconstriction and aldosterone-mediated sodium retention.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "protein-pcsk9",
+      "targetNodeId": "protein-ldl-receptor",
+      "relationshipType": "AFFECTS",
+      "description": "PCSK9 binds the LDL receptor and promotes its degradation, reducing receptor numbers on the cell surface.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "protein-ldl-receptor",
+      "targetNodeId": "biomarker-ldl-cholesterol",
+      "relationshipType": "AFFECTS",
+      "description": "LDL receptors clear LDL particles from blood, so fewer receptors mean higher LDL cholesterol.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "cell-pancreatic-beta-cell",
+      "targetNodeId": "protein-insulin",
+      "relationshipType": "RELATED_TO",
+      "description": "Pancreatic beta cells synthesise and secrete insulin.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "protein-bcr-abl",
+      "targetNodeId": "d01-s2",
+      "relationshipType": "APPLIED_IN",
+      "description": "BCR-ABL is a classic example of a validated drug target.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "pathway-cholesterol-biosynthesis",
+      "targetNodeId": "d04",
+      "relationshipType": "PART_OF",
+      "description": "Metabolic pathways such as cholesterol biosynthesis are objects of study in systems biology.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "drug-imatinib",
+      "targetNodeId": "protein-bcr-abl",
+      "relationshipType": "TARGETS",
+      "description": "Imatinib inhibits the BCR-ABL tyrosine kinase.",
+      "evidenceType": "factual",
+      "referenceIds": [
+        "ref-sys-druker-2001-imatinib"
+      ],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "drug-imatinib",
+      "targetNodeId": "disease-chronic-myeloid-leukemia",
+      "relationshipType": "TREATS",
+      "description": "Imatinib is an approved treatment for Philadelphia chromosome-positive chronic myeloid leukaemia.",
+      "evidenceType": "factual",
+      "referenceIds": [
+        "ref-sys-obrien-2003-iris"
+      ],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "drug-trastuzumab",
+      "targetNodeId": "protein-her2",
+      "relationshipType": "TARGETS",
+      "description": "Trastuzumab binds the extracellular domain of HER2.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "drug-trastuzumab",
+      "targetNodeId": "disease-breast-cancer",
+      "relationshipType": "TREATS",
+      "description": "Trastuzumab is approved for HER2-positive breast cancer.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "biomarker-her2-status",
+      "targetNodeId": "drug-trastuzumab",
+      "relationshipType": "RELATED_TO",
+      "description": "HER2 status is tested to identify patients eligible for HER2-directed therapy such as trastuzumab.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "drug-osimertinib",
+      "targetNodeId": "protein-egfr",
+      "relationshipType": "TARGETS",
+      "description": "Osimertinib inhibits mutant forms of the EGFR kinase.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "drug-osimertinib",
+      "targetNodeId": "disease-non-small-cell-lung-cancer",
+      "relationshipType": "TREATS",
+      "description": "Osimertinib is approved for non-small cell lung cancer with specific EGFR mutations.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "drug-atorvastatin",
+      "targetNodeId": "protein-hmg-coa-reductase",
+      "relationshipType": "TARGETS",
+      "description": "Atorvastatin competitively inhibits HMG-CoA reductase.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "drug-atorvastatin",
+      "targetNodeId": "biomarker-ldl-cholesterol",
+      "relationshipType": "AFFECTS",
+      "description": "Statins lower LDL cholesterol.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "drug-atorvastatin",
+      "targetNodeId": "disease-familial-hypercholesterolemia",
+      "relationshipType": "TREATS",
+      "description": "Atorvastatin is approved to lower LDL cholesterol, including in familial hypercholesterolaemia.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "drug-evolocumab",
+      "targetNodeId": "protein-pcsk9",
+      "relationshipType": "TARGETS",
+      "description": "Evolocumab binds PCSK9 and prevents it from binding LDL receptors.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "drug-evolocumab",
+      "targetNodeId": "disease-familial-hypercholesterolemia",
+      "relationshipType": "TREATS",
+      "description": "Evolocumab is approved as LDL-lowering therapy, including for familial hypercholesterolaemia.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "drug-metformin",
+      "targetNodeId": "disease-type-2-diabetes",
+      "relationshipType": "TREATS",
+      "description": "Metformin is an approved and widely used glucose-lowering treatment for type 2 diabetes.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "drug-insulin-glargine",
+      "targetNodeId": "protein-insulin-receptor",
+      "relationshipType": "TARGETS",
+      "description": "Insulin glargine acts as an agonist at the insulin receptor.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "drug-insulin-glargine",
+      "targetNodeId": "disease-type-1-diabetes",
+      "relationshipType": "TREATS",
+      "description": "Insulin glargine is approved as basal insulin for type 1 diabetes.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "drug-insulin-glargine",
+      "targetNodeId": "disease-type-2-diabetes",
+      "relationshipType": "TREATS",
+      "description": "Insulin glargine is approved as basal insulin for type 2 diabetes.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "drug-lisinopril",
+      "targetNodeId": "protein-ace",
+      "relationshipType": "TARGETS",
+      "description": "Lisinopril inhibits angiotensin-converting enzyme.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "drug-lisinopril",
+      "targetNodeId": "disease-hypertension",
+      "relationshipType": "TREATS",
+      "description": "Lisinopril is approved for the treatment of hypertension.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "drug-lisinopril",
+      "targetNodeId": "disease-heart-failure",
+      "relationshipType": "TREATS",
+      "description": "Lisinopril is approved as adjunctive therapy in heart failure.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "drug-ivacaftor",
+      "targetNodeId": "protein-cftr",
+      "relationshipType": "TARGETS",
+      "description": "Ivacaftor potentiates channel opening of certain mutant CFTR proteins.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "drug-ivacaftor",
+      "targetNodeId": "disease-cystic-fibrosis",
+      "relationshipType": "TREATS",
+      "description": "Ivacaftor is approved for cystic fibrosis in patients with specified responsive CFTR variants.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "drug-clopidogrel",
+      "targetNodeId": "d02-s2",
+      "relationshipType": "APPLIED_IN",
+      "description": "Clopidogrel and CYP2C19 form a standard teaching example of a pharmacogenomic gene–drug pair.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "stk-pharmaceutical-manufacturers",
+      "targetNodeId": "drug-atorvastatin",
+      "relationshipType": "MANUFACTURES",
+      "description": "Atorvastatin is produced by pharmaceutical manufacturers, including generic manufacturers.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "stk-fda",
+      "targetNodeId": "drug-imatinib",
+      "relationshipType": "REGULATES",
+      "description": "In the United States, medicines such as imatinib require FDA approval before marketing.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "stk-pharmaceutical-wholesalers-and-distributors",
+      "targetNodeId": "drug-metformin",
+      "relationshipType": "DISTRIBUTES",
+      "description": "Wholesalers distribute medicines such as metformin from manufacturers to pharmacies and hospitals.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "stk-retail-and-specialty-pharmacies",
+      "targetNodeId": "drug-insulin-glargine",
+      "relationshipType": "DISTRIBUTES",
+      "description": "Pharmacies dispense prescribed medicines such as insulin glargine to patients.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "ds-dailymed",
+      "targetNodeId": "drug-lisinopril",
+      "relationshipType": "MAINTAINS",
+      "description": "DailyMed publishes current US labelling for medicines including lisinopril.",
+      "evidenceType": "factual",
+      "referenceIds": [
+        "ref-sys-dailymed"
+      ],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "disease-chronic-myeloid-leukemia",
+      "targetNodeId": "cell-hematopoietic-stem-cell",
+      "relationshipType": "AFFECTS",
+      "description": "Chronic myeloid leukaemia arises from a haematopoietic stem cell carrying the BCR-ABL1 fusion.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "disease-type-1-diabetes",
+      "targetNodeId": "cell-pancreatic-beta-cell",
+      "relationshipType": "AFFECTS",
+      "description": "Type 1 diabetes results from autoimmune destruction of pancreatic beta cells.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "disease-myocardial-infarction",
+      "targetNodeId": "cell-cardiomyocyte",
+      "relationshipType": "AFFECTS",
+      "description": "Myocardial infarction is death of cardiomyocytes due to prolonged ischaemia.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "disease-coronary-artery-disease",
+      "targetNodeId": "disease-myocardial-infarction",
+      "relationshipType": "ASSOCIATED_WITH",
+      "description": "Coronary artery disease is the usual underlying condition in myocardial infarction.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "disease-coronary-artery-disease",
+      "targetNodeId": "organ-heart",
+      "relationshipType": "AFFECTS",
+      "description": "Coronary artery disease restricts blood supply to heart muscle.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "disease-heart-failure",
+      "targetNodeId": "organ-heart",
+      "relationshipType": "AFFECTS",
+      "description": "Heart failure is a syndrome of impaired cardiac pumping or filling.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "disease-chronic-kidney-disease",
+      "targetNodeId": "organ-kidney",
+      "relationshipType": "AFFECTS",
+      "description": "Chronic kidney disease is a persistent loss of kidney structure or function.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "disease-cystic-fibrosis",
+      "targetNodeId": "organ-lung",
+      "relationshipType": "AFFECTS",
+      "description": "Cystic fibrosis causes thick airway secretions and progressive lung disease.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "disease-cystic-fibrosis",
+      "targetNodeId": "organ-pancreas",
+      "relationshipType": "AFFECTS",
+      "description": "Cystic fibrosis commonly impairs pancreatic exocrine function.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "disease-non-small-cell-lung-cancer",
+      "targetNodeId": "organ-lung",
+      "relationshipType": "AFFECTS",
+      "description": "Non-small cell lung cancer arises in lung tissue.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "disease-sepsis",
+      "targetNodeId": "organ-kidney",
+      "relationshipType": "AFFECTS",
+      "description": "Sepsis can cause acute dysfunction of organs including the kidneys.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "disease-hypertension",
+      "targetNodeId": "disease-chronic-kidney-disease",
+      "relationshipType": "ASSOCIATED_WITH",
+      "description": "Hypertension is both a major risk factor for and a consequence of chronic kidney disease.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "biomarker-ldl-cholesterol",
+      "targetNodeId": "disease-coronary-artery-disease",
+      "relationshipType": "ASSOCIATED_WITH",
+      "description": "Higher LDL cholesterol is an established risk factor for atherosclerotic coronary artery disease.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "disease-familial-hypercholesterolemia",
+      "targetNodeId": "disease-coronary-artery-disease",
+      "relationshipType": "ASSOCIATED_WITH",
+      "description": "Familial hypercholesterolaemia is associated with premature coronary artery disease.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "cell-pancreatic-beta-cell",
+      "targetNodeId": "organ-pancreas",
+      "relationshipType": "PART_OF",
+      "description": "Beta cells reside in the islets of the pancreas.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "cell-cardiomyocyte",
+      "targetNodeId": "organ-heart",
+      "relationshipType": "PART_OF",
+      "description": "Cardiomyocytes make up the contractile muscle of the heart.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "ds-mondo",
+      "targetNodeId": "disease-cystic-fibrosis",
+      "relationshipType": "RELATED_TO",
+      "description": "The Mondo Disease Ontology provides a harmonised identifier and classification for diseases such as cystic fibrosis.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "std-icd-10-cm",
+      "targetNodeId": "disease-type-2-diabetes",
+      "relationshipType": "RELATED_TO",
+      "description": "ICD-10-CM provides diagnosis codes used to record conditions such as type 2 diabetes on US claims and records.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "disease-breast-cancer",
+      "targetNodeId": "d09-s1",
+      "relationshipType": "APPLIED_IN",
+      "description": "Breast cancer is a major focus of oncology AI and precision oncology.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "disease-heart-failure",
+      "targetNodeId": "d09-s2",
+      "relationshipType": "APPLIED_IN",
+      "description": "Heart failure is a common target condition for cardiovascular AI and remote monitoring.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "disease-chronic-kidney-disease",
+      "targetNodeId": "d09-s4",
+      "relationshipType": "APPLIED_IN",
+      "description": "Chronic kidney disease progression is a core problem in nephrology analytics.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "disease-sepsis",
+      "targetNodeId": "d14-s4",
+      "relationshipType": "APPLIED_IN",
+      "description": "Sepsis is the target condition of sepsis prediction systems.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "disease-type-1-diabetes",
+      "targetNodeId": "d13-s2",
+      "relationshipType": "APPLIED_IN",
+      "description": "Type 1 diabetes management is the principal use of continuous glucose monitoring.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "biomarker-hba1c",
+      "targetNodeId": "disease-type-2-diabetes",
+      "relationshipType": "DIAGNOSES",
+      "description": "HbA1c is one of the laboratory criteria used to diagnose diabetes and to monitor glycaemic control.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "biomarker-cardiac-troponin",
+      "targetNodeId": "disease-myocardial-infarction",
+      "relationshipType": "DIAGNOSES",
+      "description": "A rise and/or fall of cardiac troponin is central to the diagnosis of myocardial infarction.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "cell-cardiomyocyte",
+      "targetNodeId": "biomarker-cardiac-troponin",
+      "relationshipType": "RELATED_TO",
+      "description": "Injured cardiomyocytes release cardiac troponin into the blood.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "biomarker-estimated-gfr",
+      "targetNodeId": "disease-chronic-kidney-disease",
+      "relationshipType": "DIAGNOSES",
+      "description": "A persistently reduced eGFR is one criterion for diagnosing and staging chronic kidney disease.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "biomarker-estimated-gfr",
+      "targetNodeId": "organ-kidney",
+      "relationshipType": "MONITORS",
+      "description": "eGFR is the standard summary measure of kidney filtering function.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "biomarker-serum-lactate",
+      "targetNodeId": "disease-sepsis",
+      "relationshipType": "ASSOCIATED_WITH",
+      "description": "Elevated lactate in sepsis is associated with greater severity and is used in assessment.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "biomarker-bcr-abl-transcript",
+      "targetNodeId": "disease-chronic-myeloid-leukemia",
+      "relationshipType": "MONITORS",
+      "description": "BCR-ABL1 transcript levels are measured serially to monitor treatment response in CML.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "std-loinc",
+      "targetNodeId": "biomarker-hba1c",
+      "relationshipType": "RELATED_TO",
+      "description": "LOINC provides standard codes identifying laboratory tests such as HbA1c in results messages.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "stk-diagnostic-laboratories",
+      "targetNodeId": "biomarker-cardiac-troponin",
+      "relationshipType": "GENERATES_DATA",
+      "description": "Clinical laboratories measure and report cardiac troponin results.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "biomarker-her2-status",
+      "targetNodeId": "d06-s2",
+      "relationshipType": "APPLIED_IN",
+      "description": "HER2 scoring of tissue slides is an application area for digital pathology.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "biomarker-serum-lactate",
+      "targetNodeId": "d06-s4",
+      "relationshipType": "APPLIED_IN",
+      "description": "Lactate is a routine laboratory or point-of-care measurement.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "biomarker-bcr-abl-transcript",
+      "targetNodeId": "wf-laboratory-testing-lifecycle",
+      "relationshipType": "APPLIED_IN",
+      "description": "Molecular monitoring tests follow the laboratory testing lifecycle from order to result.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "symptom-chest-pain",
+      "targetNodeId": "disease-myocardial-infarction",
+      "relationshipType": "ASSOCIATED_WITH",
+      "description": "Chest pain is a common presenting symptom of myocardial infarction, though it has many other causes.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "symptom-dyspnea",
+      "targetNodeId": "disease-heart-failure",
+      "relationshipType": "ASSOCIATED_WITH",
+      "description": "Shortness of breath is a cardinal symptom of heart failure.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "symptom-fever",
+      "targetNodeId": "disease-sepsis",
+      "relationshipType": "ASSOCIATED_WITH",
+      "description": "Fever is a common, though not universal, feature of sepsis.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "symptom-chest-pain",
+      "targetNodeId": "d14-s2",
+      "relationshipType": "APPLIED_IN",
+      "description": "Chest pain is a frequent presenting complaint assessed in emergency triage.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "symptom-dyspnea",
+      "targetNodeId": "d07-s1",
+      "relationshipType": "APPLIED_IN",
+      "description": "Shortness of breath has a broad differential diagnosis and is a standard differential-diagnosis example.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "procedure-electrocardiography",
+      "targetNodeId": "signal-ecg",
+      "relationshipType": "GENERATES_DATA",
+      "description": "Electrocardiography records the ECG signal.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "procedure-electrocardiography",
+      "targetNodeId": "disease-myocardial-infarction",
+      "relationshipType": "DIAGNOSES",
+      "description": "The 12-lead ECG is a first-line test in suspected myocardial infarction.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "procedure-percutaneous-coronary-intervention",
+      "targetNodeId": "disease-myocardial-infarction",
+      "relationshipType": "TREATS",
+      "description": "Primary PCI is an established reperfusion treatment for ST-elevation myocardial infarction.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "procedure-hemodialysis",
+      "targetNodeId": "disease-chronic-kidney-disease",
+      "relationshipType": "TREATS",
+      "description": "Haemodialysis is a kidney replacement therapy for kidney failure, the most advanced stage of CKD.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "procedure-mammography",
+      "targetNodeId": "disease-breast-cancer",
+      "relationshipType": "DIAGNOSES",
+      "description": "Mammography is used to screen for and help diagnose breast cancer.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "procedure-computed-tomography",
+      "targetNodeId": "wf-medical-imaging-lifecycle",
+      "relationshipType": "APPLIED_IN",
+      "description": "CT examinations follow the imaging lifecycle from order to report.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "procedure-mammography",
+      "targetNodeId": "d27-s4",
+      "relationshipType": "APPLIED_IN",
+      "description": "Mammography is a widely used preventive screening examination.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "procedure-electrocardiography",
+      "targetNodeId": "d06-s3",
+      "relationshipType": "APPLIED_IN",
+      "description": "The 12-lead ECG is the input for ECG interpretation algorithms.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "procedure-hemodialysis",
+      "targetNodeId": "d11-s5",
+      "relationshipType": "APPLIED_IN",
+      "description": "Haemodialysis is the central procedure of dialysis technology.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "device-pulse-oximeter",
+      "targetNodeId": "signal-spo2",
+      "relationshipType": "MONITORS",
+      "description": "A pulse oximeter estimates peripheral oxygen saturation.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "device-pulse-oximeter",
+      "targetNodeId": "signal-heart-rate",
+      "relationshipType": "MONITORS",
+      "description": "A pulse oximeter also reports pulse rate.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "device-continuous-glucose-monitor",
+      "targetNodeId": "signal-interstitial-glucose",
+      "relationshipType": "MONITORS",
+      "description": "A CGM sensor measures glucose in interstitial fluid.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "device-patient-monitor",
+      "targetNodeId": "signal-ecg",
+      "relationshipType": "MONITORS",
+      "description": "Bedside monitors display continuous ECG.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "device-patient-monitor",
+      "targetNodeId": "signal-blood-pressure",
+      "relationshipType": "MONITORS",
+      "description": "Bedside monitors measure blood pressure non-invasively or via an arterial line.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "signal-ecg",
+      "targetNodeId": "signal-heart-rate",
+      "relationshipType": "RELATED_TO",
+      "description": "Heart rate can be derived from the intervals between beats on the ECG.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "device-pacemaker",
+      "targetNodeId": "organ-heart",
+      "relationshipType": "SUPPORTS",
+      "description": "A pacemaker maintains an adequate heart rate by electrically stimulating the heart.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "device-mechanical-ventilator",
+      "targetNodeId": "organ-lung",
+      "relationshipType": "SUPPORTS",
+      "description": "A ventilator supports or replaces the work of breathing.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "device-ct-scanner",
+      "targetNodeId": "procedure-computed-tomography",
+      "relationshipType": "ENABLES",
+      "description": "CT examinations are performed on a CT scanner.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "device-ct-scanner",
+      "targetNodeId": "std-dicom",
+      "relationshipType": "USES_STANDARD",
+      "description": "CT scanners produce and transmit images in DICOM format.",
+      "evidenceType": "factual",
+      "referenceIds": [
+        "ref-sys-dicom"
+      ],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "device-hemodialysis-machine",
+      "targetNodeId": "procedure-hemodialysis",
+      "relationshipType": "ENABLES",
+      "description": "Haemodialysis is delivered with a haemodialysis machine.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "stk-hospitals",
+      "targetNodeId": "device-infusion-pump",
+      "relationshipType": "OPERATES",
+      "description": "Hospitals operate large fleets of infusion pumps.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "stk-imaging-centers",
+      "targetNodeId": "device-ct-scanner",
+      "relationshipType": "OPERATES",
+      "description": "Imaging centres operate CT scanners.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "stk-dialysis-centers",
+      "targetNodeId": "device-hemodialysis-machine",
+      "relationshipType": "OPERATES",
+      "description": "Dialysis centres operate haemodialysis machines.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "reg-fda-medical-device-oversight",
+      "targetNodeId": "device-infusion-pump",
+      "relationshipType": "REGULATES",
+      "description": "In the US, infusion pumps are medical devices subject to FDA oversight.",
+      "evidenceType": "factual",
+      "referenceIds": [
+        "ref-sys-fda-medical-devices"
+      ],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "reg-eu-mdr",
+      "targetNodeId": "device-mechanical-ventilator",
+      "relationshipType": "REGULATES",
+      "description": "In the EU, ventilators are medical devices within the scope of the Medical Device Regulation.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "reg-iec-60601",
+      "targetNodeId": "device-patient-monitor",
+      "relationshipType": "GOVERNS",
+      "description": "The IEC 60601 series sets safety and essential-performance requirements for medical electrical equipment such as patient monitors.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "reg-fda-device-cybersecurity",
+      "targetNodeId": "device-infusion-pump",
+      "relationshipType": "GOVERNS",
+      "description": "FDA device cybersecurity expectations apply to networked devices such as connected infusion pumps (US).",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "device-infusion-pump",
+      "targetNodeId": "d11-s4",
+      "relationshipType": "PART_OF",
+      "description": "Infusion pumps with dose-error-reduction software are the core of smart infusion systems.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "device-pacemaker",
+      "targetNodeId": "d11-s3",
+      "relationshipType": "PART_OF",
+      "description": "Pacemakers are a principal class of implantable devices.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "device-continuous-glucose-monitor",
+      "targetNodeId": "d13-s2",
+      "relationshipType": "PART_OF",
+      "description": "CGM devices are the subject of the continuous glucose monitoring subdomain.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "device-pulse-oximeter",
+      "targetNodeId": "d13-s1",
+      "relationshipType": "APPLIED_IN",
+      "description": "Pulse oximetry is a widely deployed optical biosensing technique.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "device-patient-monitor",
+      "targetNodeId": "d14-s5",
+      "relationshipType": "GENERATES_DATA",
+      "description": "Bedside monitors are the data source for continuous vital-sign analytics.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "device-mechanical-ventilator",
+      "targetNodeId": "d14-s1",
+      "relationshipType": "APPLIED_IN",
+      "description": "Ventilator settings and waveforms are key data in ICU intelligence.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "signal-ecg",
+      "targetNodeId": "tech-medical-signal-processing",
+      "relationshipType": "RELATED_TO",
+      "description": "ECG analysis is a core application of medical signal processing.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "signal-heart-rate",
+      "targetNodeId": "d13-s3",
+      "relationshipType": "APPLIED_IN",
+      "description": "Heart rate and rhythm are the primary measurements in cardiac monitoring.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "signal-blood-pressure",
+      "targetNodeId": "disease-hypertension",
+      "relationshipType": "MONITORS",
+      "description": "Repeated blood pressure measurement is how hypertension is diagnosed and monitored.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "guideline-surviving-sepsis-campaign",
+      "targetNodeId": "disease-sepsis",
+      "relationshipType": "RELATED_TO",
+      "description": "The Surviving Sepsis Campaign guidelines give recommendations for managing sepsis and septic shock.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "guideline-ada-standards-of-care",
+      "targetNodeId": "disease-type-2-diabetes",
+      "relationshipType": "RELATED_TO",
+      "description": "The ADA Standards of Care give recommendations for diagnosing and managing diabetes.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "guideline-kdigo-ckd",
+      "targetNodeId": "disease-chronic-kidney-disease",
+      "relationshipType": "RELATED_TO",
+      "description": "The KDIGO guideline defines and stages chronic kidney disease.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "guideline-cpic-pharmacogenetics",
+      "targetNodeId": "d02-s2",
+      "relationshipType": "APPLIED_IN",
+      "description": "CPIC guidelines are a primary resource for pharmacogenomic prescribing.",
+      "evidenceType": "factual",
+      "referenceIds": [
+        "ref-sys-cpic"
+      ],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "guideline-surviving-sepsis-campaign",
+      "targetNodeId": "d07-s5",
+      "relationshipType": "APPLIED_IN",
+      "description": "Sepsis guidelines are frequently encoded into order sets and decision support.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "guideline-ada-standards-of-care",
+      "targetNodeId": "d07-s2",
+      "relationshipType": "APPLIED_IN",
+      "description": "Diabetes guideline recommendations inform treatment-recommendation decision support.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "trial-iris",
+      "targetNodeId": "drug-imatinib",
+      "relationshipType": "INVESTIGATES",
+      "description": "The IRIS trial evaluated imatinib as first-line therapy.",
+      "evidenceType": "factual",
+      "referenceIds": [
+        "ref-sys-obrien-2003-iris"
+      ],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "trial-iris",
+      "targetNodeId": "disease-chronic-myeloid-leukemia",
+      "relationshipType": "INVESTIGATES",
+      "description": "The IRIS trial enrolled patients with newly diagnosed chronic-phase CML.",
+      "evidenceType": "factual",
+      "referenceIds": [
+        "ref-sys-obrien-2003-iris"
+      ],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "trial-dcct",
+      "targetNodeId": "disease-type-1-diabetes",
+      "relationshipType": "INVESTIGATES",
+      "description": "The DCCT compared intensive with conventional glucose control in type 1 diabetes.",
+      "evidenceType": "factual",
+      "referenceIds": [
+        "ref-sys-dcct-1993"
+      ],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "trial-dcct",
+      "targetNodeId": "biomarker-hba1c",
+      "relationshipType": "RELATED_TO",
+      "description": "The DCCT used HbA1c as its measure of glycaemic control, which helped establish its clinical role.",
+      "evidenceType": "factual",
+      "referenceIds": [
+        "ref-sys-dcct-1993"
+      ],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "trial-nlst",
+      "targetNodeId": "procedure-computed-tomography",
+      "relationshipType": "INVESTIGATES",
+      "description": "The NLST evaluated low-dose CT as a lung cancer screening test.",
+      "evidenceType": "factual",
+      "referenceIds": [
+        "ref-sys-nlst-2011"
+      ],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "trial-nlst",
+      "targetNodeId": "d27-s4",
+      "relationshipType": "APPLIED_IN",
+      "description": "The NLST is a landmark trial in preventive screening.",
+      "evidenceType": "factual",
+      "referenceIds": [
+        "ref-sys-nlst-2011"
+      ],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "algo-convolutional-neural-network",
+      "targetNodeId": "d06-s1",
+      "relationshipType": "ENABLES",
+      "description": "Convolutional neural networks underpin much of radiology image analysis.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "algo-convolutional-neural-network",
+      "targetNodeId": "tech-deep-learning",
+      "relationshipType": "PART_OF",
+      "description": "Convolutional neural networks are a class of deep learning model.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "algo-transformer",
+      "targetNodeId": "tech-large-language-models",
+      "relationshipType": "ENABLES",
+      "description": "Large language models are built on the transformer architecture.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "algo-transformer",
+      "targetNodeId": "d08-s3",
+      "relationshipType": "ENABLES",
+      "description": "Transformer-based language models generate draft clinical notes.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "algo-logistic-regression",
+      "targetNodeId": "d07-s4",
+      "relationshipType": "APPLIED_IN",
+      "description": "Logistic regression is the classical method behind many clinical risk scores.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "algo-cox-proportional-hazards",
+      "targetNodeId": "tech-survival-analysis",
+      "relationshipType": "PART_OF",
+      "description": "The Cox model is the most widely used regression method in survival analysis.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "algo-seir-model",
+      "targetNodeId": "d26-s1",
+      "relationshipType": "ENABLES",
+      "description": "Compartmental models such as SEIR are a foundation of epidemiological modelling.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "algo-seir-model",
+      "targetNodeId": "sim-disease-transmission",
+      "relationshipType": "APPLIED_IN",
+      "description": "The disease transmission simulation is based on a compartmental epidemic model.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "algo-discrete-event-simulation",
+      "targetNodeId": "d21-s2",
+      "relationshipType": "APPLIED_IN",
+      "description": "Discrete-event simulation is a standard method for studying patient flow.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "algo-discrete-event-simulation",
+      "targetNodeId": "sim-hospital-patient-flow",
+      "relationshipType": "APPLIED_IN",
+      "description": "The hospital patient flow simulation illustrates queueing behaviour of the kind modelled by discrete-event simulation.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "algo-probabilistic-record-linkage",
+      "targetNodeId": "d18-s4",
+      "relationshipType": "ENABLES",
+      "description": "Probabilistic record linkage is a core technique in patient identity resolution.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "algo-probabilistic-record-linkage",
+      "targetNodeId": "system-master-patient-index",
+      "relationshipType": "ENABLES",
+      "description": "Master patient indexes commonly use probabilistic matching to link records.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "system-ehr",
+      "targetNodeId": "std-hl7-fhir",
+      "relationshipType": "USES_STANDARD",
+      "description": "EHR systems expose patient data through HL7 FHIR application programming interfaces.",
+      "evidenceType": "factual",
+      "referenceIds": [
+        "ref-sys-hl7-fhir"
+      ],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "system-ehr",
+      "targetNodeId": "std-hl7-v2",
+      "relationshipType": "USES_STANDARD",
+      "description": "EHR systems exchange orders, results and admission events with other systems using HL7 v2 messages.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "system-ehr",
+      "targetNodeId": "system-cpoe",
+      "relationshipType": "CONTAINS",
+      "description": "Order entry is a core module of an EHR system.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "system-ehr",
+      "targetNodeId": "system-lis",
+      "relationshipType": "EXCHANGES_DATA_WITH",
+      "description": "The EHR sends laboratory orders to, and receives results from, the LIS.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "system-ehr",
+      "targetNodeId": "system-ris",
+      "relationshipType": "EXCHANGES_DATA_WITH",
+      "description": "The EHR sends imaging orders to, and receives reports from, the RIS.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "system-ehr",
+      "targetNodeId": "system-pharmacy-information-system",
+      "relationshipType": "EXCHANGES_DATA_WITH",
+      "description": "Medication orders flow from the EHR to the pharmacy system for verification and dispensing.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "system-ehr",
+      "targetNodeId": "system-master-patient-index",
+      "relationshipType": "DEPENDS_ON",
+      "description": "Correct linking of a patient's records across systems relies on the master patient index.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "system-ris",
+      "targetNodeId": "system-pacs",
+      "relationshipType": "EXCHANGES_DATA_WITH",
+      "description": "The RIS and PACS exchange order and study information so that images are matched to the correct examination.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "system-pacs",
+      "targetNodeId": "std-dicom",
+      "relationshipType": "USES_STANDARD",
+      "description": "PACS store and communicate images using DICOM.",
+      "evidenceType": "factual",
+      "referenceIds": [
+        "ref-sys-dicom"
+      ],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "device-ct-scanner",
+      "targetNodeId": "system-pacs",
+      "relationshipType": "EXCHANGES_DATA_WITH",
+      "description": "CT scanners send acquired images to the PACS.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "system-lis",
+      "targetNodeId": "std-hl7-v2",
+      "relationshipType": "USES_STANDARD",
+      "description": "Laboratory results are commonly transmitted as HL7 v2 result messages.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "system-lis",
+      "targetNodeId": "std-loinc",
+      "relationshipType": "USES_STANDARD",
+      "description": "Laboratory tests in result messages are identified with LOINC codes.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "system-interface-engine",
+      "targetNodeId": "system-ehr",
+      "relationshipType": "EXCHANGES_DATA_WITH",
+      "description": "The interface engine routes messages to and from the EHR.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "system-interface-engine",
+      "targetNodeId": "std-hl7-v2",
+      "relationshipType": "USES_STANDARD",
+      "description": "Interface engines primarily parse, transform and route HL7 v2 messages.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "system-pharmacy-information-system",
+      "targetNodeId": "std-ncpdp-script",
+      "relationshipType": "USES_STANDARD",
+      "description": "In the US, outpatient pharmacy systems receive electronic prescriptions as NCPDP SCRIPT messages.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "system-cpoe",
+      "targetNodeId": "d16-s3",
+      "relationshipType": "PART_OF",
+      "description": "CPOE is the subject of the computerized physician order entry subdomain.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "system-ehr",
+      "targetNodeId": "d16-s1",
+      "relationshipType": "PART_OF",
+      "description": "EHR systems are the subject of the EHR platforms subdomain.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "system-interface-engine",
+      "targetNodeId": "d17-s2",
+      "relationshipType": "APPLIED_IN",
+      "description": "Interface engines are the main infrastructure for HL7 v2 integration.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "system-master-patient-index",
+      "targetNodeId": "d17-s3",
+      "relationshipType": "APPLIED_IN",
+      "description": "Health information exchanges rely on patient matching to link records across organisations.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "stk-ehr-vendors",
+      "targetNodeId": "system-ehr",
+      "relationshipType": "MAINTAINS",
+      "description": "EHR vendors develop and maintain EHR software.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "stk-hospitals",
+      "targetNodeId": "system-ehr",
+      "relationshipType": "OPERATES",
+      "description": "Hospitals operate EHR systems as their core clinical information system.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "reg-hipaa-security-rule",
+      "targetNodeId": "system-ehr",
+      "relationshipType": "GOVERNS",
+      "description": "For US covered entities, the HIPAA Security Rule sets safeguards for electronic protected health information held in systems such as the EHR.",
+      "evidenceType": "factual",
+      "referenceIds": [
+        "ref-sys-hhs-hipaa"
+      ],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "stk-commercial-insurers",
+      "targetNodeId": "fin-claim",
+      "relationshipType": "ADJUDICATES",
+      "description": "Commercial insurers adjudicate claims submitted by providers.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "stk-hospitals",
+      "targetNodeId": "fin-claim",
+      "relationshipType": "GENERATES_DATA",
+      "description": "Hospitals generate claims for the services they provide.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "stk-claims-clearinghouses",
+      "targetNodeId": "fin-claim",
+      "relationshipType": "DISTRIBUTES",
+      "description": "Clearinghouses validate and route claims from providers to payers (US).",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "fin-claim",
+      "targetNodeId": "std-x12-837",
+      "relationshipType": "USES_STANDARD",
+      "description": "In the US, electronic claims use the X12 837 transaction.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "fin-remittance-advice",
+      "targetNodeId": "std-x12-835",
+      "relationshipType": "USES_STANDARD",
+      "description": "In the US, electronic remittance advice uses the X12 835 transaction.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "system-claims-adjudication-system",
+      "targetNodeId": "fin-claim",
+      "relationshipType": "CONSUMES_DATA",
+      "description": "The adjudication system takes claims as input.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "system-claims-adjudication-system",
+      "targetNodeId": "fin-remittance-advice",
+      "relationshipType": "GENERATES_DATA",
+      "description": "Adjudication produces a remittance advice explaining the payment decision.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "fin-remittance-advice",
+      "targetNodeId": "fin-payment",
+      "relationshipType": "RELATED_TO",
+      "description": "A remittance advice explains the corresponding payment so the provider can post it.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "fin-payment",
+      "targetNodeId": "stk-hospitals",
+      "relationshipType": "REIMBURSES",
+      "description": "Claim payments reimburse providers such as hospitals for services delivered.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "fin-payer-provider-contract",
+      "targetNodeId": "fin-payment",
+      "relationshipType": "GOVERNS",
+      "description": "The payer–provider contract sets the rates at which claims are paid.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "fin-insurance-plan",
+      "targetNodeId": "fin-claim",
+      "relationshipType": "GOVERNS",
+      "description": "The member's plan benefits determine what a claim covers and the patient's share of cost.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "stk-commercial-insurers",
+      "targetNodeId": "fin-insurance-plan",
+      "relationshipType": "MAINTAINS",
+      "description": "Commercial insurers design and administer insurance plans.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "fin-fee-for-service",
+      "targetNodeId": "fin-claim",
+      "relationshipType": "GOVERNS",
+      "description": "Under fee-for-service, each billable service generates a separately paid claim line.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "fin-bundled-payment",
+      "targetNodeId": "fin-fee-for-service",
+      "relationshipType": "RELATED_TO",
+      "description": "Bundled payment replaces separate service payments with one payment per episode.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "stk-cms",
+      "targetNodeId": "fin-bundled-payment",
+      "relationshipType": "MAINTAINS",
+      "description": "CMS has designed and operated episode-based payment models within US Medicare.",
+      "evidenceType": "factual",
+      "referenceIds": [
+        "ref-sys-cms-prospective-payment"
+      ],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "fin-claim",
+      "targetNodeId": "wf-insurance-claims-lifecycle",
+      "relationshipType": "PART_OF",
+      "description": "The claim is the central object of the insurance claims lifecycle.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "fin-payment",
+      "targetNodeId": "d23-s5",
+      "relationshipType": "PART_OF",
+      "description": "Posting and matching payments is the subject of payment reconciliation.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "reg-cms-administrative-simplification",
+      "targetNodeId": "fin-claim",
+      "relationshipType": "GOVERNS",
+      "description": "US administrative simplification rules adopt standard formats and code sets for electronic claims.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "reg-hipaa-privacy-rule",
+      "targetNodeId": "activity-phi-disclosure",
+      "relationshipType": "GOVERNS",
+      "description": "The US HIPAA Privacy Rule sets conditions under which covered entities may use and disclose protected health information.",
+      "evidenceType": "factual",
+      "referenceIds": [
+        "ref-sys-hhs-hipaa"
+      ],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "activity-phi-disclosure",
+      "targetNodeId": "d30-s1",
+      "relationshipType": "PART_OF",
+      "description": "Managing permitted disclosures is a central HIPAA compliance task.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "stk-pharmacists",
+      "targetNodeId": "activity-medication-reconciliation",
+      "relationshipType": "PARTICIPATES_IN",
+      "description": "Pharmacists frequently perform or support medication reconciliation at transitions of care.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "activity-medication-reconciliation",
+      "targetNodeId": "d07-s3",
+      "relationshipType": "MITIGATES",
+      "description": "Medication reconciliation is a medication-safety practice intended to reduce discrepancies at care transitions.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "stk-nurses",
+      "targetNodeId": "activity-triage",
+      "relationshipType": "PARTICIPATES_IN",
+      "description": "Triage in emergency departments is usually performed by nurses.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "activity-prior-authorization",
+      "targetNodeId": "std-x12-278",
+      "relationshipType": "USES_STANDARD",
+      "description": "In the US, the X12 278 transaction is the adopted standard for electronic prior authorization requests.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "activity-medical-coding",
+      "targetNodeId": "std-icd-10-cm",
+      "relationshipType": "USES_STANDARD",
+      "description": "Coders assign ICD-10-CM diagnosis codes from clinical documentation (US).",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "activity-medical-coding",
+      "targetNodeId": "fin-claim",
+      "relationshipType": "GENERATES_DATA",
+      "description": "Assigned codes populate the claim.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "activity-eligibility-verification",
+      "targetNodeId": "std-x12-270-271",
+      "relationshipType": "USES_STANDARD",
+      "description": "In the US, electronic eligibility inquiry and response use the X12 270/271 transactions.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "synthetic-patient-001",
+      "targetNodeId": "disease-type-2-diabetes",
+      "relationshipType": "ASSOCIATED_WITH",
+      "description": "Synthetic patient 001 has a recorded diagnosis of type 2 diabetes. (synthetic illustration)",
+      "evidenceType": "synthetic",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "synthetic: invented illustrative instance, not real data",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "synthetic-patient-001",
+      "targetNodeId": "disease-hypertension",
+      "relationshipType": "ASSOCIATED_WITH",
+      "description": "Synthetic patient 001 has a recorded diagnosis of hypertension. (synthetic illustration)",
+      "evidenceType": "synthetic",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "synthetic: invented illustrative instance, not real data",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "synthetic-patient-001",
+      "targetNodeId": "drug-metformin",
+      "relationshipType": "RELATED_TO",
+      "description": "Synthetic patient 001 has an active metformin prescription in the invented record. (synthetic illustration)",
+      "evidenceType": "synthetic",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "synthetic: invented illustrative instance, not real data",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "synthetic-clinic-b",
+      "targetNodeId": "synthetic-patient-001",
+      "relationshipType": "PROVIDES_SERVICE_TO",
+      "description": "Synthetic Clinic B provides primary care to synthetic patient 001. (synthetic illustration)",
+      "evidenceType": "synthetic",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "synthetic: invented illustrative instance, not real data",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "synthetic-clinic-b",
+      "targetNodeId": "system-ehr",
+      "relationshipType": "OPERATES",
+      "description": "Synthetic Clinic B records care in an EHR system. (synthetic illustration)",
+      "evidenceType": "synthetic",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "synthetic: invented illustrative instance, not real data",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "synthetic-patient-001",
+      "targetNodeId": "synthetic-plan-001",
+      "relationshipType": "RELATED_TO",
+      "description": "Synthetic patient 001 is enrolled in synthetic plan 001. (synthetic illustration)",
+      "evidenceType": "synthetic",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "synthetic: invented illustrative instance, not real data",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "synthetic-payer-x",
+      "targetNodeId": "synthetic-plan-001",
+      "relationshipType": "MAINTAINS",
+      "description": "Synthetic Payer X offers synthetic plan 001. (synthetic illustration)",
+      "evidenceType": "synthetic",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "synthetic: invented illustrative instance, not real data",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "synthetic-clinic-b",
+      "targetNodeId": "synthetic-claim-001",
+      "relationshipType": "GENERATES_DATA",
+      "description": "Synthetic Clinic B submits synthetic claim 001 for an outpatient visit. (synthetic illustration)",
+      "evidenceType": "synthetic",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "synthetic: invented illustrative instance, not real data",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "synthetic-claim-001",
+      "targetNodeId": "synthetic-patient-001",
+      "relationshipType": "RELATED_TO",
+      "description": "Synthetic claim 001 is for services provided to synthetic patient 001. (synthetic illustration)",
+      "evidenceType": "synthetic",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "synthetic: invented illustrative instance, not real data",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "synthetic-payer-x",
+      "targetNodeId": "synthetic-claim-001",
+      "relationshipType": "ADJUDICATES",
+      "description": "Synthetic Payer X adjudicates synthetic claim 001. (synthetic illustration)",
+      "evidenceType": "synthetic",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "synthetic: invented illustrative instance, not real data",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "synthetic-payment-001",
+      "targetNodeId": "synthetic-clinic-b",
+      "relationshipType": "REIMBURSES",
+      "description": "Synthetic payment 001 reimburses Synthetic Clinic B for synthetic claim 001. (synthetic illustration)",
+      "evidenceType": "synthetic",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "synthetic: invented illustrative instance, not real data",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "synthetic-payment-001",
+      "targetNodeId": "synthetic-claim-001",
+      "relationshipType": "RELATED_TO",
+      "description": "Synthetic payment 001 settles synthetic claim 001. (synthetic illustration)",
+      "evidenceType": "synthetic",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "synthetic: invented illustrative instance, not real data",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "synthetic-patient-002",
+      "targetNodeId": "disease-chronic-myeloid-leukemia",
+      "relationshipType": "ASSOCIATED_WITH",
+      "description": "Synthetic patient 002 has a recorded diagnosis of chronic myeloid leukaemia. (synthetic illustration)",
+      "evidenceType": "synthetic",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "synthetic: invented illustrative instance, not real data",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "synthetic-patient-002",
+      "targetNodeId": "drug-imatinib",
+      "relationshipType": "RELATED_TO",
+      "description": "Synthetic patient 002 has an active imatinib prescription in the invented record. (synthetic illustration)",
+      "evidenceType": "synthetic",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "synthetic: invented illustrative instance, not real data",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "synthetic-patient-002",
+      "targetNodeId": "biomarker-bcr-abl-transcript",
+      "relationshipType": "RELATED_TO",
+      "description": "Synthetic patient 002 has serial BCR-ABL1 transcript results in the invented record. (synthetic illustration)",
+      "evidenceType": "synthetic",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "synthetic: invented illustrative instance, not real data",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "synthetic-hospital-a",
+      "targetNodeId": "synthetic-patient-002",
+      "relationshipType": "PROVIDES_SERVICE_TO",
+      "description": "Synthetic Hospital A provides haematology care to synthetic patient 002. (synthetic illustration)",
+      "evidenceType": "synthetic",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "synthetic: invented illustrative instance, not real data",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "synthetic-hospital-a",
+      "targetNodeId": "device-infusion-pump",
+      "relationshipType": "OPERATES",
+      "description": "Synthetic Hospital A operates infusion pumps. (synthetic illustration)",
+      "evidenceType": "synthetic",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "synthetic: invented illustrative instance, not real data",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "synthetic-hospital-a",
+      "targetNodeId": "synthetic-clinic-b",
+      "relationshipType": "EXCHANGES_DATA_WITH",
+      "description": "Synthetic Hospital A and Synthetic Clinic B exchange clinical summaries. (synthetic illustration)",
+      "evidenceType": "synthetic",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "synthetic: invented illustrative instance, not real data",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "synthetic-claim-001",
+      "targetNodeId": "fin-claim",
+      "relationshipType": "PART_OF",
+      "description": "Synthetic claim 001 is an instance of a healthcare claim. (synthetic illustration)",
+      "evidenceType": "synthetic",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "synthetic: invented illustrative instance, not real data",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "synthetic-plan-001",
+      "targetNodeId": "fin-insurance-plan",
+      "relationshipType": "PART_OF",
+      "description": "Synthetic plan 001 is an instance of a health insurance plan. (synthetic illustration)",
+      "evidenceType": "synthetic",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "synthetic: invented illustrative instance, not real data",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "ds-clinvar",
+      "targetNodeId": "gene-cftr",
+      "relationshipType": "RELATED_TO",
+      "description": "ClinVar aggregates submitted clinical-significance interpretations of variants in genes such as CFTR.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "ds-open-targets",
+      "targetNodeId": "gene-pcsk9",
+      "relationshipType": "RELATED_TO",
+      "description": "Open Targets aggregates target–disease evidence for genes such as PCSK9.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "protein-pcsk9",
+      "targetNodeId": "d01-s2",
+      "relationshipType": "APPLIED_IN",
+      "description": "PCSK9 is a widely cited example of a drug target supported by human genetic evidence.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "protein-her2",
+      "targetNodeId": "d09-s1",
+      "relationshipType": "APPLIED_IN",
+      "description": "HER2 is a central therapeutic target and classifier in breast oncology.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "ds-string",
+      "targetNodeId": "protein-insulin-receptor",
+      "relationshipType": "RELATED_TO",
+      "description": "STRING catalogues known and predicted interaction partners of proteins such as the insulin receptor.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "drug-trastuzumab",
+      "targetNodeId": "d09-s1",
+      "relationshipType": "APPLIED_IN",
+      "description": "HER2-directed antibodies such as trastuzumab are a standard example of biomarker-guided oncology treatment.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "drug-ivacaftor",
+      "targetNodeId": "d02-s4",
+      "relationshipType": "APPLIED_IN",
+      "description": "Ivacaftor is an example of treatment selected according to a patient's specific gene variants.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "disease-non-small-cell-lung-cancer",
+      "targetNodeId": "d09-s1",
+      "relationshipType": "APPLIED_IN",
+      "description": "Non-small cell lung cancer is a major setting for molecularly guided oncology.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "disease-myocardial-infarction",
+      "targetNodeId": "d09-s2",
+      "relationshipType": "APPLIED_IN",
+      "description": "Detection and risk stratification of myocardial infarction are core cardiovascular AI problems.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "disease-hypertension",
+      "targetNodeId": "d27-s4",
+      "relationshipType": "APPLIED_IN",
+      "description": "Blood pressure measurement to detect hypertension is a common preventive screening activity.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "pathway-insulin-signaling",
+      "targetNodeId": "d04-s5",
+      "relationshipType": "APPLIED_IN",
+      "description": "Glucose–insulin regulation is a classic subject of mechanistic physiological simulation.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "biomarker-estimated-gfr",
+      "targetNodeId": "d09-s4",
+      "relationshipType": "APPLIED_IN",
+      "description": "eGFR trajectories are the main input for kidney-disease progression analytics.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "ds-human-cell-atlas",
+      "targetNodeId": "cell-pancreatic-beta-cell",
+      "relationshipType": "RELATED_TO",
+      "description": "The Human Cell Atlas aims to build reference maps of human cell types, including pancreatic islet cells.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "cell-cardiomyocyte",
+      "targetNodeId": "d15-s2",
+      "relationshipType": "APPLIED_IN",
+      "description": "Models of cardiomyocyte electrophysiology are building blocks of cardiac organ simulation.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "organ-heart",
+      "targetNodeId": "d15-s2",
+      "relationshipType": "APPLIED_IN",
+      "description": "The heart is the most extensively modelled organ in organ simulation research.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "organ-kidney",
+      "targetNodeId": "d09-s4",
+      "relationshipType": "APPLIED_IN",
+      "description": "Kidney function is the subject of nephrology analytics.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "signal-spo2",
+      "targetNodeId": "d14-s5",
+      "relationshipType": "APPLIED_IN",
+      "description": "Oxygen saturation is one of the streams analysed in continuous vital-sign analytics.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "guideline-kdigo-ckd",
+      "targetNodeId": "d07-s5",
+      "relationshipType": "APPLIED_IN",
+      "description": "CKD staging rules from guidelines are commonly encoded in decision support.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "system-ris",
+      "targetNodeId": "wf-medical-imaging-lifecycle",
+      "relationshipType": "APPLIED_IN",
+      "description": "The RIS manages ordering, scheduling and reporting steps of the imaging lifecycle.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "stk-commercial-insurers",
+      "targetNodeId": "system-claims-adjudication-system",
+      "relationshipType": "OPERATES",
+      "description": "Insurers operate claims adjudication systems.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "stk-hospitals",
+      "targetNodeId": "fin-payer-provider-contract",
+      "relationshipType": "PARTICIPATES_IN",
+      "description": "Hospitals negotiate and enter into reimbursement contracts with payers.",
+      "evidenceType": "factual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "fin-fee-for-service",
+      "targetNodeId": "d23-s1",
+      "relationshipType": "APPLIED_IN",
+      "description": "Fee-for-service payment is the model around which itemised medical billing developed.",
+      "evidenceType": "conceptual",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "synthetic-payer-x",
+      "targetNodeId": "stk-commercial-insurers",
+      "relationshipType": "PART_OF",
+      "description": "Synthetic Payer X is an invented instance of the commercial insurer stakeholder type. (synthetic illustration)",
+      "evidenceType": "synthetic",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "synthetic: invented illustrative instance, not real data",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "synthetic-hospital-a",
+      "targetNodeId": "stk-hospitals",
+      "relationshipType": "PART_OF",
+      "description": "Synthetic Hospital A is an invented instance of the hospital stakeholder type. (synthetic illustration)",
+      "evidenceType": "synthetic",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "synthetic: invented illustrative instance, not real data",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "synthetic-clinic-b",
+      "targetNodeId": "stk-primary-care-clinics",
+      "relationshipType": "PART_OF",
+      "description": "Synthetic Clinic B is an invented instance of the primary care clinic stakeholder type. (synthetic illustration)",
+      "evidenceType": "synthetic",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "synthetic: invented illustrative instance, not real data",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "synthetic-patient-001",
+      "targetNodeId": "stk-patients-and-caregivers",
+      "relationshipType": "PART_OF",
+      "description": "Synthetic patient 001 is an invented instance of the patient stakeholder type. (synthetic illustration)",
+      "evidenceType": "synthetic",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "synthetic: invented illustrative instance, not real data",
+      "validFrom": null,
+      "validTo": null
+    },
+    {
+      "sourceNodeId": "synthetic-patient-002",
+      "targetNodeId": "stk-patients-and-caregivers",
+      "relationshipType": "PART_OF",
+      "description": "Synthetic patient 002 is an invented instance of the patient stakeholder type. (synthetic illustration)",
+      "evidenceType": "synthetic",
+      "referenceIds": [],
+      "confidence": null,
+      "provenance": "synthetic: invented illustrative instance, not real data",
+      "validFrom": null,
+      "validTo": null
+    }
+  ]
+}

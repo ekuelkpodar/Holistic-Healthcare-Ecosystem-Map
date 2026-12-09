@@ -1,0 +1,156 @@
+{
+  "id": "d01",
+  "summary": "How computational methods — molecular docking, protein structure prediction, QSAR and ADMET models, generative chemistry and multi-omics target discovery — shorten and de-risk the path from a biological hypothesis to an approved medicine, and how those predictions are confirmed by laboratory and clinical experiment.",
+  "relatedDomainIds": ["d02", "d03", "d04", "d05", "d25"],
+  "technologyIds": [
+    "tech-cheminformatics",
+    "tech-computational-chemistry",
+    "tech-deep-learning",
+    "tech-generative-ai",
+    "tech-graph-neural-networks",
+    "tech-biomedical-foundation-models",
+    "tech-bayesian-modeling",
+    "tech-uncertainty-quantification",
+    "tech-reinforcement-learning",
+    "tech-bioinformatics"
+  ],
+  "stakeholderIds": [
+    "stk-pharmaceutical-manufacturers",
+    "stk-biotechnology-companies",
+    "stk-drug-discovery-laboratories",
+    "stk-contract-research-organizations",
+    "stk-academic-research-institutions",
+    "stk-fda",
+    "stk-european-medicines-agency",
+    "stk-nih"
+  ],
+  "companyIds": [
+    "co-recursion",
+    "co-insilico-medicine",
+    "co-isomorphic-labs",
+    "co-schr-dinger",
+    "co-relay-therapeutics",
+    "co-absci",
+    "co-generate-biomedicines",
+    "co-iambic-therapeutics",
+    "co-xtalpi",
+    "co-nvidia",
+    "co-pfizer",
+    "co-novartis",
+    "co-astrazeneca",
+    "co-eli-lilly-and-company",
+    "co-benchling"
+  ],
+  "standardIds": ["std-cdisc", "std-rxnorm", "std-snomed-ct", "std-hl7-fhir", "std-omop-cdm"],
+  "datasetIds": [
+    "ds-chembl",
+    "ds-pubchem",
+    "ds-pdb",
+    "ds-alphafold-db",
+    "ds-uniprot",
+    "ds-open-targets",
+    "ds-clinicaltrials-gov",
+    "ds-fda-drug-databases",
+    "ds-pubmed",
+    "ds-dailymed"
+  ],
+  "regulationIds": [
+    "reg-fda-clinical-trial-requirements",
+    "reg-ich-e6-gcp",
+    "reg-common-rule",
+    "reg-fda-medical-device-oversight",
+    "reg-gdpr",
+    "reg-eu-ai-act"
+  ],
+  "workflowIds": ["wf-drug-discovery-lifecycle", "wf-clinical-trial-lifecycle"],
+  "keyTakeaways": [
+    "Computational drug discovery does not replace experiments; it re-orders them, using cheap predictions to decide which expensive assays, syntheses and animal studies are worth running.",
+    "Most candidate molecules that enter clinical development never reach approval, and the dominant causes are insufficient efficacy and unacceptable toxicity in humans — failures that current in silico models predict only weakly.",
+    "Target choice matters more than molecule optimisation: mechanisms supported by human genetic evidence have historically been over-represented among approved drugs relative to the preclinical pipeline [[ref-d01-d03-nelson-2015-genetic-support]].",
+    "Deep learning changed two specific bottlenecks — protein structure prediction and large-scale virtual screening — rather than the whole pipeline [[ref-d01-d03-jumper-2021-alphafold]].",
+    "Generative chemistry models can propose far more molecules than any laboratory can make, so synthesisability, assay throughput and compound registration become the binding constraints.",
+    "Regulators evaluate evidence about the molecule, not the algorithm: an AI-derived candidate follows the same investigational new drug, good clinical practice and marketing-authorisation requirements as any other."
+  ],
+  "keyTerms": [
+    {
+      "term": "ADMET",
+      "definition": "Absorption, distribution, metabolism, excretion and toxicity — the set of pharmacokinetic and safety properties that determine whether a biologically active molecule can function as a usable medicine."
+    },
+    {
+      "term": "QSAR",
+      "definition": "Quantitative structure-activity relationship: a statistical or machine-learned model that maps numerical descriptions of molecular structure onto a measured biological activity or property."
+    },
+    {
+      "term": "Molecular docking",
+      "definition": "A physics-based computational method that places a candidate molecule into a protein binding site in many poses and scores each pose by estimated interaction energy to predict whether and how the molecule binds."
+    },
+    {
+      "term": "Target validation",
+      "definition": "The body of genetic, pharmacological and disease-model evidence establishing that modulating a chosen biological molecule is likely to change the course of a disease in humans."
+    },
+    {
+      "term": "Lead optimisation",
+      "definition": "The iterative medicinal-chemistry stage in which a confirmed active compound is chemically modified over many cycles to improve potency, selectivity, pharmacokinetics and safety simultaneously."
+    },
+    {
+      "term": "Hit-to-lead",
+      "definition": "The stage between a primary screening hit and a lead series, in which apparent actives are confirmed, artefacts removed and structure-activity relationships established."
+    },
+    {
+      "term": "Investigational New Drug application",
+      "definition": "In the United States, the submission a sponsor makes to the FDA containing preclinical pharmacology, toxicology and manufacturing data in order to begin administering an unapproved drug to humans."
+    },
+    {
+      "term": "Translational gap",
+      "definition": "The persistent discrepancy between effects observed in cells, animals or computational models and effects observed in human patients, which is the main reason clinical trials fail."
+    }
+  ],
+  "knowledgeChecks": [
+    {
+      "question": "What does molecular docking actually compute?",
+      "options": [
+        "The clinical efficacy of a drug in a defined patient population",
+        "An estimated binding geometry and interaction score for a molecule in a protein site",
+        "The manufacturing cost of synthesising a molecule at scale",
+        "The probability that a regulator will approve a new drug application"
+      ],
+      "answerIndex": 1,
+      "explanation": "Docking searches over candidate poses in a binding site and ranks them with a scoring function. It estimates binding geometry and relative affinity only; efficacy, cost and regulatory outcomes are entirely outside its scope."
+    },
+    {
+      "question": "A generative chemistry model proposes 100,000 novel molecules predicted to be potent against a target. What is the most important immediate limitation?",
+      "options": [
+        "Molecules cannot be patented if a model designed them",
+        "Potency predictions are meaningless without protein structures",
+        "Synthesisability, assay capacity and prediction reliability limit how many can actually be tested",
+        "Generative models can only produce molecules that already exist in public databases"
+      ],
+      "answerIndex": 2,
+      "explanation": "Generation is cheap relative to synthesis and assay. The practical bottleneck is selecting the small subset that can be made and measured, which is why synthesisability scoring, uncertainty estimates and active-learning selection matter more than raw output volume."
+    },
+    {
+      "question": "Why is human genetic evidence valued so highly in target selection?",
+      "options": [
+        "It eliminates the need for clinical trials",
+        "It shows that perturbing the target alters disease biology in humans rather than only in models",
+        "It predicts the chemical structure of a suitable drug",
+        "It is required by the FDA before an Investigational New Drug application"
+      ],
+      "answerIndex": 1,
+      "explanation": "Naturally occurring variants act as lifelong human experiments in target perturbation, which addresses the translational gap at its root. Analyses of approved indications found genetically supported mechanisms enriched among approvals [[ref-d01-d03-nelson-2015-genetic-support]], but trials remain mandatory."
+    },
+    {
+      "question": "Which statement about AI-derived drug candidates and regulators is accurate?",
+      "options": [
+        "The FDA approves the discovery algorithm, which then covers all molecules it generates",
+        "AI-derived candidates qualify for an abbreviated clinical pathway",
+        "Evidence requirements concern the molecule's quality, safety and efficacy, not how it was found",
+        "Computational toxicity predictions can replace required toxicology studies"
+      ],
+      "answerIndex": 2,
+      "explanation": "Drug review is evidence-based about the product itself. Computational methods can inform study design and prioritisation, but nonclinical and clinical evidence requirements under the FDA's drug development framework [[ref-d01-d03-fda-drug-development-process]] apply regardless of discovery method."
+    }
+  ],
+  "reviewStatus": "ai-drafted-unreviewed",
+  "lastReviewedAt": null
+}

@@ -1,0 +1,945 @@
+{
+  "topics": [
+    {
+      "id": "econ-public-healthcare-financing",
+      "name": "Public healthcare financing",
+      "group": "Financing sources",
+      "jurisdiction": "Concept applies internationally; program details (Medicare, Medicaid, CHIP, VA, TRICARE, ACA subsidies) are US-specific.",
+      "explanation": "Public financing means that money for health care is raised compulsorily, through general taxation, earmarked payroll contributions or mandatory social insurance premiums, and is pooled by a government body or a statutory fund that then pays providers. Its economic rationale is that voluntary insurance markets tend to fail the people who most need coverage: the old, the poor and the already sick are expensive to insure, and a seminal analysis by Kenneth Arrow showed why uncertainty and information asymmetry make medical care a poor fit for ordinary market assumptions. Compulsory pooling spreads risk across the whole population and across the life course, so that working-age contributors finance the care of children, retirees and people with disabilities. In the United States public financing is layered rather than universal. Medicare is funded by a dedicated payroll tax, beneficiary premiums and general federal revenue; Medicaid and the Children's Health Insurance Program are financed jointly by federal and state governments; the Veterans Health Administration and the Indian Health Service are directly appropriated delivery systems; and the Affordable Care Act subsidises private marketplace premiums through tax credits. A further, less visible public contribution is the exclusion of employer-paid premiums from taxable income, which subsidises private coverage through forgone revenue. The CMS National Health Expenditure Accounts track these flows by payer each year. Other countries organise public money differently. Single-payer or national health service systems such as those of the United Kingdom and Canada raise funds mainly from general taxation and pay providers from a single public budget. Social health insurance systems such as those of Germany, France and Japan rely on mandatory, income-related contributions to regulated non-profit funds. In every model the public payer bears the insurance risk and therefore the fiscal exposure when costs rise, which is why public programs lean on administered prices, global budgets, formularies and coverage determinations rather than negotiated market prices. The trade-off is that the same body that guarantees access must also ration through budgets, waiting times or payment rates, and its decisions are made through a political and rule-making process rather than by contract negotiation.",
+      "whoPays": "Taxpayers (general revenue and payroll taxes), workers and employers through mandatory contributions, and beneficiaries through program premiums and cost sharing.",
+      "whoReceives": "Hospitals, physicians, post-acute and long-term care providers, pharmacies, and the private health plans that governments contract with to administer public benefits (for example Medicare Advantage and Medicaid managed care plans).",
+      "incentives": [
+        "Public payers that set administered prices have strong leverage over provider revenue, which encourages providers to manage costs but also to seek higher-paying commercial patients where a mixed system allows it (often described as payer-mix management; the extent of true cost shifting is debated among economists).",
+        "Because budgets are set through appropriations and rule-making, providers and manufacturers invest in lobbying and in the public comment process; payment formulas become the object of sustained advocacy.",
+        "Joint federal-state financing of Medicaid in the US gives states an incentive to design financing arrangements that draw down more federal matching funds.",
+        "Fixed public budgets create pressure to defer capital investment or to ration through waiting lists in budget-constrained systems, while open-ended entitlement financing creates the opposite pressure of spending growth without a hard cap."
+      ],
+      "relatedTopicIds": [
+        "econ-private-healthcare-financing",
+        "econ-medicare",
+        "econ-medicaid",
+        "econ-hospital-reimbursement",
+        "econ-healthcare-labor-economics"
+      ],
+      "domainIds": [
+        "d24",
+        "d23",
+        "d26",
+        "d28"
+      ],
+      "referenceIds": [
+        "ref-econ-arrow-1963",
+        "ref-econ-cms-nhe-accounts",
+        "ref-econ-who-health-financing",
+        "ref-econ-oecd-health-at-a-glance-2023",
+        "ref-econ-papanicolas-2018"
+      ]
+    },
+    {
+      "id": "econ-private-healthcare-financing",
+      "name": "Private healthcare financing",
+      "group": "Financing sources",
+      "jurisdiction": "Concept applies internationally; the mix described is US-specific, where private sources fund a larger share of care than in most high-income countries.",
+      "explanation": "Private financing covers every health care dollar that does not flow through a government program: premiums paid to private insurers by employers and households, direct out-of-pocket payments by patients, philanthropy, and the private capital that funds facilities, companies and research. In the United States these sources carry far more weight than in peer countries, where private money typically plays a supplementary or complementary role alongside a dominant public scheme. The mechanism has three layers. First, prepayment: a household or employer pays a premium to a risk-bearing entity, which pools the money and pays claims. Second, point-of-service payment: patients pay deductibles, copayments and coinsurance, and pay in full for services that are uncovered or delivered while they are uninsured. Third, investment: private equity, venture capital, public equity markets, tax-exempt bonds and retained earnings finance hospitals, physician practices, device makers and biopharmaceutical development in expectation of future revenue. Who bears risk depends on the arrangement. In a fully insured plan the insurer bears claims risk in exchange for the premium. In a self-funded employer plan, which is governed federally by the Employee Retirement Income Security Act (ERISA), the employer bears the risk and hires an insurer or third-party administrator only to process claims and rent a provider network. Out-of-pocket spending is risk retained by the household. Private financing exists because it allows choice of benefit design and can respond quickly to demand, and in the US because of historical accident: wage controls in the 1940s and the tax exclusion for employer-paid premiums made the workplace the default source of coverage. Its weaknesses are the ones economic theory predicts. Insurers have reasons to avoid high-cost enrollees unless regulation forbids it, fragmented purchasers have less bargaining power over provider prices than a unified public payer, and administrative work is duplicated across many plans, each with its own rules. Comparative studies attribute much of the difference between US and other high-income countries' spending to higher prices and administrative costs rather than to higher use of services. Countries with social insurance models show that private, non-profit funds can coexist with universal coverage when enrollment is mandatory and benefits and prices are tightly regulated.",
+      "whoPays": "Employers, employees (payroll deductions), individual policyholders, patients paying out of pocket, donors, and private investors supplying capital.",
+      "whoReceives": "Health insurers and third-party administrators (premiums and fees), providers (claims payments and patient payments), pharmacies and manufacturers, and investors (returns on capital).",
+      "incentives": [
+        "Insurers compete on premium, which rewards negotiating lower prices and managing utilization but can also reward avoiding high-risk enrollees where rules permit (risk selection).",
+        "Providers earn more from commercially insured patients than from public programs for the same service, creating an incentive to locate, market and consolidate in ways that maximise commercial volume and bargaining power.",
+        "Patients facing direct costs reduce use of both low-value and high-value care, as the RAND Health Insurance Experiment found; cost sharing is a blunt instrument.",
+        "Investors seek returns on defined time horizons, which can fund innovation and capacity but can also favour revenue-maximising billing practices or short-term cost cutting."
+      ],
+      "relatedTopicIds": [
+        "econ-public-healthcare-financing",
+        "econ-employer-sponsored-insurance",
+        "econ-commercial-insurance",
+        "econ-healthcare-venture-capital",
+        "econ-provider-contracting"
+      ],
+      "domainIds": [
+        "d24",
+        "d23",
+        "d27"
+      ],
+      "referenceIds": [
+        "ref-econ-cms-nhe-accounts",
+        "ref-econ-papanicolas-2018",
+        "ref-econ-anderson-2003",
+        "ref-econ-rand-hie",
+        "ref-econ-dol-erisa",
+        "ref-econ-cooper-2019"
+      ]
+    },
+    {
+      "id": "econ-employer-sponsored-insurance",
+      "name": "Employer-sponsored insurance",
+      "group": "Financing sources",
+      "jurisdiction": "US-specific. In social insurance countries (for example Germany) employers also contribute, but to statutory funds with regulated benefits rather than to plans they design themselves.",
+      "explanation": "Employer-sponsored insurance (ESI) is health coverage that an employer arranges and partly pays for as a form of compensation. It is the most common source of coverage for working-age people in the United States. The employer chooses one or more plan designs, pays a share of the premium, and deducts the remainder from employees' pay, usually before tax. The arrangement exists largely because of tax policy: employer contributions are excluded from employees' taxable income, so a dollar of health benefits is worth more to a worker than a dollar of wages, and because a workforce is a ready-made risk pool formed for reasons other than buying insurance, which limits adverse selection. Money moves in one of two ways. In a fully insured plan the employer pays a per-employee premium to a licensed insurer, which bears the claims risk and is regulated by the state insurance department. In a self-funded (self-insured) plan the employer pays claims from its own assets, typically hiring a third-party administrator or an insurer on an administrative-services-only contract for claims processing, network access and pharmacy benefit management, and buying stop-loss insurance against catastrophic claims. Self-funded plans are regulated federally under ERISA and are exempt from most state insurance mandates, which is one reason large employers prefer them. Economists generally conclude that workers ultimately bear most of the cost of ESI through lower wages than they would otherwise receive, even though the employer writes the cheque. The annual KFF Employer Health Benefits Survey is the standard source on premiums, contributions and plan design. The model has structural consequences. Coverage is tied to a job, so losing or changing work can mean losing coverage or a provider network; the term job lock describes workers who stay in a position for the benefits. Small employers have little bargaining power and small risk pools, so their premiums are more volatile. And because each employer is a small purchaser relative to a consolidated hospital system, employers collectively pay prices well above those paid by public programs, as Congressional Budget Office and academic analyses of commercial prices have documented.",
+      "whoPays": "Employers and employees share the premium; economically, most of the employer share is thought to be borne by workers through lower wages, and by taxpayers through the tax exclusion.",
+      "whoReceives": "Insurers (premiums in fully insured plans), third-party administrators and pharmacy benefit managers (administrative fees), stop-loss carriers, benefits brokers and consultants, and ultimately providers through claims payments.",
+      "incentives": [
+        "The tax exclusion rewards richer benefits over wages and is worth more to higher earners, an effect widely criticised as regressive and as an encouragement to over-insure.",
+        "Employers have an incentive to shift costs to workers through higher deductibles and contributions when premiums rise faster than wages.",
+        "Because employees change jobs, employers and their insurers capture little of the long-term payoff from prevention, weakening the business case for investments that pay back over many years.",
+        "Brokers and consultants are often compensated by commissions or vendor payments, which can misalign their advice with the employer's interest; US disclosure rules have been tightened to address this.",
+        "Workers may remain in jobs they would otherwise leave in order to keep coverage (job lock)."
+      ],
+      "relatedTopicIds": [
+        "econ-private-healthcare-financing",
+        "econ-commercial-insurance",
+        "econ-healthcare-premiums",
+        "econ-deductibles",
+        "econ-pharmacy-benefit-management",
+        "econ-provider-contracting"
+      ],
+      "domainIds": [
+        "d24",
+        "d23",
+        "d27"
+      ],
+      "referenceIds": [
+        "ref-econ-kff-ehbs-2025",
+        "ref-econ-dol-erisa",
+        "ref-econ-cbo-commercial-prices-2022",
+        "ref-econ-cms-nhe-accounts",
+        "ref-econ-irs-pub-969"
+      ]
+    },
+    {
+      "id": "econ-medicare",
+      "name": "Medicare",
+      "group": "Financing sources",
+      "jurisdiction": "US-specific federal program, administered by the Centers for Medicare & Medicaid Services (CMS).",
+      "explanation": "Medicare is the US federal health insurance program for people aged 65 and over, younger people with qualifying long-term disabilities, and people with end-stage renal disease. It was enacted in 1965 because private insurers found older adults unprofitable to cover and many retirees had no coverage at all. The program has four parts with different financing. Part A (hospital insurance: inpatient stays, skilled nursing facility care after a hospital stay, hospice and some home health) is financed mainly by a dedicated payroll tax paid into a trust fund. Part B (physician and outpatient services, durable medical equipment and physician-administered drugs) and Part D (outpatient prescription drugs, delivered through private plans) are financed by general federal revenue plus beneficiary premiums that rise with income. Part C, known as Medicare Advantage, is an alternative delivery channel: a beneficiary may enrol in a private plan that receives a monthly, risk-adjusted capitated payment from CMS and in exchange must cover Part A and Part B benefits, usually with a restricted network and often with extra benefits. Traditional Medicare, by contrast, pays providers directly using administered prices that CMS sets by regulation each year: prospective payment systems for hospitals and post-acute providers and a fee schedule for clinicians. Providers cannot negotiate these rates; they decide only whether to participate. Because traditional Medicare has no cap on out-of-pocket spending, most enrollees hold supplemental coverage such as Medigap, retiree plans or Medicaid. Risk is split. In traditional Medicare the federal government bears insurance risk and providers bear the risk within each prospective payment. In Medicare Advantage and Part D the private plan bears risk within limits set by risk adjustment, reinsurance and bidding rules. Medicare matters beyond its own enrollees because its payment systems are the reference point for the rest of the US system: commercial contracts are commonly expressed as a percentage of Medicare rates, and its code sets, claim formats and quality measures are widely adopted. The Medicare Payment Advisory Commission (MedPAC) advises Congress annually on payment adequacy. A change of note since 2022 is that the Inflation Reduction Act authorised CMS to negotiate prices for a limited set of high-spend drugs.",
+      "whoPays": "Workers and employers (Part A payroll tax), federal taxpayers (general revenue for Parts B and D), and beneficiaries (premiums, deductibles and coinsurance).",
+      "whoReceives": "Hospitals, clinicians, post-acute providers, suppliers and pharmacies under traditional Medicare; private Medicare Advantage organisations and Part D plan sponsors, which in turn pay providers and pharmacies.",
+      "incentives": [
+        "Administered prices give providers no ability to raise the rate, so revenue depends on volume, service mix and coding accuracy; services with favourable margins tend to expand.",
+        "Risk-adjusted capitation in Medicare Advantage rewards plans for documenting diagnoses thoroughly; MedPAC and federal auditors have repeatedly described higher coding intensity relative to traditional Medicare as a source of excess payment.",
+        "Site-of-service payment differences (the same service paid more in a hospital outpatient department than in a physician office) encourage hospitals to acquire physician practices.",
+        "Quality programs such as readmission penalties and star ratings attach money to measured performance, which motivates improvement but also measure-focused behaviour."
+      ],
+      "relatedTopicIds": [
+        "econ-public-healthcare-financing",
+        "econ-medicaid",
+        "econ-diagnosis-related-groups",
+        "econ-hospital-reimbursement",
+        "econ-capitation",
+        "econ-value-based-care",
+        "econ-pharmaceutical-pricing"
+      ],
+      "domainIds": [
+        "d24",
+        "d23",
+        "d28",
+        "d25"
+      ],
+      "referenceIds": [
+        "ref-econ-medicare-gov-parts",
+        "ref-econ-medpac-payment-basics",
+        "ref-econ-medpac-reports",
+        "ref-econ-cms-ma-rates",
+        "ref-econ-cms-drug-price-negotiation",
+        "ref-econ-kff-medicare"
+      ]
+    },
+    {
+      "id": "econ-medicaid",
+      "name": "Medicaid",
+      "group": "Financing sources",
+      "jurisdiction": "US-specific joint federal-state program; eligibility, benefits and payment rates vary by state within federal rules.",
+      "explanation": "Medicaid is the US public insurance program for people with low incomes, including many children, pregnant women, parents, adults in states that adopted the Affordable Care Act expansion, older adults and people with disabilities. It is also the country's principal payer for long-term services and supports such as nursing home care and home- and community-based services, which Medicare covers only narrowly. Unlike Medicare, Medicaid is not a single national program. Each state designs and administers its own program under a state plan approved by CMS, and may seek waivers to test different approaches. The financing mechanism is a federal match: for each dollar a state spends on covered services, the federal government reimburses a share determined by a formula (the Federal Medical Assistance Percentage) that is more generous to states with lower per-capita income and has a statutory minimum of fifty percent, with enhanced rates for certain populations. This open-ended match means federal spending rises automatically when enrolment grows in a recession, making Medicaid counter-cyclical. States may pay providers directly on a fee-for-service basis, but most now contract with managed care organisations, paying them a monthly capitated rate per enrollee that must be certified as actuarially sound. The managed care plan then bears the insurance risk and builds its own provider network. Medicaid payment rates to physicians are generally lower than Medicare and commercial rates, which constrains provider participation in some markets; hospitals that serve many Medicaid and uninsured patients receive supplemental payments intended to offset this. The program also obtains statutory rebates from drug manufacturers through the Medicaid Drug Rebate Program in exchange for coverage of their products. Eligibility is means-tested and must be periodically redetermined, so people move in and out of coverage as income changes, a phenomenon known as churn that interrupts care and adds administrative cost. The Medicaid and CHIP Payment and Access Commission (MACPAC) is the non-partisan body that analyses the program for Congress. Tax-financed, means-tested coverage for low-income residents exists in other countries, but universal systems generally have no separate tier with its own, lower fee levels.",
+      "whoPays": "Federal taxpayers and state taxpayers, in proportions set by the federal matching formula; some states also raise their share through provider taxes.",
+      "whoReceives": "Medicaid managed care organisations (capitation), hospitals, nursing facilities, home- and community-based service providers, clinicians, community health centres and pharmacies.",
+      "incentives": [
+        "Low fee levels relative to other payers discourage some clinicians from accepting Medicaid patients, which can limit access even for people who hold coverage.",
+        "The open-ended federal match gives states an incentive to maximise federal funds, including through provider taxes and supplemental payment arrangements that federal oversight bodies have scrutinised.",
+        "Capitated managed care plans profit when spending is below the rate, which rewards care management but also creates a risk of under-service that states must monitor through network adequacy and quality requirements.",
+        "Means-tested eligibility creates a coverage cliff: earning slightly more income can mean losing coverage, a potential disincentive to additional work in states without a smooth transition to subsidised private coverage."
+      ],
+      "relatedTopicIds": [
+        "econ-public-healthcare-financing",
+        "econ-medicare",
+        "econ-capitation",
+        "econ-hospital-reimbursement",
+        "econ-pharmaceutical-pricing",
+        "econ-healthcare-labor-economics"
+      ],
+      "domainIds": [
+        "d24",
+        "d23",
+        "d28",
+        "d26"
+      ],
+      "referenceIds": [
+        "ref-econ-macpac-medicaid-101",
+        "ref-econ-medicaid-gov",
+        "ref-econ-kff-medicaid",
+        "ref-econ-cms-nhe-accounts"
+      ]
+    },
+    {
+      "id": "econ-commercial-insurance",
+      "name": "Commercial insurance",
+      "group": "Insurance mechanics",
+      "jurisdiction": "US-focused description. Private insurers also operate in other systems, as regulated statutory funds (Germany, Netherlands, Switzerland) or as supplementary cover alongside a public scheme (United Kingdom, Canada).",
+      "explanation": "Commercial health insurance is coverage sold by private companies, whether for-profit or non-profit, to employers and individuals. The core mechanism is risk pooling. Many people pay a predictable premium; the insurer uses the pooled money to pay the unpredictable claims of the minority who become seriously ill, and keeps a margin for administration, reserves and profit. Insurers do far more than hold risk, however. They build provider networks by negotiating prices, design benefit packages, adjudicate claims, run utilization management programs such as prior authorization, contract with pharmacy benefit managers, and increasingly own care delivery and data businesses. In the United States an insurer plays different economic roles depending on the product. In fully insured group and individual plans it bears claims risk. For self-funded employers it sells administrative services only, earning fees while the employer bears risk. For Medicare Advantage and Medicaid managed care it is a government contractor paid by capitation. Several regulations shape the money flow. The Affordable Care Act prohibits medical underwriting and pre-existing-condition exclusions in the individual and small-group markets, limits how much premiums can vary by age, and requires insurers to spend a minimum share of premium revenue on medical claims and quality improvement (the medical loss ratio: eighty percent in the individual and small-group markets and eighty-five percent in the large-group market) or rebate the difference to policyholders. Risk adjustment transfers money from plans with healthier enrollees to plans with sicker ones so that insurers compete on efficiency rather than on selecting good risks. Insurers are licensed and supervised for solvency by state insurance departments. The underlying economic problems are adverse selection, in which people who expect high costs are more likely to buy generous coverage, and moral hazard, in which insured people use more care because they do not face its full price. Most features that frustrate patients and providers, including narrow networks, cost sharing, enrolment periods and prior authorization, are responses to these two problems or to the insurer's own incentive to hold down the claims it pays.",
+      "whoPays": "Employers, employees and individual policyholders through premiums; governments through premium subsidies and capitation payments for publicly funded enrollees.",
+      "whoReceives": "Insurers retain administrative costs and margin; the bulk of premium revenue flows on to hospitals, clinicians, pharmacies and other providers as claims payments.",
+      "incentives": [
+        "Insurers benefit from avoiding or shedding high-cost members; risk adjustment and guaranteed-issue rules exist to blunt this, but benefit and network design can still be used to shape enrolment.",
+        "A minimum medical loss ratio caps margin as a percentage of premium, so absolute profit can grow when total medical spending grows; commentators note this weakens the incentive to lower underlying prices and encourages vertical integration, in which payments to affiliated providers count as medical spending.",
+        "Denying or delaying claims and authorizations reduces short-term outlays and shifts administrative cost to providers, who respond by investing in revenue cycle staff and technology.",
+        "Insurer and provider consolidation raise each side's bargaining leverage, with the resulting prices passed to employers and households."
+      ],
+      "relatedTopicIds": [
+        "econ-private-healthcare-financing",
+        "econ-employer-sponsored-insurance",
+        "econ-healthcare-premiums",
+        "econ-provider-contracting",
+        "econ-pharmacy-benefit-management",
+        "econ-deductibles"
+      ],
+      "domainIds": [
+        "d24",
+        "d23"
+      ],
+      "referenceIds": [
+        "ref-econ-arrow-1963",
+        "ref-econ-cms-medical-loss-ratio",
+        "ref-econ-healthcare-gov-glossary",
+        "ref-econ-cbo-commercial-prices-2022",
+        "ref-econ-cooper-2019"
+      ]
+    },
+    {
+      "id": "econ-healthcare-premiums",
+      "name": "Healthcare premiums",
+      "group": "Insurance mechanics",
+      "jurisdiction": "Concept is general; the rating rules, subsidies and tax treatment described are US-specific.",
+      "explanation": "A premium is the periodic payment, usually monthly, that keeps an insurance policy in force regardless of whether any care is used. It is the price of transferring risk. Actuaries build a premium from the bottom up: the expected cost of claims for the covered population (driven by the prices the insurer has negotiated, the expected volume and mix of services, and the generosity of the benefit design), plus administrative expenses, taxes and fees, a contribution to reserves, and a margin. A plan with higher deductibles and coinsurance has a lower premium because the enrollee retains more of the risk; the metal tiers used on US marketplaces express this trade-off as actuarial value, the average share of covered costs the plan pays. How a premium is allocated among individuals is a policy choice as much as an actuarial one. Under experience rating, a group's premium reflects its own past claims, so a sick workforce pays more. Under community rating, everyone in a market pays the same rate regardless of health status. US rules for the individual and small-group markets use adjusted community rating: premiums may vary only by age within a limited ratio, tobacco use, family size and geography. Large employers are effectively experience rated, and self-funded employers do not pay a premium at all in the strict sense but budget using premium-equivalent rates. Premium subsidies change who actually pays. Employer contributions are tax-excluded; income-related tax credits reduce marketplace premiums; Medicare Part B and Part D premiums cover only a fraction of program cost and are income-adjusted. In social health insurance systems contributions are typically a percentage of wages rather than a risk-based price, which deliberately breaks the link between a person's health and what they pay. Premium growth tracks growth in underlying medical spending, so premiums are best read as a symptom of prices and utilization rather than an independent cause of cost. Because the premium is the most visible number to purchasers, plans compete on it intensely, which pushes costs that are less visible at the time of purchase, such as deductibles and network restrictions, onto enrollees.",
+      "whoPays": "Employers and employees for group coverage; individuals, often with government premium tax credits, for marketplace coverage; beneficiaries and taxpayers for Medicare Parts B and D.",
+      "whoReceives": "Insurers and health plans, which use premium revenue to pay claims, administrative costs, taxes and margin.",
+      "incentives": [
+        "Competition on the headline premium encourages narrower networks and higher cost sharing, because buyers compare premiums more readily than they compare expected out-of-pocket exposure.",
+        "Community rating makes coverage affordable for sick people but overprices it for healthy people, who may forgo coverage unless subsidies or mandates keep them in the pool; if they leave, premiums rise further (an adverse selection spiral).",
+        "Experience rating gives employers a financial reason to invest in workforce health, and also a financial reason to be wary of employees or dependants with high expected costs.",
+        "Subsidies that are tied to a benchmark plan's premium insulate subsidised enrollees from premium increases, weakening price sensitivity for that group."
+      ],
+      "relatedTopicIds": [
+        "econ-commercial-insurance",
+        "econ-employer-sponsored-insurance",
+        "econ-deductibles",
+        "econ-copayments",
+        "econ-coinsurance",
+        "econ-private-healthcare-financing"
+      ],
+      "domainIds": [
+        "d24"
+      ],
+      "referenceIds": [
+        "ref-econ-kff-ehbs-2025",
+        "ref-econ-healthcare-gov-glossary",
+        "ref-econ-cms-medical-loss-ratio",
+        "ref-econ-arrow-1963"
+      ]
+    },
+    {
+      "id": "econ-deductibles",
+      "name": "Deductibles",
+      "group": "Insurance mechanics",
+      "jurisdiction": "Common in US private insurance and in Medicare; some other systems (for example Switzerland and the Netherlands) also use deductibles, while many tax-funded systems have none.",
+      "explanation": "A deductible is the amount an enrollee must pay for covered services in a plan year before the insurer begins to pay. Until the deductible is met the patient pays the full allowed amount, meaning the price the insurer has negotiated with the provider rather than the provider's list charge, so the insured patient still benefits from the network discount. After the deductible is met, the plan pays its share and the patient pays copayments or coinsurance until reaching the out-of-pocket maximum, after which the plan pays in full for covered in-network care. Preventive services specified under the Affordable Care Act must be covered without applying the deductible. The mechanism exists for two reasons. Actuarially, removing the many small, predictable claims from the insurer's responsibility lowers the premium and administrative cost; insurance is most valuable for large, unpredictable losses. Behaviourally, the deductible is meant to counter moral hazard by making the patient sensitive to the cost of discretionary care. In the United States a high-deductible health plan that meets Internal Revenue Service criteria may be paired with a health savings account, to which the enrollee and employer can contribute pre-tax money that rolls over from year to year. This pairing is the basis of so-called consumer-directed health care. The evidence on how deductibles work is well established in direction. The RAND Health Insurance Experiment, a randomised trial conducted in the 1970s and 1980s, found that people who faced more cost sharing used less care, and that they cut back on effective and less effective services roughly alike. Later studies of high-deductible plans have reported similar patterns, including deferral of recommended care, with little evidence that patients shop on price. A second practical consequence falls on providers. When the deductible applies, the provider must collect the allowed amount from the patient rather than from the insurer, which turns clinical organisations into consumer debt collectors and has made patient payment estimation, point-of-service collection and financing plans a significant part of revenue cycle management.",
+      "whoPays": "The enrollee (patient or family), directly at or after the point of service; health savings account funds, where available, may come from the employee and employer on a pre-tax basis.",
+      "whoReceives": "The provider that delivered the service; the insurer and the premium payer benefit indirectly through lower claims cost and a lower premium.",
+      "incentives": [
+        "Patients reduce care indiscriminately when facing a deductible, cutting high-value services such as chronic disease medication and follow-up as well as low-value ones.",
+        "Annual resets encourage patients who have met their deductible to bring elective care forward into the same plan year, concentrating demand late in the year.",
+        "Providers bear collection risk on patient balances, which encourages upfront collection, eligibility and estimate tools, and in some cases aggressive collection practices.",
+        "Health savings accounts confer the largest tax benefit on higher earners, who are also best able to fund them."
+      ],
+      "relatedTopicIds": [
+        "econ-copayments",
+        "econ-coinsurance",
+        "econ-healthcare-premiums",
+        "econ-commercial-insurance",
+        "econ-employer-sponsored-insurance"
+      ],
+      "domainIds": [
+        "d24",
+        "d23",
+        "d27"
+      ],
+      "referenceIds": [
+        "ref-econ-rand-hie",
+        "ref-econ-healthcare-gov-glossary",
+        "ref-econ-irs-pub-969",
+        "ref-econ-kff-ehbs-2025"
+      ]
+    },
+    {
+      "id": "econ-copayments",
+      "name": "Copayments",
+      "group": "Insurance mechanics",
+      "jurisdiction": "Used in US private insurance, Medicare Advantage, Part D and, at nominal levels, Medicaid; fixed user charges for prescriptions or visits also exist in many other health systems.",
+      "explanation": "A copayment (copay) is a fixed dollar amount an enrollee pays for a specific covered service at the time it is received, for example a set amount for a primary care visit, a higher amount for a specialist visit or an emergency department visit, and tiered amounts for prescription drugs. The plan pays the remainder of the negotiated price. Unlike coinsurance, the copay does not vary with the underlying price, so the patient knows the cost in advance but receives no signal about which provider or product is more expensive within the same tier. Plans differ on whether copays apply before or only after the deductible is met; copays normally count toward the annual out-of-pocket maximum. The copay is primarily a steering tool. By setting different amounts for different sites and products, the plan nudges enrollees toward lower-cost options: primary care rather than a specialist, urgent care rather than the emergency department, a generic or preferred-brand drug rather than a non-preferred one. Pharmacy benefit tiers are the clearest example, with the lowest copay for generics and progressively higher amounts for preferred brands, non-preferred brands and specialty drugs. The fixed amount also deters some discretionary use and offsets a small part of the plan's cost. Value-based insurance design applies the same logic in the other direction, lowering or removing copays for services with strong evidence of benefit, such as medications for chronic conditions, in order to improve adherence. Two frictions are well documented. First, even small copays measurably reduce prescription filling and adherence, especially among people with low incomes, which is why US Medicaid limits cost sharing to nominal amounts and why some other countries exempt children, older people or people with chronic illness from prescription charges. Second, manufacturers of brand-name drugs often issue copay coupons or fund assistance programs that pay the patient's copay, neutralising the plan's tier incentive; plans respond with accumulator or maximiser programs that stop such assistance from counting toward the deductible. Federal anti-kickback law generally bars manufacturer copay coupons in federal programs such as Medicare.",
+      "whoPays": "The enrollee, at the point of service or the pharmacy counter; sometimes a manufacturer coupon or charitable assistance program pays on the patient's behalf.",
+      "whoReceives": "The provider or pharmacy collects the copay, and the plan's payment to that provider is reduced by the same amount; in some pharmacy arrangements a copay that exceeds the drug's price has been retained by the benefit manager (a practice known as a clawback that several jurisdictions have restricted).",
+      "incentives": [
+        "Differential copays steer patients toward preferred sites, providers and drugs, which gives plans leverage in negotiations with those who want preferred status.",
+        "Because the amount is flat, patients have no reason to choose a lower-priced provider within the same copay tier.",
+        "Copays deter filling of effective medications as well as unnecessary ones, which can raise downstream medical costs.",
+        "Manufacturer copay assistance preserves demand for higher-priced brand drugs by shielding the patient from the tier differential while the plan still pays the larger share."
+      ],
+      "relatedTopicIds": [
+        "econ-coinsurance",
+        "econ-deductibles",
+        "econ-pharmacy-benefit-management",
+        "econ-pharmaceutical-pricing",
+        "econ-healthcare-premiums"
+      ],
+      "domainIds": [
+        "d24",
+        "d25",
+        "d23"
+      ],
+      "referenceIds": [
+        "ref-econ-healthcare-gov-glossary",
+        "ref-econ-rand-hie",
+        "ref-econ-kff-ehbs-2025"
+      ]
+    },
+    {
+      "id": "econ-coinsurance",
+      "name": "Coinsurance",
+      "group": "Insurance mechanics",
+      "jurisdiction": "Used in US private insurance and traditional Medicare (notably Part B); percentage-based patient charges also exist in systems such as France and Japan, usually with complementary cover or income-related caps.",
+      "explanation": "Coinsurance is the percentage of the allowed amount for a covered service that the enrollee pays after meeting any deductible; the plan pays the rest. A plan described as eighty-twenty pays eighty percent and leaves twenty percent to the patient. Traditional Medicare Part B works this way for most physician and outpatient services. The key property is that the patient's payment scales with the price of the service. For a low-priced office visit the amount is small, but for a hospital admission, an infused specialty drug or an out-of-network service it can be very large, which is why coinsurance is always paired with an annual out-of-pocket maximum in ACA-compliant private plans. Traditional Medicare has no such maximum, which explains the importance of supplemental Medigap coverage. Coinsurance is calculated on the allowed amount, the rate the plan has contracted with an in-network provider. Out of network, the plan may apply a higher coinsurance percentage to its own estimate of a reasonable charge, and the provider could historically bill the patient for the difference between that amount and its full charge, a practice called balance billing. The federal No Surprises Act, effective in 2022, prohibits balance billing in most emergency situations and for certain out-of-network care delivered at in-network facilities. Insurers favour coinsurance for expensive and variable items because it keeps the patient price-sensitive in a way that a flat copay does not, and because it automatically passes on a share of price increases. Its weaknesses mirror that strength. Patients rarely know the allowed amount in advance, so they cannot predict their bill; hospital price transparency and insurer cost-estimator requirements were introduced partly to address this. In the pharmacy benefit, coinsurance has commonly been calculated on a drug's list price even when the plan's net cost is much lower after manufacturer rebates, so patients who need heavily rebated drugs pay a share of a price that no one else pays. For providers, coinsurance creates patient balances that are known only after the claim is adjudicated, which delays collection and raises the proportion that is never collected.",
+      "whoPays": "The enrollee, as a percentage of the allowed amount after the deductible, up to the plan's out-of-pocket maximum where one applies; supplemental insurers may pay it on the enrollee's behalf.",
+      "whoReceives": "The provider, hospital or pharmacy that delivered the service, which must bill and collect the patient share after the insurer adjudicates the claim.",
+      "incentives": [
+        "Patients have a financial reason to prefer lower-priced providers and products, but only if prices are knowable beforehand, which they frequently are not.",
+        "Once the out-of-pocket maximum is reached the marginal price to the patient falls to zero, removing any price sensitivity for the remainder of the year for the highest-cost patients.",
+        "Coinsurance based on list price rather than net price shifts cost toward the sickest enrollees and reduces the insurer's exposure to list-price increases.",
+        "Uncertain, delayed patient balances raise provider bad debt, encouraging pre-service estimates, deposits and financing arrangements."
+      ],
+      "relatedTopicIds": [
+        "econ-deductibles",
+        "econ-copayments",
+        "econ-healthcare-premiums",
+        "econ-pharmaceutical-pricing",
+        "econ-provider-contracting",
+        "econ-medicare"
+      ],
+      "domainIds": [
+        "d24",
+        "d23",
+        "d25"
+      ],
+      "referenceIds": [
+        "ref-econ-healthcare-gov-glossary",
+        "ref-econ-medicare-gov-parts",
+        "ref-econ-cms-no-surprises",
+        "ref-econ-cms-hospital-price-transparency",
+        "ref-econ-rand-hie"
+      ]
+    },
+    {
+      "id": "econ-fee-for-service",
+      "name": "Fee-for-service",
+      "group": "Payment models",
+      "jurisdiction": "A payment method used worldwide; the fee schedule mechanics described (relative value units, CPT/HCPCS coding, X12 claims) are US-specific.",
+      "explanation": "Fee-for-service (FFS) pays a provider a separate fee for each service delivered: each visit, test, procedure, image or dose. It is the oldest and still the most common way of paying clinicians in the United States, and it underlies many newer models, which often reconcile against FFS claims rather than replace them. The mechanism in US practice has four steps. The clinician documents the encounter; the service is translated into procedure codes (Current Procedural Terminology and HCPCS) and diagnosis codes (ICD-10-CM); a claim is submitted to the payer, typically as an X12 837 transaction; and the payer adjudicates it against the member's benefits and the provider's contracted rate, returning payment and an explanation. Medicare sets its fees through the Physician Fee Schedule, in which each code is assigned relative value units reflecting physician work, practice expense and malpractice cost; the units are adjusted for geography and multiplied by a dollar conversion factor that is updated annually. Commercial payers commonly negotiate rates as a multiple of this schedule. Under FFS the payer bears nearly all financial risk: if patients need or receive more services, the payer pays more. The provider bears only the risk that a given service costs more to produce than the fee. This is why FFS is paired with payer-side controls such as prior authorization, claim edits, medical necessity review and post-payment audit. FFS persists because it has real virtues. It is simple to understand, it pays for work actually done, it does not penalise a provider for treating sick or complex patients, and it does not reward withholding care. Its defects are equally well established. It rewards volume rather than outcomes, pays nothing for work that has no billable code, such as care coordination or a telephone call unless a code has been created for it, and pays procedural services more generously relative to time than cognitive ones, a long-standing criticism of the relative value scale. FFS is also used in other systems, for example for office-based physicians in Germany, Japan and Canada, but usually with a uniform fee schedule and an overall budget or volume cap.",
+      "whoPays": "Payers (Medicare, Medicaid, commercial insurers and self-funded employers) pay the contracted or scheduled fee per service; patients pay applicable cost sharing.",
+      "whoReceives": "Physicians, other clinicians, laboratories, imaging centres, outpatient facilities and suppliers, in proportion to the number and type of billable services they deliver.",
+      "incentives": [
+        "Providers earn more by doing more, which encourages higher volume and intensity, including low-value services; supplier-induced demand is a long-studied concern.",
+        "Fees that exceed cost for some services and fall short for others pull investment toward well-paid procedures and imaging and away from primary care, behavioural health and coordination.",
+        "Payment depends on codes, so there is a persistent incentive to code at the highest defensible level (upcoding) and to unbundle services into separately billable parts; payers counter with edits and audits.",
+        "There is no financial reward for preventing an admission or avoiding a duplicate test, and no penalty for poor coordination among independently billing providers.",
+        "The model does not reward under-treatment, which is its main protective feature for patients."
+      ],
+      "relatedTopicIds": [
+        "econ-capitation",
+        "econ-value-based-care",
+        "econ-bundled-payments",
+        "econ-hospital-reimbursement",
+        "econ-provider-contracting",
+        "econ-diagnosis-related-groups"
+      ],
+      "domainIds": [
+        "d23",
+        "d24",
+        "d16"
+      ],
+      "referenceIds": [
+        "ref-econ-cms-physician-fee-schedule",
+        "ref-econ-medpac-payment-basics",
+        "ref-econ-shrank-2019",
+        "ref-econ-porter-2010"
+      ]
+    },
+    {
+      "id": "econ-capitation",
+      "name": "Capitation",
+      "group": "Payment models",
+      "jurisdiction": "Used internationally (for example for general practitioners in England and in many managed-care systems); the Medicare Advantage and Medicaid managed care details are US-specific.",
+      "explanation": "Capitation pays a fixed amount per enrolled person per period, conventionally expressed per member per month, to an organisation that agrees to provide or arrange a defined set of services for that person, regardless of how many services are actually used. It inverts the logic of fee-for-service. Revenue is fixed in advance by the size and risk profile of the enrolled population, so every service delivered is a cost rather than a source of income, and the capitated entity keeps the difference when spending falls below the payment and absorbs the loss when it rises above. Risk therefore moves from the payer to whoever holds the capitation contract. Capitation operates at several levels. Governments capitate health plans: CMS pays Medicare Advantage organisations a monthly amount per enrollee, and states pay Medicaid managed care organisations actuarially certified rates. Plans may in turn capitate provider organisations, either for primary care only, for professional services, or globally for nearly all care, an arrangement sometimes called delegated risk. Integrated systems that combine a health plan with hospitals and medical groups operate on prepaid revenue as a matter of design. Risk adjustment is essential to make capitation workable. Because expected cost differs enormously between a healthy young adult and an older person with multiple chronic conditions, payments are scaled by a risk score derived from demographics and documented diagnoses; without it, capitated entities would profit simply by enrolling healthy people. Small provider groups also need protection from random variation, such as stop-loss insurance, risk corridors or carve-outs for very high-cost services, since a handful of catastrophic cases can exhaust a small pool. Capitation gives providers predictable cash flow and freedom to deliver care in whatever form works, including services that fee-for-service does not pay for, such as outreach, home visits and non-clinical support. US experience with tightly managed capitated plans in the 1990s produced a public backlash over restricted access, which is why current models pair capitation with quality measurement, network adequacy rules and appeal rights.",
+      "whoPays": "The payer that holds the insurance obligation: a government program, a health plan or a self-funded employer, paying a fixed per-member amount in advance.",
+      "whoReceives": "Health plans, integrated delivery systems, accountable provider organisations, independent practice associations or primary care practices that accept responsibility for a defined population.",
+      "incentives": [
+        "Each avoided service improves the margin, rewarding prevention, care coordination and use of lower-cost settings, but also creating a risk of stinting on needed care or delaying referrals.",
+        "Risk-adjusted payment rewards complete documentation of diagnoses; coding intensity that outpaces true illness burden is a documented concern in Medicare Advantage.",
+        "Without accurate risk adjustment, capitated entities gain from attracting healthy enrollees and discouraging complex ones (favourable selection).",
+        "Fixed revenue encourages investment in data, care management and primary care capacity, and favours organisations large enough to absorb actuarial risk, contributing to consolidation."
+      ],
+      "relatedTopicIds": [
+        "econ-fee-for-service",
+        "econ-value-based-care",
+        "econ-medicare",
+        "econ-medicaid",
+        "econ-bundled-payments",
+        "econ-provider-contracting"
+      ],
+      "domainIds": [
+        "d24",
+        "d23",
+        "d21"
+      ],
+      "referenceIds": [
+        "ref-econ-medpac-payment-basics",
+        "ref-econ-medpac-reports",
+        "ref-econ-cms-ma-rates",
+        "ref-econ-macpac-medicaid-101",
+        "ref-econ-porter-2010"
+      ]
+    },
+    {
+      "id": "econ-value-based-care",
+      "name": "Value-based care",
+      "group": "Payment models",
+      "jurisdiction": "Terminology and programs described are largely US-specific (CMS Innovation Center models, Medicare Shared Savings Program, Quality Payment Program); pay-for-performance schemes also exist elsewhere, such as the Quality and Outcomes Framework in English general practice.",
+      "explanation": "Value-based care is an umbrella term for payment arrangements that tie some portion of a provider's revenue to the quality and total cost of care for patients rather than solely to the volume of services. Value is usually defined, following Michael Porter, as health outcomes achieved per dollar spent. In practice the term covers a spectrum of increasing financial risk. At one end is pay-for-performance, in which fee-for-service payment is adjusted up or down by a few percent according to quality measures. Next come shared savings arrangements: an accountable care organisation (ACO), a group of providers that takes responsibility for a defined population, continues to bill fee-for-service, but at year end its patients' total spending is compared with a financial benchmark, and if spending is lower and quality thresholds are met the ACO keeps a share of the difference. In two-sided models the ACO must also repay a share of any overspend. Further along are episode payments and, finally, population-based payment or global capitation. The mechanics depend on three technical components: attribution, the rules that assign patients to an accountable provider, usually by where they receive most primary care; benchmarking, the method that sets the spending target from historical and regional costs; and quality measurement, a set of process, outcome and patient-experience measures that gate or scale the payment. The Medicare Shared Savings Program is the largest US example, and the CMS Innovation Center was created by the Affordable Care Act to test further models. The approach exists because fee-for-service offers no reward for coordination or prevention, and because fragmented care produces identifiable waste. The evidence to date is mixed and should be stated carefully: evaluations of Medicare ACO programs have generally found modest savings relative to benchmarks with quality maintained or slightly improved, and many Innovation Center models have not produced net savings after incentive payments are counted. Participation requires substantial infrastructure, including data aggregation, risk stratification, care management staff and quality reporting, which favours larger organisations. Most arrangements still run on a fee-for-service claims chassis.",
+      "whoPays": "Payers (Medicare, Medicaid programs, commercial insurers and some self-funded employers) fund bonuses or shared savings out of the difference between a benchmark and actual spending.",
+      "whoReceives": "Accountable care organisations, physician groups, hospitals and health systems that meet cost and quality targets; in two-sided arrangements they may instead owe repayments.",
+      "incentives": [
+        "Providers are rewarded for reducing avoidable admissions, duplicate testing and post-acute spending, and for investing in primary care and care coordination.",
+        "Benchmarks based on an organisation's own historical spending reward previously inefficient providers and offer diminishing returns to those who are already efficient (the ratchet effect).",
+        "Risk scores and quality scores are derived from documentation, encouraging coding intensity and attention to measured items at the expense of unmeasured ones.",
+        "Voluntary participation invites selection: organisations that expect to beat their benchmark join and those that expect to lose leave, eroding net savings to the payer.",
+        "Shared savings paid on top of fee-for-service leaves the volume incentive in place, so organisations must manage two opposing signals at once."
+      ],
+      "relatedTopicIds": [
+        "econ-fee-for-service",
+        "econ-capitation",
+        "econ-bundled-payments",
+        "econ-medicare",
+        "econ-hospital-reimbursement",
+        "econ-healthcare-saas"
+      ],
+      "domainIds": [
+        "d23",
+        "d24",
+        "d21",
+        "d07"
+      ],
+      "referenceIds": [
+        "ref-econ-porter-2010",
+        "ref-econ-cms-innovation-center",
+        "ref-econ-cms-shared-savings-program",
+        "ref-econ-cms-qpp",
+        "ref-econ-medpac-reports",
+        "ref-econ-shrank-2019"
+      ]
+    },
+    {
+      "id": "econ-bundled-payments",
+      "name": "Bundled payments",
+      "group": "Payment models",
+      "jurisdiction": "Episode-based payment exists in several countries (for example maternity and chronic-care bundles in the Netherlands and best-practice tariffs in England); the CMS models named are US-specific.",
+      "explanation": "A bundled payment, also called an episode-based payment, sets a single price for all the services needed to treat a defined clinical episode, such as a joint replacement, a cardiac procedure, a pregnancy and delivery, or a course of cancer treatment, across the providers and settings involved and over a defined time window. A hip replacement bundle might cover the surgeon, the anaesthetist, the hospital stay, the implant, post-acute rehabilitation and any related readmission within ninety days. The model sits between fee-for-service and capitation. Providers bear performance risk, meaning the risk that a given episode costs more than it should because of complications or inefficient care, but not insurance risk, the risk that more people need the procedure in the first place. Bundles can be paid in two ways. In a prospective bundle the payer makes one payment to a convening organisation, which pays the other participants. Much more commonly in the United States the bundle is retrospective: every provider continues to bill fee-for-service, and after the episode closes the payer adds up the claims, compares the total with a target price, and pays a reconciliation amount if spending was below target and quality standards were met, or recoups money if it was above. Medicare's Bundled Payments for Care Improvement models and its Comprehensive Care for Joint Replacement model, in which participation was mandatory for hospitals in selected areas, have used this retrospective design. The diagnosis-related group payment for an inpatient stay is itself an early, narrower bundle covering hospital services only. Bundles exist because episode costs vary widely for reasons unrelated to patient need, particularly in the choice and duration of post-acute care, and because separately paid providers have little reason to coordinate. Evaluations of the Medicare joint replacement models have found reductions in episode spending, driven largely by less use of institutional post-acute care, without measurable harm to quality; results for medical conditions such as heart failure have been weaker. Defining episodes, attributing them to an accountable provider and adjusting target prices for patient complexity are the main technical difficulties.",
+      "whoPays": "The payer (Medicare, a commercial insurer or an employer contracting directly with a centre of excellence) pays a target price per episode or reconciles fee-for-service claims against it.",
+      "whoReceives": "The accountable hospital, physician group or convener, which shares any gain or loss with participating surgeons, post-acute providers and others under gainsharing agreements.",
+      "incentives": [
+        "Providers gain by reducing complications, readmissions, implant costs and unnecessary post-acute stays within the episode.",
+        "The bundle controls cost per episode but not the number of episodes, so it can leave intact, or strengthen, the incentive to perform more procedures.",
+        "If target prices are not adequately risk-adjusted, providers have a reason to select healthier, lower-risk patients and avoid complex ones.",
+        "Care can be shifted to just outside the episode window, or services reclassified as unrelated, to stay under the target.",
+        "Hospitals gain leverage over device prices and post-acute partners because savings now accrue to the accountable entity."
+      ],
+      "relatedTopicIds": [
+        "econ-diagnosis-related-groups",
+        "econ-value-based-care",
+        "econ-fee-for-service",
+        "econ-capitation",
+        "econ-hospital-reimbursement",
+        "econ-medical-device-procurement"
+      ],
+      "domainIds": [
+        "d23",
+        "d24",
+        "d21",
+        "d28"
+      ],
+      "referenceIds": [
+        "ref-econ-cms-bpci-advanced",
+        "ref-econ-cms-innovation-center",
+        "ref-econ-medpac-reports",
+        "ref-econ-porter-2010"
+      ]
+    },
+    {
+      "id": "econ-hospital-reimbursement",
+      "name": "Hospital reimbursement",
+      "group": "Payment models",
+      "jurisdiction": "US-specific description. Many other countries pay hospitals through DRG-type case payments within a global budget, or through global budgets alone.",
+      "explanation": "US hospitals are paid by many payers using different methods for the same services, and their finances depend on the mix. The starting point is the chargemaster, a hospital's list of its own prices for every billable item. Almost no one pays these charges; they function as a reference from which discounts are negotiated, and they affect uninsured and out-of-network patients most directly. Medicare pays for inpatient stays under the Inpatient Prospective Payment System: a fixed amount per discharge determined by the patient's diagnosis-related group, adjusted for local wages, with add-on payments for teaching hospitals, hospitals serving many low-income patients, unusually costly outlier cases and certain new technologies. Outpatient services are paid under a separate prospective system that groups services into payment classifications. Small rural critical access hospitals are instead paid on the basis of their reasonable costs. Medicaid programs use their own DRG or per-diem methods, generally at lower rates, supplemented by additional payments to hospitals with a high share of low-income patients. Commercial insurers negotiate with each hospital or system, and contracts mix several methods: case rates based on DRGs, per-diem rates, a percentage of billed charges, and carve-outs for expensive implants and drugs. Analyses by the Congressional Budget Office and by academic researchers using commercial claims have found that commercial prices are substantially higher than Medicare prices on average, vary widely across and within markets, and are higher where hospital markets are more concentrated. Hospitals therefore rely on commercially insured patients for their margin, a dependence that shapes where they build, which service lines they expand and how they bargain. Other revenue streams include the 340B drug discount program for eligible hospitals, investment income, and philanthropy. Costs, by contrast, are largely fixed in the short run, covering staff, buildings and equipment, so hospital finances are highly sensitive to occupancy and to volumes of well-reimbursed elective procedures. In systems with global budgets, such as Canadian provinces or the US state of Maryland's all-payer model, a hospital's revenue is set in advance and volume-driven revenue growth is deliberately removed.",
+      "whoPays": "Medicare, Medicaid, commercial insurers and self-funded employers, each under its own method and rate; patients through cost sharing and self-pay; state and federal governments through supplemental payments.",
+      "whoReceives": "Hospitals and health systems; payments for professional services by independent physicians practising in the hospital are usually billed and paid separately.",
+      "incentives": [
+        "Because commercial rates exceed public rates, hospitals have an incentive to increase commercial market share and negotiating leverage, including through mergers and acquisition of physician practices.",
+        "Fixed per-case payment rewards shorter stays and efficient resource use, and creates pressure toward early discharge and thorough coding of complications and comorbidities.",
+        "Higher payment for services billed as hospital outpatient rather than physician office encourages reclassifying sites of care.",
+        "High fixed costs reward keeping beds and operating rooms full, favouring profitable service lines such as orthopaedics and cardiology over poorly reimbursed ones such as behavioural health and obstetrics in some markets.",
+        "Contracts that pay a percentage of charges reward raising chargemaster prices."
+      ],
+      "relatedTopicIds": [
+        "econ-diagnosis-related-groups",
+        "econ-provider-contracting",
+        "econ-medicare",
+        "econ-medicaid",
+        "econ-fee-for-service",
+        "econ-bundled-payments",
+        "econ-medical-device-procurement"
+      ],
+      "domainIds": [
+        "d23",
+        "d21",
+        "d24"
+      ],
+      "referenceIds": [
+        "ref-econ-cms-ipps",
+        "ref-econ-medpac-payment-basics",
+        "ref-econ-cbo-commercial-prices-2022",
+        "ref-econ-cooper-2019",
+        "ref-econ-cms-hospital-price-transparency",
+        "ref-econ-hrsa-340b"
+      ]
+    },
+    {
+      "id": "econ-diagnosis-related-groups",
+      "name": "Diagnosis-related groups",
+      "group": "Payment models",
+      "jurisdiction": "Developed in the US and adopted by Medicare in 1983; DRG-type systems are now used in many countries (for example G-DRG in Germany, AR-DRG in Australia and HRGs in England), each with local grouping logic and prices.",
+      "explanation": "Diagnosis-related groups (DRGs) are a patient classification system that sorts every hospital inpatient stay into one of several hundred groups that are clinically coherent and expected to consume similar resources. They were developed at Yale University in the 1970s by Robert Fetter and colleagues as a tool for measuring hospital output, and became a payment system when Medicare adopted them in 1983 to replace retrospective cost reimbursement, under which hospitals were paid whatever they spent and therefore had no reason to economise. Under the Medicare Severity DRG (MS-DRG) system used today, the mechanism is as follows. After discharge, coders assign a principal diagnosis, secondary diagnoses and procedures using ICD-10-CM and ICD-10-PCS. Grouper software maps this combination, along with discharge status and a few other variables, to a single MS-DRG. Many base DRGs are split into severity levels according to whether the secondary diagnoses include a complication or comorbidity, or a major one. Each MS-DRG carries a relative weight reflecting its average cost relative to the average Medicare case. Payment equals the weight multiplied by a hospital-specific base rate that reflects local wages, plus adjustments for teaching, low-income share and extreme-cost outliers. CMS recalibrates the weights and updates the base rate annually through rule-making. The economic logic is yardstick competition: the hospital is paid the average cost for that type of case, keeps the surplus if it treats the patient for less and absorbs the loss if it spends more. The hospital bears the risk of cost within each case, while the payer retains the risk of the number and type of cases. The introduction of DRGs was followed by a marked fall in length of stay and a shift of care to outpatient and post-acute settings. Private insurers and Medicaid programs widely use DRG-based case rates, sometimes with different groupers such as APR-DRGs. The average weight of a hospital's cases, its case mix index, is a central management figure, and because documentation determines the DRG, hospitals maintain clinical documentation improvement programs and coding departments.",
+      "whoPays": "Medicare for each covered inpatient discharge; many Medicaid programs and commercial insurers also pay case rates based on DRG groupers.",
+      "whoReceives": "Acute care hospitals, as a single payment per stay covering facility services (physicians' professional fees are paid separately in the US).",
+      "incentives": [
+        "A fixed price per case rewards reducing length of stay and resource use, with a corresponding risk of premature discharge; readmission penalties were later added to counter this.",
+        "Because severity levels depend on documented secondary diagnoses, hospitals are rewarded for more complete, and potentially more aggressive, coding (often called DRG creep or upcoding), which payers audit.",
+        "Payment per admission leaves the incentive to admit intact and can encourage splitting care across stays or shifting it to separately paid post-acute settings.",
+        "Averages can underpay for new, costly technologies until weights are recalibrated, slowing adoption unless add-on payments apply.",
+        "Hospitals may favour DRGs with reliably positive margins and limit capacity for those that are consistently unprofitable."
+      ],
+      "relatedTopicIds": [
+        "econ-hospital-reimbursement",
+        "econ-medicare",
+        "econ-bundled-payments",
+        "econ-fee-for-service",
+        "econ-medical-device-procurement"
+      ],
+      "domainIds": [
+        "d23",
+        "d16",
+        "d24"
+      ],
+      "referenceIds": [
+        "ref-econ-fetter-1980",
+        "ref-econ-cms-ms-drg",
+        "ref-econ-cms-ipps",
+        "ref-econ-medpac-payment-basics"
+      ]
+    },
+    {
+      "id": "econ-pharmaceutical-pricing",
+      "name": "Pharmaceutical pricing",
+      "group": "Pharmaceutical economics",
+      "jurisdiction": "US-specific description of list price, rebates and statutory discounts. Most other high-income countries set or negotiate prices nationally, often using health technology assessment (for example NICE in England, IQWiG/G-BA in Germany) or international reference pricing.",
+      "explanation": "Drug pricing in the United States rests on the difference between a list price and many net prices. The manufacturer sets a list price, known as the wholesale acquisition cost (WAC), at which it sells to wholesalers. A separate published benchmark, the average wholesale price, is derived from it and is used in many pharmacy reimbursement formulas. Almost no payer ultimately bears the list price for a brand-name drug in a competitive class. Manufacturers pay rebates to pharmacy benefit managers and health plans in exchange for favourable formulary placement, with the rebate paid after the drug is dispensed. Statute creates further tiers of price: Medicaid receives mandatory rebates that include a best-price provision and an inflation penalty; hospitals and clinics eligible for the 340B program buy outpatient drugs at a discount; federal purchasers such as the Veterans Health Administration use a statutory price schedule; and Medicare Part B pays for physician-administered drugs at the average sales price plus a percentage add-on. Since the Inflation Reduction Act of 2022, Medicare may negotiate prices for selected high-spend drugs that have been on the market for a set number of years, and manufacturers owe rebates when prices rise faster than inflation. Why prices are what they are is a consequence of legal exclusivity. Patents and regulatory exclusivity periods give the originator a temporary monopoly intended to reward research and development, which is costly, slow and likely to fail; published estimates of the capitalised cost per approved drug vary several-fold depending on method and data, as the contrasting analyses by DiMasi and colleagues and by Wouters and colleagues show. During exclusivity the manufacturer prices according to what payers will bear rather than to production cost, which is usually small for conventional small-molecule drugs. When exclusivity ends, generics enter under the Hatch-Waxman framework and prices typically fall steeply; biosimilar competition for biologics has been slower to develop. The Congressional Budget Office has documented that retail brand-name prices have risen while widespread generic use has held down the average price per prescription. Net prices are confidential, so the true price is opaque to patients, prescribers and most researchers.",
+      "whoPays": "Health plans, employers, Medicare, Medicaid and patients; patients' cost sharing is frequently calculated on the list price rather than the lower net price.",
+      "whoReceives": "Manufacturers receive net revenue after rebates and discounts; wholesalers, pharmacies and pharmacy benefit managers earn margins and fees along the distribution chain; 340B covered entities retain the spread between discounted acquisition cost and reimbursement.",
+      "incentives": [
+        "Rebates calculated as a percentage of list price can favour drugs with a high list price and large rebate over cheaper alternatives, and give manufacturers a reason to raise list prices while net prices grow more slowly (the gross-to-net bubble).",
+        "Time-limited exclusivity encourages strategies to extend it, including accumulating secondary patents, reformulating products shortly before expiry (product hopping) and settlements that delay generic entry.",
+        "Percentage add-on payment for physician-administered drugs gives prescribers a larger absolute margin on more expensive drugs.",
+        "Medicaid's best-price rule discourages manufacturers from offering very deep discounts to any single commercial customer.",
+        "Expected US prices influence which diseases attract research investment; the size of the trade-off between lower prices and future innovation is contested, and CBO has published estimates of the effect."
+      ],
+      "relatedTopicIds": [
+        "econ-pharmacy-benefit-management",
+        "econ-biotechnology-commercialization",
+        "econ-clinical-research-funding",
+        "econ-copayments",
+        "econ-coinsurance",
+        "econ-medicare",
+        "econ-medicaid"
+      ],
+      "domainIds": [
+        "d25",
+        "d24",
+        "d01",
+        "d22"
+      ],
+      "referenceIds": [
+        "ref-econ-cbo-prescription-drugs-2022",
+        "ref-econ-cbo-pharma-rd-2021",
+        "ref-econ-dimasi-2016",
+        "ref-econ-wouters-2020",
+        "ref-econ-cms-drug-price-negotiation",
+        "ref-econ-fda-orange-book",
+        "ref-econ-hrsa-340b"
+      ]
+    },
+    {
+      "id": "econ-pharmacy-benefit-management",
+      "name": "Pharmacy benefit management",
+      "group": "Pharmaceutical economics",
+      "jurisdiction": "US-specific. In most other countries the functions of price negotiation and formulary decisions are performed by a public body or statutory insurers rather than by commercial intermediaries.",
+      "explanation": "A pharmacy benefit manager (PBM) is an intermediary that administers the prescription drug benefit on behalf of health plans, self-funded employers, Medicare Part D sponsors and Medicaid managed care plans. PBMs emerged as claims processors and grew because pooling the purchasing volume of many plan sponsors gives bargaining power over both manufacturers and pharmacies that individual sponsors lack. A PBM performs several functions. It adjudicates each prescription claim in real time when the pharmacy submits it, using NCPDP transaction standards, checking eligibility, coverage, the patient's cost sharing and safety edits. It designs the formulary, the tiered list of covered drugs, usually guided by a pharmacy and therapeutics committee, and applies utilization management such as prior authorization, step therapy and quantity limits. It negotiates rebates from manufacturers in return for formulary position. It builds retail pharmacy networks and sets the reimbursement pharmacies receive, and it usually operates its own mail-order and specialty pharmacies. Money moves along two chains. In the dispensing chain, the plan sponsor pays the PBM for each claim and the PBM pays the pharmacy; when the PBM charges the sponsor more than it pays the pharmacy and keeps the difference, the practice is called spread pricing. In the rebate chain, the manufacturer pays the PBM a rebate and associated fees after dispensing, and the PBM passes through a contractually agreed share to the sponsor. Sponsors may choose pass-through contracts in which the PBM is paid a flat administrative fee instead. The largest PBMs are vertically integrated with major insurers and pharmacy chains, and the market is concentrated; companies such as CVS Health, The Cigna Group's Express Scripts and UnitedHealth Group's Optum operate in this space. The economic case for PBMs is that formulary competition extracts price concessions that would not otherwise exist and that generic substitution and mail service lower cost. The criticism, examined by congressional committees and the Federal Trade Commission, is that confidential rebates and fees make it impossible for sponsors to verify that savings reach them, and that incentives tied to list prices can conflict with the lowest net cost.",
+      "whoPays": "Plan sponsors (insurers, employers, government programs) pay the PBM for claims and administration; manufacturers pay rebates and fees; patients pay cost sharing at the pharmacy.",
+      "whoReceives": "The PBM retains administrative fees, any spread, a share of rebates and the dispensing margin of its affiliated pharmacies; pharmacies receive reimbursement; plan sponsors receive passed-through rebates.",
+      "incentives": [
+        "Revenue linked to rebates or to a percentage of list price can make a high-list, high-rebate drug more attractive to place on formulary than a lower-priced competitor or biosimilar.",
+        "Spread pricing rewards the PBM for the gap between what the sponsor is charged and what the pharmacy is paid, which is invisible to both parties without audit rights.",
+        "Ownership of mail-order and specialty pharmacies creates an incentive to steer prescriptions to affiliated pharmacies and to reimburse independent pharmacies less favourably.",
+        "Rebates are generally used by sponsors to lower premiums for all enrollees rather than to lower the price at the counter for the patient taking the drug, so sicker patients may pay cost sharing based on the pre-rebate price.",
+        "Competition among PBMs for sponsor contracts does reward negotiating larger price concessions, which is the model's intended benefit."
+      ],
+      "relatedTopicIds": [
+        "econ-pharmaceutical-pricing",
+        "econ-commercial-insurance",
+        "econ-employer-sponsored-insurance",
+        "econ-copayments",
+        "econ-coinsurance",
+        "econ-provider-contracting"
+      ],
+      "domainIds": [
+        "d25",
+        "d24",
+        "d22"
+      ],
+      "referenceIds": [
+        "ref-econ-cbo-prescription-drugs-2022",
+        "ref-econ-medpac-reports",
+        "ref-econ-medpac-payment-basics"
+      ]
+    },
+    {
+      "id": "econ-provider-contracting",
+      "name": "Provider contracting",
+      "group": "Payment models",
+      "jurisdiction": "US-specific. In single-payer and most social insurance systems, fees are set uniformly by government or by collective negotiation between associations of payers and providers rather than contract by contract.",
+      "explanation": "Provider contracting is the process by which health plans and providers agree the terms on which the provider will treat the plan's members: which services, at what prices, under what administrative rules. The resulting set of contracted providers is the plan's network, and the agreed prices are the allowed amounts that drive every in-network claim. A contract typically contains a fee schedule or rate exhibit (for clinicians usually a percentage of the Medicare Physician Fee Schedule; for hospitals a combination of DRG case rates, per diems, percentage-of-charge terms and carve-outs), annual escalators, the products the rates apply to (commercial, Medicare Advantage, Medicaid managed care, marketplace), claim submission and timely-filing rules, prior authorization and medical necessity policies incorporated by reference, credentialing requirements, audit and recoupment rights, dispute resolution, and any value-based or risk-sharing addenda. Prices are the outcome of bilateral bargaining, and each side's leverage comes from its ability to walk away. A plan can credibly exclude a provider only if members have acceptable alternatives; a hospital system that is regarded as essential in its market, or a large specialty group with few competitors, can demand higher rates because a network without it is hard to sell to employers. Conversely, a solo practice facing a dominant insurer is usually offered a standard, non-negotiable fee schedule. This bargaining structure, rather than differences in cost or quality, explains much of the wide variation in commercial prices within and across markets that researchers have documented, and it is why consolidation on either side matters. Plans use network design as a counterweight: narrow networks trade breadth of choice for lower rates, and tiered networks assign lower cost sharing to preferred providers. Certain contract clauses have drawn antitrust scrutiny, notably all-or-nothing clauses that require a plan to include every facility in a system, anti-steering and anti-tiering clauses, and most-favoured-nation clauses. Federal rules now require hospitals and health plans to publish negotiated rates in machine-readable files, which makes previously confidential contract prices observable, although the files are large and difficult to analyse. The No Surprises Act added an independent dispute resolution process for certain out-of-network bills.",
+      "whoPays": "Health plans and, through them, employers, governments and enrollees; the contract determines the allowed amount that the plan and patient together pay for each service.",
+      "whoReceives": "Hospitals, health systems, physician groups, ancillary providers and pharmacies, in exchange for agreed rates, inclusion in the network and the patient volume that network status brings.",
+      "incentives": [
+        "Bargaining leverage determines price, so both providers and insurers have an incentive to consolidate; studies associate hospital mergers in concentrated markets with higher commercial prices.",
+        "Providers with must-have status can resist inclusion in narrow or tiered networks and can tie the participation of their weaker facilities to their strongest ones.",
+        "Complex, payer-specific rules raise administrative cost on both sides and create revenue leakage through underpayments and denials, sustaining a large contract management and revenue cycle industry.",
+        "Remaining out of network was historically profitable for some emergency and ancillary specialties because patients could not choose their clinician; the No Surprises Act was enacted to remove this incentive.",
+        "Rate transparency may help purchasers identify high-priced providers, but economists note it could also help low-priced providers learn that they can ask for more."
+      ],
+      "relatedTopicIds": [
+        "econ-commercial-insurance",
+        "econ-hospital-reimbursement",
+        "econ-fee-for-service",
+        "econ-value-based-care",
+        "econ-employer-sponsored-insurance",
+        "econ-pharmacy-benefit-management"
+      ],
+      "domainIds": [
+        "d23",
+        "d24",
+        "d21"
+      ],
+      "referenceIds": [
+        "ref-econ-cooper-2019",
+        "ref-econ-cbo-commercial-prices-2022",
+        "ref-econ-cms-hospital-price-transparency",
+        "ref-econ-cms-no-surprises",
+        "ref-econ-cms-physician-fee-schedule"
+      ]
+    },
+    {
+      "id": "econ-medical-device-procurement",
+      "name": "Medical device procurement",
+      "group": "Industry business models",
+      "jurisdiction": "US-focused description (group purchasing organisations, value analysis, Medicare payment for devices). Publicly funded systems more often buy through regional or national tenders governed by public procurement law.",
+      "explanation": "Medical device procurement is how hospitals and other providers select, contract for and pay for the equipment and supplies used in care, from gloves and infusion sets to implants, surgical robots and imaging scanners. It differs from drug purchasing in an important way: the hospital usually buys the device but is not separately reimbursed for it. Under Medicare's prospective payment systems the cost of a pacemaker or an orthopaedic implant must be met from the fixed DRG or outpatient payment for the procedure, so every dollar saved on the device is retained by the hospital, and every price increase comes out of its margin. Limited exceptions exist, such as temporary add-on or pass-through payments for qualifying new technologies. Purchases fall into three broad categories with different mechanics. Commodity supplies are bought through group purchasing organisations (GPOs), which aggregate the volume of many hospitals to negotiate contracts with manufacturers and distributors; GPOs are funded largely by administrative fees paid by the vendors, an arrangement permitted by a statutory safe harbour to the federal anti-kickback law. Physician preference items, such as joint implants, spinal hardware and cardiac devices, are chosen largely by the surgeons who use them, who are often trained on and loyal to a particular manufacturer and supported in the operating room by that manufacturer's representative; the hospital pays but does not fully control the choice. Capital equipment, such as scanners, robots and monitoring systems, goes through a capital budgeting process and may be purchased, leased or placed under an arrangement in which the equipment is supplied at low cost in return for a commitment to buy proprietary consumables and service. Hospitals manage these decisions through value analysis committees that weigh clinical evidence, total cost of ownership, standardisation and, increasingly, cybersecurity and interoperability requirements. Prices are confidential and vary between hospitals for the same item. The Unique Device Identification system established by the Food and Drug Administration, when captured in supply chain and clinical records, makes it possible to link a specific device to cost, usage and outcome data.",
+      "whoPays": "Hospitals, ambulatory surgery centres and health systems pay manufacturers or distributors from operating or capital budgets; payers reimburse the procedure rather than the device in most cases.",
+      "whoReceives": "Device manufacturers, distributors and service organisations; group purchasing organisations receive administrative fees from vendors and may share part of them with member hospitals.",
+      "incentives": [
+        "Because devices are paid from a fixed case payment, hospitals have a strong incentive to standardise and negotiate, while surgeons, who do not bear the cost, have little reason to consider price; gainsharing and bundled payment models attempt to align the two.",
+        "Vendor-paid GPO fees based on a percentage of sales have been criticised as weakening the GPO's incentive to seek the lowest price and as favouring incumbent suppliers, although GPOs dispute this and evidence is mixed.",
+        "Low-priced equipment tied to proprietary consumables and service contracts shifts cost from the capital budget to recurring spending and raises switching costs.",
+        "Confidential pricing prevents hospitals from benchmarking, preserving price dispersion that benefits sellers.",
+        "Cost pressure and sole-sourcing for efficiency can reduce supply chain resilience, a weakness exposed during shortages."
+      ],
+      "relatedTopicIds": [
+        "econ-hospital-reimbursement",
+        "econ-diagnosis-related-groups",
+        "econ-bundled-payments",
+        "econ-healthcare-saas",
+        "econ-biotechnology-commercialization"
+      ],
+      "domainIds": [
+        "d22",
+        "d11",
+        "d12",
+        "d21",
+        "d29"
+      ],
+      "referenceIds": [
+        "ref-econ-cms-ipps",
+        "ref-econ-fda-udi",
+        "ref-econ-cms-coverage-determination",
+        "ref-econ-medpac-reports"
+      ]
+    },
+    {
+      "id": "econ-healthcare-saas",
+      "name": "Healthcare SaaS",
+      "group": "Industry business models",
+      "jurisdiction": "Business model is global; the sales cycle, compliance obligations (HIPAA business associate agreements) and reimbursement links described are US-specific.",
+      "explanation": "Software as a service (SaaS) in health care is software that a vendor hosts and operates centrally and sells by subscription rather than as a one-time licence installed on the customer's own servers. Electronic health record modules, revenue cycle tools, patient engagement platforms, scheduling, clinical documentation assistants, analytics, credentialing and supply chain applications are all sold this way. The economics follow the general SaaS pattern, with health-specific features. Revenue is recurring and is priced by a unit meant to track the value delivered: per provider or per bed per month, per encounter or per claim, per member per month for payer and population health products, a percentage of collections for revenue cycle services, or a platform fee plus usage. The vendor incurs most of its cost before revenue arrives, in product development, security and compliance, sales effort and implementation, and recovers it over the life of the contract, so retention and expansion within existing customers determine profitability. Marginal cost per additional customer is low for pure software but considerably higher when the product requires integration work, clinical content maintenance or embedded services staff, which is common. Several structural features distinguish health care from other software markets. Sales cycles are long, because purchasing involves clinical, information technology, security, compliance and finance stakeholders and often a formal procurement process. A vendor handling protected health information for a US covered entity must sign a business associate agreement and undergo security review. Products are only useful when integrated with the electronic health record, so the vendor depends on the interfaces, application marketplaces and commercial terms of a small number of EHR companies. And buyers operate on thin margins, so a product must usually show a financial return, in the form of revenue captured, cost avoided or staff time released, rather than clinical benefit alone, unless a payer reimburses its use directly. Once embedded in workflow, products are difficult to replace, which gives vendors durable revenue and gives customers a justified concern about lock-in, data portability and price increases at renewal.",
+      "whoPays": "Provider organisations, health plans, life sciences companies and employers pay subscription, usage or outcome-linked fees from operating budgets; occasionally patients or payers pay directly.",
+      "whoReceives": "Software vendors, along with cloud infrastructure providers, EHR platform operators that charge for marketplace access or integration, and implementation partners.",
+      "incentives": [
+        "Recurring revenue rewards vendors for retention, pushing investment toward reliability, support and deep workflow integration, and also toward lock-in through proprietary data formats or contract terms.",
+        "Pricing as a percentage of collections or per billable event aligns the vendor with revenue growth rather than with lower total cost of care, and can reward higher coding intensity.",
+        "Dependence on EHR integration gives platform vendors gatekeeping power and an incentive to build competing native features; US information-blocking rules constrain some of this behaviour.",
+        "Buyers favour products with a near-term financial return, so tools that improve quality without a billing or cost effect struggle to be purchased regardless of clinical merit.",
+        "Because the buyer (administration), the user (clinician) and the beneficiary (patient) are different people, products can succeed commercially while adding to clinician workload."
+      ],
+      "relatedTopicIds": [
+        "econ-healthcare-venture-capital",
+        "econ-value-based-care",
+        "econ-provider-contracting",
+        "econ-medical-device-procurement",
+        "econ-healthcare-labor-economics"
+      ],
+      "domainIds": [
+        "d16",
+        "d20",
+        "d23",
+        "d08",
+        "d17",
+        "d21"
+      ],
+      "referenceIds": [
+        "ref-econ-shrank-2019"
+      ]
+    },
+    {
+      "id": "econ-clinical-research-funding",
+      "name": "Clinical research funding",
+      "group": "Pharmaceutical economics",
+      "jurisdiction": "Mechanism is international; the funders and programs named (NIH, SBIR/STTR, Bayh-Dole Act, FDA requirements) are US-specific.",
+      "explanation": "Biomedical and clinical research is paid for by three main sources that occupy different stages of the path from discovery to practice. Public funders, in the US principally the National Institutes of Health, support basic and early translational science through competitive, peer-reviewed grants to universities, medical schools and research institutes. A grant pays the direct costs of a project and an additional negotiated percentage for indirect costs, the facilities and administration that the institution provides. Public funding exists because basic knowledge is a public good: its benefits spill over to everyone, so private firms that cannot capture those benefits invest too little in it. Industry, meaning pharmaceutical, biotechnology and device companies, funds most later-stage clinical development, especially the large Phase 3 trials required for regulatory approval. A sponsor usually contracts with a contract research organisation to manage the trial and pays investigational sites, which are hospitals, academic centres and dedicated research clinics, according to a negotiated per-patient budget covering protocol-required procedures, staff time and overhead. The sponsor bears the financial risk of failure, and most investigational products that enter clinical testing do not reach approval, which is why the expected cost per successful product is far higher than the out-of-pocket cost of any one program. Philanthropy forms the third source: disease foundations and large charitable funders support research directly and increasingly make venture-style investments in companies working on their disease. Public and private money are linked by technology transfer. Under the Bayh-Dole Act of 1980, US institutions may patent inventions made with federal funds and license them to companies, and the Small Business Innovation Research and Small Business Technology Transfer programs set aside a share of agency research budgets for small firms. Analyses such as that of Moses and colleagues have described how the balance between public and industry funding and between the US and other countries has shifted over time. Some questions of high value to patients and payers, such as head-to-head comparisons of existing treatments, attract little commercial funding because no sponsor stands to profit from the answer.",
+      "whoPays": "Taxpayers through public research agencies, pharmaceutical, biotechnology and device companies through research and development budgets financed by revenue and investors, and philanthropic foundations and donors.",
+      "whoReceives": "Universities and academic medical centres, research institutes, investigators and their staff, clinical trial sites, contract research organisations, core laboratories and technology vendors.",
+      "incentives": [
+        "Industry funds studies likely to support approval and reimbursement of its own products, leaving comparative effectiveness, rare outcomes, older off-patent drugs and non-drug interventions relatively under-studied.",
+        "Sponsors have an interest in favourable results; trial registration, results reporting requirements and independent data monitoring exist to counter selective design and publication bias.",
+        "Competitive grant funding rewards publication volume and novelty, which can discourage replication studies and the publication of negative findings.",
+        "Per-patient site payments reward enrolment speed, creating pressure on eligibility judgement and data quality that monitoring and institutional review board oversight are designed to check.",
+        "Indirect cost recovery makes research-intensive institutions dependent on sustained federal funding to support fixed infrastructure."
+      ],
+      "relatedTopicIds": [
+        "econ-biotechnology-commercialization",
+        "econ-pharmaceutical-pricing",
+        "econ-healthcare-venture-capital",
+        "econ-healthcare-labor-economics"
+      ],
+      "domainIds": [
+        "d05",
+        "d01",
+        "d02",
+        "d03"
+      ],
+      "referenceIds": [
+        "ref-econ-nih-budget",
+        "ref-econ-nih-seed",
+        "ref-econ-moses-2015",
+        "ref-econ-cbo-pharma-rd-2021",
+        "ref-econ-dimasi-2016",
+        "ref-econ-wouters-2020"
+      ]
+    },
+    {
+      "id": "econ-biotechnology-commercialization",
+      "name": "Biotechnology commercialization",
+      "group": "Pharmaceutical economics",
+      "jurisdiction": "Model described is predominantly US-based (venture financing, FDA pathways, Bayh-Dole licensing); biotechnology clusters elsewhere follow similar patterns with different capital markets and pricing systems.",
+      "explanation": "Biotechnology commercialization is the process of turning a scientific discovery into an approved, reimbursed product, and the financing structure that has grown up around it. The typical path begins in an academic laboratory. The university patents the invention and licenses it, under the Bayh-Dole framework, to a newly formed company in exchange for fees, milestone payments, royalties and sometimes equity. The company has no revenue and will have none for many years, so it is financed in stages: seed and venture capital rounds, non-dilutive grants, and later public equity or partnership income, with each round sized to reach the next value-creating milestone, such as nomination of a clinical candidate, a first human study, or proof of concept in patients. Staging is the mechanism by which investors manage extreme uncertainty: each milestone resolves risk, and capital is committed only as evidence accumulates. Most companies do not carry a product to market alone. The dominant pattern is a division of labour in which small firms conduct early, high-risk research and large pharmaceutical companies, which have the capital, regulatory experience, manufacturing capacity and sales forces, acquire or license the successful programs. A licensing agreement typically combines an upfront payment, development and sales milestone payments, and royalties on sales; outright acquisition is the other common outcome. Investors therefore earn their return through acquisition or a public offering long before product revenue exists. Value rests almost entirely on intellectual property and regulatory exclusivity, so patent position and data protection periods are central assets, and on evidence acceptable to both the regulator and payers. Regulatory approval does not by itself produce revenue: the company must also obtain coverage, coding and adequate payment, and for advanced therapies it must solve manufacturing, which for cell and gene therapies is complex, individualised and expensive. High-priced one-time treatments have prompted experiments with outcomes-based agreements and payment over time. Public policy shapes the incentives through instruments such as the Orphan Drug Act's exclusivity and tax credits for rare-disease products, expedited regulatory programs, and, on the demand side, pricing rules such as Medicare negotiation.",
+      "whoPays": "Venture capital and public-market investors, pharmaceutical partners and acquirers, government and philanthropic grant-makers during development; payers and patients once a product is marketed.",
+      "whoReceives": "Biotechnology companies and their employees and shareholders, licensing universities and inventors (royalties), contract research and manufacturing organisations, and ultimately the acquiring or partnering pharmaceutical company.",
+      "incentives": [
+        "Because returns depend on a liquidity event, companies prioritise the data that most increases valuation or attractiveness to an acquirer, which may differ from the data most useful to clinicians and payers.",
+        "Exclusivity incentives and pricing potential draw investment toward rare diseases and oncology, where development paths are shorter and prices higher, and away from areas such as new antibiotics where expected revenue is low despite high social value.",
+        "Large companies' reliance on acquisition can spread innovation risk efficiently, but research has also described acquisitions that end overlapping projects (so-called killer acquisitions).",
+        "Expedited approval on surrogate endpoints brings products to patients sooner while leaving uncertainty about clinical benefit that confirmatory trials may be slow to resolve.",
+        "Dependence on capital market sentiment means financing windows, rather than scientific merit alone, influence which programs advance."
+      ],
+      "relatedTopicIds": [
+        "econ-healthcare-venture-capital",
+        "econ-clinical-research-funding",
+        "econ-pharmaceutical-pricing",
+        "econ-medical-device-procurement"
+      ],
+      "domainIds": [
+        "d01",
+        "d02",
+        "d05",
+        "d25",
+        "d03"
+      ],
+      "referenceIds": [
+        "ref-econ-cbo-pharma-rd-2021",
+        "ref-econ-dimasi-2016",
+        "ref-econ-wouters-2020",
+        "ref-econ-nih-seed",
+        "ref-econ-fda-orange-book",
+        "ref-econ-cms-coverage-determination"
+      ]
+    },
+    {
+      "id": "econ-healthcare-venture-capital",
+      "name": "Healthcare venture capital",
+      "group": "Labor and capital",
+      "jurisdiction": "Model is most developed in the US; fund structures are similar internationally, but exit markets, reimbursement pathways and regulation differ by country.",
+      "explanation": "Venture capital is equity financing for young companies that are too risky and too short of collateral for bank lending. A venture firm raises a fund from limited partners, such as pension funds, endowments, foundations and wealthy families, and invests it over several years in a portfolio of start-ups in exchange for ownership stakes. The firm is compensated by an annual management fee on committed capital and by carried interest, a share of the fund's profits. Funds have a fixed life, conventionally about ten years, so every investment must be capable of an exit, through acquisition or public offering, within that period. Returns are highly skewed: most investments lose money or return little, and a small number of large successes generate most of the profit, which leads investors to favour companies with the potential for very large outcomes over those likely to become modest, stable businesses. Health care venture investing divides into sectors with distinct risk profiles. In therapeutics the main risk is scientific and binary, capital needs are large, and exits often occur through acquisition by pharmaceutical companies before any revenue. In medical devices and diagnostics the risks are regulatory and, increasingly, reimbursement: obtaining clearance or approval does not guarantee that payers will cover the product. In digital health and health care services the technical risk is lower but commercial risk is high, because sales cycles are long, buyers are concentrated and it is often unclear which party will pay. Corporate venture arms of insurers, health systems, pharmaceutical and technology companies are significant investors and can also act as customers or acquirers. Capital is supplied in stages tied to milestones, and investors typically take board seats and contractual protections. Venture capital should be distinguished from private equity buyouts of established businesses such as physician practices and facilities, which use debt and aim to improve cash flow rather than to fund invention. Venture funding exists in health care because public grants rarely carry a product through development and established companies under-invest in unproven ideas; its availability rises and falls with interest rates and public market conditions, which makes the funding of innovation cyclical.",
+      "whoPays": "Limited partners (pension funds, endowments, foundations, family offices, corporations) commit capital to funds; the funds invest in start-ups, whose later customers or acquirers ultimately provide the return.",
+      "whoReceives": "Start-up companies receive investment capital; venture firms receive management fees and carried interest; founders, employees and limited partners share in proceeds at exit.",
+      "incentives": [
+        "Fixed fund lifetimes favour business models that can scale and exit within several years, disadvantaging slow-payback areas such as prevention, public health and care for low-income populations.",
+        "The need for very large outcomes pushes companies to prioritise rapid growth, sometimes ahead of clinical validation or sustainable unit economics.",
+        "Investors favour products with a clear payer; solutions whose savings accrue to a party other than the buyer are hard to fund even when beneficial overall.",
+        "Corporate strategic investors can open distribution channels but may also create conflicts of interest or deter competing customers.",
+        "Funding cyclicality means promising companies can fail for want of capital during downturns while weaker ones are funded in exuberant periods."
+      ],
+      "relatedTopicIds": [
+        "econ-biotechnology-commercialization",
+        "econ-healthcare-saas",
+        "econ-clinical-research-funding",
+        "econ-private-healthcare-financing"
+      ],
+      "domainIds": [
+        "d01",
+        "d10",
+        "d11",
+        "d27",
+        "d20"
+      ],
+      "referenceIds": [
+        "ref-econ-cbo-pharma-rd-2021",
+        "ref-econ-moses-2015",
+        "ref-econ-nih-seed"
+      ]
+    },
+    {
+      "id": "econ-healthcare-labor-economics",
+      "name": "Healthcare labor economics",
+      "group": "Labor and capital",
+      "jurisdiction": "General economic principles with US-specific institutions (state licensure, Medicare-funded graduate medical education, relative value units); workforce shortages and maldistribution are reported in most health systems.",
+      "explanation": "Health care is labour-intensive: wages and benefits are the largest component of most providers' costs, and the supply of trained people limits how much care can be delivered. The labour market differs from a textbook market in several ways. Entry is restricted by licensure. Each US state defines which professions may perform which acts (scope of practice) and sets education and examination requirements, a system intended to protect patients from unqualified practitioners that also limits supply and raises earnings for those inside it. Training pipelines are long and capacity-constrained. Becoming a physician takes years of medical school and residency, and the number of residency positions is tied closely to Medicare funding for graduate medical education, which Congress capped in 1997 and has expanded only modestly since; a shortage therefore cannot be corrected quickly by higher wages. Nursing supply is constrained by faculty and clinical placement capacity. Demand for labour is derived from payment policy. Because fee schedules reward procedures more than time spent in evaluation and management, procedural specialties earn substantially more than primary care, psychiatry and paediatrics, which influences the specialty choices of graduates who often carry large educational debt. Employed physicians are commonly paid according to work relative value units generated, tying personal income to billable volume. Hospitals in markets with few competing employers may hold wage-setting power over nurses and other staff, a condition economists call monopsony, and they respond to shortages with temporary agency or travel staff at higher hourly cost rather than with permanent wage increases. A further structural feature is Baumol's cost disease: productivity in hands-on services rises slowly, yet wages must keep pace with the rest of the economy, so the relative cost of care rises over time. Substitution is the main adjustment mechanism, through wider scope for nurse practitioners, physician assistants and pharmacists, team-based care, international recruitment, and technology that removes administrative work. Documentation and administrative burden are frequently cited contributors to burnout and attrition, which makes administrative simplification a labour supply issue as well as a cost issue. The Bureau of Labor Statistics and the Health Resources and Services Administration publish employment data and supply and demand projections.",
+      "whoPays": "Provider organisations pay wages and benefits out of patient care revenue; Medicare, Medicaid and other public sources subsidise residency training; students and families finance education, often through debt.",
+      "whoReceives": "Physicians, nurses, advanced practice clinicians, pharmacists, allied health and support staff; also staffing agencies, and teaching hospitals that receive graduate medical education payments.",
+      "incentives": [
+        "Payment differentials between procedural and cognitive work steer trainees away from primary care and other lower-paid specialties, contributing to shortages where need is greatest.",
+        "Productivity-based compensation rewards individual billable volume over teamwork, time with complex patients and unbilled coordination.",
+        "Scope-of-practice rules protect incumbent professions' income and give them reason to oppose expansion of other professions' scope, independent of the evidence on safety.",
+        "Reliance on premium-priced agency staff during shortages can draw permanent staff into agency work, worsening the original shortage.",
+        "Labour scarcity and cost create a strong business case for automation of administrative tasks, and a weaker one where technology adds documentation work without reducing staffing needs."
+      ],
+      "relatedTopicIds": [
+        "econ-hospital-reimbursement",
+        "econ-fee-for-service",
+        "econ-healthcare-saas",
+        "econ-public-healthcare-financing",
+        "econ-medicaid",
+        "econ-clinical-research-funding"
+      ],
+      "domainIds": [
+        "d21",
+        "d08",
+        "d28",
+        "d10"
+      ],
+      "referenceIds": [
+        "ref-econ-bls-healthcare-occupations",
+        "ref-econ-hrsa-workforce-projections",
+        "ref-econ-medpac-reports",
+        "ref-econ-cms-physician-fee-schedule",
+        "ref-econ-shrank-2019"
+      ]
+    }
+  ],
+  "statistics": [
+    {
+      "id": "stat-us-nhe-total-2024",
+      "statement": "Total US national health expenditure (NHE) in 2024, as reported by CMS (US-specific; nominal dollars).",
+      "value": "$5.3 trillion",
+      "year": "2024",
+      "sourceName": "CMS Office of the Actuary, National Health Expenditure Accounts — NHE Fact Sheet",
+      "sourceUrl": "https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "stat-us-nhe-per-person-2024",
+      "statement": "US national health expenditure per person in 2024, as reported by CMS.",
+      "value": "$15,474 per person",
+      "year": "2024",
+      "sourceName": "CMS Office of the Actuary, National Health Expenditure Accounts — NHE Fact Sheet",
+      "sourceUrl": "https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "stat-us-nhe-share-gdp-2024",
+      "statement": "US national health expenditure as a share of gross domestic product in 2024, as reported by CMS.",
+      "value": "18.0% of GDP",
+      "year": "2024",
+      "sourceName": "CMS Office of the Actuary, National Health Expenditure Accounts — NHE Fact Sheet",
+      "sourceUrl": "https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "stat-us-medicare-spending-2024",
+      "statement": "Medicare spending in 2024 and its share of total US national health expenditure, as reported by CMS.",
+      "value": "$1,118.0 billion (21% of NHE)",
+      "year": "2024",
+      "sourceName": "CMS Office of the Actuary, National Health Expenditure Accounts — NHE Fact Sheet",
+      "sourceUrl": "https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "stat-us-medicaid-spending-2024",
+      "statement": "Medicaid spending in 2024 and its share of total US national health expenditure, as reported by CMS.",
+      "value": "$931.7 billion (18% of NHE)",
+      "year": "2024",
+      "sourceName": "CMS Office of the Actuary, National Health Expenditure Accounts — NHE Fact Sheet",
+      "sourceUrl": "https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "stat-us-private-insurance-spending-2024",
+      "statement": "Private health insurance spending in 2024 and its share of total US national health expenditure, as reported by CMS.",
+      "value": "$1,644.6 billion (31% of NHE)",
+      "year": "2024",
+      "sourceName": "CMS Office of the Actuary, National Health Expenditure Accounts — NHE Fact Sheet",
+      "sourceUrl": "https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet",
+      "verificationStatus": "verified"
+    }
+  ]
+}

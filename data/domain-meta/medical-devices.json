@@ -1,0 +1,106 @@
+{
+  "id": "d11",
+  "summary": "Medical devices are the instruments, machines, implants and software that measure and act on the body. The domain covers device engineering — sensors, actuators, embedded systems, firmware, software validation, human factors and safety engineering — together with maintenance and risk-based regulatory pathways, illustrated by how dialysis machines, infusion pumps and physiological monitors operate.",
+  "relatedDomainIds": ["d12", "d13", "d14", "d15", "d29", "d30", "d22", "d17", "d06", "d09"],
+  "technologyIds": [
+    "tech-medical-signal-processing",
+    "tech-edge-ai",
+    "tech-machine-learning",
+    "tech-deep-learning",
+    "tech-anomaly-detection",
+    "tech-digital-twins",
+    "tech-robotics"
+  ],
+  "stakeholderIds": [
+    "stk-medical-device-manufacturers",
+    "stk-fda",
+    "stk-hospitals",
+    "stk-dialysis-centers",
+    "stk-nurses",
+    "stk-physicians",
+    "stk-patients-and-caregivers",
+    "stk-group-purchasing-organizations",
+    "stk-home-health-agencies",
+    "stk-healthcare-cybersecurity-vendors"
+  ],
+  "companyIds": [
+    "co-medtronic",
+    "co-abbott",
+    "co-boston-scientific",
+    "co-ge-healthcare",
+    "co-philips",
+    "co-siemens-healthineers",
+    "co-bd",
+    "co-baxter-international",
+    "co-fresenius-medical-care",
+    "co-masimo",
+    "co-edwards-lifesciences",
+    "co-outset-medical",
+    "co-insulet",
+    "co-tandem-diabetes-care"
+  ],
+  "standardIds": ["std-hl7-v2", "std-hl7-fhir", "std-dicom", "std-loinc", "std-snomed-ct"],
+  "datasetIds": ["ds-fda-device-databases", "ds-openfda", "ds-fda-ai-device-list", "ds-physionet", "ds-mimic-iv"],
+  "regulationIds": [
+    "reg-fda-medical-device-oversight",
+    "reg-fda-qmsr",
+    "reg-fda-device-cybersecurity",
+    "reg-fda-pccp",
+    "reg-samd",
+    "reg-eu-mdr",
+    "reg-imdrf",
+    "reg-iso-13485",
+    "reg-iso-14971",
+    "reg-iec-62304",
+    "reg-iec-62366-1",
+    "reg-iec-60601",
+    "reg-iec-81001-5-1"
+  ],
+  "workflowIds": ["wf-medical-device-lifecycle", "wf-healthcare-supply-chain", "wf-hospital-cybersecurity-incident"],
+  "keyTakeaways": [
+    "Powered medical devices are sense-decide-act systems: transducers measure physiology, embedded software computes, and actuators or alarms respond, with independent protective functions designed so that a single fault leads to a safe state.",
+    "A haemodialysis machine runs separate blood and dialysate circuits that meet only across the dialyzer membrane, removing solutes by diffusion and water by ultrafiltration while monitoring pressure, air, conductivity, temperature and blood leaks.",
+    "An infusion pump converts a programmed rate into controlled motor movement and supervises delivery with occlusion and air-in-line sensors; smart pumps add drug libraries with dose limits.",
+    "A physiological monitor derives heart rhythm, oxygen saturation and blood pressure from indirect signals, so artefact, calibration limits and false alarms are inherent engineering challenges.",
+    "US regulation scales with risk: most Class II devices are cleared through 510(k) substantial equivalence, novel moderate-risk devices are granted De Novo classification, and Class III devices need premarket approval.",
+    "Safety depends on the whole life cycle: design controls, risk management, software and usability engineering, maintenance, cybersecurity updates and post-market surveillance."
+  ],
+  "keyTerms": [
+    { "term": "Substantial equivalence", "definition": "The 510(k) standard under which a new device is shown to be as safe and effective as a legally marketed predicate device with the same intended use, without independent proof of clinical benefit." },
+    { "term": "Design controls", "definition": "The regulated set of development practices linking user needs, design inputs, design outputs, verification, validation, design review and change control for a medical device." },
+    { "term": "Verification and validation", "definition": "Verification confirms that design outputs meet specified requirements; validation confirms that the finished device meets user needs and intended uses in its real environment." },
+    { "term": "Single-fault condition", "definition": "A state in which one means of protection against a hazard has failed or one abnormal condition is present; safety standards require devices to remain safe under such a condition." },
+    { "term": "Transducer", "definition": "A component that converts one form of energy into another, such as a pressure sensor turning mechanical force into an electrical signal a device can process." },
+    { "term": "Essential performance", "definition": "Performance of a clinical function whose loss or degradation beyond specified limits would result in unacceptable risk, a central concept of the IEC 60601 safety standards." },
+    { "term": "Use error", "definition": "A user action or omission that leads to a result different from that intended by the manufacturer or expected by the user, treated in usability engineering as a design issue to be mitigated." },
+    { "term": "Post-market surveillance", "definition": "The systematic collection and analysis of experience with a device after it is marketed, including complaints, adverse event reports, recalls and field performance data." }
+  ],
+  "knowledgeChecks": [
+    {
+      "question": "In haemodialysis, which physical process primarily moves urea from the blood into the dialysate?",
+      "options": ["Active transport by the blood pump", "Diffusion down a concentration gradient across the membrane", "Centrifugation inside the dialyzer", "Chemical binding to the tubing"],
+      "answerIndex": 1,
+      "explanation": "Small solutes cross the semipermeable membrane by diffusion from higher concentration in blood to lower concentration in dialysate; water removal is achieved separately by ultrafiltration."
+    },
+    {
+      "question": "What does FDA 510(k) clearance demonstrate about a device?",
+      "options": ["That it has been proven superior to existing treatments in randomized trials", "That it is substantially equivalent to a legally marketed predicate device", "That it is exempt from quality system requirements", "That it has been approved through the PMA pathway"],
+      "answerIndex": 1,
+      "explanation": "A 510(k) shows substantial equivalence to a predicate; it is distinct from premarket approval, which requires independent evidence of safety and effectiveness for high-risk devices."
+    },
+    {
+      "question": "A pulse oximeter estimates oxygen saturation by:",
+      "options": ["Measuring the electrical activity of the heart", "Comparing absorption of red and infrared light by pulsating blood", "Sampling blood through a needle", "Measuring cuff pressure oscillations"],
+      "answerIndex": 1,
+      "explanation": "Oxygenated and deoxygenated haemoglobin absorb red and infrared light differently; the ratio of the pulsatile components is mapped to saturation through an empirical calibration."
+    },
+    {
+      "question": "Why do infusion pumps include an air-in-line sensor that stops the pump?",
+      "options": ["To measure the patient's blood pressure", "As an independent protective function against a specific hazard", "To calculate the drug dose", "To connect to the hospital network"],
+      "answerIndex": 1,
+      "explanation": "Safety engineering pairs each significant hazard with an independent detection-and-response mechanism so that a fault leads to a safe state (stop and alarm) rather than continued unsafe delivery."
+    }
+  ],
+  "reviewStatus": "ai-drafted-unreviewed",
+  "lastReviewedAt": null
+}

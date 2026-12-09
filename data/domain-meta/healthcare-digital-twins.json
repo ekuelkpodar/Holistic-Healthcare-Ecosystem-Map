@@ -1,0 +1,143 @@
+{
+  "id": "d15",
+  "summary": "Healthcare digital twins are computational representations of specific patients, organs, devices or hospitals that are calibrated to, and updated with, data from their real counterparts and used to predict behaviour and inform decisions; their trustworthiness rests on calibration, uncertainty quantification and validation for a defined context of use, and most patient-level twins remain research-stage.",
+  "relatedDomainIds": ["d04", "d11", "d13", "d14", "d21", "d12", "d09", "d05", "d20", "d02"],
+  "technologyIds": [
+    "tech-digital-twins",
+    "tech-scientific-machine-learning",
+    "tech-uncertainty-quantification",
+    "tech-bayesian-modeling",
+    "tech-agent-based-modeling",
+    "tech-system-dynamics",
+    "tech-operations-research",
+    "tech-systems-biology",
+    "tech-deep-learning",
+    "tech-causal-inference"
+  ],
+  "stakeholderIds": [
+    "stk-academic-research-institutions",
+    "stk-academic-medical-centers",
+    "stk-medical-device-manufacturers",
+    "stk-pharmaceutical-manufacturers",
+    "stk-hospitals",
+    "stk-physicians",
+    "stk-patients-and-caregivers",
+    "stk-fda",
+    "stk-european-medicines-agency",
+    "stk-healthcare-cloud-providers"
+  ],
+  "companyIds": [
+    "co-heartflow",
+    "co-siemens-healthineers",
+    "co-philips",
+    "co-ge-healthcare",
+    "co-nvidia",
+    "co-medtronic",
+    "co-leantaas",
+    "co-qventus",
+    "co-intuitive-surgical"
+  ],
+  "standardIds": ["std-dicom", "std-hl7-fhir"],
+  "datasetIds": ["ds-physionet", "ds-tcia", "ds-synthea", "ds-mimic-iv"],
+  "regulationIds": [
+    "reg-samd",
+    "reg-fda-medical-device-oversight",
+    "reg-eu-mdr",
+    "reg-iso-14971",
+    "reg-iec-62304",
+    "reg-fda-pccp",
+    "reg-hipaa-privacy-rule",
+    "reg-gdpr"
+  ],
+  "workflowIds": ["wf-medical-device-lifecycle", "wf-medical-imaging-lifecycle", "wf-patient-care-journey", "wf-clinical-trial-lifecycle"],
+  "keyTakeaways": [
+    "A digital twin in the strict sense is tied to one specific real system, is updated with data from it, predicts its behaviour and feeds decisions back; a generic model or a one-off personalised simulation is not the same thing.",
+    "Mechanistic models encode physical and physiological laws and extrapolate more defensibly, while data-driven models are fast but bound to their training data; many practical systems combine the two.",
+    "Calibration fits a model to an individual, but sparse clinical data often cannot uniquely determine parameters, so predictions should carry quantified uncertainty.",
+    "Credibility is established for a specific context of use through verification, validation and uncertainty quantification; the ASME V&V 40 approach scales the required rigour to model influence and decision consequence.",
+    "A few narrow patient-specific simulations have regulatory authorisation and simulation is established in device engineering, hospital planning and surgical training, but comprehensive patient digital twins remain research prototypes or concepts.",
+    "Persuasive visualisation is not evidence: buyers and clinicians should ask what a model was validated against and for which decision."
+  ],
+  "keyTerms": [
+    {
+      "term": "Digital twin",
+      "definition": "A virtual representation of a specific physical system that is dynamically updated with data from that system, can predict its behaviour, and is used to inform decisions about it."
+    },
+    {
+      "term": "Context of use",
+      "definition": "A statement of the specific role and scope of a computational model in answering a defined question, against which the model's credibility is assessed."
+    },
+    {
+      "term": "Verification",
+      "definition": "The process of establishing that a computational model's code and numerical solution correctly implement the intended mathematical equations."
+    },
+    {
+      "term": "Validation (computational model)",
+      "definition": "The process of determining how accurately a computational model represents the real system for its intended use, by comparing predictions with independent experimental or clinical data."
+    },
+    {
+      "term": "Model calibration",
+      "definition": "Adjustment of a model's parameters so that its outputs match observed data from the particular system being represented."
+    },
+    {
+      "term": "Parameter identifiability",
+      "definition": "The property that a model's parameter values can be uniquely determined from the available measurements; non-identifiable parameters can take many values that fit the data equally well."
+    },
+    {
+      "term": "Surrogate model",
+      "definition": "A fast approximation, often statistical or machine-learned, trained to reproduce the outputs of a computationally expensive simulation."
+    },
+    {
+      "term": "In silico trial",
+      "definition": "The use of computer simulation on virtual patients or cohorts to generate evidence about the safety or performance of a medical product, supplementing or partly replacing bench, animal or human studies."
+    }
+  ],
+  "knowledgeChecks": [
+    {
+      "question": "Which feature most clearly distinguishes a digital twin, in the strict sense, from a general computational model?",
+      "options": [
+        "It uses three-dimensional graphics",
+        "It runs on cloud infrastructure",
+        "It represents one specific real system and is updated with data from that system to inform decisions about it",
+        "It is built with machine learning instead of equations"
+      ],
+      "answerIndex": 2,
+      "explanation": "The defining features are correspondence with a particular physical counterpart, ongoing data-driven updating, predictive capability and a feedback link to decisions. Graphics, hosting and modelling technique are incidental."
+    },
+    {
+      "question": "In the ASME V&V 40 approach, how is the required level of model credibility determined?",
+      "options": [
+        "It is the same fixed level for every model",
+        "It is set according to model risk, which combines how much the decision relies on the model and the consequence of a wrong decision",
+        "It depends only on how many mesh elements the model has",
+        "It is determined by the model developer's reputation"
+      ],
+      "answerIndex": 1,
+      "explanation": "V&V 40 is risk-informed: model influence and decision consequence together define model risk, and credibility goals for verification, validation and applicability are set in proportion to that risk for the stated context of use."
+    },
+    {
+      "question": "A cardiac model fits a patient's measured data equally well with several very different sets of tissue parameters. What does this indicate?",
+      "options": [
+        "The model has been fully validated",
+        "The parameters are not identifiable from the available data, so predictions that depend on them are uncertain",
+        "The measurements must be wrong",
+        "The model is ready for clinical use"
+      ],
+      "answerIndex": 1,
+      "explanation": "When different parameter sets reproduce the same observations, the data do not constrain the parameters. Predictions for new scenarios may then diverge, which must be reflected in reported uncertainty."
+    },
+    {
+      "question": "Which statement about the current state of patient digital twins is most accurate?",
+      "options": [
+        "Complete whole-body digital twins are in routine clinical use",
+        "No patient-specific simulation has ever been authorised by a regulator",
+        "A few narrowly scoped patient-specific simulations are in authorised clinical use, while comprehensive patient twins remain research-stage",
+        "Digital twins have replaced clinical trials"
+      ],
+      "answerIndex": 2,
+      "explanation": "Narrow applications such as image-derived coronary flow analysis have regulatory authorisation, and simulators have been accepted for specific preclinical purposes, but broad patient twins are prototypes or concepts."
+    }
+  ],
+  "reviewStatus": "ai-drafted-unreviewed",
+  "lastReviewedAt": null
+}

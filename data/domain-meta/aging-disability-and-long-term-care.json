@@ -1,0 +1,120 @@
+{
+  "id": "d28",
+  "summary": "Aging, disability and long-term care covers the services, settings and technologies that support people whose main need is help with everyday function over months or years rather than cure of a single episode of illness: rehabilitation, home health and personal care, assisted living, skilled nursing facilities, palliative care and hospice, mobility assistance, family caregiving and the remote coordination that ties these together.",
+  "relatedDomainIds": ["d13", "d10", "d12", "d16", "d17", "d21", "d23", "d24", "d25", "d26", "d27", "d29"],
+  "technologyIds": [
+    "tech-machine-learning",
+    "tech-anomaly-detection",
+    "tech-time-series-forecasting",
+    "tech-medical-signal-processing",
+    "tech-edge-ai",
+    "tech-robotics",
+    "tech-computer-vision",
+    "tech-natural-language-processing",
+    "tech-optimization-algorithms",
+    "tech-survival-analysis"
+  ],
+  "stakeholderIds": [
+    "stk-skilled-nursing-facilities",
+    "stk-home-health-agencies",
+    "stk-hospice-organizations",
+    "stk-rehabilitation-centers",
+    "stk-patients-and-caregivers",
+    "stk-nurses",
+    "stk-physicians",
+    "stk-government-insurance-programs",
+    "stk-managed-care-organizations",
+    "stk-cms",
+    "stk-hospitals",
+    "stk-digital-health-companies"
+  ],
+  "companyIds": [
+    "co-pointclickcare",
+    "co-matrixcare",
+    "co-wellsky",
+    "co-netsmart",
+    "co-homecare-homebase",
+    "co-alayacare",
+    "co-hhaexchange",
+    "co-honor",
+    "co-carepredict",
+    "co-papa"
+  ],
+  "standardIds": ["std-hl7-fhir", "std-c-cda", "std-hl7-v2", "std-uscdi", "std-loinc", "std-snomed-ct", "std-icd-10-cm", "std-x12-837", "std-hcpcs"],
+  "datasetIds": ["ds-cms-open-data", "ds-medicare-public-use-files", "ds-cdc-data", "ds-who-gho", "ds-oecd-health"],
+  "regulationIds": [
+    "reg-hipaa-privacy-rule",
+    "reg-hipaa-security-rule",
+    "reg-21st-century-cures-act",
+    "reg-cms-interoperability-rules",
+    "reg-fda-medical-device-oversight",
+    "reg-samd"
+  ],
+  "workflowIds": ["wf-patient-care-journey", "wf-healthcare-data-exchange", "wf-insurance-claims-lifecycle", "wf-electronic-prescription-lifecycle"],
+  "keyTakeaways": [
+    "Long-term care is organized around function (what a person can do, measured as activities of daily living) rather than around a diagnosis, which is why its core data are standardized functional assessments rather than laboratory results or images.",
+    "Most long-term support is delivered at home by unpaid family caregivers and by aides with limited clinical training, so useful technology has to work for non-clinicians and in homes that have no IT department.",
+    "In the United States each setting has its own federally specified assessment instrument and payment model (for example MDS for nursing homes and OASIS for home health), which shapes both software design and what data exist.",
+    "Transitions between hospital, skilled nursing facility, home and hospice are the highest-risk moments, and post-acute providers have historically been less connected to health information exchange than hospitals.",
+    "Passive monitoring, fall detection and predictive models are promising but unevenly validated; false alarms, privacy, consent for people with cognitive impairment and equity of access are central design constraints.",
+    "Palliative care can be offered alongside disease-directed treatment at any stage of serious illness, whereas hospice is a specific benefit for people near the end of life who choose comfort-focused care."
+  ],
+  "keyTerms": [
+    { "term": "Activities of daily living (ADLs)", "definition": "Basic self-care tasks such as bathing, dressing, toileting, transferring, continence and feeding, used to measure how much hands-on help a person needs." },
+    { "term": "Instrumental activities of daily living (IADLs)", "definition": "More complex tasks needed to live independently, such as managing medications, money, shopping, transport, cooking and using the telephone." },
+    { "term": "Long-term services and supports (LTSS)", "definition": "The paid and unpaid help with daily activities given over an extended period to people with functional limitations, in homes, community settings or institutions." },
+    { "term": "Post-acute care", "definition": "Skilled nursing, rehabilitation or home health care given after a hospital stay to help a person recover function, usually for a limited time." },
+    { "term": "Skilled nursing facility (SNF)", "definition": "A licensed facility that provides round-the-clock nursing and rehabilitation services; many also house long-stay residents who need custodial care." },
+    { "term": "Frailty", "definition": "A clinical state of reduced physiological reserve in which small stressors such as an infection or a fall can cause disproportionate decline in health and function." },
+    { "term": "Interdisciplinary team (IDT)", "definition": "A group of nurses, physicians, therapists, social workers, aides and others who jointly plan and review care for a person with complex needs." },
+    { "term": "Home- and community-based services (HCBS)", "definition": "US Medicaid-funded supports, such as personal care and adult day services, that let people with long-term needs live outside institutions." }
+  ],
+  "knowledgeChecks": [
+    {
+      "question": "Why are functional assessments such as ADL scales central to long-term care data systems?",
+      "options": [
+        "They replace the need for a medical diagnosis",
+        "Care needs, staffing and often payment depend on how much help a person needs with daily tasks",
+        "They are required by HIPAA for every patient encounter",
+        "They are generated automatically by laboratory analyzers"
+      ],
+      "answerIndex": 1,
+      "explanation": "Long-term care is driven by function. Assessment instruments record the help a person needs, and care plans, staffing levels and in several US programs payment categories are derived from them."
+    },
+    {
+      "question": "Which statement correctly distinguishes palliative care from hospice?",
+      "options": [
+        "Palliative care is only for people in the last week of life",
+        "Hospice can be combined with any curative treatment without restriction",
+        "Palliative care can accompany disease-directed treatment at any stage, while hospice is comfort-focused care for people near the end of life",
+        "They are two names for the same Medicare benefit"
+      ],
+      "answerIndex": 2,
+      "explanation": "Palliative care is an approach to symptom relief and goal-setting usable at any stage of serious illness. Hospice is a defined programme, and in US Medicare a defined benefit, for people with a limited prognosis who elect comfort-focused care."
+    },
+    {
+      "question": "What is the main purpose of electronic visit verification (EVV) in US Medicaid home care?",
+      "options": [
+        "To diagnose falls automatically",
+        "To record that a billed home visit actually happened, with who, when, where and what service",
+        "To replace the nurse's clinical assessment",
+        "To encrypt messages between family members"
+      ],
+      "answerIndex": 1,
+      "explanation": "EVV systems capture the service type, the person served, the worker, the date, location and start and end times of a visit so that claims for personal care and home health services can be checked against real visits."
+    },
+    {
+      "question": "A passive in-home sensor system raises frequent false fall alerts. What is the most likely practical consequence?",
+      "options": [
+        "Alarm fatigue, with caregivers starting to ignore or disable alerts",
+        "Automatic improvement of the algorithm without new data",
+        "Higher reimbursement for the provider",
+        "No consequence, because false alarms are harmless"
+      ],
+      "answerIndex": 0,
+      "explanation": "Each false alert costs caregiver attention. When most alerts are false, people stop responding or switch the system off, so the rare true event may be missed."
+    }
+  ],
+  "reviewStatus": "ai-drafted-unreviewed",
+  "lastReviewedAt": null
+}

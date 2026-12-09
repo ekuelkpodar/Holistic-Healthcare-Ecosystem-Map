@@ -1,0 +1,165 @@
+[
+  {
+    "id": "sys-biology",
+    "slug": "biology",
+    "number": 1,
+    "name": "Biology and life sciences",
+    "summary": "The scientific understanding of human health and disease, from molecules to drug discovery.",
+    "topics": [
+      "Molecular biology",
+      "Genetics",
+      "Biochemistry",
+      "Cellular biology",
+      "Immunology",
+      "Physiology",
+      "Pathophysiology",
+      "Systems biology",
+      "Network medicine",
+      "Biotechnology",
+      "Drug discovery",
+      "Pharmaceutical research"
+    ]
+  },
+  {
+    "id": "sys-clinical",
+    "slug": "clinical",
+    "number": 2,
+    "name": "Clinical healthcare delivery",
+    "summary": "How healthcare professionals and institutions deliver care to patients.",
+    "topics": [
+      "Primary care",
+      "Specialty care",
+      "Emergency medicine",
+      "Surgery",
+      "Diagnostics",
+      "Clinical workflows",
+      "Patient management",
+      "Nursing",
+      "Rehabilitation",
+      "Preventive care",
+      "Palliative care",
+      "Long-term care"
+    ]
+  },
+  {
+    "id": "sys-devices",
+    "slug": "devices",
+    "number": 3,
+    "name": "Medical technology and devices",
+    "summary": "The physical technologies used to diagnose, monitor and treat patients.",
+    "topics": [
+      "Diagnostic equipment",
+      "Medical imaging systems",
+      "Surgical robotics",
+      "Implantable devices",
+      "Dialysis equipment",
+      "Infusion systems",
+      "Wearable sensors",
+      "Remote monitoring",
+      "Laboratory instrumentation",
+      "Medical embedded systems",
+      "Internet of Medical Things"
+    ]
+  },
+  {
+    "id": "sys-operations",
+    "slug": "operations",
+    "number": 4,
+    "name": "Healthcare operations",
+    "summary": "How healthcare organizations function day to day: people, capacity, supplies and facilities.",
+    "topics": [
+      "Hospital administration",
+      "Workforce management",
+      "Patient scheduling",
+      "Capacity planning",
+      "Procurement",
+      "Pharmacy operations",
+      "Laboratory operations",
+      "Logistics",
+      "Medical inventory",
+      "Facility management",
+      "Quality improvement"
+    ]
+  },
+  {
+    "id": "sys-economics",
+    "slug": "economics",
+    "number": 5,
+    "name": "Healthcare economics and finance",
+    "summary": "The financial structure of healthcare: who pays, how much, to whom and under which incentives.",
+    "topics": [
+      "Health insurance",
+      "Public and private payers",
+      "Provider reimbursement",
+      "Medical billing",
+      "Claims processing",
+      "Revenue cycle management",
+      "Prior authorization",
+      "Pharmaceutical pricing",
+      "Healthcare expenditure",
+      "Value-based care",
+      "Fee-for-service models",
+      "Healthcare market structures"
+    ]
+  },
+  {
+    "id": "sys-digital",
+    "slug": "digital",
+    "number": 6,
+    "name": "Digital infrastructure",
+    "summary": "The information and computational systems that record, exchange and analyze healthcare data.",
+    "topics": [
+      "Electronic health records",
+      "Healthcare interoperability",
+      "Healthcare APIs",
+      "Health information exchanges",
+      "Healthcare cloud infrastructure",
+      "Clinical databases",
+      "Data warehouses",
+      "Knowledge graphs",
+      "Artificial intelligence",
+      "Healthcare cybersecurity",
+      "Distributed computing"
+    ]
+  },
+  {
+    "id": "sys-public-health",
+    "slug": "public-health",
+    "number": 7,
+    "name": "Public and population health",
+    "summary": "Health at the community, national and international levels.",
+    "topics": [
+      "Epidemiology",
+      "Disease surveillance",
+      "Vaccination programs",
+      "Environmental health",
+      "Social determinants of health",
+      "Population health management",
+      "Public health policy",
+      "Global health",
+      "Emergency preparedness",
+      "Healthcare accessibility",
+      "Health equity"
+    ]
+  },
+  {
+    "id": "sys-governance",
+    "slug": "governance",
+    "number": 8,
+    "name": "Regulation, governance and ethics",
+    "summary": "The rules, institutions and safeguards that govern healthcare.",
+    "topics": [
+      "FDA regulation",
+      "CMS regulation",
+      "Healthcare privacy",
+      "Medical device safety",
+      "Clinical research ethics",
+      "AI governance",
+      "Healthcare accreditation",
+      "Clinical quality standards",
+      "Healthcare liability",
+      "Pharmaceutical regulation",
+      "International regulatory frameworks"
+    ]
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "_note": "SYNTHETIC illustrative values for teaching. Units are arbitrary ('per 100 units of spending'); they are NOT statistics and do not describe any real country, year or organization.",
+  "moneyFlow": {
+    "nodes": [
+      { "id": "households", "name": "Households", "column": 0 },
+      { "id": "employers", "name": "Employers", "column": 0 },
+      { "id": "government", "name": "Government (taxes)", "column": 0 },
+      { "id": "public-programs", "name": "Public programmes", "column": 1 },
+      { "id": "private-insurance", "name": "Private insurers", "column": 1 },
+      { "id": "out-of-pocket", "name": "Out-of-pocket", "column": 1 },
+      { "id": "hospitals", "name": "Hospitals", "column": 2 },
+      { "id": "clinicians", "name": "Clinician services", "column": 2 },
+      { "id": "drugs", "name": "Prescription drugs", "column": 2 },
+      { "id": "ltc", "name": "Long-term and home care", "column": 2 },
+      { "id": "admin", "name": "Insurer admin and margin", "column": 2 },
+      { "id": "other", "name": "Devices, public health, other", "column": 2 }
+    ],
+    "links": [
+      { "source": "households", "target": "private-insurance", "value": 9 },
+      { "source": "households", "target": "out-of-pocket", "value": 11 },
+      { "source": "employers", "target": "private-insurance", "value": 24 },
+      { "source": "government", "target": "public-programs", "value": 48 },
+      { "source": "government", "target": "other", "value": 8 },
+      { "source": "public-programs", "target": "hospitals", "value": 19 },
+      { "source": "public-programs", "target": "clinicians", "value": 11 },
+      { "source": "public-programs", "target": "drugs", "value": 6 },
+      { "source": "public-programs", "target": "ltc", "value": 9 },
+      { "source": "public-programs", "target": "admin", "value": 3 },
+      { "source": "private-insurance", "target": "hospitals", "value": 13 },
+      { "source": "private-insurance", "target": "clinicians", "value": 10 },
+      { "source": "private-insurance", "target": "drugs", "value": 5 },
+      { "source": "private-insurance", "target": "admin", "value": 5 },
+      { "source": "out-of-pocket", "target": "clinicians", "value": 4 },
+      { "source": "out-of-pocket", "target": "drugs", "value": 3 },
+      { "source": "out-of-pocket", "target": "ltc", "value": 3 },
+      { "source": "out-of-pocket", "target": "hospitals", "value": 1 }
+    ]
+  },
+  "hospitalCostStructure": [
+    { "name": "Labour (clinical and non-clinical staff)", "share": 55 },
+    { "name": "Supplies and devices", "share": 14 },
+    { "name": "Pharmaceuticals", "share": 8 },
+    { "name": "Purchased services and IT", "share": 10 },
+    { "name": "Facilities, utilities and depreciation", "share": 9 },
+    { "name": "Other", "share": 4 }
+  ],
+  "claimExample": {
+    "title": "Synthetic outpatient claim (in-network, commercial plan)",
+    "steps": [
+      { "label": "Provider billed charge (chargemaster price)", "amount": 480.0, "note": "The list price on the claim; rarely what is actually paid." },
+      { "label": "Contractual adjustment", "amount": -230.0, "note": "Written off under the provider–payer contract; the patient is not billed for it in-network." },
+      { "label": "Allowed amount", "amount": 250.0, "note": "The negotiated price for the service.", "subtotal": true },
+      { "label": "Patient deductible applied", "amount": -100.0, "note": "The patient had 100.00 of deductible remaining this plan year." },
+      { "label": "Patient coinsurance (20% of remaining 150.00)", "amount": -30.0, "note": "Cost sharing after the deductible is met." },
+      { "label": "Payer payment to provider", "amount": 120.0, "note": "Reported to the provider in the remittance advice (X12 835).", "subtotal": true },
+      { "label": "Patient responsibility billed by provider", "amount": 130.0, "note": "Deductible + coinsurance, shown to the patient on the explanation of benefits.", "subtotal": true }
+    ]
+  }
+}

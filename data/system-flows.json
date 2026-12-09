@@ -1,0 +1,31 @@
+{
+  "_note": "Conceptual flows between the eight macro-systems. Editorial model for teaching; not measured quantities.",
+  "flows": [
+    { "from": "sys-biology", "to": "sys-clinical", "kind": "information", "label": "Disease mechanisms, biomarkers and new therapies inform diagnosis and treatment" },
+    { "from": "sys-clinical", "to": "sys-biology", "kind": "information", "label": "Clinical observations, specimens and trial results feed research" },
+    { "from": "sys-biology", "to": "sys-devices", "kind": "information", "label": "Physiology and pathology define what devices must sense and deliver" },
+    { "from": "sys-devices", "to": "sys-clinical", "kind": "resources", "label": "Imaging, monitoring, surgical and therapeutic equipment" },
+    { "from": "sys-devices", "to": "sys-digital", "kind": "information", "label": "Device data: images, waveforms, alarms, usage logs" },
+    { "from": "sys-clinical", "to": "sys-digital", "kind": "information", "label": "Orders, notes, results and diagnoses recorded in the EHR" },
+    { "from": "sys-digital", "to": "sys-clinical", "kind": "information", "label": "Records, decision support and exchanged data at the point of care" },
+    { "from": "sys-operations", "to": "sys-clinical", "kind": "resources", "label": "Staff, beds, supplies, medications and scheduled capacity" },
+    { "from": "sys-clinical", "to": "sys-operations", "kind": "patients", "label": "Patient demand, admissions, transfers and discharges" },
+    { "from": "sys-clinical", "to": "sys-economics", "kind": "information", "label": "Documented, coded encounters become claims" },
+    { "from": "sys-economics", "to": "sys-clinical", "kind": "financial", "label": "Reimbursement and payment incentives shape which care is delivered" },
+    { "from": "sys-economics", "to": "sys-operations", "kind": "financial", "label": "Revenue funds workforce, procurement and facilities" },
+    { "from": "sys-economics", "to": "sys-biology", "kind": "financial", "label": "Pricing, reimbursement and investment fund research and development" },
+    { "from": "sys-operations", "to": "sys-devices", "kind": "financial", "label": "Procurement, maintenance and replacement of equipment" },
+    { "from": "sys-digital", "to": "sys-operations", "kind": "information", "label": "Operational data for scheduling, capacity and supply decisions" },
+    { "from": "sys-digital", "to": "sys-economics", "kind": "information", "label": "Electronic eligibility, claims, remittance and analytics" },
+    { "from": "sys-digital", "to": "sys-public-health", "kind": "information", "label": "Case reports, laboratory results and registries for surveillance" },
+    { "from": "sys-public-health", "to": "sys-clinical", "kind": "patients", "label": "Population disease burden, outbreaks and prevention programmes change demand" },
+    { "from": "sys-public-health", "to": "sys-governance", "kind": "information", "label": "Population evidence informs policy and regulation" },
+    { "from": "sys-governance", "to": "sys-biology", "kind": "regulation", "label": "Research ethics, trial requirements and medicines regulation" },
+    { "from": "sys-governance", "to": "sys-devices", "kind": "regulation", "label": "Device safety, quality systems and premarket review" },
+    { "from": "sys-governance", "to": "sys-digital", "kind": "regulation", "label": "Privacy, security, interoperability and AI governance requirements" },
+    { "from": "sys-governance", "to": "sys-economics", "kind": "regulation", "label": "Coverage rules, payment policy and transaction standards" },
+    { "from": "sys-governance", "to": "sys-clinical", "kind": "regulation", "label": "Licensure, accreditation and quality and safety standards" },
+    { "from": "sys-biology", "to": "sys-operations", "kind": "resources", "label": "Medicines, vaccines and diagnostics enter the supply chain" },
+    { "from": "sys-public-health", "to": "sys-operations", "kind": "information", "label": "Preparedness planning and surge forecasts" }
+  ]
+}

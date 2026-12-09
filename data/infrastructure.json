@@ -1,0 +1,370 @@
+[
+  {
+    "id": "infra-electricity",
+    "name": "Electricity",
+    "whatHealthcareNeeds": "Continuous, stable electrical power for life-support and monitoring equipment, lighting, heating, ventilation and air conditioning, refrigeration, sterilisation, imaging, laboratory analysers and every information system. Clinical areas need not only supply but power quality, because sensitive electronics can be disrupted by brief interruptions and voltage fluctuations.",
+    "dependentFunctions": [
+      "Mechanical ventilation, patient monitoring, infusion therapy and other life-support functions",
+      "Operating rooms and procedural suites, including lighting and anaesthesia equipment",
+      "Diagnostic imaging and laboratory analysers",
+      "Cold storage for vaccines, blood products, medicines and specimens",
+      "Heating, ventilation and air conditioning, including pressure control for isolation and operating rooms",
+      "Data centres, networks, electronic health record access and communications",
+      "Home medical equipment such as oxygen concentrators and home dialysis machines"
+    ],
+    "failureEffects": [
+      "Equipment without battery or emergency power stops; battery-backed devices run only for a limited time",
+      "Temperature-sensitive medicines, vaccines and blood products may be lost if cold storage is not maintained",
+      "Loss of ventilation and climate control affects infection control and makes clinical areas unusable in extreme temperatures",
+      "Imaging, laboratory and elective surgical services are reduced or suspended, and patients may need transfer",
+      "People who depend on powered medical equipment at home seek help from hospitals, raising demand while capacity is reduced"
+    ],
+    "resilienceMeasures": [
+      "Emergency power supply systems (typically generators) serving designated life-safety and critical circuits, with regular load testing and maintenance",
+      "Uninterruptible power supplies and device batteries to bridge the interval before emergency power is available",
+      "Fuel storage sized to a planned duration, with pre-arranged priority resupply agreements",
+      "Clear identification of which outlets and systems are on emergency power, and load-shedding plans for prolonged outages",
+      "Downtime procedures, manual backups (for example manual ventilation devices) and staff drills",
+      "Coordination with utilities and emergency management on restoration priority, and community planning for people reliant on powered home equipment",
+      "Structured recovery: staged restart of equipment, verification of cold-chain integrity and review of the event"
+    ],
+    "dependsOnIds": ["infra-transportation", "infra-telecommunications", "infra-water-and-wastewater", "infra-government-services"],
+    "domainIds": ["d29", "d11", "d14", "d21", "d20"],
+    "referenceIds": ["ref-sys-cisa-hph-sector", "ref-sys-aspr-tracie", "ref-sys-cms-emergency-preparedness", "ref-sys-fema-community-lifelines"]
+  },
+  {
+    "id": "infra-telecommunications",
+    "name": "Telecommunications",
+    "whatHealthcareNeeds": "Reliable voice and data connectivity inside facilities and to the outside world: wired and wireless local networks, internet and private wide-area links, mobile networks, paging and radio. Care teams need to reach each other quickly, devices and systems need to exchange data, and patients need to reach services, including emergency numbers and virtual care.",
+    "dependentFunctions": [
+      "Clinical communication among care teams, including paging, secure messaging and nurse call",
+      "Data exchange between sites and with laboratories, pharmacies, payers and health information exchanges",
+      "Telemedicine visits and remote patient monitoring",
+      "Emergency call handling, ambulance dispatch and communication between ambulances and receiving hospitals",
+      "Access to remotely hosted applications, including cloud-hosted clinical and administrative systems",
+      "Transmission of images for remote interpretation"
+    ],
+    "failureEffects": [
+      "Loss of connectivity to remotely hosted systems forces a move to downtime procedures even though the systems themselves are running",
+      "Delays in reaching on-call clinicians and in escalating deteriorating patients",
+      "Interruption of electronic prescribing, eligibility checks, claims submission and external results delivery",
+      "Telemedicine and remote monitoring services become unavailable to patients who rely on them",
+      "Reduced coordination between emergency medical services and hospitals"
+    ],
+    "resilienceMeasures": [
+      "Diverse network paths and more than one carrier for critical external connections",
+      "Redundant core network equipment and segmented internal networks so a local fault does not spread",
+      "Alternative communication channels such as radios, satellite phones, overhead paging and runners, with periodically exercised call trees",
+      "Local survivability for essential functions, for example read-only copies of key patient information",
+      "Documented downtime and recovery procedures, including reconciliation of information recorded on paper",
+      "Participation in priority-restoration arrangements for essential services where these exist"
+    ],
+    "dependsOnIds": ["infra-electricity", "infra-cloud-computing", "infra-government-services", "infra-transportation"],
+    "domainIds": ["d10", "d13", "d14", "d17", "d20", "d29"],
+    "referenceIds": ["ref-sys-cisa-hph-sector", "ref-sys-aspr-tracie"]
+  },
+  {
+    "id": "infra-cloud-computing",
+    "name": "Cloud computing and data centres",
+    "whatHealthcareNeeds": "Computing, storage and platform services with high availability, strong security and contractual protections suited to health information. Healthcare organisations increasingly rely on remotely hosted electronic health records, imaging archives, analytics platforms and software-as-a-service applications, as well as on shared services such as identity management, domain name resolution and email.",
+    "dependentFunctions": [
+      "Hosting of electronic health record, imaging archive, laboratory and revenue-cycle applications",
+      "Backup, archival storage and disaster recovery for clinical and business data",
+      "Analytics, data warehousing and machine-learning workloads",
+      "Patient-facing portals, scheduling and telemedicine platforms",
+      "Identity, authentication and single sign-on services used across applications",
+      "Integration services and application programming interfaces used for data exchange"
+    ],
+    "failureEffects": [
+      "A provider or regional outage can make many applications unavailable at once, including for multiple healthcare organisations that share the same provider",
+      "Loss of an identity or authentication service can lock users out of otherwise healthy systems",
+      "Clinicians lose access to history, orders and results and must work from downtime copies and paper",
+      "Data recorded during an outage must be entered and reconciled afterwards, with risk of omission or duplication",
+      "Dependent administrative processes such as scheduling, billing and claims stall, delaying care access and cash flow"
+    ],
+    "resilienceMeasures": [
+      "Architectures that span multiple availability zones or regions, with tested failover",
+      "Regular, isolated and tested backups, with recovery time and recovery point objectives agreed for each critical system",
+      "Business continuity plans that define downtime workflows, downtime read-only access and paper forms for essential functions",
+      "Contractual clarity on availability, incident notification, data location and shared security responsibilities, including business associate agreements where HIPAA applies (United States)",
+      "An inventory of applications and their dependencies so that concentration on a single provider or shared service is visible",
+      "Periodic recovery exercises that include clinical staff, followed by review and improvement"
+    ],
+    "dependsOnIds": ["infra-electricity", "infra-telecommunications", "infra-water-and-wastewater", "infra-financial-services"],
+    "domainIds": ["d20", "d16", "d17", "d18", "d29"],
+    "referenceIds": ["ref-sys-nist-csf", "ref-sys-cisa-hph-sector", "ref-sys-hhs-hipaa"]
+  },
+  {
+    "id": "infra-water-and-wastewater",
+    "name": "Water and wastewater",
+    "whatHealthcareNeeds": "A dependable supply of safe water at adequate pressure, and reliable removal and treatment of wastewater. Water is used for hand hygiene, patient care, cleaning, sterilisation, food preparation, heating and cooling plant, fire suppression and specialised clinical processes such as dialysis, which requires additional on-site purification to a much higher standard than drinking water.",
+    "dependentFunctions": [
+      "Hand hygiene, patient bathing and general sanitation",
+      "Sterile processing and decontamination of surgical instruments",
+      "Haemodialysis, which uses large volumes of specially treated water",
+      "Heating, cooling and humidification systems, including cooling for data rooms and some imaging equipment",
+      "Laboratory processes and reagent-grade water production",
+      "Food services, laundry and fire suppression systems"
+    ],
+    "failureEffects": [
+      "Loss of supply or pressure can halt sterile processing and therefore surgery, and can interrupt dialysis",
+      "Contamination of supply requires alternative water for drinking and clinical use and may require restricting services",
+      "Loss of cooling water can force shutdown of equipment that depends on it",
+      "Failure of wastewater removal creates sanitation and infection-control hazards and may require partial evacuation"
+    ],
+    "resilienceMeasures": [
+      "An emergency water supply plan that estimates essential daily water needs by function and identifies alternative sources",
+      "On-site storage, more than one supply connection where feasible, and arrangements for tanker delivery and bottled water",
+      "Water management programmes that monitor quality and control risks such as growth of waterborne pathogens in building plumbing",
+      "Conservation and service-prioritisation protocols for use during restricted supply",
+      "Agreements with other facilities to accept patients for water-dependent services such as dialysis",
+      "Flushing, testing and verification steps before returning to normal use after an interruption"
+    ],
+    "dependsOnIds": ["infra-electricity", "infra-chemical-manufacturing", "infra-transportation", "infra-government-services"],
+    "domainIds": ["d11", "d21", "d26", "d29"],
+    "referenceIds": ["ref-sys-aspr-tracie", "ref-sys-cisa-hph-sector", "ref-sys-fema-community-lifelines"]
+  },
+  {
+    "id": "infra-transportation",
+    "name": "Transportation and logistics",
+    "whatHealthcareNeeds": "Road, air, rail and maritime networks and the logistics services that use them, able to move patients, staff, specimens and supplies reliably and, for many products, within controlled temperature ranges. Healthcare operates with frequent deliveries and limited on-site stock, so timeliness of transport directly affects what care can be provided.",
+    "dependentFunctions": [
+      "Emergency and non-emergency patient transport, including transfers between facilities",
+      "Staff travel to work, including during severe weather and emergencies",
+      "Delivery of medicines, blood products, medical gases, devices and consumables",
+      "Cold-chain distribution of vaccines, biologics and other temperature-sensitive products",
+      "Transport of laboratory specimens and of short-lived products such as some radiopharmaceuticals",
+      "Delivery of food, linen and fuel, and removal of clinical and general waste"
+    ],
+    "failureEffects": [
+      "Delayed deliveries deplete on-site stock of medicines, blood products and consumables",
+      "Patients and staff cannot reach facilities; ambulance response and inter-facility transfers are slowed",
+      "Temperature excursions during delayed transit can render temperature-sensitive products unusable",
+      "Time-critical specimens and short-lived products expire before use",
+      "Waste accumulates on site and generator fuel cannot be replenished during prolonged events"
+    ],
+    "resilienceMeasures": [
+      "Safety stock of critical items sized to plausible delivery interruptions, reviewed against lean-inventory practices",
+      "More than one supplier and delivery route for critical products, with pre-arranged emergency delivery agreements",
+      "Temperature monitoring of shipments and validated packaging for cold-chain products",
+      "Staff accommodation and transport plans for severe weather and other access disruptions",
+      "Regional coordination of patient movement and mutual aid among facilities and emergency medical services",
+      "Priority access arrangements with authorities for health-related transport during emergencies"
+    ],
+    "dependsOnIds": ["infra-electricity", "infra-telecommunications", "infra-chemical-manufacturing", "infra-government-services", "infra-financial-services"],
+    "domainIds": ["d22", "d14", "d25", "d21"],
+    "referenceIds": ["ref-sys-fema-community-lifelines", "ref-sys-aspr-tracie"]
+  },
+  {
+    "id": "infra-pharmaceutical-manufacturing",
+    "name": "Pharmaceutical manufacturing",
+    "whatHealthcareNeeds": "A steady supply of medicines, vaccines and biological products made to consistent quality standards under good manufacturing practice. Clinical care assumes that essential medicines — including inexpensive, long-established generic products such as sterile injectables and intravenous fluids — will be available in the required strengths and forms when needed.",
+    "dependentFunctions": [
+      "Inpatient medication therapy, including anaesthesia, critical care, antimicrobial and oncology treatment",
+      "Outpatient dispensing by retail, mail-order and specialty pharmacies",
+      "Vaccination programmes",
+      "Intravenous fluid and parenteral nutrition therapy",
+      "Clinical trials, which depend on investigational and comparator product supply"
+    ],
+    "failureEffects": [
+      "Medicine shortages force substitution, rationing by clinical priority or postponement of treatment",
+      "Substitute products with unfamiliar concentrations or packaging increase the risk of medication error",
+      "Staff time is diverted to sourcing alternatives and updating orders, pump libraries and dispensing systems",
+      "Quality failures can lead to recalls that remove product already in the supply chain"
+    ],
+    "resilienceMeasures": [
+      "Manufacturing redundancy: more than one qualified production site and supplier for essential products",
+      "Diversified sourcing of active pharmaceutical ingredients and key starting materials",
+      "Buffer inventory at manufacturer, distributor and hospital levels for critical medicines",
+      "Early notification of anticipated supply interruptions to regulators and customers, and published shortage information",
+      "Institutional shortage management: clinical prioritisation, approved therapeutic alternatives and coordinated updates to order sets and device drug libraries",
+      "Quality management systems that emphasise sustained manufacturing reliability, since quality problems are a frequent origin of shortages"
+    ],
+    "dependsOnIds": ["infra-chemical-manufacturing", "infra-electricity", "infra-water-and-wastewater", "infra-transportation", "infra-government-services", "infra-financial-services"],
+    "domainIds": ["d25", "d22", "d01", "d30"],
+    "referenceIds": ["ref-sys-fda-drug-shortages", "ref-sys-cisa-hph-sector"]
+  },
+  {
+    "id": "infra-chemical-manufacturing",
+    "name": "Chemical manufacturing",
+    "whatHealthcareNeeds": "Industrial and specialty chemicals that are inputs to almost everything healthcare consumes: starting materials and solvents for medicines, medical gases such as oxygen, disinfectants and sterilants, laboratory reagents, water-treatment chemicals, and the polymers from which gloves, tubing, syringes, bags and packaging are made.",
+    "dependentFunctions": [
+      "Supply of medical oxygen and other medical gases",
+      "Cleaning, disinfection and sterilisation of instruments, surfaces and devices",
+      "Laboratory testing, which depends on reagents and quality-control materials",
+      "Manufacture of medicines and of single-use plastic medical products",
+      "Treatment of drinking water and of dialysis water",
+      "Diagnostic imaging that uses contrast agents"
+    ],
+    "failureEffects": [
+      "Shortages of raw materials propagate into shortages of medicines, reagents and disposable devices",
+      "Limited supply of disinfectants or sterilants constrains procedural capacity and infection control",
+      "Interruption of medical gas supply directly affects respiratory support",
+      "Shortage of a reagent or contrast agent can restrict the availability of specific diagnostic tests"
+    ],
+    "resilienceMeasures": [
+      "Qualification of alternative products and suppliers in advance for critical chemicals and consumables",
+      "On-site bulk storage with reserve supply for medical gases, and monitored reorder levels",
+      "Conservation protocols that prioritise use when supply is restricted",
+      "Supply-chain mapping to identify inputs that come from a single source or region",
+      "Standardised substitution processes that include safety and compatibility review",
+      "Collaboration with distributors and group purchasing organisations on allocation during shortages"
+    ],
+    "dependsOnIds": ["infra-electricity", "infra-water-and-wastewater", "infra-transportation", "infra-government-services"],
+    "domainIds": ["d22", "d25", "d06", "d11"],
+    "referenceIds": ["ref-sys-cisa-hph-sector", "ref-sys-fda-drug-shortages"]
+  },
+  {
+    "id": "infra-medical-equipment-manufacturing",
+    "name": "Medical equipment manufacturing",
+    "whatHealthcareNeeds": "Production and lifetime support of medical devices and equipment, from single-use consumables and personal protective equipment to infusion pumps, ventilators, monitors, imaging systems and implants. Healthcare needs not only the initial product but replacement parts, consumables matched to specific devices, servicing, and software and security updates for the life of the equipment.",
+    "dependentFunctions": [
+      "Diagnostic imaging, patient monitoring and laboratory analysis",
+      "Life support and therapy delivery, including ventilation, infusion and dialysis",
+      "Surgical and interventional procedures that depend on instruments, implants and disposables",
+      "Infection prevention through personal protective equipment and sterile single-use items",
+      "Clinical engineering maintenance, calibration and repair",
+      "Ongoing software updates and cybersecurity patching of networked devices"
+    ],
+    "failureEffects": [
+      "Shortages of device-specific consumables can idle otherwise functional equipment",
+      "Lack of parts or service extends equipment downtime and reduces diagnostic or treatment capacity",
+      "Recalls or safety corrections require devices to be located, removed or modified, disrupting care",
+      "Surges in demand for items such as protective equipment exceed production capacity, forcing conservation",
+      "Devices that no longer receive software support accumulate unaddressed security and safety issues"
+    ],
+    "resilienceMeasures": [
+      "A current inventory of equipment, including model, location, software version and support status",
+      "Preventive maintenance programmes and service agreements with defined response times",
+      "Standardisation of device models where appropriate, balanced against over-dependence on one manufacturer",
+      "Stock of critical spare parts and consumables, and loan or rental arrangements for essential equipment",
+      "Recall and safety-notice management processes that can identify affected devices quickly",
+      "Procurement requirements covering long-term support, security updates and component transparency",
+      "Contingency plans for alternative devices or procedures, with staff trained on the alternatives"
+    ],
+    "dependsOnIds": ["infra-chemical-manufacturing", "infra-electricity", "infra-transportation", "infra-telecommunications", "infra-government-services", "infra-financial-services"],
+    "domainIds": ["d11", "d12", "d22", "d29", "d30"],
+    "referenceIds": ["ref-sys-fda-medical-devices", "ref-sys-cisa-hph-sector"]
+  },
+  {
+    "id": "infra-financial-services",
+    "name": "Financial services",
+    "whatHealthcareNeeds": "Banking, payment and insurance-transaction infrastructure that moves money and the associated information between patients, providers, payers, suppliers and employees. Provider organisations typically operate with limited cash reserves relative to their costs, so they depend on timely claim payment, electronic funds transfer, access to credit and reliable payroll processing.",
+    "dependentFunctions": [
+      "Claims submission, adjudication and payment between providers and payers",
+      "Electronic funds transfer and remittance posting",
+      "Eligibility verification and prior authorisation transactions that precede care",
+      "Payroll for the healthcare workforce",
+      "Payment of suppliers for medicines, devices and services",
+      "Patient payments, including card processing at the point of service and pharmacy counter"
+    ],
+    "failureEffects": [
+      "Interruption of claims or payment processing reduces provider cash flow, with smaller organisations least able to absorb delay",
+      "Inability to verify coverage or process pharmacy claims can delay patients' access to prescriptions and services",
+      "Suppliers that are not paid may restrict deliveries, linking financial disruption to physical supply",
+      "Payroll disruption affects workforce stability",
+      "Manual workarounds increase administrative workload and the later burden of reconciliation"
+    ],
+    "resilienceMeasures": [
+      "Cash reserves and pre-arranged lines of credit sized to cover a plausible interruption in receipts",
+      "Alternative submission routes, such as a secondary clearinghouse connection or direct payer portals",
+      "Documented manual procedures for eligibility checks, claim holding and later batch submission",
+      "Contingency arrangements with payers, such as advance or periodic interim payments during prolonged disruption",
+      "Assessment of concentration risk in financial and transaction intermediaries as part of vendor risk management",
+      "Reconciliation plans to restore accurate accounts after systems return"
+    ],
+    "dependsOnIds": ["infra-telecommunications", "infra-cloud-computing", "infra-electricity", "infra-government-services"],
+    "domainIds": ["d23", "d24", "d25", "d29"],
+    "referenceIds": ["ref-sys-cisa-hph-sector", "ref-sys-nist-csf"]
+  },
+  {
+    "id": "infra-food-supply",
+    "name": "Food supply",
+    "whatHealthcareNeeds": "Safe, reliable food and nutrition supply for inpatients, residents of long-term care facilities and staff, including therapeutic diets, texture-modified meals, infant formula and enteral nutrition products. More broadly, the health of the population depends on access to sufficient, safe and nutritious food.",
+    "dependentFunctions": [
+      "Inpatient meals, including medically prescribed therapeutic and allergen-controlled diets",
+      "Enteral (tube) feeding and specialised nutrition products",
+      "Infant feeding in maternity and neonatal units",
+      "Meals for residents of long-term care and for staff during extended operations",
+      "Community nutrition and meal-delivery programmes for older and medically vulnerable people",
+      "Management of diet-related chronic conditions in the population"
+    ],
+    "failureEffects": [
+      "Inability to provide appropriate nutrition slows recovery and is particularly serious for patients who depend on specialised formulas",
+      "Foodborne contamination can cause outbreaks among patients who are already vulnerable",
+      "Shortage of a specialised nutrition product may leave few or no clinically equivalent alternatives",
+      "Community food insecurity worsens control of chronic disease and increases demand for healthcare"
+    ],
+    "resilienceMeasures": [
+      "On-site reserves of food and drinking water sufficient for a defined period, including items needing no cooking or refrigeration",
+      "More than one food supplier and emergency supply agreements",
+      "Food safety management, temperature monitoring and backup refrigeration",
+      "Identified clinical alternatives for specialised nutrition products, agreed in advance by dietitians and clinicians",
+      "Emergency menus that can be prepared with reduced utilities and staff",
+      "Links with community organisations to maintain nutrition support for vulnerable people during disruptions"
+    ],
+    "dependsOnIds": ["infra-transportation", "infra-water-and-wastewater", "infra-electricity", "infra-chemical-manufacturing", "infra-government-services"],
+    "domainIds": ["d27", "d28", "d22", "d26"],
+    "referenceIds": ["ref-sys-fema-community-lifelines", "ref-sys-aspr-tracie"]
+  },
+  {
+    "id": "infra-emergency-services",
+    "name": "Emergency services",
+    "whatHealthcareNeeds": "Emergency call handling and dispatch, emergency medical services, fire and rescue, law enforcement and emergency management. These services bring patients to care, begin treatment before arrival, give receiving hospitals advance notice, protect facilities and staff, and coordinate the wider response when an incident exceeds a single organisation's capacity.",
+    "dependentFunctions": [
+      "Pre-hospital emergency care and transport to an appropriate facility",
+      "Pre-arrival notification for time-critical conditions such as major trauma, stroke and heart attack",
+      "Inter-facility transfer of critically ill patients",
+      "Fire protection, hazardous-materials response and facility evacuation support",
+      "Security and public safety at healthcare facilities",
+      "Coordination of mass-casualty incidents and regional distribution of patients"
+    ],
+    "failureEffects": [
+      "Longer response and transport times delay treatment for time-critical conditions",
+      "Loss of pre-arrival notification reduces a hospital's ability to prepare teams and resources",
+      "Without coordination, patients in a large incident concentrate at the nearest facilities while others have unused capacity",
+      "A facility that must evacuate has limited means to move patients safely"
+    ],
+    "resilienceMeasures": [
+      "Mutual-aid agreements among emergency medical services, hospitals and neighbouring jurisdictions",
+      "Regional healthcare coalitions and shared situational awareness of hospital capacity",
+      "Interoperable and backup communication methods between field crews, dispatch and hospitals",
+      "Hospital incident command structures and regularly exercised mass-casualty and evacuation plans",
+      "Protocols for patient distribution and for diverting ambulances in a coordinated rather than unilateral way",
+      "After-action review and joint training across agencies"
+    ],
+    "dependsOnIds": ["infra-telecommunications", "infra-transportation", "infra-electricity", "infra-government-services"],
+    "domainIds": ["d14", "d21", "d26", "d29"],
+    "referenceIds": ["ref-sys-aspr-tracie", "ref-sys-fema-community-lifelines", "ref-sys-cms-emergency-preparedness"]
+  },
+  {
+    "id": "infra-government-services",
+    "name": "Government services",
+    "whatHealthcareNeeds": "Functioning public institutions that regulate, finance, license, inspect and coordinate the health system and that provide public health services. Healthcare depends on government for product authorisation, professional licensure, public insurance payment, disease surveillance, vital records, emergency declarations and the legal framework within which organisations operate. Specific agencies and powers vary by country and, within federal systems, by level of government.",
+    "dependentFunctions": [
+      "Authorisation and safety oversight of medicines, devices and laboratory tests",
+      "Payment for care through public insurance programmes",
+      "Licensure of professionals and certification or inspection of facilities",
+      "Public health surveillance, laboratory reference services and outbreak response",
+      "Emergency declarations, regulatory flexibilities and resource coordination during disasters",
+      "Maintenance of identifiers, code sets, vital records and published public data"
+    ],
+    "failureEffects": [
+      "Delays in public programme payment strain provider cash flow",
+      "Slower licensure, inspection or product review delays workforce entry and availability of new products",
+      "Reduced surveillance and reporting capacity delays detection of outbreaks and safety signals",
+      "Weak coordination in an emergency leads to duplicated effort and unequal distribution of scarce resources"
+    ],
+    "resilienceMeasures": [
+      "Continuity-of-operations planning that identifies essential government functions and maintains them during disruption",
+      "Pre-defined emergency authorities and waiver mechanisms that can be activated quickly",
+      "Redundant and modernised public health data systems with automated electronic reporting from providers and laboratories",
+      "Regular joint exercises between public agencies and healthcare organisations",
+      "Strategic reserves of selected medical countermeasures and supplies",
+      "Clear, pre-established communication channels to providers and the public"
+    ],
+    "dependsOnIds": ["infra-electricity", "infra-telecommunications", "infra-cloud-computing", "infra-financial-services"],
+    "domainIds": ["d30", "d26", "d24", "d29"],
+    "referenceIds": ["ref-sys-cisa-hph-sector", "ref-sys-cms-emergency-preparedness", "ref-sys-fema-community-lifelines"]
+  }
+]

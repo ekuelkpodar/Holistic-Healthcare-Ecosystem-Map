@@ -1,0 +1,98 @@
+{
+  "id": "d10",
+  "summary": "Virtual healthcare delivers clinical services at a distance through live video and audio visits, asynchronous exchanges, clinician-to-clinician consultation, in-hospital virtual nursing, home-based acute care, software-based symptom assessment and digital therapeutics. Understanding it requires separating general wellness apps, clinical services delivered through software, and regulated medical software.",
+  "relatedDomainIds": ["d13", "d07", "d08", "d16", "d17", "d27", "d28", "d14", "d30"],
+  "technologyIds": [
+    "tech-natural-language-processing",
+    "tech-large-language-models",
+    "tech-machine-learning",
+    "tech-bayesian-modeling",
+    "tech-computer-vision",
+    "tech-distributed-systems"
+  ],
+  "stakeholderIds": [
+    "stk-patients-and-caregivers",
+    "stk-physicians",
+    "stk-nurses",
+    "stk-hospitals",
+    "stk-primary-care-clinics",
+    "stk-digital-health-companies",
+    "stk-commercial-insurers",
+    "stk-government-insurance-programs",
+    "stk-employers",
+    "stk-fda",
+    "stk-cms"
+  ],
+  "companyIds": [
+    "co-teladoc-health",
+    "co-amwell",
+    "co-included-health",
+    "co-talkspace",
+    "co-lyra-health",
+    "co-omada-health",
+    "co-hinge-health",
+    "co-sword-health",
+    "co-doximity",
+    "co-epic-systems"
+  ],
+  "standardIds": ["std-hl7-fhir", "std-smart-on-fhir", "std-c-cda", "std-ncpdp-script", "std-snomed-ct", "std-icd-10-cm", "std-cpt"],
+  "datasetIds": ["ds-cms-open-data", "ds-medicare-public-use-files", "ds-clinicaltrials-gov"],
+  "regulationIds": [
+    "reg-hipaa-privacy-rule",
+    "reg-hipaa-security-rule",
+    "reg-fda-medical-device-oversight",
+    "reg-samd",
+    "reg-fda-cds-guidance",
+    "reg-eu-mdr",
+    "reg-gdpr",
+    "reg-imdrf",
+    "reg-who-digital-health"
+  ],
+  "workflowIds": ["wf-patient-care-journey", "wf-electronic-prescription-lifecycle", "wf-healthcare-data-exchange"],
+  "keyTakeaways": [
+    "Virtual care is defined by a change of place and timing, not by one technology: synchronous visits, asynchronous store-and-forward, remote monitoring, remote triage, home-based acute care and software-delivered treatment are distinct modalities.",
+    "A wellness app, a telehealth visit and regulated medical software are different things: wellness products make no disease claims, clinical services are governed by professional licensure and standard of care, and medical software is governed by device regulation.",
+    "Regulatory category follows intended use and claims rather than the underlying code, so the same algorithm can be a wellness feature in one product and a medical device in another.",
+    "In the United States, the patient's physical location at the time of the visit generally determines which state license and which rules apply to the clinician.",
+    "Independent evaluations of symptom checkers have found variable diagnostic and triage accuracy, so such tools need validation before being relied on for clinical decisions.",
+    "Access benefits are uneven: broadband, devices, privacy at home and digital literacy all shape who can actually use virtual care."
+  ],
+  "keyTerms": [
+    { "term": "Synchronous telehealth", "definition": "Real-time interaction between a patient and a clinician by video or audio, as opposed to messages or data reviewed later." },
+    { "term": "Store-and-forward", "definition": "An asynchronous care model in which images, recordings or structured answers are captured, transmitted and reviewed by a clinician at a later time." },
+    { "term": "Originating site", "definition": "In US payment policy, the location of the patient at the time a telehealth service is delivered; the clinician's location is called the distant site." },
+    { "term": "General wellness product", "definition": "A low-risk product intended only to maintain or encourage general health or healthy activity, making no claims to diagnose or treat disease, which FDA policy generally does not subject to device requirements." },
+    { "term": "Software as a Medical Device", "definition": "Software intended for one or more medical purposes that performs those purposes without being part of a hardware medical device; abbreviated SaMD." },
+    { "term": "Hospital at home", "definition": "A care model that delivers inpatient-level acute care in the patient's residence, combining in-person visits, remote monitoring and virtual clinician contact." },
+    { "term": "Enforcement discretion", "definition": "A regulator's stated policy of not enforcing certain requirements for a defined category of products, even though the products may technically meet the legal definition of a regulated item." },
+    { "term": "Virtual-first care", "definition": "A care model in which the default initial contact is remote, with in-person visits arranged only when the clinical situation requires examination, testing or procedures." }
+  ],
+  "knowledgeChecks": [
+    {
+      "question": "A smartphone app tracks steps and offers general sleep-hygiene tips, making no claims about any disease. How is it best categorized?",
+      "options": ["Regulated Software as a Medical Device", "A general wellness product", "A clinical telehealth service", "A prescription digital therapeutic"],
+      "answerIndex": 1,
+      "explanation": "It is intended only to encourage general health and makes no disease claims, which places it in the low-risk general wellness category rather than medical device software or a clinical service."
+    },
+    {
+      "question": "What principally determines whether a piece of health software is regulated as a medical device?",
+      "options": ["The programming language it is written in", "Whether it runs on a phone or in the cloud", "Its intended use and the claims made for it", "Whether it uses machine learning"],
+      "answerIndex": 2,
+      "explanation": "Device status follows intended use: software intended to diagnose, treat, mitigate or prevent disease is a device regardless of platform or technique."
+    },
+    {
+      "question": "Which of the following is an example of asynchronous (store-and-forward) care?",
+      "options": ["A live video visit with a psychiatrist", "A telephone consultation with a nurse", "A patient uploads photos of a skin lesion that a dermatologist reviews the next day", "A tele-ICU physician watching live monitors"],
+      "answerIndex": 2,
+      "explanation": "Store-and-forward separates data capture from review in time; the other options are real-time interactions."
+    },
+    {
+      "question": "In a telehealth video visit delivered by a hospital, what is the video platform's role from a regulatory perspective?",
+      "options": ["It is the party practicing medicine", "It is a communication tool; the clinician and organization are accountable for the care", "It is always a class III medical device", "It replaces the need for clinician licensure"],
+      "answerIndex": 1,
+      "explanation": "A telehealth visit is a clinical service. Professional licensure and standard-of-care rules apply to the clinician and organization; a general-purpose video tool is not itself a medical device."
+    }
+  ],
+  "reviewStatus": "ai-drafted-unreviewed",
+  "lastReviewedAt": null
+}

@@ -1,0 +1,78 @@
+{
+  "id": "d19",
+  "summary": "Biomedical knowledge engineering turns medical and biological knowledge into computable form using identifiers, ontologies, terminologies, mappings and knowledge graphs, built on RDF, OWL and SPARQL and on curated vocabularies such as SNOMED CT, LOINC, RxNorm, UMLS, MONDO, HPO, GO and ChEBI.",
+  "relatedDomainIds": ["d04", "d01", "d02", "d07", "d16", "d17", "d18", "d08", "d23"],
+  "technologyIds": [
+    "tech-knowledge-graphs",
+    "tech-semantic-reasoning",
+    "tech-information-retrieval",
+    "tech-graphrag",
+    "tech-retrieval-augmented-generation",
+    "tech-natural-language-processing",
+    "tech-graph-neural-networks",
+    "tech-large-language-models",
+    "tech-network-science"
+  ],
+  "stakeholderIds": [
+    "stk-nih",
+    "stk-academic-research-institutions",
+    "stk-academic-medical-centers",
+    "stk-hospitals",
+    "stk-ehr-vendors",
+    "stk-diagnostic-laboratories",
+    "stk-pharmaceutical-manufacturers",
+    "stk-biotechnology-companies",
+    "stk-astp-onc"
+  ],
+  "companyIds": ["co-palantir", "co-datavant", "co-intersystems", "co-microsoft", "co-google-cloud", "co-amazon-web-services"],
+  "standardIds": ["std-rdf", "std-owl", "std-sparql", "std-snomed-ct", "std-loinc", "std-rxnorm", "std-icd-10-cm", "std-omop-cdm", "std-hl7-fhir", "std-uscdi"],
+  "datasetIds": ["ds-mondo", "ds-hpo", "ds-gene-ontology", "ds-umls", "ds-open-targets", "ds-reactome", "ds-string", "ds-chembl", "ds-pubmed", "ds-europe-pmc", "ds-omop-cdm-docs"],
+  "regulationIds": ["reg-fda-cds-guidance", "reg-hipaa-privacy-rule", "reg-gdpr", "reg-cms-administrative-simplification", "reg-nist-ai-rmf"],
+  "workflowIds": ["wf-drug-discovery-lifecycle", "wf-laboratory-testing-lifecycle", "wf-electronic-prescription-lifecycle", "wf-healthcare-data-exchange"],
+  "keyTakeaways": [
+    "RDF represents knowledge as subject-predicate-object triples with global identifiers, OWL adds logical definitions that a reasoner can classify and check, and SPARQL queries the resulting graph by pattern matching.",
+    "Clinical content is divided mainly among SNOMED CT (findings and procedures), LOINC (tests and observations) and RxNorm (US clinical drugs), while the UMLS links many vocabularies under shared concept identifiers.",
+    "Open scientific ontologies such as GO, HPO, MONDO and ChEBI support data annotation, enrichment analysis and phenotype-driven diagnosis, and are coordinated through OBO Foundry principles.",
+    "Every terminology has its own licence: some are openly licensed, LOINC and HPO are free with conditions, UMLS requires a licence agreement, and SNOMED CT is free only within member countries, so licensing constrains what can be redistributed.",
+    "Entity resolution and terminology alignment determine the quality of any knowledge graph; inexact mappings and merged or split entities silently create or hide relationships.",
+    "Link prediction and GraphRAG outputs are hypotheses grounded in curated data, not validated findings, and inherit the biases and gaps of the underlying sources."
+  ],
+  "keyTerms": [
+    { "term": "Ontology", "definition": "A formal, machine-readable specification of the classes of things in a domain and the logical relationships among them, enabling automated classification and consistency checking." },
+    { "term": "Knowledge graph", "definition": "A network of entities represented as nodes and typed relationships represented as edges, usually integrating facts from multiple sources with recorded provenance." },
+    { "term": "Resource Description Framework", "definition": "A W3C data model that expresses information as subject-predicate-object triples whose elements are named by global identifiers, so that independently created datasets can be merged." },
+    { "term": "SPARQL", "definition": "The W3C query language for RDF data, in which a query is a graph pattern containing variables and the result is every set of values that makes the pattern match." },
+    { "term": "Terminology alignment", "definition": "The process of recording how concepts in one vocabulary correspond to concepts in another, labelling each correspondence as exact, broader, narrower or related." },
+    { "term": "SHACL", "definition": "The Shapes Constraint Language, a W3C standard for validating that an RDF graph conforms to stated structural constraints such as required properties and allowed value types." },
+    { "term": "Annotation", "definition": "An assertion that links a data item, such as a gene product or a patient record, to an ontology term, usually with a reference to the supporting evidence." },
+    { "term": "Triple store", "definition": "A database designed to store RDF triples and answer SPARQL queries over them, often with support for inference based on RDFS or OWL semantics." }
+  ],
+  "knowledgeChecks": [
+    {
+      "question": "Under OWL's open-world assumption, what does the absence of a statement from an ontology mean?",
+      "options": ["The statement is false", "The statement is unknown", "The ontology is inconsistent", "The statement is deprecated"],
+      "answerIndex": 1,
+      "explanation": "OWL treats missing information as unknown rather than false. Closed-world validation, such as checking that a required field is present, is typically done with SHACL instead."
+    },
+    {
+      "question": "Which terminology is designed primarily to identify laboratory tests and clinical observations?",
+      "options": ["RxNorm", "Gene Ontology", "LOINC", "ChEBI"],
+      "answerIndex": 2,
+      "explanation": "LOINC names observations using parts such as component, property, timing, system, scale and method. RxNorm covers clinical drugs, GO covers gene product function and ChEBI covers chemical entities."
+    },
+    {
+      "question": "Why can a knowledge graph that embeds SNOMED CT content not simply be published as an open dataset?",
+      "options": ["SNOMED CT cannot be represented in RDF", "SNOMED CT is licensed, with free use limited to member countries and affiliate licence holders", "SNOMED CT contains patient data", "SNOMED CT has no stable identifiers"],
+      "answerIndex": 1,
+      "explanation": "SNOMED CT is proprietary content owned by SNOMED International. Redistribution is governed by its licence, so derived products that include its content inherit those restrictions."
+    },
+    {
+      "question": "A link-prediction model assigns a high score to an edge between an existing drug and a disease. What is the appropriate interpretation?",
+      "options": ["The drug is proven to treat the disease", "The drug is approved for the disease", "The edge resembles known edges and is a hypothesis needing experimental and clinical validation", "The disease is caused by the drug"],
+      "answerIndex": 2,
+      "explanation": "Link prediction reflects statistical patterns in the graph, including its biases. It prioritises candidates for study and does not establish mechanism, efficacy or regulatory status."
+    }
+  ],
+  "reviewStatus": "ai-drafted-unreviewed",
+  "lastReviewedAt": null
+}

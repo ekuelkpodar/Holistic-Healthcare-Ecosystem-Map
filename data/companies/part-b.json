@@ -1,0 +1,3755 @@
+[
+  {
+    "id": "co-pfizer",
+    "name": "Pfizer",
+    "website": "https://www.pfizer.com",
+    "description": "Pfizer is a research-based biopharmaceutical company that discovers, develops, manufactures and markets prescription medicines and vaccines. Its work spans oncology, vaccines, internal medicine, inflammation and immunology, and anti-infectives, and it runs large global clinical trial programmes and manufacturing networks. Pfizer co-developed the Comirnaty mRNA COVID-19 vaccine with BioNTech and expanded its oncology portfolio, particularly antibody-drug conjugates, through its acquisition of Seagen. The company sells mainly through wholesalers, pharmacies, hospitals and government purchasers.",
+    "headquarters": "New York, New York, USA",
+    "segments": [
+      "Pharmaceutical research",
+      "Biotechnology"
+    ],
+    "products": [
+      "Prescription medicines in oncology, internal medicine, immunology and anti-infectives",
+      "Vaccines (e.g. the Prevnar pneumococcal vaccine family; Comirnaty, with BioNTech)",
+      "Paxlovid (COVID-19 oral antiviral)",
+      "Eliquis (anticoagulant, in alliance with Bristol Myers Squibb)"
+    ],
+    "targetCustomers": [
+      "Physicians and other prescribers",
+      "Hospitals and health systems",
+      "Pharmacies and wholesalers",
+      "Government and private payers",
+      "Patients"
+    ],
+    "domainIds": [
+      "d01",
+      "d05",
+      "d25",
+      "d30"
+    ],
+    "technologies": [
+      "Small-molecule drug discovery",
+      "mRNA vaccines",
+      "Antibody-drug conjugates",
+      "Biologics manufacturing"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: PFE",
+    "relatedCompanyIds": [
+      "co-biontech",
+      "co-bristol-myers-squibb",
+      "co-merck-and-co",
+      "co-moderna"
+    ],
+    "sourceUrls": [
+      "https://www.pfizer.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-unreachable",
+    "notes": "Listing and portfolio details reflect the author's knowledge as of 2025; pipelines, marketed products and corporate structure change frequently."
+  },
+  {
+    "id": "co-novartis",
+    "name": "Novartis",
+    "website": "https://www.novartis.com",
+    "description": "Novartis is a Swiss pharmaceutical company focused on innovative prescription medicines after separating its Alcon eye-care business and its Sandoz generics and biosimilars business into independent companies. Its research concentrates on cardiovascular-renal-metabolic disease, immunology, neuroscience and oncology, and it invests in several technology platforms beyond conventional chemistry and biologics, including gene therapy, radioligand therapy and small interfering RNA. Novartis conducts discovery research through its biomedical research organization and runs global clinical development and manufacturing operations.",
+    "headquarters": "Basel, Switzerland",
+    "segments": [
+      "Pharmaceutical research",
+      "Biotechnology"
+    ],
+    "products": [
+      "Prescription medicines in cardiovascular, immunology, neuroscience and oncology (e.g. Entresto, Cosentyx, Kisqali)",
+      "Radioligand therapies (e.g. Pluvicto)",
+      "Gene therapy (Zolgensma)",
+      "Leqvio (inclisiran, siRNA licensed from Alnylam)"
+    ],
+    "targetCustomers": [
+      "Physicians and other prescribers",
+      "Hospitals and health systems",
+      "Pharmacies and wholesalers",
+      "Government and private payers",
+      "Patients"
+    ],
+    "domainIds": [
+      "d01",
+      "d05",
+      "d25",
+      "d30"
+    ],
+    "technologies": [
+      "Radioligand therapy",
+      "Gene therapy (AAV vectors)",
+      "siRNA therapeutics",
+      "Small molecules and biologics"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "SIX: NOVN; NYSE: NVS",
+    "relatedCompanyIds": [
+      "co-alnylam-pharmaceuticals",
+      "co-isomorphic-labs",
+      "co-roche",
+      "co-pfizer"
+    ],
+    "sourceUrls": [
+      "https://www.novartis.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Listing and portfolio details reflect the author's knowledge as of 2025; pipelines, marketed products and corporate structure change frequently."
+  },
+  {
+    "id": "co-merck-and-co",
+    "name": "Merck & Co.",
+    "website": "https://www.merck.com",
+    "description": "Merck & Co., known as MSD outside the United States and Canada, is a research-based pharmaceutical company that develops prescription medicines, vaccines and animal health products. Its human health business is concentrated in oncology, vaccines, infectious disease and cardiometabolic disease; the anti-PD-1 immunotherapy Keytruda (pembrolizumab) and the Gardasil human papillomavirus vaccine are among its best-known products. It is a separate company from Germany's Merck KGaA. Merck runs extensive clinical trial programmes, including many combination studies in oncology.",
+    "headquarters": "Rahway, New Jersey, USA",
+    "segments": [
+      "Pharmaceutical research",
+      "Biotechnology"
+    ],
+    "products": [
+      "Keytruda (pembrolizumab, oncology immunotherapy)",
+      "Gardasil (HPV vaccine) and other vaccines",
+      "Medicines for cardiometabolic, infectious and pulmonary disease",
+      "Animal health medicines and vaccines"
+    ],
+    "targetCustomers": [
+      "Physicians and other prescribers",
+      "Hospitals and health systems",
+      "Pharmacies and wholesalers",
+      "Government and private payers",
+      "Patients",
+      "Veterinarians and livestock producers"
+    ],
+    "domainIds": [
+      "d01",
+      "d05",
+      "d25",
+      "d30"
+    ],
+    "technologies": [
+      "Monoclonal antibodies (checkpoint inhibitors)",
+      "Vaccines",
+      "Small-molecule drug discovery"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: MRK",
+    "relatedCompanyIds": [
+      "co-pfizer",
+      "co-bristol-myers-squibb",
+      "co-moderna",
+      "co-gsk"
+    ],
+    "sourceUrls": [
+      "https://www.merck.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Listing and portfolio details reflect the author's knowledge as of 2025; pipelines, marketed products and corporate structure change frequently."
+  },
+  {
+    "id": "co-astrazeneca",
+    "name": "AstraZeneca",
+    "website": "https://www.astrazeneca.com",
+    "description": "AstraZeneca is an Anglo-Swedish biopharmaceutical company that discovers, develops and sells prescription medicines in oncology, cardiovascular, renal and metabolic disease, respiratory and immunology, vaccines and immune therapies, and rare disease (through its Alexion unit). It has a large oncology portfolio including targeted therapies, immunotherapies and antibody-drug conjugates developed with Daiichi Sankyo, and it has publicly described broad use of data science and artificial intelligence in research and development. Strategic research centres are located in the United Kingdom, Sweden and the United States.",
+    "headquarters": "Cambridge, United Kingdom",
+    "segments": [
+      "Pharmaceutical research",
+      "Biotechnology"
+    ],
+    "products": [
+      "Oncology medicines (e.g. Tagrisso, Imfinzi, Calquence; Enhertu with Daiichi Sankyo)",
+      "Cardiovascular, renal and metabolic medicines (e.g. Farxiga)",
+      "Respiratory and immunology medicines",
+      "Rare disease medicines (Alexion)"
+    ],
+    "targetCustomers": [
+      "Physicians and other prescribers",
+      "Hospitals and health systems",
+      "Pharmacies and wholesalers",
+      "Government and private payers",
+      "Patients"
+    ],
+    "domainIds": [
+      "d01",
+      "d05",
+      "d25",
+      "d30"
+    ],
+    "technologies": [
+      "Antibody-drug conjugates",
+      "Targeted small molecules",
+      "Monoclonal antibodies",
+      "AI-assisted drug discovery"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "LSE: AZN",
+    "relatedCompanyIds": [
+      "co-gsk",
+      "co-pfizer",
+      "co-merck-and-co",
+      "co-novartis"
+    ],
+    "sourceUrls": [
+      "https://www.astrazeneca.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Listing and portfolio details reflect the author's knowledge as of 2025; pipelines, marketed products and corporate structure change frequently. AstraZeneca is also listed in Stockholm and the United States; the form of its US listing was being changed around 2025-2026 and should be checked."
+  },
+  {
+    "id": "co-eli-lilly-and-company",
+    "name": "Eli Lilly and Company",
+    "website": "https://www.lilly.com",
+    "description": "Eli Lilly and Company is a research-based pharmaceutical company with major franchises in diabetes and obesity, oncology, immunology and neuroscience. Its incretin-based medicine tirzepatide is marketed as Mounjaro for type 2 diabetes and Zepbound for chronic weight management, and it has a long history in insulin manufacturing. Lilly also markets an amyloid-targeting antibody for early Alzheimer's disease and has made substantial investments in manufacturing capacity and in external technology partnerships, including collaborations on AI-based drug discovery.",
+    "headquarters": "Indianapolis, Indiana, USA",
+    "segments": [
+      "Pharmaceutical research",
+      "Biotechnology"
+    ],
+    "products": [
+      "Mounjaro and Zepbound (tirzepatide)",
+      "Trulicity (dulaglutide) and insulin products (e.g. Humalog)",
+      "Oncology medicines (e.g. Verzenio)",
+      "Immunology and neuroscience medicines (e.g. Taltz, Kisunla)"
+    ],
+    "targetCustomers": [
+      "Physicians and other prescribers",
+      "Hospitals and health systems",
+      "Pharmacies and wholesalers",
+      "Government and private payers",
+      "Patients"
+    ],
+    "domainIds": [
+      "d01",
+      "d05",
+      "d25",
+      "d27"
+    ],
+    "technologies": [
+      "Peptide therapeutics (incretin agonists)",
+      "Monoclonal antibodies",
+      "Small-molecule drug discovery"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: LLY",
+    "relatedCompanyIds": [
+      "co-novo-nordisk",
+      "co-isomorphic-labs",
+      "co-pfizer",
+      "co-sanofi"
+    ],
+    "sourceUrls": [
+      "https://www.lilly.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-unreachable",
+    "notes": "Listing and portfolio details reflect the author's knowledge as of 2025; pipelines, marketed products and corporate structure change frequently."
+  },
+  {
+    "id": "co-novo-nordisk",
+    "name": "Novo Nordisk",
+    "website": "https://www.novonordisk.com",
+    "description": "Novo Nordisk is a Danish pharmaceutical company specializing in diabetes, obesity and rare blood and endocrine disorders. It is one of the principal manufacturers of insulin and of GLP-1 receptor agonists: semaglutide is marketed as Ozempic and Rybelsus for type 2 diabetes and as Wegovy for chronic weight management. The company's controlling shareholder is Novo Holdings, the investment arm of the Novo Nordisk Foundation. Novo Nordisk operates large-scale peptide and biologics manufacturing and injection-device production alongside its research and clinical development organization.",
+    "headquarters": "Bagsværd, Denmark",
+    "segments": [
+      "Pharmaceutical research",
+      "Biotechnology"
+    ],
+    "products": [
+      "Ozempic, Rybelsus and Wegovy (semaglutide)",
+      "Insulin products and injection pens",
+      "Rare disease medicines (haemophilia, growth disorders)"
+    ],
+    "targetCustomers": [
+      "Physicians and other prescribers",
+      "Hospitals and health systems",
+      "Pharmacies and wholesalers",
+      "Government and private payers",
+      "Patients"
+    ],
+    "domainIds": [
+      "d01",
+      "d05",
+      "d25",
+      "d27"
+    ],
+    "technologies": [
+      "Peptide therapeutics (GLP-1 receptor agonists)",
+      "Recombinant protein manufacturing",
+      "Drug-delivery pen devices"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "Nasdaq Copenhagen: NOVO B; NYSE: NVO",
+    "relatedCompanyIds": [
+      "co-eli-lilly-and-company",
+      "co-sanofi",
+      "co-astrazeneca"
+    ],
+    "sourceUrls": [
+      "https://www.novonordisk.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Listing and portfolio details reflect the author's knowledge as of 2025; pipelines, marketed products and corporate structure change frequently."
+  },
+  {
+    "id": "co-sanofi",
+    "name": "Sanofi",
+    "website": "https://www.sanofi.com",
+    "description": "Sanofi is a French healthcare company that researches, manufactures and markets prescription medicines and vaccines. Its pharmaceutical business is increasingly centred on immunology, anchored by Dupixent (dupilumab), which it develops and commercializes with Regeneron, together with rare disease, neurology, oncology and its long-standing insulin products. Its vaccines business supplies influenza, paediatric, meningitis and respiratory syncytial virus immunizations. Sanofi has separated its consumer healthcare unit, Opella, to concentrate on innovative medicines and vaccines.",
+    "headquarters": "Paris, France",
+    "segments": [
+      "Pharmaceutical research",
+      "Biotechnology"
+    ],
+    "products": [
+      "Dupixent (dupilumab, with Regeneron)",
+      "Vaccines (influenza, paediatric combinations, meningitis, RSV antibody Beyfortus with AstraZeneca)",
+      "Rare disease, neurology and oncology medicines",
+      "Insulin products (e.g. Lantus, Toujeo)"
+    ],
+    "targetCustomers": [
+      "Physicians and other prescribers",
+      "Hospitals and health systems",
+      "Pharmacies and wholesalers",
+      "Government and private payers",
+      "Patients"
+    ],
+    "domainIds": [
+      "d01",
+      "d05",
+      "d25",
+      "d26"
+    ],
+    "technologies": [
+      "Monoclonal antibodies",
+      "Vaccines",
+      "Small-molecule drug discovery"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "Euronext Paris: SAN; NASDAQ: SNY",
+    "relatedCompanyIds": [
+      "co-regeneron",
+      "co-gsk",
+      "co-novo-nordisk",
+      "co-astrazeneca"
+    ],
+    "sourceUrls": [
+      "https://www.sanofi.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Listing and portfolio details reflect the author's knowledge as of 2025; pipelines, marketed products and corporate structure change frequently."
+  },
+  {
+    "id": "co-gsk",
+    "name": "GSK",
+    "website": "https://www.gsk.com",
+    "description": "GSK (formerly GlaxoSmithKline) is a British biopharmaceutical company focused on vaccines and specialty and general medicines after demerging its consumer healthcare business as Haleon in 2022. Its research emphasizes infectious diseases, HIV (through its majority-owned ViiV Healthcare venture), respiratory and immunology, and oncology. GSK is one of the largest vaccine manufacturers, supplying shingles, respiratory syncytial virus, meningitis and paediatric vaccines, and it has stated a research strategy built around the science of the immune system and the use of human genetics and advanced technologies.",
+    "headquarters": "London, United Kingdom",
+    "segments": [
+      "Pharmaceutical research",
+      "Biotechnology"
+    ],
+    "products": [
+      "Vaccines (e.g. Shingrix, Arexvy, meningitis and paediatric vaccines)",
+      "HIV medicines (through ViiV Healthcare)",
+      "Respiratory, immunology and oncology medicines (e.g. Trelegy, Nucala)"
+    ],
+    "targetCustomers": [
+      "Physicians and other prescribers",
+      "Hospitals and health systems",
+      "Pharmacies and wholesalers",
+      "Government and private payers",
+      "Patients"
+    ],
+    "domainIds": [
+      "d01",
+      "d05",
+      "d25",
+      "d26"
+    ],
+    "technologies": [
+      "Adjuvanted recombinant vaccines",
+      "Long-acting injectable antivirals",
+      "Monoclonal antibodies"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "LSE: GSK; NYSE: GSK",
+    "relatedCompanyIds": [
+      "co-astrazeneca",
+      "co-pfizer",
+      "co-sanofi",
+      "co-merck-and-co"
+    ],
+    "sourceUrls": [
+      "https://www.gsk.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Listing and portfolio details reflect the author's knowledge as of 2025; pipelines, marketed products and corporate structure change frequently."
+  },
+  {
+    "id": "co-abbvie",
+    "name": "AbbVie",
+    "website": "https://www.abbvie.com",
+    "description": "AbbVie is a research-based biopharmaceutical company formed in 2013 when Abbott Laboratories separated its proprietary pharmaceutical business. Its portfolio is concentrated in immunology, oncology, neuroscience, eye care and aesthetics; the latter areas were expanded through its acquisition of Allergan, the maker of Botox. In immunology, AbbVie has shifted emphasis from Humira (adalimumab), which now faces biosimilar competition, to the newer medicines Skyrizi and Rinvoq. The company conducts discovery research, clinical development and biologics manufacturing internationally.",
+    "headquarters": "North Chicago, Illinois, USA",
+    "segments": [
+      "Pharmaceutical research",
+      "Biotechnology"
+    ],
+    "products": [
+      "Immunology medicines (Skyrizi, Rinvoq, Humira)",
+      "Oncology medicines (e.g. Venclexta, Imbruvica)",
+      "Neuroscience medicines (including Botox Therapeutic)",
+      "Aesthetics products (Botox Cosmetic, Juvederm fillers)"
+    ],
+    "targetCustomers": [
+      "Physicians and other prescribers",
+      "Hospitals and health systems",
+      "Pharmacies and wholesalers",
+      "Government and private payers",
+      "Patients",
+      "Aesthetic and dermatology practices"
+    ],
+    "domainIds": [
+      "d01",
+      "d05",
+      "d25",
+      "d09"
+    ],
+    "technologies": [
+      "Monoclonal antibodies",
+      "Small-molecule kinase inhibitors",
+      "Neurotoxin biologics"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: ABBV",
+    "relatedCompanyIds": [
+      "co-abbott",
+      "co-amgen",
+      "co-bristol-myers-squibb",
+      "co-johnson-and-johnson"
+    ],
+    "sourceUrls": [
+      "https://www.abbvie.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-unreachable",
+    "notes": "Listing and portfolio details reflect the author's knowledge as of 2025; pipelines, marketed products and corporate structure change frequently."
+  },
+  {
+    "id": "co-bristol-myers-squibb",
+    "name": "Bristol Myers Squibb",
+    "website": "https://www.bms.com",
+    "description": "Bristol Myers Squibb (BMS) is a biopharmaceutical company that discovers, develops and markets medicines in oncology, haematology, immunology, cardiovascular disease and neuroscience. It pioneered immune checkpoint inhibitors with Yervoy and Opdivo, markets the anticoagulant Eliquis in alliance with Pfizer, and gained a large haematology and cell therapy portfolio through its acquisition of Celgene, including chimeric antigen receptor (CAR) T-cell therapies. BMS operates cell therapy manufacturing facilities in addition to conventional small-molecule and biologics production.",
+    "headquarters": "Princeton, New Jersey, USA",
+    "segments": [
+      "Pharmaceutical research",
+      "Biotechnology"
+    ],
+    "products": [
+      "Opdivo and Yervoy (immune checkpoint inhibitors)",
+      "Eliquis (anticoagulant, with Pfizer)",
+      "Haematology medicines (e.g. Revlimid, Reblozyl)",
+      "CAR T-cell therapies (Breyanzi, Abecma)"
+    ],
+    "targetCustomers": [
+      "Physicians and other prescribers",
+      "Hospitals and health systems",
+      "Pharmacies and wholesalers",
+      "Government and private payers",
+      "Patients"
+    ],
+    "domainIds": [
+      "d01",
+      "d05",
+      "d25",
+      "d09"
+    ],
+    "technologies": [
+      "Checkpoint inhibitor antibodies",
+      "CAR T-cell therapy",
+      "Targeted protein degradation"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: BMY",
+    "relatedCompanyIds": [
+      "co-pfizer",
+      "co-merck-and-co",
+      "co-gilead-sciences",
+      "co-abbvie"
+    ],
+    "sourceUrls": [
+      "https://www.bms.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Listing and portfolio details reflect the author's knowledge as of 2025; pipelines, marketed products and corporate structure change frequently."
+  },
+  {
+    "id": "co-amgen",
+    "name": "Amgen",
+    "website": "https://www.amgen.com",
+    "description": "Amgen is one of the earliest and largest biotechnology-derived pharmaceutical companies, known for recombinant protein and monoclonal antibody medicines. Its therapeutic areas include general medicine (bone health and cardiovascular disease), oncology, inflammation and rare disease, the last expanded through its acquisition of Horizon Therapeutics. Amgen also develops and markets biosimilars. Its research organization makes prominent use of human genetics, including through its deCODE genetics subsidiary in Iceland, to select and validate drug targets.",
+    "headquarters": "Thousand Oaks, California, USA",
+    "segments": [
+      "Pharmaceutical research",
+      "Biotechnology",
+      "Genomics"
+    ],
+    "products": [
+      "Bone health and cardiovascular medicines (e.g. Prolia, Evenity, Repatha)",
+      "Inflammation medicines (e.g. Enbrel, Otezla)",
+      "Oncology medicines (e.g. Blincyto, Lumakras)",
+      "Rare disease medicines (e.g. Tepezza)",
+      "Biosimilars"
+    ],
+    "targetCustomers": [
+      "Physicians and other prescribers",
+      "Hospitals and health systems",
+      "Pharmacies and wholesalers",
+      "Government and private payers",
+      "Patients"
+    ],
+    "domainIds": [
+      "d01",
+      "d02",
+      "d05",
+      "d25"
+    ],
+    "technologies": [
+      "Recombinant proteins and monoclonal antibodies",
+      "Bispecific T-cell engagers",
+      "Human genetics for target validation (deCODE genetics)"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NASDAQ: AMGN",
+    "relatedCompanyIds": [
+      "co-regeneron",
+      "co-abbvie",
+      "co-gilead-sciences",
+      "co-novartis"
+    ],
+    "sourceUrls": [
+      "https://www.amgen.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Listing and portfolio details reflect the author's knowledge as of 2025; pipelines, marketed products and corporate structure change frequently."
+  },
+  {
+    "id": "co-gilead-sciences",
+    "name": "Gilead Sciences",
+    "website": "https://www.gilead.com",
+    "description": "Gilead Sciences is a biopharmaceutical company best known for antiviral medicines. Its single-tablet regimens are widely used for HIV treatment, it markets medicines for HIV pre-exposure prophylaxis including the long-acting capsid inhibitor lenacapavir, and its direct-acting antivirals made hepatitis C curable for most patients. It also developed the COVID-19 antiviral remdesivir (Veklury). In oncology, Gilead owns Kite, a manufacturer of CAR T-cell therapies, and markets the antibody-drug conjugate Trodelvy.",
+    "headquarters": "Foster City, California, USA",
+    "segments": [
+      "Pharmaceutical research",
+      "Biotechnology"
+    ],
+    "products": [
+      "HIV treatment and prevention medicines (e.g. Biktarvy, Descovy, lenacapavir)",
+      "Viral hepatitis medicines (e.g. Epclusa, Vemlidy)",
+      "Veklury (remdesivir)",
+      "Kite CAR T-cell therapies (Yescarta, Tecartus)",
+      "Trodelvy (antibody-drug conjugate)"
+    ],
+    "targetCustomers": [
+      "Physicians and other prescribers",
+      "Hospitals and health systems",
+      "Pharmacies and wholesalers",
+      "Government and private payers",
+      "Patients",
+      "Public health programmes"
+    ],
+    "domainIds": [
+      "d01",
+      "d05",
+      "d25",
+      "d26"
+    ],
+    "technologies": [
+      "Small-molecule antivirals",
+      "Long-acting injectables",
+      "CAR T-cell therapy",
+      "Antibody-drug conjugates"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NASDAQ: GILD",
+    "relatedCompanyIds": [
+      "co-gsk",
+      "co-merck-and-co",
+      "co-bristol-myers-squibb",
+      "co-abbvie"
+    ],
+    "sourceUrls": [
+      "https://www.gilead.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Listing and portfolio details reflect the author's knowledge as of 2025; pipelines, marketed products and corporate structure change frequently."
+  },
+  {
+    "id": "co-takeda",
+    "name": "Takeda",
+    "website": "https://www.takeda.com",
+    "description": "Takeda Pharmaceutical Company is a Japanese research-based pharmaceutical company with global operations, substantially enlarged by its 2019 acquisition of Shire. Its core areas are gastroenterology and inflammation, rare diseases, plasma-derived therapies, oncology, neuroscience and vaccines. Takeda operates a network of plasma collection centres and fractionation plants that supply immunoglobulin and other plasma-derived medicines, giving it a distinctive supply chain compared with most pharmaceutical peers. It maintains major research and business hubs in Japan and in the Boston area of the United States.",
+    "headquarters": "Tokyo, Japan",
+    "segments": [
+      "Pharmaceutical research",
+      "Biotechnology"
+    ],
+    "products": [
+      "Gastroenterology medicines (e.g. Entyvio)",
+      "Rare disease medicines (e.g. Takhzyro)",
+      "Plasma-derived therapies (immunoglobulins, albumin)",
+      "Oncology and neuroscience medicines",
+      "Vaccines (e.g. the dengue vaccine Qdenga)"
+    ],
+    "targetCustomers": [
+      "Physicians and other prescribers",
+      "Hospitals and health systems",
+      "Pharmacies and wholesalers",
+      "Government and private payers",
+      "Patients"
+    ],
+    "domainIds": [
+      "d01",
+      "d05",
+      "d25",
+      "d22"
+    ],
+    "technologies": [
+      "Monoclonal antibodies",
+      "Plasma fractionation",
+      "Small-molecule drug discovery"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "TSE: 4502; NYSE: TAK",
+    "relatedCompanyIds": [
+      "co-pfizer",
+      "co-novartis",
+      "co-sanofi",
+      "co-abbvie"
+    ],
+    "sourceUrls": [
+      "https://www.takeda.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Listing and portfolio details reflect the author's knowledge as of 2025; pipelines, marketed products and corporate structure change frequently."
+  },
+  {
+    "id": "co-bayer",
+    "name": "Bayer",
+    "website": "https://www.bayer.com",
+    "description": "Bayer is a German life-science group organized into three divisions: Pharmaceuticals, Consumer Health and Crop Science. The Pharmaceuticals division develops prescription medicines in cardiovascular and kidney disease, oncology, women's health and ophthalmology, and it includes a radiology business that supplies contrast agents, injection systems and imaging software. Bayer has also invested in cell and gene therapy through subsidiaries. The Consumer Health division sells non-prescription medicines and supplements, including the Aspirin brand that Bayer introduced in the nineteenth century.",
+    "headquarters": "Leverkusen, Germany",
+    "segments": [
+      "Pharmaceutical research",
+      "Medical devices"
+    ],
+    "products": [
+      "Prescription medicines (e.g. Xarelto, Nubeqa, Kerendia; Eylea outside the United States)",
+      "Radiology contrast agents, injectors and informatics",
+      "Consumer health over-the-counter products",
+      "Crop science products (non-healthcare)"
+    ],
+    "targetCustomers": [
+      "Physicians and other prescribers",
+      "Hospitals and health systems",
+      "Pharmacies and wholesalers",
+      "Government and private payers",
+      "Patients",
+      "Radiology departments",
+      "Consumers"
+    ],
+    "domainIds": [
+      "d01",
+      "d05",
+      "d25",
+      "d06"
+    ],
+    "technologies": [
+      "Small-molecule drug discovery",
+      "Contrast media and injector systems",
+      "Cell and gene therapy"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "FWB: BAYN",
+    "relatedCompanyIds": [
+      "co-novartis",
+      "co-roche",
+      "co-regeneron",
+      "co-sanofi"
+    ],
+    "sourceUrls": [
+      "https://www.bayer.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Listing and portfolio details reflect the author's knowledge as of 2025; pipelines, marketed products and corporate structure change frequently."
+  },
+  {
+    "id": "co-recursion",
+    "name": "Recursion",
+    "website": "https://www.recursion.com",
+    "description": "Recursion Pharmaceuticals is a clinical-stage 'techbio' company that combines automated wet-lab experimentation with machine learning to discover drugs. Its laboratories generate very large image-based (phenomics) and other omics datasets by perturbing human cells with genetic and chemical interventions; models trained on these data are used to infer biological relationships and prioritize targets and compounds. Recursion combined with the UK precision-chemistry company Exscientia in a transaction completed in late 2024, adding automated chemistry design and synthesis capabilities, and it works with NVIDIA on computing infrastructure and foundation models.",
+    "headquarters": "Salt Lake City, Utah, USA",
+    "segments": [
+      "AI drug discovery",
+      "Biotechnology"
+    ],
+    "products": [
+      "Recursion OS (integrated data, model and automation platform)",
+      "Internal clinical-stage pipeline in oncology and rare disease",
+      "Discovery partnerships with large pharmaceutical companies"
+    ],
+    "targetCustomers": [
+      "Pharmaceutical partners",
+      "Patients (through its own pipeline)"
+    ],
+    "domainIds": [
+      "d01",
+      "d03",
+      "d04",
+      "d20"
+    ],
+    "technologies": [
+      "High-content cellular imaging (phenomics)",
+      "Laboratory automation",
+      "Deep learning foundation models for biology and chemistry",
+      "GPU supercomputing"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NASDAQ: RXRX",
+    "relatedCompanyIds": [
+      "co-nvidia",
+      "co-insilico-medicine",
+      "co-schr-dinger",
+      "co-iambic-therapeutics"
+    ],
+    "sourceUrls": [
+      "https://www.recursion.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025. Pipeline composition and partnerships have been restructured since the Exscientia combination and should be re-checked."
+  },
+  {
+    "id": "co-insilico-medicine",
+    "name": "Insilico Medicine",
+    "website": "https://insilico.com",
+    "description": "Insilico Medicine is a clinical-stage company that applies generative artificial intelligence across target identification, molecule design and clinical trial outcome prediction. It develops the Pharma.AI software suite, which it uses internally and licenses to other drug developers, and it operates an automated robotics laboratory. Its most advanced programme, rentosertib, is a small-molecule TNIK inhibitor for idiopathic pulmonary fibrosis for which both the target and the molecule were reported to have been identified with its AI tools; the candidate has reported Phase 2a results and is not an approved medicine.",
+    "headquarters": null,
+    "segments": [
+      "AI drug discovery",
+      "Biotechnology"
+    ],
+    "products": [
+      "Pharma.AI software suite (PandaOmics for target discovery, Chemistry42 for generative chemistry, inClinico for trial outcome prediction)",
+      "Internal pipeline of small-molecule candidates (e.g. rentosertib)",
+      "Discovery collaborations and asset out-licensing"
+    ],
+    "targetCustomers": [
+      "Pharmaceutical and biotechnology companies",
+      "Academic researchers"
+    ],
+    "domainIds": [
+      "d01",
+      "d03",
+      "d05"
+    ],
+    "technologies": [
+      "Generative chemistry models",
+      "Multi-omics target identification",
+      "Robotic laboratory automation"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "HKEX: 3696",
+    "relatedCompanyIds": [
+      "co-recursion",
+      "co-xtalpi",
+      "co-schr-dinger",
+      "co-isomorphic-labs"
+    ],
+    "sourceUrls": [
+      "https://insilico.com",
+      "https://www.deloitte.com/cn/en/about/press-room/deloitte-china-assists-listing-of-insilico-medicine-on-sehk.html"
+    ],
+    "lastVerified": "2026-12-09",
+    "verificationStatus": "verified",
+    "notes": "Listed on the Hong Kong Stock Exchange main board on 30 December 2025 (stock code 3696), confirmed by web search on 2026-12-09. Headquarters left null: the company has described operations in Hong Kong, mainland China, the United States and the UAE and the author is unsure of the formal head office."
+  },
+  {
+    "id": "co-isomorphic-labs",
+    "name": "Isomorphic Labs",
+    "website": "https://www.isomorphiclabs.com",
+    "description": "Isomorphic Labs is an Alphabet company founded in 2021 to apply the protein-structure prediction research of Google DeepMind to drug discovery. Together with Google DeepMind it developed AlphaFold 3, a model that predicts the structures and interactions of proteins with other biomolecules such as nucleic acids and small-molecule ligands, and it builds additional proprietary models for drug design. The company pursues its own discovery programmes and has announced research collaborations with Eli Lilly and Novartis. As of 2025 it had not reported an approved medicine.",
+    "headquarters": "London, United Kingdom",
+    "segments": [
+      "AI drug discovery"
+    ],
+    "products": [
+      "AI drug design platform built on AlphaFold-family structure prediction models",
+      "Small-molecule discovery collaborations with pharmaceutical companies",
+      "Internal discovery programmes"
+    ],
+    "targetCustomers": [
+      "Pharmaceutical companies"
+    ],
+    "domainIds": [
+      "d01",
+      "d03"
+    ],
+    "technologies": [
+      "AlphaFold 3 (biomolecular structure and interaction prediction)",
+      "Deep learning for molecular design"
+    ],
+    "ownership": "subsidiary",
+    "parentOrTicker": "Alphabet Inc.",
+    "relatedCompanyIds": [
+      "co-eli-lilly-and-company",
+      "co-novartis",
+      "co-google-cloud",
+      "co-recursion"
+    ],
+    "sourceUrls": [
+      "https://www.isomorphiclabs.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025. Google Cloud is listed as a related company only because both are Alphabet businesses."
+  },
+  {
+    "id": "co-schr-dinger",
+    "name": "Schrödinger",
+    "website": "https://www.schrodinger.com",
+    "description": "Schrödinger develops physics-based computational software for molecular discovery and uses the same platform to pursue its own and partnered drug programmes. Its software combines molecular simulation methods, such as free energy perturbation for predicting binding affinity, with machine learning and enterprise informatics, and is licensed to pharmaceutical, biotechnology and materials science organizations as well as academic groups. The company has co-founded or collaborated with several drug developers and maintains an internal pipeline of clinical-stage oncology and immunology candidates.",
+    "headquarters": "New York, New York, USA",
+    "segments": [
+      "AI drug discovery"
+    ],
+    "products": [
+      "Maestro (molecular modelling environment)",
+      "FEP+ (free energy perturbation calculations)",
+      "LiveDesign (collaborative enterprise informatics)",
+      "Drug discovery collaborations and proprietary pipeline",
+      "Materials science software"
+    ],
+    "targetCustomers": [
+      "Pharmaceutical and biotechnology companies",
+      "Academic and government laboratories",
+      "Materials science companies"
+    ],
+    "domainIds": [
+      "d01",
+      "d03",
+      "d20"
+    ],
+    "technologies": [
+      "Physics-based molecular simulation",
+      "Free energy perturbation",
+      "Machine-learned force fields and property prediction"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NASDAQ: SDGR",
+    "relatedCompanyIds": [
+      "co-relay-therapeutics",
+      "co-recursion",
+      "co-xtalpi",
+      "co-iambic-therapeutics"
+    ],
+    "sourceUrls": [
+      "https://www.schrodinger.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025."
+  },
+  {
+    "id": "co-relay-therapeutics",
+    "name": "Relay Therapeutics",
+    "website": "https://relaytx.com",
+    "description": "Relay Therapeutics is a clinical-stage precision medicine company whose discovery approach centres on protein motion: it integrates experimental structural biology with long-timescale molecular dynamics simulation and machine learning, in what it calls the Dynamo platform, to find drug-binding opportunities that static structures can miss. Its lead programme, zovegalisib (formerly RLY-2608), is a mutant-selective PI3K-alpha inhibitor being studied in a Phase 3 trial in breast cancer and in early studies for PIK3CA-driven vascular anomalies. It is an investigational drug, not an approved product.",
+    "headquarters": "Cambridge, Massachusetts, USA",
+    "segments": [
+      "AI drug discovery",
+      "Biotechnology"
+    ],
+    "products": [
+      "Dynamo discovery platform",
+      "Zovegalisib (investigational PI3K-alpha inhibitor)",
+      "Earlier-stage precision oncology and genetic disease programmes"
+    ],
+    "targetCustomers": [
+      "Patients and oncologists (through clinical trials)",
+      "Pharmaceutical partners"
+    ],
+    "domainIds": [
+      "d01",
+      "d05",
+      "d09"
+    ],
+    "technologies": [
+      "Molecular dynamics simulation",
+      "Cryo-electron microscopy and room-temperature crystallography",
+      "Machine learning on DNA-encoded library data"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NASDAQ: RLAY",
+    "relatedCompanyIds": [
+      "co-schr-dinger",
+      "co-recursion",
+      "co-iambic-therapeutics"
+    ],
+    "sourceUrls": [
+      "https://relaytx.com",
+      "https://ir.relaytx.com"
+    ],
+    "lastVerified": "2026-12-09",
+    "verificationStatus": "verified",
+    "notes": "Nasdaq listing and lead-programme status confirmed by web search of company releases on 2026-12-09."
+  },
+  {
+    "id": "co-absci",
+    "name": "Absci",
+    "website": "https://www.absci.com",
+    "description": "Absci is a clinical-stage company that designs antibody therapeutics using generative artificial intelligence trained on data from its own high-throughput wet laboratory. Its approach couples protein-design models, including de novo antibody design against specified target epitopes, with synthetic-biology assays that can test large numbers of designed sequences and return results to retrain the models. Absci advances its own drug candidates and also designs antibodies in partnership with pharmaceutical and biotechnology companies.",
+    "headquarters": "Vancouver, Washington, USA",
+    "segments": [
+      "AI drug discovery",
+      "Biotechnology"
+    ],
+    "products": [
+      "Generative AI antibody design platform with integrated wet-lab validation",
+      "Internal antibody drug candidates",
+      "Drug creation partnerships"
+    ],
+    "targetCustomers": [
+      "Pharmaceutical and biotechnology companies"
+    ],
+    "domainIds": [
+      "d01",
+      "d03"
+    ],
+    "technologies": [
+      "Generative protein design models",
+      "High-throughput synthetic biology screening",
+      "De novo antibody design"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NASDAQ: ABSI",
+    "relatedCompanyIds": [
+      "co-generate-biomedicines",
+      "co-recursion",
+      "co-ginkgo-bioworks"
+    ],
+    "sourceUrls": [
+      "https://www.absci.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025."
+  },
+  {
+    "id": "co-generate-biomedicines",
+    "name": "Generate:Biomedicines",
+    "website": "https://generatebiomedicines.com",
+    "description": "Generate:Biomedicines is a clinical-stage therapeutics company, founded by the venture creation firm Flagship Pioneering, that uses generative machine-learning models to design protein therapeutics. Its researchers published Chroma, a diffusion model for programmable protein design, and the company pairs computational design with large-scale laboratory characterization, including cryo-electron microscopy, to train and validate its models. Its lead candidate is a long-acting anti-TSLP antibody being developed for severe asthma. The company completed an initial public offering on Nasdaq in early 2026.",
+    "headquarters": "Somerville, Massachusetts, USA",
+    "segments": [
+      "AI drug discovery",
+      "Biotechnology"
+    ],
+    "products": [
+      "Generative protein design platform",
+      "Investigational antibody therapeutics (lead programme targets TSLP in severe asthma)",
+      "Research collaborations with pharmaceutical companies"
+    ],
+    "targetCustomers": [
+      "Pharmaceutical partners",
+      "Patients (through clinical trials)"
+    ],
+    "domainIds": [
+      "d01",
+      "d03"
+    ],
+    "technologies": [
+      "Diffusion models for protein design (Chroma)",
+      "Cryo-electron microscopy",
+      "High-throughput protein characterization"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NASDAQ: GENB",
+    "relatedCompanyIds": [
+      "co-absci",
+      "co-moderna",
+      "co-isomorphic-labs"
+    ],
+    "sourceUrls": [
+      "https://generatebiomedicines.com",
+      "https://medcitynews.com/2026/02/generate-biomedicines-ipo-severe-asthma-tslp-ai-flagship-pioneering-genb/"
+    ],
+    "lastVerified": "2026-12-09",
+    "verificationStatus": "verified",
+    "notes": "IPO (priced 26 February 2026, ticker GENB) confirmed by web search on 2026-12-09. Flagship Pioneering also founded Moderna, hence the related-company link."
+  },
+  {
+    "id": "co-iambic-therapeutics",
+    "name": "Iambic Therapeutics",
+    "website": "https://www.iambic.ai",
+    "description": "Iambic Therapeutics, formerly known as Entos, is a clinical-stage company that develops small-molecule medicines using an AI-driven discovery platform tightly coupled to automated chemistry and biology laboratories. Its published models include NeuralPLexer, a deep generative model for predicting protein-ligand complex structures, and it has described models aimed at predicting clinical pharmacology properties from preclinical data. Iambic's internal pipeline focuses on oncology, and the company has disclosed collaboration with NVIDIA on computing and model development.",
+    "headquarters": "San Diego, California, USA",
+    "segments": [
+      "AI drug discovery",
+      "Biotechnology"
+    ],
+    "products": [
+      "AI-driven small-molecule discovery platform",
+      "NeuralPLexer (protein-ligand structure prediction model)",
+      "Investigational oncology drug candidates"
+    ],
+    "targetCustomers": [
+      "Pharmaceutical partners",
+      "Patients (through clinical trials)"
+    ],
+    "domainIds": [
+      "d01",
+      "d03"
+    ],
+    "technologies": [
+      "Generative models for protein-ligand structure",
+      "Automated synthesis and screening",
+      "Physics-informed machine learning"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-nvidia",
+      "co-recursion",
+      "co-schr-dinger",
+      "co-relay-therapeutics"
+    ],
+    "sourceUrls": [
+      "https://www.iambic.ai"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025; private-company status not re-checked."
+  },
+  {
+    "id": "co-xtalpi",
+    "name": "XtalPi",
+    "website": "https://www.xtalpi.com",
+    "description": "XtalPi is a technology company, founded in 2015 by researchers from the Massachusetts Institute of Technology, that provides drug and materials research services built on quantum-physics-based computation, artificial intelligence and robotic laboratory automation. It began with computational crystal structure prediction for pharmaceutical solid-form selection and expanded into small-molecule and antibody discovery services, automated synthesis laboratories and work in new materials. XtalPi mainly operates as a research partner and platform supplier to pharmaceutical and other companies rather than as a developer of its own marketed medicines.",
+    "headquarters": "Shenzhen, China",
+    "segments": [
+      "AI drug discovery"
+    ],
+    "products": [
+      "Drug discovery solutions (small molecules and biologics)",
+      "Solid-state research services including crystal structure prediction",
+      "Intelligent robotic laboratory automation solutions"
+    ],
+    "targetCustomers": [
+      "Pharmaceutical and biotechnology companies",
+      "Materials and chemical companies"
+    ],
+    "domainIds": [
+      "d01",
+      "d03",
+      "d20"
+    ],
+    "technologies": [
+      "Quantum-physics-based molecular modelling",
+      "AI-based molecular design",
+      "Robotic laboratory automation"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "HKEX: 2228",
+    "relatedCompanyIds": [
+      "co-insilico-medicine",
+      "co-schr-dinger",
+      "co-recursion"
+    ],
+    "sourceUrls": [
+      "https://www.xtalpi.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025. Listed in Hong Kong in 2024."
+  },
+  {
+    "id": "co-moderna",
+    "name": "Moderna",
+    "website": "https://www.modernatx.com",
+    "description": "Moderna is a biotechnology company built around messenger RNA (mRNA) medicines, in which lipid-nanoparticle-encapsulated mRNA instructs a patient's cells to produce a protein antigen or therapeutic protein. Its first product was the Spikevax COVID-19 vaccine, followed by an mRNA vaccine for respiratory syncytial virus. The pipeline covers further respiratory and latent-virus vaccines, rare disease therapeutics and an individualized neoantigen cancer therapy developed with Merck & Co., which requires sequencing each patient's tumour and manufacturing a personalized product.",
+    "headquarters": "Cambridge, Massachusetts, USA",
+    "segments": [
+      "Biotechnology",
+      "Pharmaceutical research"
+    ],
+    "products": [
+      "Spikevax (COVID-19 mRNA vaccine)",
+      "mRESVIA (RSV mRNA vaccine)",
+      "Investigational mRNA vaccines and therapeutics, including individualized neoantigen therapy with Merck & Co."
+    ],
+    "targetCustomers": [
+      "Governments and public health agencies",
+      "Pharmacies and health systems",
+      "Patients"
+    ],
+    "domainIds": [
+      "d01",
+      "d02",
+      "d25",
+      "d26"
+    ],
+    "technologies": [
+      "mRNA therapeutics",
+      "Lipid nanoparticle delivery",
+      "Digital and automated manufacturing"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NASDAQ: MRNA",
+    "relatedCompanyIds": [
+      "co-biontech",
+      "co-pfizer",
+      "co-merck-and-co",
+      "co-generate-biomedicines"
+    ],
+    "sourceUrls": [
+      "https://www.modernatx.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025."
+  },
+  {
+    "id": "co-biontech",
+    "name": "BioNTech",
+    "website": "https://www.biontech.com",
+    "description": "BioNTech is a German biotechnology company founded to develop individualized cancer immunotherapies and best known for co-developing the Comirnaty mRNA COVID-19 vaccine with Pfizer. Its oncology pipeline spans mRNA cancer vaccines, including individualized neoantigen approaches, antibody-drug conjugates, bispecific antibodies and cell therapies, and it also works on infectious disease vaccines. BioNTech operates its own mRNA manufacturing facilities and has acquired computational capabilities, including the AI company InstaDeep, to support target selection and molecule design.",
+    "headquarters": "Mainz, Germany",
+    "segments": [
+      "Biotechnology",
+      "Pharmaceutical research"
+    ],
+    "products": [
+      "Comirnaty (COVID-19 mRNA vaccine, with Pfizer)",
+      "Investigational mRNA cancer immunotherapies",
+      "Investigational antibody-drug conjugates, bispecific antibodies and cell therapies"
+    ],
+    "targetCustomers": [
+      "Governments and public health agencies",
+      "Oncologists and patients (through clinical trials)",
+      "Pharmaceutical partners"
+    ],
+    "domainIds": [
+      "d01",
+      "d02",
+      "d25",
+      "d26"
+    ],
+    "technologies": [
+      "mRNA therapeutics",
+      "Individualized neoantigen vaccines",
+      "Machine learning for immunology (InstaDeep)"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NASDAQ: BNTX",
+    "relatedCompanyIds": [
+      "co-pfizer",
+      "co-moderna",
+      "co-regeneron"
+    ],
+    "sourceUrls": [
+      "https://www.biontech.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025; the company was pursuing further acquisitions in 2025 whose outcome was not re-checked."
+  },
+  {
+    "id": "co-regeneron",
+    "name": "Regeneron",
+    "website": "https://www.regeneron.com",
+    "description": "Regeneron Pharmaceuticals is a biotechnology company that invents, develops and manufactures medicines, most of them fully human monoclonal antibodies generated with its proprietary genetically engineered mouse technologies. Its products address eye disease, allergic and inflammatory disease, cancer and cardiovascular disease; Dupixent is developed and commercialized with Sanofi. The Regeneron Genetics Center runs one of the largest human exome sequencing efforts, linking sequence data with de-identified health records from collaborating health systems and biobanks to discover and validate drug targets.",
+    "headquarters": "Tarrytown, New York, USA",
+    "segments": [
+      "Biotechnology",
+      "Pharmaceutical research",
+      "Genomics"
+    ],
+    "products": [
+      "Eylea and Eylea HD (aflibercept, retinal disease)",
+      "Dupixent (dupilumab, with Sanofi)",
+      "Libtayo (cemiplimab, oncology)",
+      "Praluent (alirocumab)",
+      "Regeneron Genetics Center research collaborations"
+    ],
+    "targetCustomers": [
+      "Physicians and other prescribers",
+      "Hospitals and health systems",
+      "Pharmacies and wholesalers",
+      "Government and private payers",
+      "Patients"
+    ],
+    "domainIds": [
+      "d01",
+      "d02",
+      "d05",
+      "d25"
+    ],
+    "technologies": [
+      "VelocImmune human antibody mouse platform",
+      "Bispecific antibodies",
+      "Large-scale exome sequencing"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NASDAQ: REGN",
+    "relatedCompanyIds": [
+      "co-sanofi",
+      "co-amgen",
+      "co-intellia-therapeutics",
+      "co-alnylam-pharmaceuticals",
+      "co-bayer"
+    ],
+    "sourceUrls": [
+      "https://www.regeneron.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-unreachable",
+    "notes": "As of 2025."
+  },
+  {
+    "id": "co-vertex-pharmaceuticals",
+    "name": "Vertex Pharmaceuticals",
+    "website": "https://www.vrtx.com",
+    "description": "Vertex Pharmaceuticals is a biotechnology company best known for cystic fibrosis medicines that modulate the defective CFTR protein and thereby treat the underlying cause of the disease in most patients. It has diversified beyond cystic fibrosis: with CRISPR Therapeutics it developed Casgevy, the first approved CRISPR-based gene-editing therapy, for sickle cell disease and transfusion-dependent beta thalassaemia, and it markets a non-opioid acute pain medicine that selectively blocks the NaV1.8 sodium channel. Its pipeline includes kidney disease and type 1 diabetes cell therapy programmes.",
+    "headquarters": "Boston, Massachusetts, USA",
+    "segments": [
+      "Biotechnology",
+      "Pharmaceutical research"
+    ],
+    "products": [
+      "CFTR modulators for cystic fibrosis (e.g. Trikafta/Kaftrio, Alyftrek)",
+      "Casgevy (exagamglogene autotemcel, with CRISPR Therapeutics)",
+      "Journavx (suzetrigine, acute pain)"
+    ],
+    "targetCustomers": [
+      "Specialist physicians and treatment centres",
+      "Payers and national health systems",
+      "Patients"
+    ],
+    "domainIds": [
+      "d01",
+      "d02",
+      "d09",
+      "d25"
+    ],
+    "technologies": [
+      "Small-molecule protein modulators",
+      "CRISPR/Cas9 ex vivo gene editing",
+      "Cell therapy"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NASDAQ: VRTX",
+    "relatedCompanyIds": [
+      "co-crispr-therapeutics",
+      "co-intellia-therapeutics",
+      "co-alnylam-pharmaceuticals"
+    ],
+    "sourceUrls": [
+      "https://www.vrtx.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025."
+  },
+  {
+    "id": "co-crispr-therapeutics",
+    "name": "CRISPR Therapeutics",
+    "website": "https://crisprtx.com",
+    "description": "CRISPR Therapeutics is a gene-editing company developing medicines based on the CRISPR/Cas9 system. Its first product, Casgevy, was developed with Vertex Pharmaceuticals, which leads its manufacture and commercialization; the therapy edits a patient's own blood stem cells outside the body to raise fetal haemoglobin in sickle cell disease and transfusion-dependent beta thalassaemia. The company's pipeline includes allogeneic ('off-the-shelf') CAR T-cell candidates for cancer and autoimmune disease and in vivo editing programmes aimed at cardiovascular risk factors.",
+    "headquarters": "Zug, Switzerland",
+    "segments": [
+      "Biotechnology"
+    ],
+    "products": [
+      "Casgevy (exagamglogene autotemcel, with Vertex)",
+      "Investigational allogeneic CAR T-cell therapies",
+      "Investigational in vivo gene-editing therapies"
+    ],
+    "targetCustomers": [
+      "Authorized treatment centres",
+      "Patients with genetic diseases",
+      "Pharmaceutical partners"
+    ],
+    "domainIds": [
+      "d01",
+      "d02",
+      "d09"
+    ],
+    "technologies": [
+      "CRISPR/Cas9 gene editing",
+      "Allogeneic cell therapy",
+      "Lipid nanoparticle delivery for in vivo editing"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NASDAQ: CRSP",
+    "relatedCompanyIds": [
+      "co-vertex-pharmaceuticals",
+      "co-intellia-therapeutics"
+    ],
+    "sourceUrls": [
+      "https://crisprtx.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025. Research operations are concentrated in the Boston area, USA."
+  },
+  {
+    "id": "co-alnylam-pharmaceuticals",
+    "name": "Alnylam Pharmaceuticals",
+    "website": "https://www.alnylam.com",
+    "description": "Alnylam Pharmaceuticals develops RNA interference (RNAi) therapeutics: small interfering RNAs that silence disease-causing genes by triggering degradation of their messenger RNA. It brought the first RNAi medicine to market and has since launched several more, chiefly for rare genetic diseases and for transthyretin-mediated amyloidosis, using chemical conjugation to deliver the drug to liver cells with infrequent subcutaneous dosing. Inclisiran, a cholesterol-lowering siRNA that originated at Alnylam, is marketed by Novartis as Leqvio.",
+    "headquarters": "Cambridge, Massachusetts, USA",
+    "segments": [
+      "Biotechnology",
+      "Pharmaceutical research"
+    ],
+    "products": [
+      "Amvuttra (vutrisiran) and Onpattro (patisiran) for transthyretin amyloidosis",
+      "Givlaari (givosiran) and Oxlumo (lumasiran) for rare diseases",
+      "Partnered RNAi programmes (e.g. inclisiran with Novartis)"
+    ],
+    "targetCustomers": [
+      "Specialist physicians",
+      "Payers",
+      "Patients with rare and cardiometabolic diseases"
+    ],
+    "domainIds": [
+      "d01",
+      "d02",
+      "d09",
+      "d25"
+    ],
+    "technologies": [
+      "RNA interference (siRNA)",
+      "GalNAc conjugate delivery",
+      "Lipid nanoparticle delivery"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NASDAQ: ALNY",
+    "relatedCompanyIds": [
+      "co-novartis",
+      "co-regeneron",
+      "co-intellia-therapeutics",
+      "co-roche"
+    ],
+    "sourceUrls": [
+      "https://www.alnylam.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025."
+  },
+  {
+    "id": "co-ginkgo-bioworks",
+    "name": "Ginkgo Bioworks",
+    "website": "https://www.ginkgo.bio",
+    "description": "Ginkgo Bioworks is a synthetic biology company that provides cell engineering research services, laboratory data generation and laboratory automation to customers in pharmaceuticals, biotechnology, agriculture and industrial biology. Rather than selling its own therapeutics, it operates highly automated 'foundry' laboratories and sells access to them, along with modular automation hardware and software for building autonomous laboratories. During 2026 the company divested its biosecurity business, which had provided pathogen monitoring services, and stated a focus on autonomous laboratory offerings.",
+    "headquarters": "Boston, Massachusetts, USA",
+    "segments": [
+      "Biotechnology"
+    ],
+    "products": [
+      "Cell engineering and R&D services",
+      "Datapoints (large-scale biological data generation for AI model training)",
+      "Laboratory automation hardware and software for autonomous labs"
+    ],
+    "targetCustomers": [
+      "Pharmaceutical and biotechnology companies",
+      "Government research agencies",
+      "Academic and industrial laboratories"
+    ],
+    "domainIds": [
+      "d01",
+      "d03",
+      "d20"
+    ],
+    "technologies": [
+      "Synthetic biology and strain engineering",
+      "Laboratory robotics and automation",
+      "High-throughput sequencing and screening"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: DNA",
+    "relatedCompanyIds": [
+      "co-absci",
+      "co-benchling",
+      "co-recursion"
+    ],
+    "sourceUrls": [
+      "https://www.ginkgo.bio",
+      "https://investors.ginkgobioworks.com"
+    ],
+    "lastVerified": "2026-12-09",
+    "verificationStatus": "verified",
+    "notes": "NYSE listing and the 2026 divestiture of the biosecurity business confirmed by web search of company results releases on 2026-12-09."
+  },
+  {
+    "id": "co-intellia-therapeutics",
+    "name": "Intellia Therapeutics",
+    "website": "https://www.intelliatx.com",
+    "description": "Intellia Therapeutics is a clinical-stage gene-editing company focused on in vivo CRISPR therapies, in which lipid nanoparticles carry the editing machinery to liver cells after a single intravenous infusion. It reported the first clinical data showing systemic in vivo CRISPR editing in humans, in transthyretin amyloidosis, a programme developed with Regeneron. A second late-stage programme targets hereditary angioedema. Intellia's candidates are investigational; none had been approved as of 2025, and clinical development timelines are subject to safety review by regulators.",
+    "headquarters": "Cambridge, Massachusetts, USA",
+    "segments": [
+      "Biotechnology"
+    ],
+    "products": [
+      "Investigational in vivo CRISPR therapy for transthyretin amyloidosis (with Regeneron)",
+      "Investigational in vivo CRISPR therapy for hereditary angioedema",
+      "Gene-editing and delivery research platform"
+    ],
+    "targetCustomers": [
+      "Patients with genetic diseases (through clinical trials)",
+      "Pharmaceutical partners"
+    ],
+    "domainIds": [
+      "d01",
+      "d02",
+      "d09"
+    ],
+    "technologies": [
+      "CRISPR/Cas9 in vivo gene editing",
+      "Lipid nanoparticle delivery",
+      "Base and other next-generation editing research"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NASDAQ: NTLA",
+    "relatedCompanyIds": [
+      "co-regeneron",
+      "co-crispr-therapeutics",
+      "co-alnylam-pharmaceuticals",
+      "co-vertex-pharmaceuticals"
+    ],
+    "sourceUrls": [
+      "https://www.intelliatx.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025; programme status should be re-checked."
+  },
+  {
+    "id": "co-illumina",
+    "name": "Illumina",
+    "website": "https://www.illumina.com",
+    "description": "Illumina develops and manufactures DNA sequencing and array-based genotyping systems. Its sequencing-by-synthesis instruments, together with the reagents consumed on them, are the most widely used short-read platforms in research and clinical genomics, underpinning applications such as whole-genome sequencing, tumour profiling, non-invasive prenatal testing and pathogen surveillance. Illumina also sells bioinformatics software, including accelerated secondary analysis and cloud data management. It divested the cancer screening company GRAIL in 2024 following antitrust proceedings.",
+    "headquarters": "San Diego, California, USA",
+    "segments": [
+      "Genomics"
+    ],
+    "products": [
+      "Sequencing instruments (NovaSeq X, NextSeq and MiSeq families)",
+      "Sequencing reagents and library preparation kits",
+      "DRAGEN secondary analysis",
+      "Illumina Connected Analytics and BaseSpace Sequence Hub",
+      "Genotyping microarrays"
+    ],
+    "targetCustomers": [
+      "Genomics research centres",
+      "Clinical and reference laboratories",
+      "Pharmaceutical companies",
+      "Public health agencies"
+    ],
+    "domainIds": [
+      "d02",
+      "d03",
+      "d06",
+      "d26"
+    ],
+    "technologies": [
+      "Sequencing by synthesis",
+      "FPGA-accelerated bioinformatics",
+      "Microarray genotyping"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NASDAQ: ILMN",
+    "relatedCompanyIds": [
+      "co-pacbio",
+      "co-oxford-nanopore-technologies",
+      "co-thermo-fisher-scientific",
+      "co-10x-genomics",
+      "co-roche"
+    ],
+    "sourceUrls": [
+      "https://www.illumina.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025."
+  },
+  {
+    "id": "co-tempus",
+    "name": "Tempus",
+    "website": "https://www.tempus.com",
+    "description": "Tempus AI is a precision medicine company that performs clinical molecular testing, chiefly next-generation sequencing of tumours, and assembles the resulting molecular data with de-identified clinical records into a large multimodal dataset. It uses that dataset to offer data licensing and analytics to pharmaceutical companies, clinical trial matching, and AI-based applications for clinicians. Through acquisitions in 2025 it added hereditary genetic testing (Ambry Genetics) and digital pathology AI (Paige). Some of its tests and algorithms hold FDA marketing authorization, while others are offered as laboratory-developed tests.",
+    "headquarters": "Chicago, Illinois, USA",
+    "segments": [
+      "Genomics",
+      "Clinical AI",
+      "Biomedical data platforms"
+    ],
+    "products": [
+      "Tumour and liquid-biopsy genomic profiling (e.g. Tempus xT, xF, xR)",
+      "Hereditary cancer and genetic testing (Ambry Genetics)",
+      "Data licensing and analytics for life sciences",
+      "Clinical trial matching services",
+      "Tempus One (AI clinical assistant)"
+    ],
+    "targetCustomers": [
+      "Oncologists and other physicians",
+      "Health systems",
+      "Pharmaceutical and biotechnology companies"
+    ],
+    "domainIds": [
+      "d02",
+      "d05",
+      "d06",
+      "d07"
+    ],
+    "technologies": [
+      "Next-generation sequencing",
+      "Multimodal clinical-genomic data platform",
+      "Machine learning and large language models"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NASDAQ: TEM",
+    "relatedCompanyIds": [
+      "co-paige",
+      "co-foundation-medicine",
+      "co-guardant-health",
+      "co-flatiron-health"
+    ],
+    "sourceUrls": [
+      "https://www.tempus.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-unreachable",
+    "notes": "As of 2025."
+  },
+  {
+    "id": "co-foundation-medicine",
+    "name": "Foundation Medicine",
+    "website": "https://www.foundationmedicine.com",
+    "description": "Foundation Medicine is a molecular information company that provides comprehensive genomic profiling for people with cancer. Its laboratory tests use next-generation sequencing of tumour tissue or of circulating tumour DNA in blood to detect alterations in hundreds of cancer-related genes and genomic signatures, and they report results that can guide targeted therapy, immunotherapy and clinical trial selection. Its principal tissue and blood tests are FDA-approved and serve as companion diagnostics for numerous targeted drugs. Foundation Medicine has been wholly owned by Roche since 2018.",
+    "headquarters": "Boston, Massachusetts, USA",
+    "segments": [
+      "Genomics"
+    ],
+    "products": [
+      "FoundationOne CDx (tissue-based comprehensive genomic profiling)",
+      "FoundationOne Liquid CDx (blood-based profiling)",
+      "FoundationOne Heme",
+      "Companion diagnostic development and data services for biopharma"
+    ],
+    "targetCustomers": [
+      "Oncologists and pathologists",
+      "Health systems",
+      "Pharmaceutical companies"
+    ],
+    "domainIds": [
+      "d02",
+      "d06",
+      "d09",
+      "d05"
+    ],
+    "technologies": [
+      "Hybrid-capture next-generation sequencing",
+      "Circulating tumour DNA analysis",
+      "Companion diagnostics"
+    ],
+    "ownership": "subsidiary",
+    "parentOrTicker": "Roche",
+    "relatedCompanyIds": [
+      "co-roche",
+      "co-flatiron-health",
+      "co-guardant-health",
+      "co-tempus"
+    ],
+    "sourceUrls": [
+      "https://www.foundationmedicine.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025."
+  },
+  {
+    "id": "co-guardant-health",
+    "name": "Guardant Health",
+    "website": "https://guardanthealth.com",
+    "description": "Guardant Health is a precision oncology company specializing in blood-based ('liquid biopsy') tests that analyse cell-free DNA shed by tumours. Its tests are used across the cancer care continuum: genomic profiling to select therapy in advanced cancer, detection of minimal residual disease and recurrence after treatment, and screening of average-risk adults. Its Shield blood test received FDA approval in 2024 for colorectal cancer screening. Guardant also provides data and testing services to pharmaceutical companies for drug development.",
+    "headquarters": "Palo Alto, California, USA",
+    "segments": [
+      "Genomics"
+    ],
+    "products": [
+      "Guardant360 (liquid and tissue genomic profiling)",
+      "Guardant Reveal (minimal residual disease monitoring)",
+      "Shield (blood-based colorectal cancer screening)",
+      "Biopharma testing and data services"
+    ],
+    "targetCustomers": [
+      "Oncologists",
+      "Primary care clinicians",
+      "Health systems and payers",
+      "Pharmaceutical companies"
+    ],
+    "domainIds": [
+      "d02",
+      "d06",
+      "d09",
+      "d27"
+    ],
+    "technologies": [
+      "Cell-free DNA sequencing",
+      "Methylation-based (epigenomic) analysis",
+      "Machine learning classifiers"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NASDAQ: GH",
+    "relatedCompanyIds": [
+      "co-exact-sciences",
+      "co-natera",
+      "co-foundation-medicine",
+      "co-tempus"
+    ],
+    "sourceUrls": [
+      "https://guardanthealth.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025."
+  },
+  {
+    "id": "co-natera",
+    "name": "Natera",
+    "website": "https://www.natera.com",
+    "description": "Natera is a clinical genetic testing company built on cell-free DNA analysis. It applies single-nucleotide-polymorphism-based methods and bioinformatics across three areas: women's health, including non-invasive prenatal testing and carrier screening; oncology, where its personalized tumour-informed assay monitors molecular residual disease and recurrence; and organ health, where donor-derived cell-free DNA is measured to assess transplant rejection. Testing is performed in Natera's own laboratories, and the company also supports clinical research with pharmaceutical partners.",
+    "headquarters": "Austin, Texas, USA",
+    "segments": [
+      "Genomics"
+    ],
+    "products": [
+      "Panorama (non-invasive prenatal testing)",
+      "Horizon (carrier screening)",
+      "Signatera (molecular residual disease testing)",
+      "Prospera (transplant rejection assessment)"
+    ],
+    "targetCustomers": [
+      "Obstetricians and maternal-fetal medicine specialists",
+      "Oncologists",
+      "Transplant centres",
+      "Pharmaceutical companies"
+    ],
+    "domainIds": [
+      "d02",
+      "d06",
+      "d09"
+    ],
+    "technologies": [
+      "Cell-free DNA analysis",
+      "SNP-based multiplex PCR and sequencing",
+      "Tumour-informed assay design"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NASDAQ: NTRA",
+    "relatedCompanyIds": [
+      "co-guardant-health",
+      "co-exact-sciences",
+      "co-illumina"
+    ],
+    "sourceUrls": [
+      "https://www.natera.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025."
+  },
+  {
+    "id": "co-exact-sciences",
+    "name": "Exact Sciences",
+    "website": "https://www.exactsciences.com",
+    "description": "Exact Sciences is a cancer diagnostics company best known for Cologuard, a non-invasive, stool-based DNA test for colorectal cancer screening that patients collect at home and return to the company's laboratory. Its precision oncology business offers the Oncotype DX gene-expression tests, which help guide chemotherapy decisions in early-stage breast cancer, and it has introduced tests for molecular residual disease and multi-cancer early detection. Exact Sciences was acquired by Abbott in a transaction completed in March 2026 and now operates as a wholly owned Abbott subsidiary.",
+    "headquarters": "Madison, Wisconsin, USA",
+    "segments": [
+      "Genomics"
+    ],
+    "products": [
+      "Cologuard and Cologuard Plus (stool DNA colorectal cancer screening)",
+      "Oncotype DX (tumour gene-expression tests)",
+      "Oncodetect (molecular residual disease test)",
+      "Cancerguard (multi-cancer early detection test)"
+    ],
+    "targetCustomers": [
+      "Primary care clinicians and gastroenterologists",
+      "Oncologists",
+      "Health systems and payers",
+      "Screening-eligible adults"
+    ],
+    "domainIds": [
+      "d02",
+      "d06",
+      "d27",
+      "d09"
+    ],
+    "technologies": [
+      "Multi-target stool DNA testing",
+      "Gene-expression profiling",
+      "Methylation and protein biomarker analysis"
+    ],
+    "ownership": "subsidiary",
+    "parentOrTicker": "Abbott",
+    "relatedCompanyIds": [
+      "co-abbott",
+      "co-guardant-health",
+      "co-natera"
+    ],
+    "sourceUrls": [
+      "https://www.exactsciences.com",
+      "https://abbott.mediaroom.com/2026-03-23-Abbott-completes-acquisition-of-Exact-Sciences"
+    ],
+    "lastVerified": "2026-12-09",
+    "verificationStatus": "verified",
+    "notes": "Acquisition by Abbott (closed 23 March 2026; shares delisted from Nasdaq) confirmed by web search on 2026-12-09. Regulatory status differs by test; some newer tests are offered as laboratory-developed tests."
+  },
+  {
+    "id": "co-oxford-nanopore-technologies",
+    "name": "Oxford Nanopore Technologies",
+    "website": "https://nanoporetech.com",
+    "description": "Oxford Nanopore Technologies develops sequencing devices based on protein nanopores: as a single DNA or RNA strand passes through a pore, it disrupts an ionic current, and the signal is decoded into sequence by neural-network basecallers. The approach yields reads of any length, including very long ones, detects base modifications such as methylation directly, and delivers data in real time. Devices range from pocket-sized units to high-throughput benchtop instruments, supporting uses from field pathogen surveillance to human whole-genome sequencing. Most products are sold for research use.",
+    "headquarters": "Oxford, United Kingdom",
+    "segments": [
+      "Genomics"
+    ],
+    "products": [
+      "MinION and Flongle (portable sequencing)",
+      "GridION and PromethION (benchtop and high-throughput sequencing)",
+      "Flow cells and library preparation kits",
+      "Basecalling and analysis software (e.g. EPI2ME)"
+    ],
+    "targetCustomers": [
+      "Research laboratories",
+      "Public health and pathogen surveillance laboratories",
+      "Clinical research groups",
+      "Applied and industrial testing markets"
+    ],
+    "domainIds": [
+      "d02",
+      "d03",
+      "d26",
+      "d06"
+    ],
+    "technologies": [
+      "Nanopore sequencing",
+      "Neural-network basecalling",
+      "Direct RNA and methylation detection"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "LSE: ONT",
+    "relatedCompanyIds": [
+      "co-illumina",
+      "co-pacbio",
+      "co-10x-genomics"
+    ],
+    "sourceUrls": [
+      "https://nanoporetech.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025."
+  },
+  {
+    "id": "co-pacbio",
+    "name": "PacBio",
+    "website": "https://www.pacb.com",
+    "description": "PacBio (Pacific Biosciences of California) develops long-read DNA sequencing systems based on single-molecule, real-time (SMRT) sequencing. By reading the same circularized molecule repeatedly, its HiFi method produces long reads with high per-base accuracy, which helps resolve structural variants, repetitive regions, haplotype phasing and methylation that short reads handle poorly. Applications include rare disease research, de novo genome assembly and population-scale reference genomes. PacBio also offers a short-read platform that uses sequencing-by-binding chemistry.",
+    "headquarters": "Menlo Park, California, USA",
+    "segments": [
+      "Genomics"
+    ],
+    "products": [
+      "Revio and Vega (HiFi long-read sequencing systems)",
+      "Onso (short-read sequencing system)",
+      "SMRT Cell consumables and library kits",
+      "SMRT Link analysis software"
+    ],
+    "targetCustomers": [
+      "Genomics research centres",
+      "Clinical research laboratories",
+      "Agricultural and microbial genomics groups"
+    ],
+    "domainIds": [
+      "d02",
+      "d03"
+    ],
+    "technologies": [
+      "Single-molecule real-time (SMRT) sequencing",
+      "HiFi circular consensus sequencing",
+      "Sequencing by binding"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NASDAQ: PACB",
+    "relatedCompanyIds": [
+      "co-illumina",
+      "co-oxford-nanopore-technologies",
+      "co-10x-genomics"
+    ],
+    "sourceUrls": [
+      "https://www.pacb.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025."
+  },
+  {
+    "id": "co-10x-genomics",
+    "name": "10x Genomics",
+    "website": "https://www.10xgenomics.com",
+    "description": "10x Genomics makes instruments, consumables and software for analysing biology at single-cell and spatial resolution. Its microfluidic platform partitions individual cells into droplets with barcoded reagents so that gene expression, immune receptor sequences, chromatin accessibility and surface proteins can be measured cell by cell with a sequencer. Its spatial products map RNA within intact tissue sections, either by sequencing-based capture or by high-plex in situ imaging. The tools are used mainly in research, including oncology, immunology, neuroscience and drug discovery.",
+    "headquarters": "Pleasanton, California, USA",
+    "segments": [
+      "Genomics"
+    ],
+    "products": [
+      "Chromium (single-cell analysis platform)",
+      "Visium (sequencing-based spatial transcriptomics)",
+      "Xenium (in situ spatial analysis)",
+      "Cell Ranger, Space Ranger and Loupe analysis software"
+    ],
+    "targetCustomers": [
+      "Academic and government research laboratories",
+      "Pharmaceutical and biotechnology R&D groups"
+    ],
+    "domainIds": [
+      "d03",
+      "d02",
+      "d04"
+    ],
+    "technologies": [
+      "Droplet microfluidics and molecular barcoding",
+      "Spatial transcriptomics",
+      "Single-cell multi-omics"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NASDAQ: TXG",
+    "relatedCompanyIds": [
+      "co-illumina",
+      "co-pacbio",
+      "co-oxford-nanopore-technologies"
+    ],
+    "sourceUrls": [
+      "https://www.10xgenomics.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-unreachable",
+    "notes": "As of 2025; research-use-only positioning should be checked for individual products."
+  },
+  {
+    "id": "co-genedx",
+    "name": "GeneDx",
+    "website": "https://www.genedx.com",
+    "description": "GeneDx is a clinical genomics company specializing in exome and genome sequencing to diagnose rare and inherited diseases, particularly in children and in newborns in intensive care. Founded by scientists from the US National Institutes of Health, it has accumulated a large dataset of sequenced exomes and genomes paired with clinical phenotype information, which supports variant interpretation and research partnerships. The business combined with Sema4 in 2022, and the merged company later took the GeneDx name. It operates a clinical laboratory in Gaithersburg, Maryland.",
+    "headquarters": null,
+    "segments": [
+      "Genomics"
+    ],
+    "products": [
+      "Clinical exome sequencing",
+      "Clinical whole-genome sequencing, including rapid testing for critically ill infants",
+      "Targeted gene panels and hereditary testing",
+      "Data and research collaborations with biopharma"
+    ],
+    "targetCustomers": [
+      "Clinical geneticists and genetic counsellors",
+      "Paediatric neurologists and neonatologists",
+      "Health systems",
+      "Biopharmaceutical companies"
+    ],
+    "domainIds": [
+      "d02",
+      "d06",
+      "d09"
+    ],
+    "technologies": [
+      "Exome and genome sequencing",
+      "Variant interpretation informed by genotype-phenotype data",
+      "Bioinformatics pipelines"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NASDAQ: WGS",
+    "relatedCompanyIds": [
+      "co-illumina",
+      "co-natera",
+      "co-tempus"
+    ],
+    "sourceUrls": [
+      "https://www.genedx.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025. Headquarters left null because the author is unsure whether the corporate head office is in Connecticut or Maryland."
+  },
+  {
+    "id": "co-iqvia",
+    "name": "IQVIA",
+    "website": "https://www.iqvia.com",
+    "description": "IQVIA was formed by the 2016 merger of the contract research organization Quintiles and the healthcare information company IMS Health. It provides outsourced clinical development services, from trial design and site selection to monitoring, data management and regulatory submission, and it sells data, analytics and technology to life sciences companies, including prescription and medical claims datasets, real-world evidence studies and commercial software. Its laboratories unit provides central laboratory services for trials. The combination of trial operations with large healthcare datasets is central to how the company positions itself.",
+    "headquarters": "Durham, North Carolina, USA",
+    "segments": [
+      "Clinical trials",
+      "Healthcare analytics",
+      "Biomedical data platforms"
+    ],
+    "products": [
+      "Full-service and functional outsourced clinical research",
+      "Real-world evidence and health data analytics",
+      "Orchestrated Clinical Trials and Orchestrated Customer Engagement software suites",
+      "Central laboratory services",
+      "Contract sales and medical affairs services"
+    ],
+    "targetCustomers": [
+      "Pharmaceutical, biotechnology and medical device companies",
+      "Payers and government agencies"
+    ],
+    "domainIds": [
+      "d05",
+      "d18",
+      "d25",
+      "d30"
+    ],
+    "technologies": [
+      "Clinical trial management and decentralized trial technology",
+      "Privacy-preserving linkage of real-world data",
+      "Machine learning for site selection and patient recruitment"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: IQV",
+    "relatedCompanyIds": [
+      "co-icon-plc",
+      "co-parexel",
+      "co-syneos-health",
+      "co-fortrea",
+      "co-veeva-systems",
+      "co-medidata"
+    ],
+    "sourceUrls": [
+      "https://www.iqvia.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025."
+  },
+  {
+    "id": "co-veeva-systems",
+    "name": "Veeva Systems",
+    "website": "https://www.veeva.com",
+    "description": "Veeva Systems provides cloud software, data and consulting for the life sciences industry. Its Vault platform hosts applications used across drug development and commercialization: clinical operations and data management, regulatory information management, quality management, safety (pharmacovigilance) and promotional content control. On the commercial side it offers customer relationship management for pharmaceutical field teams along with reference and patient-level datasets. Veeva has been migrating its CRM product from the Salesforce platform to its own Vault platform. It is incorporated as a public benefit corporation.",
+    "headquarters": "Pleasanton, California, USA",
+    "segments": [
+      "Clinical trials",
+      "Biomedical data platforms"
+    ],
+    "products": [
+      "Vault Clinical (eTMF, CTMS, EDC and related applications)",
+      "Vault RIM, Vault Quality and Vault Safety",
+      "Vault CRM for life sciences",
+      "Veeva OpenData and Veeva Compass data products"
+    ],
+    "targetCustomers": [
+      "Pharmaceutical and biotechnology companies",
+      "Contract research organizations",
+      "Medical device and consumer health companies"
+    ],
+    "domainIds": [
+      "d05",
+      "d25",
+      "d30",
+      "d20"
+    ],
+    "technologies": [
+      "Multi-tenant cloud content and data platform",
+      "Electronic data capture",
+      "Regulated-content management"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: VEEV",
+    "relatedCompanyIds": [
+      "co-medidata",
+      "co-iqvia",
+      "co-benchling"
+    ],
+    "sourceUrls": [
+      "https://www.veeva.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025."
+  },
+  {
+    "id": "co-medidata",
+    "name": "Medidata",
+    "website": "https://www.medidata.com",
+    "description": "Medidata Solutions provides cloud software for planning and running clinical trials. Its electronic data capture system is among the most widely used tools for collecting site-entered study data, and the surrounding platform covers randomization and trial supply management, electronic patient-reported outcomes and consent, wearable sensor data ingestion, risk-based monitoring, clinical trial management and payments. Medidata also offers analytics built on historical trial data, including synthetic control arms. It has been a subsidiary of the French software company Dassault Systèmes since 2019.",
+    "headquarters": "New York, New York, USA",
+    "segments": [
+      "Clinical trials"
+    ],
+    "products": [
+      "Rave EDC (electronic data capture)",
+      "Rave RTSM, eCOA and eConsent applications",
+      "Clinical trial management and risk-based monitoring tools",
+      "Medidata AI analytics, including synthetic control arm services"
+    ],
+    "targetCustomers": [
+      "Pharmaceutical and biotechnology sponsors",
+      "Contract research organizations",
+      "Medical device companies",
+      "Academic research centres"
+    ],
+    "domainIds": [
+      "d05",
+      "d18",
+      "d13"
+    ],
+    "technologies": [
+      "Cloud-based electronic data capture",
+      "Decentralized clinical trial technology",
+      "Analytics on pooled historical trial data"
+    ],
+    "ownership": "subsidiary",
+    "parentOrTicker": "Dassault Systèmes",
+    "relatedCompanyIds": [
+      "co-veeva-systems",
+      "co-iqvia",
+      "co-icon-plc"
+    ],
+    "sourceUrls": [
+      "https://www.medidata.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025."
+  },
+  {
+    "id": "co-icon-plc",
+    "name": "ICON plc",
+    "website": "https://www.iconplc.com",
+    "description": "ICON is a contract research organization (CRO) headquartered in Ireland that provides outsourced development and commercialization services to pharmaceutical, biotechnology and medical device companies and to government and public health organizations. Its services run from early-phase clinical pharmacology through large Phase 2-3 trials to post-approval and real-world studies, with supporting central and bioanalytical laboratories, site and patient recruitment networks, and decentralized trial capabilities. ICON substantially increased its scale by acquiring PRA Health Sciences in 2021.",
+    "headquarters": "Dublin, Ireland",
+    "segments": [
+      "Clinical trials"
+    ],
+    "products": [
+      "Full-service and functional service provider clinical research",
+      "Early-phase clinical pharmacology units",
+      "Central and specialty laboratory services",
+      "Real-world evidence, late-phase and market access services"
+    ],
+    "targetCustomers": [
+      "Pharmaceutical and biotechnology companies",
+      "Medical device companies",
+      "Government and public health organizations"
+    ],
+    "domainIds": [
+      "d05",
+      "d30"
+    ],
+    "technologies": [
+      "Clinical trial management systems",
+      "Decentralized and hybrid trial technology",
+      "Site and patient analytics"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NASDAQ: ICLR",
+    "relatedCompanyIds": [
+      "co-iqvia",
+      "co-parexel",
+      "co-syneos-health",
+      "co-fortrea"
+    ],
+    "sourceUrls": [
+      "https://www.iconplc.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025."
+  },
+  {
+    "id": "co-parexel",
+    "name": "Parexel",
+    "website": "https://www.parexel.com",
+    "description": "Parexel is a contract research organization that designs and conducts Phase 1 through Phase 4 clinical trials on behalf of pharmaceutical, biotechnology and medical device sponsors. Alongside trial operations it is known for regulatory and market access consulting, advising sponsors on development strategy and submissions to agencies such as the FDA and the European Medicines Agency. The company operates early-phase clinical units and offers functional outsourcing of activities such as monitoring, biostatistics and data management. It was taken private in 2017 and changed private-equity owners in 2021.",
+    "headquarters": null,
+    "segments": [
+      "Clinical trials"
+    ],
+    "products": [
+      "Phase 1-4 clinical trial services",
+      "Regulatory and access consulting",
+      "Functional service provider outsourcing",
+      "Early-phase clinical pharmacology units"
+    ],
+    "targetCustomers": [
+      "Pharmaceutical and biotechnology companies",
+      "Medical device companies"
+    ],
+    "domainIds": [
+      "d05",
+      "d30"
+    ],
+    "technologies": [
+      "Clinical trial management and data systems",
+      "Decentralized trial methods",
+      "Real-world data analytics"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-iqvia",
+      "co-icon-plc",
+      "co-syneos-health",
+      "co-fortrea"
+    ],
+    "sourceUrls": [
+      "https://www.parexel.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-unreachable",
+    "notes": "As of 2025, owned by funds of EQT and Goldman Sachs Asset Management following a 2021 transaction; ownership and headquarters location were not re-checked."
+  },
+  {
+    "id": "co-syneos-health",
+    "name": "Syneos Health",
+    "website": "https://www.syneoshealth.com",
+    "description": "Syneos Health is a biopharmaceutical services company created by the 2017 merger of the contract research organization INC Research and the commercialization company inVentiv Health. It offers clinical development services, including full-service and functional outsourced trial delivery across therapeutic areas, together with commercial services such as contract field sales teams, medical communications and consulting. Marketing itself as an integrated clinical-to-commercial provider distinguishes it from CROs that focus only on trials. It was taken private by a consortium of investment firms in 2023.",
+    "headquarters": "Morrisville, North Carolina, USA",
+    "segments": [
+      "Clinical trials"
+    ],
+    "products": [
+      "Full-service and functional service provider clinical research",
+      "Commercial deployment (contract sales and field teams)",
+      "Medical communications and consulting",
+      "Real-world and late-phase studies"
+    ],
+    "targetCustomers": [
+      "Pharmaceutical and biotechnology companies",
+      "Medical device companies"
+    ],
+    "domainIds": [
+      "d05",
+      "d25",
+      "d30"
+    ],
+    "technologies": [
+      "Clinical trial data and operations platforms",
+      "Analytics for site selection and commercialization"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-iqvia",
+      "co-icon-plc",
+      "co-parexel",
+      "co-fortrea"
+    ],
+    "sourceUrls": [
+      "https://www.syneoshealth.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025, owned by a private investor consortium (Elliott Investment Management, Patient Square Capital and Veritas Capital) following the 2023 take-private; not re-checked."
+  },
+  {
+    "id": "co-fortrea",
+    "name": "Fortrea",
+    "website": "https://www.fortrea.com",
+    "description": "Fortrea is a contract research organization that became an independent public company in 2023 when Labcorp spun off its clinical development business, formerly part of Covance. It provides Phase 1 through Phase 4 clinical trial management, clinical pharmacology and patient access services to pharmaceutical, biotechnology and medical device companies. Fortrea operates its own early-phase clinical research units, and in 2026 it expanded that business by acquiring the early phase services division of Worldwide Clinical Trials, including a clinical pharmacology unit and a bioanalytical laboratory.",
+    "headquarters": "Durham, North Carolina, USA",
+    "segments": [
+      "Clinical trials"
+    ],
+    "products": [
+      "Phase 1-4 clinical trial management (full-service and functional outsourcing)",
+      "Clinical pharmacology units and bioanalytical laboratory services",
+      "Medical device and diagnostics clinical development",
+      "Post-approval and consulting services"
+    ],
+    "targetCustomers": [
+      "Pharmaceutical and biotechnology companies",
+      "Medical device and diagnostics companies"
+    ],
+    "domainIds": [
+      "d05",
+      "d30"
+    ],
+    "technologies": [
+      "Clinical trial management systems",
+      "Decentralized trial methods",
+      "Trial analytics"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NASDAQ: FTRE",
+    "relatedCompanyIds": [
+      "co-labcorp",
+      "co-iqvia",
+      "co-icon-plc",
+      "co-parexel",
+      "co-syneos-health"
+    ],
+    "sourceUrls": [
+      "https://www.fortrea.com",
+      "https://ir.fortrea.com"
+    ],
+    "lastVerified": "2026-12-09",
+    "verificationStatus": "verified",
+    "notes": "Nasdaq listing and the 2026 acquisition from Worldwide Clinical Trials confirmed by web search on 2026-12-09."
+  },
+  {
+    "id": "co-flatiron-health",
+    "name": "Flatiron Health",
+    "website": "https://flatiron.com",
+    "description": "Flatiron Health is a healthcare technology company focused on oncology. It supplies an oncology-specific electronic health record and related practice software to community cancer clinics, and it curates de-identified data from oncology records, using both technology and trained human abstractors to structure information from clinical notes, into real-world datasets used by researchers, regulators and pharmaceutical companies. It also builds tools that embed clinical trial workflows into routine oncology care. Flatiron has been owned by Roche since 2018 and operates as an independent affiliate.",
+    "headquarters": "New York, New York, USA",
+    "segments": [
+      "Clinical trials",
+      "Biomedical data platforms",
+      "EHR"
+    ],
+    "products": [
+      "OncoEMR (oncology electronic health record)",
+      "Real-world evidence datasets and analytics for oncology",
+      "Clinical research and trial-site software",
+      "Clinical decision support for oncology pathways"
+    ],
+    "targetCustomers": [
+      "Community oncology practices",
+      "Academic cancer centres",
+      "Pharmaceutical and biotechnology companies",
+      "Regulators and researchers"
+    ],
+    "domainIds": [
+      "d05",
+      "d16",
+      "d18",
+      "d09"
+    ],
+    "technologies": [
+      "Oncology electronic health records",
+      "Technology-assisted chart abstraction",
+      "Machine learning and natural language processing for data curation"
+    ],
+    "ownership": "subsidiary",
+    "parentOrTicker": "Roche",
+    "relatedCompanyIds": [
+      "co-roche",
+      "co-foundation-medicine",
+      "co-tempus",
+      "co-trinetx"
+    ],
+    "sourceUrls": [
+      "https://flatiron.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025."
+  },
+  {
+    "id": "co-trinetx",
+    "name": "TriNetX",
+    "website": "https://trinetx.com",
+    "description": "TriNetX operates a global federated research network that connects healthcare organizations with pharmaceutical companies and contract research organizations. Participating health systems contribute de-identified electronic health record data, which stays under their governance and is harmonized to common terminologies; users can query aggregate counts in near real time to test protocol feasibility, locate sites with eligible patients and run real-world evidence analyses. Healthcare organizations in turn gain analytics tools and access to sponsored trial opportunities. The network is widely cited in observational research publications.",
+    "headquarters": "Cambridge, Massachusetts, USA",
+    "segments": [
+      "Clinical trials",
+      "Biomedical data platforms"
+    ],
+    "products": [
+      "Federated real-world data network and query platform",
+      "Protocol feasibility and site identification tools",
+      "Real-world evidence analytics and datasets",
+      "Pharmacovigilance signal management software"
+    ],
+    "targetCustomers": [
+      "Pharmaceutical and biotechnology companies",
+      "Contract research organizations",
+      "Academic medical centres and health systems"
+    ],
+    "domainIds": [
+      "d05",
+      "d18",
+      "d19"
+    ],
+    "technologies": [
+      "Federated data networks",
+      "Clinical terminology harmonization",
+      "Cohort analytics on de-identified EHR data"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-flatiron-health",
+      "co-truveta",
+      "co-iqvia",
+      "co-datavant"
+    ],
+    "sourceUrls": [
+      "https://trinetx.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025; majority investment by The Carlyle Group was announced in 2020 and has not been re-checked."
+  },
+  {
+    "id": "co-claroty",
+    "name": "Claroty",
+    "website": "https://claroty.com",
+    "description": "Claroty is a cybersecurity company focused on cyber-physical systems: operational technology, building management systems and connected medical devices. In healthcare, its platform, which incorporates technology from its 2022 acquisition of Medigate, passively analyses network traffic to discover and classify clinical and Internet of Things devices, identify known vulnerabilities and risky communications, recommend network segmentation policies and track device utilization. It integrates with network access control, firewall and asset management systems so that hospital security and clinical engineering teams can act on the findings.",
+    "headquarters": "New York, New York, USA",
+    "segments": [
+      "Healthcare cybersecurity"
+    ],
+    "products": [
+      "Claroty xDome for Healthcare (formerly Medigate)",
+      "Continuous Threat Detection and secure remote access products for industrial environments",
+      "Device vulnerability and risk management",
+      "Network segmentation policy recommendations"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Clinical engineering and IT security teams",
+      "Industrial and critical infrastructure operators"
+    ],
+    "domainIds": [
+      "d29",
+      "d11",
+      "d20"
+    ],
+    "technologies": [
+      "Passive network traffic analysis and deep packet inspection",
+      "Medical device protocol fingerprinting",
+      "Risk scoring"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-armis",
+      "co-cynerio",
+      "co-asimily",
+      "co-ordr"
+    ],
+    "sourceUrls": [
+      "https://claroty.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025; private-company status not re-checked."
+  },
+  {
+    "id": "co-armis",
+    "name": "Armis",
+    "website": "https://www.armis.com",
+    "description": "Armis is a cyber exposure management company whose platform discovers and monitors every asset connected to an organization's networks, including unmanaged devices that cannot run security agents, such as medical equipment, building systems and industrial controllers. In hospitals it is used to inventory connected medical devices, assess vulnerabilities and recalls, detect anomalous behaviour and prioritize remediation. Armis was acquired by ServiceNow in a transaction completed in 2026; ServiceNow stated that the Armis Centrix platform would remain available as a standalone offering while being integrated with its own products.",
+    "headquarters": "San Francisco, California, USA",
+    "segments": [
+      "Healthcare cybersecurity"
+    ],
+    "products": [
+      "Armis Centrix (cyber exposure management platform)",
+      "Medical device security and asset inventory",
+      "OT/IoT security",
+      "Vulnerability prioritization and remediation"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Clinical engineering and IT security teams",
+      "Enterprises, manufacturers and public-sector organizations"
+    ],
+    "domainIds": [
+      "d29",
+      "d11",
+      "d20"
+    ],
+    "technologies": [
+      "Agentless asset discovery",
+      "Behavioural anomaly detection",
+      "Crowd-sourced device knowledge base"
+    ],
+    "ownership": "subsidiary",
+    "parentOrTicker": "ServiceNow",
+    "relatedCompanyIds": [
+      "co-claroty",
+      "co-ordr",
+      "co-asimily",
+      "co-cynerio"
+    ],
+    "sourceUrls": [
+      "https://www.armis.com",
+      "https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-completes-Armis-acquisition-closing-the-gap-between-asset-visibility-and-cyber-risk/default.aspx"
+    ],
+    "lastVerified": "2026-12-09",
+    "verificationStatus": "verified",
+    "notes": "Completion of the acquisition by ServiceNow in 2026 confirmed by web search of ServiceNow's press release on 2026-12-09."
+  },
+  {
+    "id": "co-cynerio",
+    "name": "Cynerio",
+    "website": "https://www.cynerio.com",
+    "description": "Cynerio is a healthcare-focused cybersecurity company whose platform protects connected medical and Internet of Things devices in hospitals. It passively monitors clinical network traffic to build a device inventory, assess risk in the context of how each device is used in patient care, detect and respond to attacks and suspicious behaviour, and generate network segmentation policies that can be tested before enforcement. Cynerio was founded in Israel. It was acquired in 2025 by the cybersecurity asset management company Axonius, which stated that the deal would support its expansion into healthcare.",
+    "headquarters": null,
+    "segments": [
+      "Healthcare cybersecurity"
+    ],
+    "products": [
+      "Healthcare IoT and medical device security platform",
+      "Network detection and response for clinical environments",
+      "Micro-segmentation policy design and validation",
+      "Device risk and vulnerability management"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Clinical engineering and IT security teams"
+    ],
+    "domainIds": [
+      "d29",
+      "d11"
+    ],
+    "technologies": [
+      "Passive network monitoring",
+      "Medical device behaviour profiling",
+      "Micro-segmentation"
+    ],
+    "ownership": "subsidiary",
+    "parentOrTicker": "Axonius",
+    "relatedCompanyIds": [
+      "co-claroty",
+      "co-armis",
+      "co-asimily",
+      "co-ordr",
+      "co-medcrypt"
+    ],
+    "sourceUrls": [
+      "https://www.cynerio.com",
+      "https://www.axonius.com/newsroom/press-release/axonius-acquires-medical-device-security-specialist-cynerio"
+    ],
+    "lastVerified": "2026-12-09",
+    "verificationStatus": "verified",
+    "notes": "Acquisition by Axonius (announced 29 July 2025) confirmed by web search on 2026-12-09. Whether Cynerio continues as a separate brand, and its current head office, were not confirmed."
+  },
+  {
+    "id": "co-medcrypt",
+    "name": "Medcrypt",
+    "website": "https://www.medcrypt.com",
+    "description": "Medcrypt provides cybersecurity products and advisory services to medical device manufacturers rather than to hospitals. Its tools are designed to be built into devices and into the product-security process: cryptographic libraries and key management for authenticating devices and protecting data, software bill of materials (SBOM) and vulnerability management, and behaviour monitoring of fielded devices. Its consulting work helps manufacturers meet regulators' premarket and postmarket cybersecurity expectations, such as the documentation the FDA requests for 'cyber devices' in the United States.",
+    "headquarters": "San Diego, California, USA",
+    "segments": [
+      "Healthcare cybersecurity"
+    ],
+    "products": [
+      "Embedded cryptography and key management for medical devices",
+      "SBOM and vulnerability management tooling",
+      "Device behaviour monitoring",
+      "Regulatory and product-security strategy services"
+    ],
+    "targetCustomers": [
+      "Medical device manufacturers",
+      "Digital health and diagnostics companies"
+    ],
+    "domainIds": [
+      "d29",
+      "d11",
+      "d30"
+    ],
+    "technologies": [
+      "Applied cryptography and public key infrastructure",
+      "Software bill of materials analysis",
+      "Threat modelling"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-cynerio",
+      "co-claroty",
+      "co-asimily"
+    ],
+    "sourceUrls": [
+      "https://www.medcrypt.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025; private-company status not re-checked. Product names omitted because the author is not certain of the current catalogue."
+  },
+  {
+    "id": "co-asimily",
+    "name": "Asimily",
+    "website": "https://asimily.com",
+    "description": "Asimily offers a risk management platform for connected devices, with particular depth in the Internet of Medical Things. The platform inventories devices by analysing network traffic, models how each vulnerability could actually be exploited in a device's specific configuration and network position, and ranks remediation actions, including compensating controls such as targeted segmentation when a device cannot be patched. It also supports pre-purchase security assessment of devices, incident forensics and reporting on device utilization for clinical engineering teams.",
+    "headquarters": "Sunnyvale, California, USA",
+    "segments": [
+      "Healthcare cybersecurity"
+    ],
+    "products": [
+      "IoT/IoMT inventory and visibility",
+      "Vulnerability prioritization and mitigation recommendations",
+      "Threat detection and incident response for connected devices",
+      "Pre-procurement device risk assessment"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Clinical engineering and IT security teams",
+      "Organizations in other sectors with unmanaged connected devices"
+    ],
+    "domainIds": [
+      "d29",
+      "d11"
+    ],
+    "technologies": [
+      "Passive network traffic analysis",
+      "Exploitability and impact modelling",
+      "Anomaly detection"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-claroty",
+      "co-armis",
+      "co-cynerio",
+      "co-ordr"
+    ],
+    "sourceUrls": [
+      "https://asimily.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025; private-company status not re-checked."
+  },
+  {
+    "id": "co-ordr",
+    "name": "Ordr",
+    "website": "https://ordr.net",
+    "description": "Ordr, originally founded as CloudPost Networks, provides a connected-device security platform that discovers and classifies every device on an organization's network, from medical and laboratory equipment to building systems and conventional IT assets. It profiles each device's normal communication patterns, flags vulnerabilities and anomalous behaviour, and automatically generates segmentation and access policies that can be enforced through existing switches, firewalls and network access control products. Healthcare has been one of its principal markets, where it is used by security and healthcare technology management teams.",
+    "headquarters": "Santa Clara, California, USA",
+    "segments": [
+      "Healthcare cybersecurity"
+    ],
+    "products": [
+      "Connected-device asset discovery and classification",
+      "Behavioural baselining and threat detection",
+      "Automated zero-trust segmentation policy generation",
+      "Device utilization insights for clinical engineering"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Clinical engineering and IT security teams",
+      "Manufacturing, life sciences and other enterprises"
+    ],
+    "domainIds": [
+      "d29",
+      "d11"
+    ],
+    "technologies": [
+      "Deep packet inspection",
+      "Machine-learning device classification",
+      "Network policy automation"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-claroty",
+      "co-armis",
+      "co-asimily",
+      "co-cynerio"
+    ],
+    "sourceUrls": [
+      "https://ordr.net"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025. A web search on 2026-12-09 surfaced no report of an acquisition, but this is not positive confirmation of current ownership, so the entry is left unverified."
+  },
+  {
+    "id": "co-fortified-health-security",
+    "name": "Fortified Health Security",
+    "website": "https://fortifiedhealthsecurity.com",
+    "description": "Fortified Health Security is a managed security services provider that works exclusively with healthcare organizations. It operates a security operations centre offering continuous monitoring, managed detection and response, and vulnerability and threat management, and it provides advisory services such as security risk analysis aligned with the US HIPAA Security Rule, penetration testing, connected medical device security programmes, third-party risk management and virtual information security officer support. The company publishes periodic reports on the state of healthcare cybersecurity.",
+    "headquarters": "Franklin, Tennessee, USA",
+    "segments": [
+      "Healthcare cybersecurity"
+    ],
+    "products": [
+      "Managed detection and response and 24x7 security operations",
+      "Vulnerability threat management",
+      "HIPAA security risk analysis and advisory services",
+      "Connected medical device security programmes",
+      "Third-party risk management services"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Physician groups and post-acute providers"
+    ],
+    "domainIds": [
+      "d29",
+      "d30"
+    ],
+    "technologies": [
+      "Security information and event management",
+      "Managed endpoint and network detection",
+      "Risk assessment frameworks (e.g. NIST Cybersecurity Framework)"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-censinet",
+      "co-imprivata",
+      "co-claroty"
+    ],
+    "sourceUrls": [
+      "https://fortifiedhealthsecurity.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025; private-company status and headquarters not re-checked."
+  },
+  {
+    "id": "co-imprivata",
+    "name": "Imprivata",
+    "website": "https://www.imprivata.com",
+    "description": "Imprivata is a digital identity company with deep roots in healthcare. Its best-known product lets clinicians sign in to shared workstations and clinical applications by tapping a badge, combining single sign-on with strong authentication to reduce the time spent logging in while maintaining audit trails. The portfolio also covers identity governance, authentication for electronic prescribing of controlled substances, shared mobile device access, biometric patient identification, privileged and third-party vendor access management, and patient privacy monitoring of record access.",
+    "headquarters": "Waltham, Massachusetts, USA",
+    "segments": [
+      "Healthcare cybersecurity"
+    ],
+    "products": [
+      "Enterprise single sign-on and badge-tap access (historically Imprivata OneSign)",
+      "Multifactor authentication, including for electronic prescribing of controlled substances",
+      "Privileged and vendor access management",
+      "Shared mobile device access management",
+      "Biometric patient identification",
+      "Patient privacy monitoring"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Clinics",
+      "Other regulated industries"
+    ],
+    "domainIds": [
+      "d29",
+      "d16",
+      "d21"
+    ],
+    "technologies": [
+      "Single sign-on",
+      "Proximity-badge and biometric authentication",
+      "Identity governance",
+      "User access analytics"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-fortified-health-security",
+      "co-censinet",
+      "co-epic-systems",
+      "co-oracle-health"
+    ],
+    "sourceUrls": [
+      "https://www.imprivata.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025, owned by the private-equity firm Thoma Bravo; not re-checked. Product names have been rebranded over time. EHR vendors are listed as related only as integration partners."
+  },
+  {
+    "id": "co-censinet",
+    "name": "Censinet",
+    "website": "https://www.censinet.com",
+    "description": "Censinet provides a risk management platform built specifically for healthcare. Its central use is third-party risk management: health systems send security questionnaires to vendors, collect evidence and track remediation through a shared network in which vendors can reuse completed assessments. The platform also supports enterprise self-assessment against recognized frameworks, such as the NIST Cybersecurity Framework and the US Department of Health and Human Services' voluntary cybersecurity performance goals, and risk reviews for medical devices, research projects and AI products. Censinet co-sponsors cybersecurity benchmarking studies with industry associations.",
+    "headquarters": "Boston, Massachusetts, USA",
+    "segments": [
+      "Healthcare cybersecurity"
+    ],
+    "products": [
+      "Censinet RiskOps (risk management platform)",
+      "Third-party and vendor risk assessment network",
+      "Enterprise cybersecurity framework assessments and benchmarking",
+      "Medical device and AI risk assessment workflows"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Payers",
+      "Healthcare technology vendors"
+    ],
+    "domainIds": [
+      "d29",
+      "d30",
+      "d22"
+    ],
+    "technologies": [
+      "Risk assessment workflow automation",
+      "Shared assessment exchange network"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-fortified-health-security",
+      "co-imprivata",
+      "co-claroty"
+    ],
+    "sourceUrls": [
+      "https://www.censinet.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025; private-company status not re-checked."
+  },
+  {
+    "id": "co-waystar",
+    "name": "Waystar",
+    "website": "https://www.waystar.com",
+    "description": "Waystar provides cloud-based software that healthcare providers use to manage payments. Formed in 2017 by combining the claims clearinghouse companies Navicure and ZirMed, its platform covers the US revenue cycle from patient access (eligibility verification, prior authorization, price estimation) through claim submission and status monitoring to denial prevention and appeals, remittance posting and patient billing. It exchanges standard electronic transactions with payers on behalf of providers. Waystar became a public company in 2024 and has since added clinical documentation and AI capabilities through acquisition.",
+    "headquarters": "Lehi, Utah and Louisville, Kentucky, USA",
+    "segments": [
+      "Revenue cycle management"
+    ],
+    "products": [
+      "Claims management and clearinghouse services",
+      "Eligibility verification, prior authorization and patient estimation",
+      "Denial prevention and recovery",
+      "Patient payments and statements",
+      "Revenue integrity and analytics"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Physician practices and medical groups",
+      "Post-acute and ancillary providers"
+    ],
+    "domainIds": [
+      "d23",
+      "d24",
+      "d17"
+    ],
+    "technologies": [
+      "X12 EDI transaction processing",
+      "Rules engines and robotic process automation",
+      "Machine learning and generative AI for denials and appeals"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NASDAQ: WAY",
+    "relatedCompanyIds": [
+      "co-availity",
+      "co-optum",
+      "co-experian-health",
+      "co-finthrive",
+      "co-r1-rcm"
+    ],
+    "sourceUrls": [
+      "https://www.waystar.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025."
+  },
+  {
+    "id": "co-availity",
+    "name": "Availity",
+    "website": "https://www.availity.com",
+    "description": "Availity operates one of the largest real-time health information networks in the United States, connecting providers with health plans. Providers use its multi-payer portal and clearinghouse to check eligibility and benefits, submit claims, request prior authorizations and check claim status across many payers through one login; health plans use its services for provider engagement, claim editing, payment accuracy, provider data management and clinical data exchange. The company was founded by health insurers in Florida and remains privately held, with health plans among its owners.",
+    "headquarters": "Jacksonville, Florida, USA",
+    "segments": [
+      "Revenue cycle management",
+      "Healthcare interoperability",
+      "Health insurance"
+    ],
+    "products": [
+      "Availity Essentials (multi-payer provider portal)",
+      "Clearinghouse and EDI gateway services",
+      "Electronic prior authorization solutions",
+      "Payer-side claim editing and payment accuracy",
+      "Provider data management and clinical data exchange"
+    ],
+    "targetCustomers": [
+      "Health plans",
+      "Hospitals and health systems",
+      "Physician practices",
+      "Health IT vendors"
+    ],
+    "domainIds": [
+      "d23",
+      "d24",
+      "d17"
+    ],
+    "technologies": [
+      "X12 EDI and real-time transaction APIs",
+      "HL7 FHIR APIs",
+      "AI-assisted prior authorization"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-waystar",
+      "co-optum",
+      "co-experian-health",
+      "co-elevance-health",
+      "co-humana",
+      "co-cohere-health"
+    ],
+    "sourceUrls": [
+      "https://www.availity.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025; ownership details not re-checked. Elevance Health and Humana are listed as related because they have been among Availity's health-plan owners."
+  },
+  {
+    "id": "co-r1-rcm",
+    "name": "R1 RCM",
+    "website": "https://www.r1rcm.com",
+    "description": "R1 RCM (branded R1) manages revenue cycle operations for hospitals, health systems and physician groups. In its end-to-end model it takes over a provider's revenue cycle functions, such as scheduling and registration, coding, billing, denials and collections, often rebadging the client's staff and running the work through shared service centres and its own technology; it also sells individual modules. Acquisitions including Cloudmed added revenue-recovery analytics. R1 was a Nasdaq-listed company until November 2024, when investment funds affiliated with TowerBrook Capital Partners and Clayton, Dubilier & Rice took it private.",
+    "headquarters": "Murray, Utah, USA",
+    "segments": [
+      "Revenue cycle management"
+    ],
+    "products": [
+      "End-to-end revenue cycle outsourcing",
+      "Modular services (patient access, coding, clinical documentation, denials, underpayment recovery)",
+      "Physician advisory services",
+      "Revenue cycle automation and analytics technology"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Physician practices and medical groups"
+    ],
+    "domainIds": [
+      "d23",
+      "d21"
+    ],
+    "technologies": [
+      "Workflow automation and robotic process automation",
+      "Machine learning and generative AI for coding and denials",
+      "Revenue intelligence analytics"
+    ],
+    "ownership": "private",
+    "parentOrTicker": "TowerBrook Capital Partners and Clayton, Dubilier & Rice (private-equity owners)",
+    "relatedCompanyIds": [
+      "co-ensemble-health-partners",
+      "co-optum",
+      "co-waystar",
+      "co-finthrive",
+      "co-akasa"
+    ],
+    "sourceUrls": [
+      "https://www.r1rcm.com",
+      "https://www.fiercehealthcare.com/finance/towerbrook-cdr-take-health-tech-company-r1-rcm-private-89b-deal"
+    ],
+    "lastVerified": "2026-12-09",
+    "verificationStatus": "verified",
+    "notes": "2024 take-private confirmed by web search on 2026-12-09; no later change of name or owner was found, but none was specifically ruled out."
+  },
+  {
+    "id": "co-optum",
+    "name": "Optum",
+    "website": "https://www.optum.com",
+    "description": "Optum is the health services business of UnitedHealth Group, organized into three units. Optum Health delivers and coordinates care through employed and affiliated physicians, ambulatory surgery centres and home health services, often under value-based arrangements. Optum Insight sells data, analytics, software and outsourced services, including revenue cycle management and claims processing, to providers, payers and governments; it includes Change Healthcare, a major US claims clearinghouse acquired in 2022. Optum Rx is a pharmacy benefit manager with home delivery and specialty pharmacy operations.",
+    "headquarters": "Eden Prairie, Minnesota, USA",
+    "segments": [
+      "Revenue cycle management",
+      "Pharmacy",
+      "Healthcare analytics",
+      "Care delivery and laboratories"
+    ],
+    "products": [
+      "Optum Insight revenue cycle services, clearinghouse (Change Healthcare) and payment integrity",
+      "Coding and clinical documentation software",
+      "Optum Rx pharmacy benefit management and pharmacy services",
+      "Optum Health care delivery and value-based care services",
+      "Data and analytics products"
+    ],
+    "targetCustomers": [
+      "Hospitals and physician groups",
+      "Health plans",
+      "Employers",
+      "Government agencies",
+      "Patients"
+    ],
+    "domainIds": [
+      "d23",
+      "d24",
+      "d25",
+      "d18"
+    ],
+    "technologies": [
+      "X12 EDI clearinghouse",
+      "Computer-assisted coding and natural language processing",
+      "Claims and clinical data analytics"
+    ],
+    "ownership": "subsidiary",
+    "parentOrTicker": "UnitedHealth Group",
+    "relatedCompanyIds": [
+      "co-unitedhealth-group",
+      "co-waystar",
+      "co-r1-rcm",
+      "co-express-scripts",
+      "co-cotiviti",
+      "co-solventum"
+    ],
+    "sourceUrls": [
+      "https://www.optum.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025."
+  },
+  {
+    "id": "co-finthrive",
+    "name": "FinThrive",
+    "website": "https://finthrive.com",
+    "description": "FinThrive, formerly nThrive, is a healthcare revenue management software company. It offers a software-as-a-service suite spanning the provider revenue cycle: patient access tools for eligibility, estimates and prior authorization; charge integrity and chargemaster management; claims management; contract management and underpayment detection; insurance discovery; and analytics and staff education. The company took its current name after nThrive, backed by Clearlake Capital, acquired the revenue cycle software firm TransUnion Healthcare, and it positions its products as an integrated platform rather than outsourced services.",
+    "headquarters": "Plano, Texas, USA",
+    "segments": [
+      "Revenue cycle management"
+    ],
+    "products": [
+      "Patient access software (eligibility, estimation, authorization)",
+      "Charge capture and chargemaster management",
+      "Claims management",
+      "Contract management and underpayment recovery",
+      "Revenue cycle analytics and education"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Physician practices and medical groups"
+    ],
+    "domainIds": [
+      "d23"
+    ],
+    "technologies": [
+      "Cloud SaaS revenue cycle platform",
+      "Rules engines and automation",
+      "Analytics"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-waystar",
+      "co-experian-health",
+      "co-r1-rcm",
+      "co-ensemble-health-partners"
+    ],
+    "sourceUrls": [
+      "https://finthrive.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025; private-equity ownership (Clearlake Capital) and headquarters not re-checked."
+  },
+  {
+    "id": "co-ensemble-health-partners",
+    "name": "Ensemble Health Partners",
+    "website": "https://www.ensemblehp.com",
+    "description": "Ensemble Health Partners is a revenue cycle management company that primarily serves hospitals and health systems through end-to-end outsourcing. Under these long-term arrangements Ensemble assumes responsibility for a client's revenue cycle operations, including patient access, health information management and coding, billing, denials management and collections, and it applies its own operating methods and technology layer on top of the client's electronic health record and billing system. It also offers point solutions for specific functions. The company is privately held with private-equity investors.",
+    "headquarters": "Cincinnati, Ohio, USA",
+    "segments": [
+      "Revenue cycle management"
+    ],
+    "products": [
+      "End-to-end revenue cycle managed services",
+      "Point solutions (e.g. denials, accounts receivable recovery, patient access)",
+      "Revenue cycle intelligence and automation technology"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Physician groups"
+    ],
+    "domainIds": [
+      "d23",
+      "d21"
+    ],
+    "technologies": [
+      "Workflow automation",
+      "Machine learning and generative AI for revenue cycle tasks",
+      "Operational analytics"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-r1-rcm",
+      "co-optum",
+      "co-finthrive",
+      "co-akasa"
+    ],
+    "sourceUrls": [
+      "https://www.ensemblehp.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025; ownership not re-checked."
+  },
+  {
+    "id": "co-akasa",
+    "name": "AKASA",
+    "website": "https://akasa.com",
+    "description": "AKASA, founded as Alpha Health, develops artificial intelligence products for healthcare revenue cycle operations at health systems. Its early products automated repetitive back-office tasks, such as checking claim status and handling prior authorization steps in payer portals, by combining machine learning with human review of exceptions. More recent products apply large language models to clinical documentation, including tools that read the full inpatient record to suggest medical codes or identify documentation improvement opportunities, and tools that assemble prior authorization submissions.",
+    "headquarters": null,
+    "segments": [
+      "Revenue cycle management",
+      "Clinical AI"
+    ],
+    "products": [
+      "Generative AI medical coding assistance",
+      "Clinical documentation integrity tools",
+      "Prior authorization automation",
+      "Claim status and denials workflow automation"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems"
+    ],
+    "domainIds": [
+      "d23",
+      "d08"
+    ],
+    "technologies": [
+      "Large language models adapted to clinical and financial data",
+      "Machine learning with human-in-the-loop exception handling"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-r1-rcm",
+      "co-ensemble-health-partners",
+      "co-waystar",
+      "co-solventum"
+    ],
+    "sourceUrls": [
+      "https://akasa.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025; private-company status not re-checked. Headquarters left null (San Francisco Bay Area, exact city not confirmed)."
+  },
+  {
+    "id": "co-experian-health",
+    "name": "Experian Health",
+    "website": "https://www.experian.com/healthcare",
+    "description": "Experian Health is the healthcare business of the information services group Experian. It sells revenue cycle software and data services to US providers, drawing on the parent company's consumer data and identity capabilities. Products address patient access (registration quality, eligibility, prior authorization, price estimates, online scheduling), patient identity matching, claims scrubbing and submission, denial management, contract management, and collections optimization, including screening for financial assistance and propensity-to-pay segmentation. It also supplies eligibility and coverage-discovery services.",
+    "headquarters": "Franklin, Tennessee, USA",
+    "segments": [
+      "Revenue cycle management"
+    ],
+    "products": [
+      "Patient access and registration tools",
+      "Eligibility, coverage discovery and patient estimates",
+      "Claims management (e.g. ClaimSource)",
+      "Patient identity management",
+      "Collections optimization and financial assistance screening"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Physician practices and medical groups",
+      "Laboratories, pharmacies and other providers"
+    ],
+    "domainIds": [
+      "d23",
+      "d24"
+    ],
+    "technologies": [
+      "Identity matching and consumer data analytics",
+      "X12 EDI transactions",
+      "Predictive analytics for denials and collections"
+    ],
+    "ownership": "subsidiary",
+    "parentOrTicker": "Experian plc (LSE: EXPN)",
+    "relatedCompanyIds": [
+      "co-waystar",
+      "co-finthrive",
+      "co-availity",
+      "co-optum"
+    ],
+    "sourceUrls": [
+      "https://www.experian.com/healthcare"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-unreachable",
+    "notes": "As of 2025."
+  },
+  {
+    "id": "co-cedar",
+    "name": "Cedar",
+    "website": "https://www.cedar.com",
+    "description": "Cedar is a healthcare financial technology company focused on the patient's side of the revenue cycle. Its platform, deployed by health systems and medical groups on top of their billing systems, consolidates bills into a consumer-style digital experience with personalized outreach by text and email, clear explanations of what is owed and why, payment plans, and prompts that help patients resolve insurance problems or find coverage and financial assistance. It also supports pre-visit registration and estimates. Cedar has worked with health plans to combine provider bills with insurer explanation-of-benefits information.",
+    "headquarters": "New York, New York, USA",
+    "segments": [
+      "Revenue cycle management"
+    ],
+    "products": [
+      "Cedar Pay (post-visit patient billing and payments)",
+      "Pre-visit registration and estimates",
+      "Coverage and financial assistance enrolment tools",
+      "AI-assisted patient billing support"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Physician groups",
+      "Patients (as end users)"
+    ],
+    "domainIds": [
+      "d23",
+      "d27"
+    ],
+    "technologies": [
+      "Patient engagement and digital payments platform",
+      "Machine-learning personalization of outreach",
+      "Integrations with EHR and billing systems"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-waystar",
+      "co-experian-health",
+      "co-finthrive"
+    ],
+    "sourceUrls": [
+      "https://www.cedar.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025; private-company status not re-checked."
+  },
+  {
+    "id": "co-solventum",
+    "name": "Solventum",
+    "website": "https://www.solventum.com",
+    "description": "Solventum is the healthcare company spun off from 3M in April 2024. Its Health Information Systems business, the reason it appears under revenue cycle management, supplies software long used by hospitals for medical coding, grouping and reimbursement calculation, clinical documentation integrity, and speech recognition and ambient documentation for clinicians. Its other businesses make medical-surgical products such as advanced wound care and sterilization assurance, and dental and orthodontic products. Solventum agreed to sell its purification and filtration business to Thermo Fisher Scientific.",
+    "headquarters": "St. Paul, Minnesota, USA",
+    "segments": [
+      "Revenue cycle management",
+      "Medical devices"
+    ],
+    "products": [
+      "360 Encompass (computer-assisted coding and clinical documentation integrity)",
+      "Coding, grouping and reimbursement software and classification methodologies",
+      "Fluency speech recognition and ambient documentation tools",
+      "Medical-surgical products (wound care, infection prevention)",
+      "Dental and orthodontic products"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Payers and government agencies",
+      "Dental practices"
+    ],
+    "domainIds": [
+      "d23",
+      "d08",
+      "d11"
+    ],
+    "technologies": [
+      "Natural language processing and computer-assisted coding",
+      "Speech recognition",
+      "Patient classification (DRG grouping) methodologies"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: SOLV",
+    "relatedCompanyIds": [
+      "co-optum",
+      "co-akasa",
+      "co-thermo-fisher-scientific",
+      "co-microsoft"
+    ],
+    "sourceUrls": [
+      "https://www.solventum.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025; completion of the purification and filtration divestiture was not re-checked. Microsoft is listed as a competitor in clinical speech and documentation (Nuance)."
+  },
+  {
+    "id": "co-cotiviti",
+    "name": "Cotiviti",
+    "website": "https://www.cotiviti.com",
+    "description": "Cotiviti is a healthcare data and analytics company whose customers are mainly health plans. Its payment accuracy services review claims before and after payment to detect coding errors, policy violations, duplicate billing, coordination-of-benefits issues and potential fraud. It also supports risk adjustment, including medical record retrieval and coding review, quality measurement and reporting such as HEDIS, and consumer engagement. In 2025 it agreed to acquire Edifecs, a supplier of payer interoperability and data-exchange software. Cotiviti is privately held; KKR and Veritas Capital became equal co-owners in 2024.",
+    "headquarters": "South Jordan, Utah, USA",
+    "segments": [
+      "Revenue cycle management",
+      "Health insurance",
+      "Healthcare analytics"
+    ],
+    "products": [
+      "Payment accuracy (prepay claim editing and postpay audit)",
+      "Risk adjustment analytics and medical record review",
+      "Quality measurement and reporting",
+      "Payer interoperability and data exchange software (Edifecs)",
+      "Member engagement"
+    ],
+    "targetCustomers": [
+      "Commercial and government health plans",
+      "Government healthcare programmes",
+      "Retailers (audit services)"
+    ],
+    "domainIds": [
+      "d24",
+      "d23",
+      "d18"
+    ],
+    "technologies": [
+      "Claims analytics and rules-based editing",
+      "Machine learning for payment integrity",
+      "Natural language processing of medical records"
+    ],
+    "ownership": "private",
+    "parentOrTicker": "KKR and Veritas Capital (private-equity owners)",
+    "relatedCompanyIds": [
+      "co-optum",
+      "co-inovalon",
+      "co-availity",
+      "co-cohere-health"
+    ],
+    "sourceUrls": [
+      "https://www.cotiviti.com",
+      "https://www.businesswire.com/news/home/20240502520392/en/Cotiviti-Completes-Recapitalization-with-KKR-and-Long-Standing-Owner-Veritas"
+    ],
+    "lastVerified": "2026-12-09",
+    "verificationStatus": "verified",
+    "notes": "2024 recapitalization with KKR and Veritas Capital confirmed by web search on 2026-12-09; no later ownership change surfaced. Completion of the Edifecs acquisition was not separately confirmed."
+  },
+  {
+    "id": "co-inovalon",
+    "name": "Inovalon",
+    "website": "https://www.inovalon.com",
+    "description": "Inovalon provides cloud-based software and data analytics to health plans, providers, pharmacies and life sciences companies. For payers it supports quality measurement and reporting, risk adjustment and member engagement; for providers, including many post-acute and ambulatory organizations, it offers revenue cycle tools for eligibility, claims and remittance management, along with quality and workforce scheduling software; for pharmacies it supplies specialty pharmacy management systems. These applications draw on a large primary-source dataset of de-identified healthcare records. Inovalon was taken private in 2021 by a consortium led by Nordic Capital.",
+    "headquarters": "Bowie, Maryland, USA",
+    "segments": [
+      "Revenue cycle management",
+      "Healthcare analytics",
+      "Health insurance"
+    ],
+    "products": [
+      "Inovalon ONE Platform",
+      "Payer quality measurement and risk adjustment software",
+      "Provider revenue cycle management (eligibility, claims, remittance)",
+      "Specialty pharmacy software",
+      "Real-world data and analytics for life sciences"
+    ],
+    "targetCustomers": [
+      "Health plans",
+      "Hospitals, post-acute and ambulatory providers",
+      "Pharmacies",
+      "Life sciences companies"
+    ],
+    "domainIds": [
+      "d23",
+      "d24",
+      "d18"
+    ],
+    "technologies": [
+      "Cloud data platform",
+      "Healthcare quality and risk analytics",
+      "EDI claims processing"
+    ],
+    "ownership": "private",
+    "parentOrTicker": "Consortium led by Nordic Capital (private-equity owners)",
+    "relatedCompanyIds": [
+      "co-cotiviti",
+      "co-waystar",
+      "co-optum",
+      "co-availity"
+    ],
+    "sourceUrls": [
+      "https://www.inovalon.com",
+      "https://www.nordiccapital.com/portfolio-cases/investments/inovalon"
+    ],
+    "lastVerified": "2026-12-09",
+    "verificationStatus": "verified",
+    "notes": "Nordic Capital-led ownership (since 2021; still listed in Nordic Capital's portfolio) confirmed by web search on 2026-12-09."
+  },
+  {
+    "id": "co-unitedhealth-group",
+    "name": "UnitedHealth Group",
+    "website": "https://www.unitedhealthgroup.com",
+    "description": "UnitedHealth Group is a US healthcare company with two businesses. UnitedHealthcare provides health benefit plans: employer-sponsored and individual coverage, Medicare Advantage and Medicare supplement plans for older adults, and Medicaid managed care under state contracts. Optum provides health services, namely care delivery, pharmacy benefit management, and data, technology and revenue cycle services, to UnitedHealthcare and to outside payers, providers, employers and governments. The combination of a large insurer with care delivery, pharmacy and data assets under one parent makes it the most prominent US example of vertical integration in healthcare.",
+    "headquarters": "Eden Prairie, Minnesota, USA",
+    "segments": [
+      "Health insurance",
+      "Revenue cycle management",
+      "Pharmacy",
+      "Care delivery and laboratories"
+    ],
+    "products": [
+      "UnitedHealthcare employer and individual health plans",
+      "Medicare Advantage, Medicare supplement and Part D plans",
+      "Medicaid managed care plans",
+      "Optum Health, Optum Insight and Optum Rx services"
+    ],
+    "targetCustomers": [
+      "Employers",
+      "Individuals and families",
+      "Medicare and Medicaid beneficiaries",
+      "State and federal governments",
+      "Providers and other payers (through Optum)"
+    ],
+    "domainIds": [
+      "d24",
+      "d23",
+      "d25",
+      "d21"
+    ],
+    "technologies": [
+      "Claims adjudication platforms",
+      "Risk adjustment and utilization management analytics",
+      "Pharmacy benefit management systems"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: UNH",
+    "relatedCompanyIds": [
+      "co-optum",
+      "co-elevance-health",
+      "co-cvs-health",
+      "co-the-cigna-group",
+      "co-humana",
+      "co-centene"
+    ],
+    "sourceUrls": [
+      "https://www.unitedhealthgroup.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025."
+  },
+  {
+    "id": "co-elevance-health",
+    "name": "Elevance Health",
+    "website": "https://www.elevancehealth.com",
+    "description": "Elevance Health, known as Anthem until 2022, is a US health insurer and health services company. It is the largest for-profit licensee of the Blue Cross Blue Shield Association, operating Anthem Blue Cross and Blue Shield plans in a number of states, and it offers Medicaid, Medicare and commercial plans under the Wellpoint brand. Its Carelon subsidiary provides health services including pharmacy benefit management, behavioural health, utilization and medical benefits management, and care delivery for complex and chronic conditions.",
+    "headquarters": "Indianapolis, Indiana, USA",
+    "segments": [
+      "Health insurance",
+      "Pharmacy"
+    ],
+    "products": [
+      "Anthem Blue Cross and Blue Shield commercial health plans",
+      "Medicare Advantage and Medicaid managed care plans (including Wellpoint-branded plans)",
+      "Carelon health services (CarelonRx pharmacy benefits, behavioural health, medical benefits management)"
+    ],
+    "targetCustomers": [
+      "Employers",
+      "Individuals and families",
+      "Medicare and Medicaid beneficiaries",
+      "State governments",
+      "Other health plans (through Carelon)"
+    ],
+    "domainIds": [
+      "d24",
+      "d23",
+      "d25"
+    ],
+    "technologies": [
+      "Claims adjudication platforms",
+      "Utilization management and prior authorization systems",
+      "Member and provider digital tools"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: ELV",
+    "relatedCompanyIds": [
+      "co-unitedhealth-group",
+      "co-cvs-health",
+      "co-the-cigna-group",
+      "co-centene",
+      "co-availity"
+    ],
+    "sourceUrls": [
+      "https://www.elevancehealth.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025."
+  },
+  {
+    "id": "co-cvs-health",
+    "name": "CVS Health",
+    "website": "https://www.cvshealth.com",
+    "description": "CVS Health is a US healthcare company that combines a national retail pharmacy chain, a pharmacy benefit manager and a health insurer. CVS Pharmacy operates community pharmacies and walk-in clinics; CVS Caremark administers prescription drug benefits and runs mail-order and specialty pharmacies; and Aetna, acquired in 2018, offers commercial, Medicare and Medicaid health plans. CVS has also moved into care delivery by acquiring the senior-focused primary care operator Oak Street Health and the in-home health evaluation company Signify Health.",
+    "headquarters": "Woonsocket, Rhode Island, USA",
+    "segments": [
+      "Health insurance",
+      "Pharmacy",
+      "Care delivery and laboratories"
+    ],
+    "products": [
+      "Aetna health plans (commercial, Medicare, Medicaid)",
+      "CVS Caremark pharmacy benefit management",
+      "CVS Pharmacy retail, mail and specialty pharmacy",
+      "MinuteClinic, Oak Street Health and Signify Health care delivery services"
+    ],
+    "targetCustomers": [
+      "Employers and health plan sponsors",
+      "Individuals and families",
+      "Medicare and Medicaid beneficiaries",
+      "Pharmacy customers and patients"
+    ],
+    "domainIds": [
+      "d24",
+      "d25",
+      "d27",
+      "d23"
+    ],
+    "technologies": [
+      "Pharmacy benefit claims adjudication",
+      "Claims adjudication platforms",
+      "Pharmacy automation and digital pharmacy services"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: CVS",
+    "relatedCompanyIds": [
+      "co-unitedhealth-group",
+      "co-the-cigna-group",
+      "co-elevance-health",
+      "co-walgreens",
+      "co-express-scripts",
+      "co-humana"
+    ],
+    "sourceUrls": [
+      "https://www.cvshealth.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025."
+  },
+  {
+    "id": "co-the-cigna-group",
+    "name": "The Cigna Group",
+    "website": "https://www.thecignagroup.com",
+    "description": "The Cigna Group is a US-based global health company with two divisions. Cigna Healthcare provides medical, dental and related benefit plans, mainly to employers, including many self-funded employers for which it administers benefits, as well as individual and international coverage. Evernorth Health Services includes the pharmacy benefit manager Express Scripts, acquired in 2018, the specialty pharmacy Accredo, and care and benefits-management services sold to health plans, employers and government programmes. The company sold its Medicare Advantage and related businesses to Health Care Service Corporation.",
+    "headquarters": "Bloomfield, Connecticut, USA",
+    "segments": [
+      "Health insurance",
+      "Pharmacy"
+    ],
+    "products": [
+      "Cigna Healthcare employer, individual and international health plans",
+      "Express Scripts pharmacy benefit management",
+      "Accredo specialty pharmacy",
+      "Evernorth care and benefits-management services"
+    ],
+    "targetCustomers": [
+      "Employers",
+      "Health plans and government programmes (through Evernorth)",
+      "Individuals and families"
+    ],
+    "domainIds": [
+      "d24",
+      "d25",
+      "d23"
+    ],
+    "technologies": [
+      "Claims adjudication platforms",
+      "Pharmacy benefit management systems",
+      "Utilization management analytics"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: CI",
+    "relatedCompanyIds": [
+      "co-express-scripts",
+      "co-unitedhealth-group",
+      "co-cvs-health",
+      "co-elevance-health",
+      "co-humana"
+    ],
+    "sourceUrls": [
+      "https://www.thecignagroup.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025."
+  },
+  {
+    "id": "co-humana",
+    "name": "Humana",
+    "website": "https://www.humana.com",
+    "description": "Humana is a US health insurer whose business is concentrated in government-sponsored coverage for older adults. It is one of the largest sponsors of Medicare Advantage plans and also offers Medicare prescription drug plans, Medicaid managed care in several states, and administration of the military TRICARE programme in part of the country. Having exited the employer group commercial medical market, Humana has built up its CenterWell health services arm, which operates senior-focused primary care clinics, home health services and a mail-order and specialty pharmacy.",
+    "headquarters": "Louisville, Kentucky, USA",
+    "segments": [
+      "Health insurance",
+      "Care delivery and laboratories",
+      "Pharmacy"
+    ],
+    "products": [
+      "Medicare Advantage and Medicare prescription drug plans",
+      "Medicaid managed care plans",
+      "TRICARE administration (military health programme)",
+      "CenterWell senior primary care, home health and pharmacy"
+    ],
+    "targetCustomers": [
+      "Medicare beneficiaries",
+      "State Medicaid agencies",
+      "US Department of Defense (TRICARE)"
+    ],
+    "domainIds": [
+      "d24",
+      "d28",
+      "d23",
+      "d25"
+    ],
+    "technologies": [
+      "Claims adjudication platforms",
+      "Risk adjustment and Medicare Advantage quality (Star Ratings) analytics",
+      "Value-based care data sharing"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: HUM",
+    "relatedCompanyIds": [
+      "co-unitedhealth-group",
+      "co-cvs-health",
+      "co-centene",
+      "co-cohere-health",
+      "co-availity"
+    ],
+    "sourceUrls": [
+      "https://www.humana.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025."
+  },
+  {
+    "id": "co-centene",
+    "name": "Centene",
+    "website": "https://www.centene.com",
+    "description": "Centene is a US managed care company focused on government-sponsored and subsidized health coverage. It is the largest Medicaid managed care organization, contracting with state governments to administer benefits for low-income and medically complex populations through locally branded health plans. It is also the largest insurer on the Affordable Care Act health insurance marketplaces under the Ambetter brand and offers Medicare Advantage and prescription drug plans under the Wellcare brand. Its results are closely tied to state rate-setting, eligibility redeterminations and federal subsidy policy.",
+    "headquarters": "St. Louis, Missouri, USA",
+    "segments": [
+      "Health insurance"
+    ],
+    "products": [
+      "Medicaid managed care plans (state-branded health plans)",
+      "Ambetter Health marketplace plans",
+      "Wellcare Medicare Advantage and prescription drug plans",
+      "Specialty and correctional health services"
+    ],
+    "targetCustomers": [
+      "State Medicaid agencies",
+      "Medicaid, Medicare and marketplace enrollees",
+      "Federal government programmes"
+    ],
+    "domainIds": [
+      "d24",
+      "d23",
+      "d26"
+    ],
+    "technologies": [
+      "Claims adjudication platforms",
+      "Population health and care management analytics",
+      "Member engagement tools"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: CNC",
+    "relatedCompanyIds": [
+      "co-molina-healthcare",
+      "co-elevance-health",
+      "co-unitedhealth-group",
+      "co-oscar-health",
+      "co-humana"
+    ],
+    "sourceUrls": [
+      "https://www.centene.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025. Statements about relative size reflect commonly reported rankings as of 2024-2025 and may change."
+  },
+  {
+    "id": "co-kaiser-permanente",
+    "name": "Kaiser Permanente",
+    "website": "https://www.kaiserpermanente.org",
+    "description": "Kaiser Permanente is the largest integrated, prepaid healthcare delivery system in the United States. It comprises the nonprofit Kaiser Foundation Health Plan, which provides coverage; the nonprofit Kaiser Foundation Hospitals, which owns hospitals and medical offices; and the regional Permanente Medical Groups, physician-owned organizations that contract exclusively to care for the plan's members. Because insurer and provider share one budget and one electronic health record, it is frequently studied as a model of capitated, coordinated care. It operates in several US states and the District of Columbia.",
+    "headquarters": "Oakland, California, USA",
+    "segments": [
+      "Health insurance",
+      "Care delivery and laboratories"
+    ],
+    "products": [
+      "Health plans for employers, individuals, Medicare and Medicaid members",
+      "Hospital, ambulatory, pharmacy and laboratory services delivered within its own facilities",
+      "Telehealth and digital member services",
+      "Health services research (Kaiser Permanente research divisions)"
+    ],
+    "targetCustomers": [
+      "Employers",
+      "Individuals and families",
+      "Medicare and Medicaid beneficiaries"
+    ],
+    "domainIds": [
+      "d24",
+      "d16",
+      "d21",
+      "d10"
+    ],
+    "technologies": [
+      "Enterprise electronic health record (Epic-based KP HealthConnect)",
+      "Patient portal and virtual care",
+      "Population health registries"
+    ],
+    "ownership": "nonprofit",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-epic-systems",
+      "co-unitedhealth-group",
+      "co-elevance-health",
+      "co-mayo-clinic",
+      "co-cleveland-clinic"
+    ],
+    "sourceUrls": [
+      "https://www.kaiserpermanente.org"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-unreachable",
+    "notes": "As of 2025. The health plan and hospitals are nonprofit; the Permanente Medical Groups are separate physician-owned entities. Kaiser also created Risant Health, a nonprofit that has acquired other health systems."
+  },
+  {
+    "id": "co-oscar-health",
+    "name": "Oscar Health",
+    "website": "https://www.hioscar.com",
+    "description": "Oscar Health is a US health insurer founded in 2012 around a consumer-oriented, technology-first approach. It sells individual and family plans, principally through the Affordable Care Act marketplaces, and has developed coverage arrangements aimed at employers that fund individual plans for their workers. Oscar built its own cloud-based technology stack for member enrolment, claims, care navigation and engagement instead of relying wholly on legacy administration systems, and it offers parts of that stack to other payers and provider organizations under the +Oscar name.",
+    "headquarters": "New York, New York, USA",
+    "segments": [
+      "Health insurance"
+    ],
+    "products": [
+      "Individual and family health plans on ACA marketplaces",
+      "Plans designed for individual coverage health reimbursement arrangements (ICHRA)",
+      "+Oscar technology platform and Campaign Builder engagement tool",
+      "Virtual care and care navigation services for members"
+    ],
+    "targetCustomers": [
+      "Individuals and families",
+      "Small employers and brokers",
+      "Other payers and provider organizations (technology clients)"
+    ],
+    "domainIds": [
+      "d24",
+      "d27",
+      "d10"
+    ],
+    "technologies": [
+      "Cloud-native claims and member platform",
+      "Member engagement automation",
+      "Applied AI for administrative workflows"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: OSCR",
+    "relatedCompanyIds": [
+      "co-centene",
+      "co-molina-healthcare",
+      "co-unitedhealth-group",
+      "co-elevance-health"
+    ],
+    "sourceUrls": [
+      "https://www.hioscar.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025; individual-market participation changes annually by state."
+  },
+  {
+    "id": "co-molina-healthcare",
+    "name": "Molina Healthcare",
+    "website": "https://www.molinahealthcare.com",
+    "description": "Molina Healthcare is a US managed care company that serves people covered by government-sponsored programmes. Most of its members are enrolled in Medicaid managed care plans that it operates under contracts with state governments; it also offers Medicare plans, including plans for people dually eligible for Medicare and Medicaid, and health insurance marketplace plans. The company was founded in 1980 as a clinic serving low-income patients in California and has grown substantially through state contract awards and acquisitions of other plans' Medicaid businesses.",
+    "headquarters": "Long Beach, California, USA",
+    "segments": [
+      "Health insurance"
+    ],
+    "products": [
+      "Medicaid managed care plans",
+      "Medicare Advantage and dual-eligible plans",
+      "Health insurance marketplace plans"
+    ],
+    "targetCustomers": [
+      "State Medicaid agencies",
+      "Medicaid, Medicare and marketplace enrollees"
+    ],
+    "domainIds": [
+      "d24",
+      "d23",
+      "d28"
+    ],
+    "technologies": [
+      "Claims adjudication platforms",
+      "Care management and utilization management systems"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: MOH",
+    "relatedCompanyIds": [
+      "co-centene",
+      "co-elevance-health",
+      "co-unitedhealth-group",
+      "co-oscar-health"
+    ],
+    "sourceUrls": [
+      "https://www.molinahealthcare.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025."
+  },
+  {
+    "id": "co-cohere-health",
+    "name": "Cohere Health",
+    "website": "https://www.coherehealth.com",
+    "description": "Cohere Health is a clinical intelligence company that provides prior authorization and utilization management technology to health plans; it is not itself an insurer. Its platform digitizes the submission of authorization requests from providers, applies evidence-based clinical criteria and machine learning to approve many requests automatically, and routes the remainder to clinical reviewers with relevant information assembled. It also offers nudges toward guideline-concordant care at the point of request and has extended its technology to payment integrity. Humana is among the health plans that have publicly announced use of the platform.",
+    "headquarters": "Boston, Massachusetts, USA",
+    "segments": [
+      "Health insurance",
+      "Clinical AI"
+    ],
+    "products": [
+      "Cohere Unify platform (intelligent prior authorization)",
+      "Utilization management services for specialties such as musculoskeletal and cardiovascular care",
+      "Payment integrity and clinical review tools"
+    ],
+    "targetCustomers": [
+      "Health plans",
+      "Risk-bearing provider organizations",
+      "Providers (as submitters of authorization requests)"
+    ],
+    "domainIds": [
+      "d24",
+      "d07",
+      "d23"
+    ],
+    "technologies": [
+      "Machine learning and natural language processing on clinical documents",
+      "Evidence-based clinical decision rules",
+      "EHR-integrated and API-based authorization submission (including HL7 FHIR)"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-humana",
+      "co-availity",
+      "co-cotiviti",
+      "co-optum"
+    ],
+    "sourceUrls": [
+      "https://www.coherehealth.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025; private-company status not re-checked."
+  }
+]

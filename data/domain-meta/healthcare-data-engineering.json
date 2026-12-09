@@ -1,0 +1,155 @@
+{
+  "id": "d18",
+  "summary": "Healthcare data engineering turns the by-products of care, such as EHR transactions, messages, claims, images and device signals, into trustworthy, documented and privacy-protected data assets. This domain covers clinical data models including the OMOP Common Data Model and FHIR-based architectures, structured and unstructured data, quality assessment, normalization, provenance, lineage, streaming pipelines and privacy-preserving analytics.",
+  "relatedDomainIds": ["d16", "d17", "d19", "d20", "d05", "d07", "d21", "d23", "d26", "d29", "d30"],
+  "technologyIds": [
+    "tech-distributed-systems",
+    "tech-privacy-preserving-computation",
+    "tech-federated-learning",
+    "tech-natural-language-processing",
+    "tech-machine-learning",
+    "tech-anomaly-detection",
+    "tech-generative-ai",
+    "tech-causal-inference"
+  ],
+  "stakeholderIds": [
+    "stk-hospitals",
+    "stk-academic-medical-centers",
+    "stk-academic-research-institutions",
+    "stk-healthcare-cloud-providers",
+    "stk-ehr-vendors",
+    "stk-commercial-insurers",
+    "stk-pharmaceutical-manufacturers",
+    "stk-contract-research-organizations",
+    "stk-institutional-review-boards",
+    "stk-patients-and-caregivers"
+  ],
+  "companyIds": [
+    "co-snowflake",
+    "co-databricks",
+    "co-amazon-web-services",
+    "co-google-cloud",
+    "co-microsoft",
+    "co-datavant",
+    "co-truveta",
+    "co-health-catalyst",
+    "co-innovaccer",
+    "co-palantir",
+    "co-healthverity",
+    "co-arcadia"
+  ],
+  "standardIds": [
+    "std-omop-cdm",
+    "std-hl7-fhir",
+    "std-hl7-v2",
+    "std-c-cda",
+    "std-dicom",
+    "std-snomed-ct",
+    "std-loinc",
+    "std-rxnorm",
+    "std-icd-10-cm",
+    "std-cdisc",
+    "std-uscdi"
+  ],
+  "datasetIds": ["ds-omop-cdm-docs", "ds-ohdsi", "ds-synthea", "ds-mimic-iv", "ds-hl7-fhir-docs", "ds-umls", "ds-physionet"],
+  "regulationIds": [
+    "reg-hipaa-privacy-rule",
+    "reg-hipaa-security-rule",
+    "reg-common-rule",
+    "reg-gdpr",
+    "reg-ehds",
+    "reg-21st-century-cures-act",
+    "reg-nist-ai-rmf"
+  ],
+  "workflowIds": ["wf-healthcare-data-exchange", "wf-patient-care-journey", "wf-insurance-claims-lifecycle", "wf-clinical-trial-lifecycle"],
+  "keyTakeaways": [
+    "Clinical data are recorded to deliver and bill for care, not to be analyzed. Data engineering exists to make the gap between how data were captured and how they will be reused explicit and manageable.",
+    "A common data model such as OMOP standardizes both structure (tables and columns) and content (standard vocabulary concepts), which lets the same analysis code run unchanged at many institutions.",
+    "OMOP and FHIR solve different problems: FHIR is optimized for exchanging individual records between operational systems, OMOP for population-level analysis. Many architectures ingest FHIR and publish OMOP.",
+    "Data quality is assessed against an intended use, commonly along the dimensions of conformance, completeness and plausibility, and the results should travel with the dataset.",
+    "Provenance and lineage, meaning where each value came from and which transformations touched it, are what make an analytic result auditable and reproducible.",
+    "Removing names is not sufficient privacy protection. De-identification standards, access controls, tokenized linkage, federated analysis and differential privacy each address different re-identification risks."
+  ],
+  "keyTerms": [
+    {
+      "term": "Common data model (CDM)",
+      "definition": "A shared specification of tables, fields, relationships and permitted vocabularies into which different organizations transform their local data so that queries and analytic programs can be reused across sites."
+    },
+    {
+      "term": "OMOP Common Data Model",
+      "definition": "A person-centric relational data model maintained by the OHDSI community that stores clinical events in standardized domain tables and encodes them with standard concepts drawn from vocabularies such as SNOMED CT, RxNorm and LOINC."
+    },
+    {
+      "term": "Data lineage",
+      "definition": "A traceable record of the path a data element has taken from its source system through each transformation and intermediate dataset to a final table, report or model input."
+    },
+    {
+      "term": "Provenance",
+      "definition": "Metadata describing the origin of a piece of data, including who or what created it, when, with which process and from which inputs, used to judge how far the data can be trusted."
+    },
+    {
+      "term": "Normalization (terminology mapping)",
+      "definition": "The conversion of local or heterogeneous codes, units and free-text values into a standard representation, for example mapping an in-house laboratory test code to a LOINC code and a canonical unit."
+    },
+    {
+      "term": "De-identification",
+      "definition": "The removal or transformation of identifying information so that data no longer identify an individual under a defined legal standard, such as the Safe Harbor or Expert Determination methods of the US HIPAA Privacy Rule."
+    },
+    {
+      "term": "Change data capture (CDC)",
+      "definition": "A technique that reads inserts, updates and deletes from a source database's transaction log and emits them as a stream of change events so that downstream stores stay current without full reloads."
+    },
+    {
+      "term": "Phenotype (computable)",
+      "definition": "A precisely specified algorithm, typically combining diagnosis codes, medications, laboratory values and time windows, that identifies patients with a given condition or characteristic in electronic health data."
+    }
+  ],
+  "knowledgeChecks": [
+    {
+      "question": "In the OMOP Common Data Model, why are both a standard concept id and a source value stored for a clinical event?",
+      "options": [
+        "To double the storage used for redundancy.",
+        "So that analyses can use a common vocabulary while the original code remains available for audit and remapping.",
+        "Because the standard concept is encrypted and the source value is the key.",
+        "Because OMOP does not support standard vocabularies."
+      ],
+      "answerIndex": 1,
+      "explanation": "Standard concepts make analyses portable across sites, while retaining the source value and source concept preserves provenance and lets mappings be checked or redone when vocabularies change."
+    },
+    {
+      "question": "Which set of categories is used by the harmonized data quality framework of Kahn and colleagues?",
+      "options": [
+        "Volume, velocity and variety",
+        "Conformance, completeness and plausibility",
+        "Bronze, silver and gold",
+        "Extract, transform and load"
+      ],
+      "answerIndex": 1,
+      "explanation": "The harmonized framework organizes data quality checks into conformance, completeness and plausibility, each assessed in a verification or validation context."
+    },
+    {
+      "question": "A dataset has had names, addresses and record numbers removed but still contains exact dates of service and five-digit ZIP codes for every patient. Under the US HIPAA Safe Harbor method, is it de-identified?",
+      "options": [
+        "Yes, because names are gone.",
+        "Yes, because dates are never identifiers.",
+        "No, because Safe Harbor also restricts date elements and small geographic units, among other identifiers.",
+        "It depends only on the file format."
+      ],
+      "answerIndex": 2,
+      "explanation": "Safe Harbor lists eighteen categories of identifiers, including all elements of dates (except year) related to an individual and most geographic subdivisions smaller than a state, subject to specific ZIP code rules."
+    },
+    {
+      "question": "What is the main architectural difference between FHIR and OMOP?",
+      "options": [
+        "FHIR is a programming language and OMOP is a database engine.",
+        "FHIR is designed for exchanging individual records between systems, whereas OMOP is designed for analysis across populations.",
+        "OMOP is used only for imaging and FHIR only for claims.",
+        "There is no difference; they are two names for the same model."
+      ],
+      "answerIndex": 1,
+      "explanation": "FHIR defines nested resources and an API for transactional exchange. OMOP defines flat, standardized relational tables that make cohort queries and statistical analysis efficient and reproducible."
+    }
+  ],
+  "reviewStatus": "ai-drafted-unreviewed",
+  "lastReviewedAt": null
+}

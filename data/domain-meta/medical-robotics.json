@@ -1,0 +1,100 @@
+{
+  "id": "d12",
+  "summary": "Medical robotics applies sensor-guided, programmable mechanical systems to surgery, rehabilitation, assistance, hospital logistics and laboratory work, drawing on control systems, computer vision, motion planning, human-machine interfaces, sensor fusion and autonomous navigation. Its central distinction is between robot-assisted procedures, where a clinician commands every motion, and autonomous procedures, where the robot plans or executes tasks itself.",
+  "relatedDomainIds": ["d11", "d15", "d06", "d09", "d21", "d22", "d28", "d29", "d13", "d30"],
+  "technologyIds": [
+    "tech-robotics",
+    "tech-computer-vision",
+    "tech-reinforcement-learning",
+    "tech-deep-learning",
+    "tech-edge-ai",
+    "tech-digital-twins",
+    "tech-optimization-algorithms",
+    "tech-medical-signal-processing"
+  ],
+  "stakeholderIds": [
+    "stk-medical-robotics-companies",
+    "stk-medical-device-manufacturers",
+    "stk-hospitals",
+    "stk-ambulatory-surgical-centers",
+    "stk-physicians",
+    "stk-nurses",
+    "stk-rehabilitation-centers",
+    "stk-diagnostic-laboratories",
+    "stk-fda",
+    "stk-patients-and-caregivers"
+  ],
+  "companyIds": [
+    "co-intuitive-surgical",
+    "co-medtronic",
+    "co-cmr-surgical",
+    "co-johnson-and-johnson",
+    "co-stryker",
+    "co-zimmer-biomet",
+    "co-globus-medical",
+    "co-procept-biorobotics",
+    "co-ekso-bionics",
+    "co-diligent-robotics",
+    "co-swisslog-healthcare",
+    "co-omnicell"
+  ],
+  "standardIds": ["std-dicom", "std-hl7-v2", "std-hl7-fhir", "std-loinc"],
+  "datasetIds": ["ds-fda-device-databases", "ds-openfda", "ds-clinicaltrials-gov"],
+  "regulationIds": [
+    "reg-fda-medical-device-oversight",
+    "reg-eu-mdr",
+    "reg-iec-60601",
+    "reg-iso-14971",
+    "reg-iec-62304",
+    "reg-iec-62366-1",
+    "reg-fda-device-cybersecurity",
+    "reg-eu-ai-act"
+  ],
+  "workflowIds": ["wf-medical-device-lifecycle", "wf-laboratory-testing-lifecycle", "wf-healthcare-supply-chain", "wf-patient-care-journey"],
+  "keyTakeaways": [
+    "Most clinical 'robotic surgery' is robot-assisted teleoperation: the surgeon commands every therapeutic motion and the robot scales, filters and reproduces it.",
+    "Autonomy is graded from level 0 (no autonomy) to level 5 (full autonomy); clinical systems operate at the low end, with task autonomy limited to plan-driven work on rigid or well-characterized tissue.",
+    "Autonomous soft-tissue surgery has been demonstrated in animal studies but is not a clinical product; deformable tissue and uncertain perception are the main technical barriers.",
+    "The core technical stack is kinematics and servo control, perception and sensor fusion, motion planning, and human-machine interfaces, with independent safety layers enforcing limits.",
+    "Evidence of clinical benefit is procedure-specific and mixed, so regulatory clearance of a robot should not be read as proof of superior outcomes.",
+    "Outside the operating room, robots for rehabilitation, assistance, delivery and laboratory automation operate with more autonomy because tasks are more structured or lower risk."
+  ],
+  "keyTerms": [
+    { "term": "Teleoperation", "definition": "Control of a robot by a human operator through an input device, with the robot reproducing the operator's motions, often scaled and filtered, at a separate location or scale." },
+    { "term": "Robot-assisted procedure", "definition": "A procedure in which a clinician directly and continuously controls the robot's therapeutic motions, with the robot acting as an advanced instrument rather than an independent decision-maker." },
+    { "term": "Autonomous procedure", "definition": "A procedure or task in which the robot itself plans and executes motions, ranging from a single operator-initiated task to, hypothetically, an entire intervention without human control." },
+    { "term": "Remote centre of motion", "definition": "A fixed pivot point in space, placed at the incision, about which a surgical robot arm rotates its instrument so that the body wall is not stretched or torn." },
+    { "term": "Inverse kinematics", "definition": "The calculation of the joint positions a robot needs in order to place its tool at a desired position and orientation." },
+    { "term": "Virtual fixture", "definition": "A software-defined constraint that guides a tool along a path or prevents it from leaving a permitted region while the human operator remains in control; also called an active constraint." },
+    { "term": "Sensor fusion", "definition": "The combination of measurements from several different sensors into a single, more accurate and reliable estimate of the state of a robot or its environment." },
+    { "term": "Simultaneous localization and mapping", "definition": "A family of algorithms by which a mobile robot builds a map of an unknown environment while estimating its own position within that map; abbreviated SLAM." }
+  ],
+  "knowledgeChecks": [
+    {
+      "question": "During a typical teleoperated robot-assisted laparoscopic operation, who controls the movement of the instruments?",
+      "options": ["The robot's planning software", "The surgeon, through the console, continuously", "A remote AI service", "The anaesthetist"],
+      "answerIndex": 1,
+      "explanation": "In robot-assisted (teleoperated) surgery the robot reproduces the surgeon's hand motions with scaling and tremor filtering; it does not move therapeutic instruments on its own."
+    },
+    {
+      "question": "Which of the following is the best example of task autonomy (level 2) in clinical use?",
+      "options": ["A robot deciding which operation a patient needs", "An orthopaedic robot executing a bone cut within a surgeon-approved plan", "A surgeon manually moving a laparoscope", "A robot performing an entire operation unsupervised"],
+      "answerIndex": 1,
+      "explanation": "Plan-driven execution of a specific task on rigid, registered anatomy after clinician approval is task autonomy; deciding treatment or operating unsupervised would be higher levels that are not in clinical use."
+    },
+    {
+      "question": "Why is autonomous surgery on soft tissue harder than on bone?",
+      "options": ["Soft tissue is always deeper in the body", "Soft tissue deforms and moves, so a preoperative plan and the robot's perception quickly become inaccurate", "Bone cannot be imaged", "Robots lack enough motors"],
+      "answerIndex": 1,
+      "explanation": "Bone can be rigidly fixed and registered to images; soft tissue shifts and deforms with breathing and manipulation, demanding real-time tracking and replanning."
+    },
+    {
+      "question": "What does a remote centre of motion achieve?",
+      "options": ["It lets the surgeon operate from another city", "It keeps the instrument pivoting about the incision point to avoid stressing the body wall", "It stores video remotely", "It calculates anaesthetic dose"],
+      "answerIndex": 1,
+      "explanation": "The arm's mechanism or software constrains the instrument shaft to pivot around a fixed point at the port site."
+    }
+  ],
+  "reviewStatus": "ai-drafted-unreviewed",
+  "lastReviewedAt": null
+}

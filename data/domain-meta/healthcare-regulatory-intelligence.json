@@ -1,0 +1,147 @@
+{
+  "id": "d30",
+  "summary": "Healthcare regulatory intelligence is the systematic tracking, interpretation and operationalization of the rules that govern healthcare: laws on privacy, medical products, research ethics, quality, payment and artificial intelligence, together with the standards, frameworks and internal policies used to meet them. It also covers the feedback loops of auditing, regulatory reporting, patient safety monitoring and post-market surveillance. The Atlas describes these topics for education only and does not give legal advice.",
+  "relatedDomainIds": ["d29", "d11", "d05", "d07", "d16", "d17", "d23", "d24", "d25", "d01", "d06", "d18"],
+  "technologyIds": [
+    "tech-natural-language-processing",
+    "tech-large-language-models",
+    "tech-retrieval-augmented-generation",
+    "tech-knowledge-graphs",
+    "tech-information-retrieval",
+    "tech-anomaly-detection",
+    "tech-causal-inference",
+    "tech-bayesian-modeling",
+    "tech-uncertainty-quantification",
+    "tech-machine-learning"
+  ],
+  "stakeholderIds": [
+    "stk-fda",
+    "stk-hhs",
+    "stk-cms",
+    "stk-astp-onc",
+    "stk-ahrq",
+    "stk-european-medicines-agency",
+    "stk-national-and-regional-healthcare-authorities",
+    "stk-institutional-review-boards",
+    "stk-hospitals",
+    "stk-medical-device-manufacturers",
+    "stk-pharmaceutical-manufacturers",
+    "stk-healthcare-ai-startups",
+    "stk-world-health-organization"
+  ],
+  "companyIds": ["co-veeva-systems", "co-iqvia", "co-censinet", "co-cotiviti"],
+  "standardIds": ["std-hl7-fhir", "std-uscdi", "std-smart-on-fhir", "std-cdisc", "std-icd-10-cm", "std-cpt", "std-x12-837"],
+  "datasetIds": [
+    "ds-openfda",
+    "ds-fda-device-databases",
+    "ds-fda-ai-device-list",
+    "ds-fda-drug-databases",
+    "ds-clinicaltrials-gov",
+    "ds-ahrq-data",
+    "ds-cms-open-data",
+    "ds-dailymed"
+  ],
+  "regulationIds": [
+    "reg-hipaa-privacy-rule",
+    "reg-hipaa-security-rule",
+    "reg-hipaa-breach-notification-rule",
+    "reg-hitech-act",
+    "reg-21st-century-cures-act",
+    "reg-information-blocking",
+    "reg-fda-medical-device-oversight",
+    "reg-samd",
+    "reg-fda-cds-guidance",
+    "reg-fda-qmsr",
+    "reg-fda-pccp",
+    "reg-fda-device-cybersecurity",
+    "reg-fda-clinical-trial-requirements",
+    "reg-common-rule",
+    "reg-cms-administrative-simplification",
+    "reg-cms-interoperability-rules",
+    "reg-onc-hti-1",
+    "reg-gdpr",
+    "reg-eu-mdr",
+    "reg-eu-ivdr",
+    "reg-eu-ai-act",
+    "reg-ehds",
+    "reg-imdrf",
+    "reg-who-digital-health",
+    "reg-ich-e6-gcp",
+    "reg-iso-13485",
+    "reg-iso-14971",
+    "reg-iec-62304",
+    "reg-iec-62366-1",
+    "reg-iec-60601",
+    "reg-iec-81001-5-1",
+    "reg-iso-27001",
+    "reg-nist-csf",
+    "reg-nist-ai-rmf"
+  ],
+  "workflowIds": ["wf-medical-device-lifecycle", "wf-clinical-trial-lifecycle", "wf-drug-discovery-lifecycle", "wf-hospital-cybersecurity-incident", "wf-insurance-claims-lifecycle", "wf-healthcare-data-exchange"],
+  "keyTakeaways": [
+    "Healthcare rules come in layers with different legal force: statutes passed by legislatures, regulations issued by agencies, non-binding guidance, consensus standards, voluntary frameworks, accreditation requirements, contracts and institutional policies.",
+    "A voluntary standard or framework can become effectively mandatory when a regulation incorporates it, a regulator recognizes it as a route to conformity, or a customer writes it into a contract.",
+    "Medical product regulation is risk-based and spans the whole life cycle: classification, premarket evidence, quality systems, and post-market surveillance and reporting.",
+    "Clinical AI is governed by a patchwork (device law, health IT certification transparency rules, anti-discrimination and privacy law, voluntary risk frameworks and local governance committees) rather than a single rulebook.",
+    "Auditing, incident reporting and surveillance are the feedback loops that reveal whether rules and safeguards work in practice; voluntary reporting alone detects only a fraction of patient harm.",
+    "Regulatory intelligence is an ongoing engineering and governance process of monitoring change, assessing impact, mapping obligations to controls and keeping evidence; it informs, but does not replace, qualified legal advice."
+  ],
+  "keyTerms": [
+    { "term": "Statute", "definition": "A law enacted by a legislature, such as the US Congress or the EU co-legislators, which creates binding obligations and authorizes agencies to act." },
+    { "term": "Regulation (rule)", "definition": "A legally binding requirement issued by a government agency under statutory authority, in the US usually after public notice and comment and codified in the Code of Federal Regulations." },
+    { "term": "Guidance document", "definition": "An agency publication explaining its current thinking on how to comply with law; generally not legally binding, though widely followed in practice." },
+    { "term": "Consensus standard", "definition": "A technical specification developed by a standards body through agreement among experts, voluntary unless adopted into law, recognized by a regulator or required by contract." },
+    { "term": "Voluntary framework", "definition": "A structured, non-mandatory set of practices or outcomes, such as the NIST AI Risk Management Framework, that organizations adopt to manage risk." },
+    { "term": "Post-market surveillance", "definition": "Systematic collection and analysis of information about a medical product's safety and performance after it has entered routine use." },
+    { "term": "Conformity assessment", "definition": "The process of demonstrating that a product, service or system meets specified requirements, for example through testing, audit or certification." },
+    { "term": "Enforcement discretion", "definition": "A regulator's stated choice not to enforce certain requirements for a category of products or conduct, which can be changed and does not alter the underlying law." }
+  ],
+  "knowledgeChecks": [
+    {
+      "question": "Which item is legally binding on its own terms in the United States?",
+      "options": [
+        "An FDA guidance document",
+        "The NIST AI Risk Management Framework",
+        "A final rule codified in the Code of Federal Regulations",
+        "A hospital's internal policy manual"
+      ],
+      "answerIndex": 2,
+      "explanation": "Final rules issued under statutory authority have the force of law. Guidance reflects agency thinking but is generally non-binding, NIST frameworks are voluntary, and institutional policies bind staff through employment and governance rather than as public law."
+    },
+    {
+      "question": "How can a voluntary consensus standard such as ISO 13485 acquire legal significance?",
+      "options": [
+        "It cannot; standards are always optional",
+        "By being incorporated by reference into a regulation or recognized by a regulator as a means of demonstrating conformity",
+        "By being published on a standards body's website",
+        "By being cited in a journal article"
+      ],
+      "answerIndex": 1,
+      "explanation": "Standards are voluntary by origin, but a regulation may incorporate one, or a regulator may recognize it, so that following it becomes the required or accepted way to meet a legal obligation."
+    },
+    {
+      "question": "Why do patient safety programmes combine several detection methods rather than rely only on voluntary incident reports?",
+      "options": [
+        "Voluntary reports are prohibited by law",
+        "Voluntary reporting captures only a minority of adverse events, so record review, triggers and data surveillance are needed to see more of the picture",
+        "Voluntary reports are always inaccurate",
+        "Other methods are free of cost"
+      ],
+      "answerIndex": 1,
+      "explanation": "Comparative studies have found that voluntary reporting misses most adverse events found by structured record review, so multiple complementary methods are used."
+    },
+    {
+      "question": "Which statement best describes the governance of clinical AI as of the mid-2020s?",
+      "options": [
+        "A single global law covers all clinical AI",
+        "Clinical AI is unregulated everywhere",
+        "Oversight is a patchwork of device regulation, health IT transparency rules, general privacy and anti-discrimination law, voluntary frameworks and institutional governance",
+        "Only institutional policy applies"
+      ],
+      "answerIndex": 2,
+      "explanation": "Depending on intended use and jurisdiction, an AI tool may be a regulated medical device, subject to certified health IT transparency requirements, covered by privacy and non-discrimination law, and reviewed by local governance, with voluntary frameworks guiding practice."
+    }
+  ],
+  "reviewStatus": "ai-drafted-unreviewed",
+  "lastReviewedAt": null
+}

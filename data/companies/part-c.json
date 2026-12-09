@@ -1,0 +1,3088 @@
+[
+  {
+    "id": "co-walgreens",
+    "name": "Walgreens",
+    "website": "https://www.walgreens.com",
+    "description": "Walgreens is one of the largest retail pharmacy chains in the United States. Its stores dispense prescription medicines, administer vaccines, sell over-the-counter health products and offer pharmacist services such as medication counselling and point-of-care testing where state rules allow. The company also operates specialty and mail-service pharmacy capabilities, digital prescription refill tools and a mobile app. Its former parent, Walgreens Boots Alliance, was taken private by Sycamore Partners in August 2025 and reorganized into separate standalone businesses, of which the US Walgreens chain is one.",
+    "headquarters": "Deerfield, United States",
+    "segments": [
+      "Pharmacy",
+      "Care delivery and laboratories"
+    ],
+    "products": [
+      "Retail prescription dispensing",
+      "Immunization services",
+      "Specialty and mail-service pharmacy",
+      "Walgreens mobile app and digital refill tools",
+      "Front-of-store health and wellness retail"
+    ],
+    "targetCustomers": [
+      "Consumers and patients",
+      "Health plans and pharmacy benefit managers",
+      "Employers",
+      "Pharmaceutical manufacturers"
+    ],
+    "domainIds": [
+      "d25",
+      "d27"
+    ],
+    "technologies": [
+      "E-prescribing",
+      "Pharmacy management systems",
+      "Central-fill pharmacy automation"
+    ],
+    "ownership": "private",
+    "parentOrTicker": "Sycamore Partners (private equity owner)",
+    "relatedCompanyIds": [
+      "co-cvs-health",
+      "co-amazon-pharmacy",
+      "co-cencora"
+    ],
+    "sourceUrls": [
+      "https://www.walgreens.com"
+    ],
+    "lastVerified": "2026-12-09",
+    "verificationStatus": "verified",
+    "notes": "Ownership checked by web search on 2026-12-09: Sycamore Partners completed its acquisition of Walgreens Boots Alliance on 28 August 2025; shares were delisted from Nasdaq and the group was split into standalone companies (Walgreens, The Boots Group, Shields Health Solutions, CareCentrix, VillageMD). Store footprint and service mix may change under new ownership."
+  },
+  {
+    "id": "co-express-scripts",
+    "name": "Express Scripts",
+    "website": "https://www.express-scripts.com",
+    "description": "Express Scripts is a US pharmacy benefit manager (PBM). It administers prescription drug benefits on behalf of health plans, employers and government programs: building formularies, negotiating rebates with drug manufacturers, contracting retail pharmacy networks, adjudicating pharmacy claims in real time and running utilization management programs such as prior authorization and step therapy. It also operates home-delivery (mail-order) pharmacy services. Express Scripts was acquired by Cigna in 2018 and operates within Evernorth Health Services, the health services division of The Cigna Group.",
+    "headquarters": "St. Louis, United States",
+    "segments": [
+      "Pharmacy",
+      "Health insurance"
+    ],
+    "products": [
+      "Pharmacy benefit management",
+      "Formulary and rebate management",
+      "Retail pharmacy network administration",
+      "Home-delivery pharmacy",
+      "Utilization management programs"
+    ],
+    "targetCustomers": [
+      "Health plans",
+      "Employers",
+      "Government programs",
+      "Plan members"
+    ],
+    "domainIds": [
+      "d25",
+      "d24"
+    ],
+    "technologies": [
+      "Real-time pharmacy claims adjudication (NCPDP standards)",
+      "E-prescribing",
+      "Mail-order pharmacy automation"
+    ],
+    "ownership": "subsidiary",
+    "parentOrTicker": "The Cigna Group (Evernorth Health Services)",
+    "relatedCompanyIds": [
+      "co-the-cigna-group",
+      "co-cvs-health",
+      "co-optum",
+      "co-unitedhealth-group"
+    ],
+    "sourceUrls": [
+      "https://www.express-scripts.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "PBM practices and regulation are evolving in the US; business model details reflect knowledge as of 2025."
+  },
+  {
+    "id": "co-amazon-pharmacy",
+    "name": "Amazon Pharmacy",
+    "website": "https://pharmacy.amazon.com",
+    "description": "Amazon Pharmacy is the online prescription pharmacy operated by Amazon. Customers can transfer or fill prescriptions through the Amazon website and app, compare insurance and cash prices, and receive medicines by home delivery. The service grew out of Amazon's 2018 acquisition of the mail-order pharmacy PillPack, which pre-sorts medicines into dose packets, and launched under the Amazon Pharmacy name in the United States in 2020. Amazon has also offered a subscription for eligible generic medicines for Prime members, called RxPass.",
+    "headquarters": "Seattle, United States",
+    "segments": [
+      "Pharmacy"
+    ],
+    "products": [
+      "Online prescription fulfilment and home delivery",
+      "PillPack pre-sorted dose packaging",
+      "RxPass generic medication subscription",
+      "Prescription price comparison tools"
+    ],
+    "targetCustomers": [
+      "Consumers and patients",
+      "Prescribers",
+      "Health plans"
+    ],
+    "domainIds": [
+      "d25",
+      "d27"
+    ],
+    "technologies": [
+      "E-commerce logistics",
+      "E-prescribing",
+      "Pharmacy automation"
+    ],
+    "ownership": "subsidiary",
+    "parentOrTicker": "Amazon.com, Inc. (Nasdaq: AMZN)",
+    "relatedCompanyIds": [
+      "co-amazon-web-services",
+      "co-walgreens",
+      "co-cvs-health",
+      "co-mark-cuban-cost-plus-drug-company",
+      "co-goodrx"
+    ],
+    "sourceUrls": [
+      "https://pharmacy.amazon.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Program names and eligibility (for example RxPass) reflect knowledge as of 2025 and may have changed."
+  },
+  {
+    "id": "co-mark-cuban-cost-plus-drug-company",
+    "name": "Mark Cuban Cost Plus Drug Company",
+    "website": "https://www.costplusdrugs.com",
+    "description": "Mark Cuban Cost Plus Drug Company is a US online pharmacy and drug distributor that sells mostly generic medicines using a published pricing formula: the acquisition cost of the drug plus a fixed percentage markup, a pharmacy handling fee and shipping. The company positions this transparent cost-plus model as an alternative to conventional pricing negotiated through pharmacy benefit managers. It sells directly to consumers by mail order, works with employers, health plans and independent pharmacies, and has built its own pharmaceutical manufacturing facility in Dallas.",
+    "headquarters": "Dallas, United States",
+    "segments": [
+      "Pharmacy"
+    ],
+    "products": [
+      "Online mail-order pharmacy",
+      "Transparent cost-plus generic drug pricing",
+      "Employer and health-plan pharmacy programs",
+      "Pharmaceutical compounding and manufacturing"
+    ],
+    "targetCustomers": [
+      "Consumers and patients",
+      "Self-insured employers",
+      "Health plans",
+      "Independent pharmacies",
+      "Health systems"
+    ],
+    "domainIds": [
+      "d25",
+      "d27"
+    ],
+    "technologies": [
+      "E-prescribing",
+      "Robotic sterile fill-finish manufacturing"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-amazon-pharmacy",
+      "co-goodrx",
+      "co-express-scripts"
+    ],
+    "sourceUrls": [
+      "https://www.costplusdrugs.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Organized as a public benefit corporation. Partnerships and manufacturing scope reflect knowledge as of 2025."
+  },
+  {
+    "id": "co-goodrx",
+    "name": "GoodRx",
+    "website": "https://www.goodrx.com",
+    "description": "GoodRx operates a US consumer platform for comparing prescription drug prices. Its website and mobile app show cash and discount-card prices at nearby pharmacies and provide free coupons that consumers present at the pharmacy counter; the discounts come from rates negotiated by pharmacy benefit managers that partner with GoodRx. The company also offers a paid membership savings program, publishes consumer drug and health information, runs manufacturer-sponsored savings and patient-support programs for brand medicines, and has offered telehealth visits.",
+    "headquarters": "Santa Monica, United States",
+    "segments": [
+      "Pharmacy",
+      "Telemedicine"
+    ],
+    "products": [
+      "Prescription price comparison website and app",
+      "Prescription discount cards and coupons",
+      "GoodRx Gold membership",
+      "Pharmaceutical manufacturer solutions",
+      "Online health and drug information"
+    ],
+    "targetCustomers": [
+      "Consumers and patients",
+      "Pharmaceutical manufacturers",
+      "Pharmacies",
+      "Healthcare professionals"
+    ],
+    "domainIds": [
+      "d25",
+      "d27"
+    ],
+    "technologies": [
+      "Drug pricing data aggregation",
+      "Mobile applications"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "Nasdaq: GDRX",
+    "relatedCompanyIds": [
+      "co-amazon-pharmacy",
+      "co-mark-cuban-cost-plus-drug-company",
+      "co-express-scripts"
+    ],
+    "sourceUrls": [
+      "https://www.goodrx.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-unreachable",
+    "notes": "Product line-up (including the status of telehealth offerings) reflects knowledge as of 2025."
+  },
+  {
+    "id": "co-mckesson",
+    "name": "McKesson",
+    "website": "https://www.mckesson.com",
+    "description": "McKesson is a US healthcare services company and one of the three large national pharmaceutical wholesalers. It buys medicines from manufacturers and distributes them to retail pharmacies, hospitals, clinics and long-term care sites, and also distributes medical-surgical supplies to non-hospital care settings. Beyond distribution it supports community oncology practices through The US Oncology Network, generates oncology real-world evidence through its Ontada business, and provides prescription technology such as CoverMyMeds, which automates electronic prior authorization and patient access workflows.",
+    "headquarters": "Irving, United States",
+    "segments": [
+      "Healthcare supply chain",
+      "Pharmacy"
+    ],
+    "products": [
+      "Pharmaceutical wholesale distribution",
+      "Medical-surgical supply distribution",
+      "The US Oncology Network",
+      "Ontada oncology data and evidence",
+      "CoverMyMeds electronic prior authorization",
+      "Health Mart pharmacy franchise"
+    ],
+    "targetCustomers": [
+      "Retail and independent pharmacies",
+      "Hospitals and health systems",
+      "Physician practices",
+      "Pharmaceutical manufacturers",
+      "Long-term care providers"
+    ],
+    "domainIds": [
+      "d22",
+      "d25"
+    ],
+    "technologies": [
+      "Distribution centre automation",
+      "Electronic prior authorization",
+      "Drug supply chain serialization and traceability (US DSCSA)"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: MCK",
+    "relatedCompanyIds": [
+      "co-cardinal-health",
+      "co-cencora"
+    ],
+    "sourceUrls": [
+      "https://www.mckesson.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2025 McKesson had announced an intention to separate its Medical-Surgical Solutions business; the outcome should be confirmed against current company disclosures."
+  },
+  {
+    "id": "co-cardinal-health",
+    "name": "Cardinal Health",
+    "website": "https://www.cardinalhealth.com",
+    "description": "Cardinal Health is a US healthcare distributor and manufacturer and one of the three large national pharmaceutical wholesalers. It distributes branded, generic and specialty medicines to pharmacies and hospitals; manufactures and distributes its own line of medical and surgical products such as gloves, gowns and fluid-management items; and operates a network of nuclear pharmacies that prepare radiopharmaceuticals for imaging and therapy. It also provides home-delivery of medical supplies, logistics services for manufacturers, and support services for specialty physician practices.",
+    "headquarters": "Dublin, United States",
+    "segments": [
+      "Healthcare supply chain",
+      "Pharmacy",
+      "Medical devices"
+    ],
+    "products": [
+      "Pharmaceutical and specialty drug distribution",
+      "Cardinal Health brand medical-surgical products",
+      "Nuclear and precision health radiopharmacies",
+      "At-home medical supply delivery",
+      "Third-party logistics for manufacturers"
+    ],
+    "targetCustomers": [
+      "Retail pharmacies",
+      "Hospitals and health systems",
+      "Physician practices",
+      "Pharmaceutical and device manufacturers",
+      "Home-care patients"
+    ],
+    "domainIds": [
+      "d22",
+      "d25",
+      "d11"
+    ],
+    "technologies": [
+      "Distribution centre automation",
+      "Radiopharmaceutical compounding",
+      "Drug supply chain traceability (US DSCSA)"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: CAH",
+    "relatedCompanyIds": [
+      "co-mckesson",
+      "co-cencora",
+      "co-medline",
+      "co-owens-and-minor"
+    ],
+    "sourceUrls": [
+      "https://www.cardinalhealth.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Portfolio of physician-practice management and at-home businesses has changed through acquisitions as of 2025; confirm current structure."
+  },
+  {
+    "id": "co-cencora",
+    "name": "Cencora",
+    "website": "https://www.cencora.com",
+    "description": "Cencora is a global pharmaceutical distribution and services company and one of the three large US national drug wholesalers. It sources medicines from manufacturers and delivers them to pharmacies, hospitals, physician practices and veterinary clinics, with particular depth in specialty medicines such as oncology products that need controlled handling. It also provides manufacturer services including clinical trial and commercial logistics through World Courier, market access consulting and patient support programs, and animal-health distribution through MWI Animal Health. The company was named AmerisourceBergen until it rebranded as Cencora in 2023.",
+    "headquarters": "Conshohocken, United States",
+    "segments": [
+      "Healthcare supply chain",
+      "Pharmacy"
+    ],
+    "products": [
+      "Pharmaceutical wholesale distribution",
+      "Specialty drug distribution",
+      "World Courier specialty logistics",
+      "MWI Animal Health distribution",
+      "Good Neighbor Pharmacy network",
+      "Manufacturer commercialization and patient support services"
+    ],
+    "targetCustomers": [
+      "Retail and independent pharmacies",
+      "Hospitals and health systems",
+      "Specialty physician practices",
+      "Pharmaceutical manufacturers",
+      "Veterinary practices"
+    ],
+    "domainIds": [
+      "d22",
+      "d25"
+    ],
+    "technologies": [
+      "Cold-chain logistics",
+      "Distribution centre automation",
+      "Drug supply chain traceability"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: COR",
+    "relatedCompanyIds": [
+      "co-mckesson",
+      "co-cardinal-health",
+      "co-walgreens"
+    ],
+    "sourceUrls": [
+      "https://www.cencora.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Formerly AmerisourceBergen (renamed 2023). Shareholding relationships with Walgreens have changed over time; confirm current status."
+  },
+  {
+    "id": "co-owens-and-minor",
+    "name": "Owens & Minor",
+    "website": "https://www.owens-minor.com",
+    "description": "Owens & Minor is a long-established US medical and surgical supply business. Its Products & Healthcare Services operation distributes medical-surgical supplies to hospitals and health systems, manufactures its own products such as surgical gowns, drapes, gloves and procedure kits (including the HALYARD brand), and provides supply chain outsourcing and inventory services. On 31 December 2025 this business, together with the Owens & Minor name, was sold to Platinum Equity and now operates as a privately held company. The former public parent kept its home-based care businesses, Apria and Byram Healthcare, and was renamed Accendra Health.",
+    "headquarters": null,
+    "segments": [
+      "Healthcare supply chain",
+      "Medical devices"
+    ],
+    "products": [
+      "Medical-surgical supply distribution",
+      "HALYARD surgical and infection-prevention products",
+      "Custom procedure kits and trays",
+      "Supply chain outsourcing and inventory management services"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Ambulatory surgery centres",
+      "Group purchasing organizations"
+    ],
+    "domainIds": [
+      "d22",
+      "d11"
+    ],
+    "technologies": [
+      "Distribution logistics",
+      "Inventory management systems"
+    ],
+    "ownership": "private",
+    "parentOrTicker": "Platinum Equity (private equity owner)",
+    "relatedCompanyIds": [
+      "co-medline",
+      "co-cardinal-health",
+      "co-mckesson"
+    ],
+    "sourceUrls": [
+      "https://www.owens-minor.com",
+      "https://www.platinumequity.com/news/platinum-equity-completes-acquisition-of-owens-minor-products-healthcare-services-business/"
+    ],
+    "lastVerified": "2026-12-09",
+    "verificationStatus": "verified",
+    "notes": "Checked by web search on 2026-12-09: Owens & Minor, Inc. completed the sale of its Products & Healthcare Services segment (including the Owens & Minor brand) to Platinum Equity on 31 December 2025; the remaining public company was renamed Accendra Health, Inc. (NYSE: ACH) and focuses on home-based care (Apria, Byram). This entry describes the distribution business that carries the Owens & Minor name. Headquarters of the standalone business was not confirmed (historically Richmond, Virginia area). The website domain was not independently checked."
+  },
+  {
+    "id": "co-medline",
+    "name": "Medline",
+    "website": "https://www.medline.com",
+    "description": "Medline is a US manufacturer and distributor of medical supplies. It makes or sources a very broad catalogue of products under its own brand, including exam gloves, surgical gowns and drapes, wound care, incontinence products, durable medical equipment and sterile procedure trays, and distributes both its own and other manufacturers' products through a network of distribution centres and its own truck fleet. Many hospital systems use Medline as their prime vendor for medical-surgical supplies, and it also serves nursing homes, physician offices, surgery centres and home-care providers.",
+    "headquarters": "Northfield, United States",
+    "segments": [
+      "Healthcare supply chain",
+      "Medical devices"
+    ],
+    "products": [
+      "Medline-brand medical-surgical products",
+      "Prime vendor medical-surgical distribution",
+      "Sterile procedure trays",
+      "Supply chain and inventory management services",
+      "Laboratory and durable medical equipment supplies"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Long-term care and nursing facilities",
+      "Physician offices and surgery centres",
+      "Home health and hospice providers"
+    ],
+    "domainIds": [
+      "d22",
+      "d11",
+      "d28"
+    ],
+    "technologies": [
+      "Distribution centre automation",
+      "E-commerce ordering portals"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "Nasdaq: MDLN",
+    "relatedCompanyIds": [
+      "co-cardinal-health",
+      "co-owens-and-minor",
+      "co-mckesson"
+    ],
+    "sourceUrls": [
+      "https://www.medline.com",
+      "https://newsroom.medline.com/releases/medline-announces-pricing-upsized-ipo/"
+    ],
+    "lastVerified": "2026-12-09",
+    "verificationStatus": "verified",
+    "notes": "Checked by web search on 2026-12-09: Medline completed an initial public offering and began trading on the Nasdaq Global Select Market under MDLN on 17 December 2025. It was previously family-owned and, from 2021, majority-owned by private equity investors, which may retain significant holdings."
+  },
+  {
+    "id": "co-premier-inc",
+    "name": "Premier Inc.",
+    "website": "https://premierinc.com",
+    "description": "Premier is a US healthcare improvement company best known for operating one of the large group purchasing organizations (GPOs). A GPO aggregates the purchasing volume of member hospitals and other providers to negotiate contracts with manufacturers and distributors of medical supplies, pharmaceuticals, equipment and services. Premier also provides supply chain analytics and e-procurement software, clinical and operational benchmarking built on data contributed by member hospitals, performance improvement collaboratives and advisory services, and real-world data services for life sciences companies.",
+    "headquarters": "Charlotte, United States",
+    "segments": [
+      "Healthcare supply chain",
+      "Healthcare analytics"
+    ],
+    "products": [
+      "Group purchasing contracts",
+      "Supply chain analytics and e-procurement software",
+      "Clinical and operational benchmarking",
+      "Performance improvement collaboratives and advisory services",
+      "Real-world data services for life sciences"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Non-acute care providers",
+      "Suppliers and manufacturers",
+      "Life sciences companies"
+    ],
+    "domainIds": [
+      "d22",
+      "d21",
+      "d18"
+    ],
+    "technologies": [
+      "Healthcare data warehousing and benchmarking",
+      "Machine learning for clinical decision support and analytics"
+    ],
+    "ownership": "private",
+    "parentOrTicker": "Patient Square Capital (private equity owner)",
+    "relatedCompanyIds": [
+      "co-vizient",
+      "co-ghx",
+      "co-health-catalyst"
+    ],
+    "sourceUrls": [
+      "https://premierinc.com",
+      "https://premierinc.com/newsroom/patient-square-capital-completes-acquisition-of-premier-inc"
+    ],
+    "lastVerified": "2026-12-09",
+    "verificationStatus": "verified",
+    "notes": "Checked by web search on 2026-12-09: Patient Square Capital completed its take-private acquisition of Premier, Inc. in November 2025; Premier stock was delisted from Nasdaq (former ticker PINC)."
+  },
+  {
+    "id": "co-vizient",
+    "name": "Vizient",
+    "website": "https://www.vizientinc.com",
+    "description": "Vizient is a US healthcare performance improvement company that operates one of the largest group purchasing organizations. It negotiates supplier contracts for medical-surgical products, pharmaceuticals, capital equipment and purchased services on behalf of member hospitals, academic medical centres and other providers. Alongside contracting, Vizient offers spend and supply analytics, a clinical database used by academic medical centres to benchmark quality and cost outcomes, pharmacy programs, and consulting and advisory services through its Sg2 and Kaufman Hall businesses.",
+    "headquarters": "Irving, United States",
+    "segments": [
+      "Healthcare supply chain",
+      "Healthcare analytics"
+    ],
+    "products": [
+      "Group purchasing contracts",
+      "Vizient Clinical Data Base benchmarking",
+      "Supply chain and spend analytics",
+      "Pharmacy sourcing programs",
+      "Sg2 market intelligence",
+      "Kaufman Hall advisory services"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Academic medical centres",
+      "Paediatric hospitals",
+      "Non-acute care providers",
+      "Suppliers"
+    ],
+    "domainIds": [
+      "d22",
+      "d21"
+    ],
+    "technologies": [
+      "Clinical and operational benchmarking databases",
+      "Spend analytics"
+    ],
+    "ownership": "private",
+    "parentOrTicker": "Member-owned (owned by participating health systems)",
+    "relatedCompanyIds": [
+      "co-premier-inc",
+      "co-ghx"
+    ],
+    "sourceUrls": [
+      "https://www.vizientinc.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Vizient describes itself as member-driven and member-owned; the legal form was not verified, so ownership is recorded as private. Kaufman Hall was acquired in 2024 (as of knowledge cutoff)."
+  },
+  {
+    "id": "co-ghx",
+    "name": "GHX",
+    "website": "https://www.ghx.com",
+    "description": "GHX (Global Healthcare Exchange) operates an electronic trading network that connects healthcare providers with the manufacturers and distributors that supply them. Hospitals send purchase orders through the exchange and receive acknowledgements, ship notices and invoices in standard electronic formats, which replaces phone, fax and manual data entry in procure-to-pay processes. GHX also provides item master and contract price synchronization, invoice and payment automation, vendor credentialing for supplier representatives entering hospitals, and analytics on supply spend. It was founded in 2000 by a group of medical product manufacturers.",
+    "headquarters": "Louisville, United States",
+    "segments": [
+      "Healthcare supply chain"
+    ],
+    "products": [
+      "GHX Exchange electronic trading network",
+      "Procure-to-pay and invoice automation",
+      "Item master and contract price data synchronization",
+      "Vendor credentialing",
+      "Supply chain analytics"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Medical product manufacturers",
+      "Distributors"
+    ],
+    "domainIds": [
+      "d22",
+      "d23"
+    ],
+    "technologies": [
+      "Electronic data interchange (EDI)",
+      "Cloud-based supply chain software",
+      "GS1 product identifiers"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-premier-inc",
+      "co-vizient"
+    ],
+    "sourceUrls": [
+      "https://www.ghx.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Headquartered in Louisville, Colorado. Privately held with private equity ownership that has changed over time; current investors not verified (as of 2025)."
+  },
+  {
+    "id": "co-teladoc-health",
+    "name": "Teladoc Health",
+    "website": "https://www.teladochealth.com",
+    "description": "Teladoc Health is a virtual care company. It provides on-demand and scheduled video and phone visits for general medical, dermatology and mental health needs, virtual primary care, and chronic condition management programs for diabetes, hypertension and weight that combine connected devices with coaching (capabilities that came from its 2020 merger with Livongo). It also sells telehealth software and devices that hospitals use for inpatient and specialty consultations such as telestroke, and operates the direct-to-consumer online therapy service BetterHelp.",
+    "headquarters": "Purchase, United States",
+    "segments": [
+      "Telemedicine",
+      "Remote patient monitoring"
+    ],
+    "products": [
+      "General medical and mental health virtual visits",
+      "Virtual primary care",
+      "Chronic condition management programs",
+      "BetterHelp online therapy",
+      "Hospital and health system telehealth platform and devices",
+      "Expert medical opinion services"
+    ],
+    "targetCustomers": [
+      "Employers",
+      "Health plans",
+      "Hospitals and health systems",
+      "Consumers"
+    ],
+    "domainIds": [
+      "d10",
+      "d13",
+      "d27"
+    ],
+    "technologies": [
+      "Video visit platform",
+      "Connected glucose meters and blood pressure cuffs",
+      "Telehealth carts and robots"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: TDOC",
+    "relatedCompanyIds": [
+      "co-amwell",
+      "co-included-health",
+      "co-omada-health",
+      "co-talkspace"
+    ],
+    "sourceUrls": [
+      "https://www.teladochealth.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Product branding and segment structure reflect knowledge as of 2025."
+  },
+  {
+    "id": "co-amwell",
+    "name": "Amwell",
+    "website": "https://business.amwell.com",
+    "description": "Amwell (American Well Corporation) is a telehealth technology company. Rather than primarily operating as a care provider, it sells a software platform that health plans, health systems and government agencies use to deliver their own virtual care: on-demand and scheduled video visits, virtual behavioural health, and virtual nursing and specialty consultation inside hospitals. The platform integrates with electronic health records and partner programs, and Amwell also offers clinician staffing through an affiliated medical group and digital mental health programs under the SilverCloud name.",
+    "headquarters": "Boston, United States",
+    "segments": [
+      "Telemedicine"
+    ],
+    "products": [
+      "Amwell virtual care platform",
+      "On-demand and scheduled video visits",
+      "SilverCloud digital behavioural health programs",
+      "Affiliated clinical network services",
+      "Hospital telehealth carts and peripherals"
+    ],
+    "targetCustomers": [
+      "Health plans",
+      "Hospitals and health systems",
+      "Government health agencies",
+      "Employers"
+    ],
+    "domainIds": [
+      "d10"
+    ],
+    "technologies": [
+      "Video visit platform",
+      "EHR integration",
+      "Digital cognitive behavioural therapy programs"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: AMWL",
+    "relatedCompanyIds": [
+      "co-teladoc-health",
+      "co-included-health",
+      "co-doximity"
+    ],
+    "sourceUrls": [
+      "https://business.amwell.com"
+    ],
+    "lastVerified": "2026-12-09",
+    "verificationStatus": "verified",
+    "notes": "Checked by web search on 2026-12-09: Amwell continued to report quarterly results as a listed company (AMWL) through the third quarter of 2026, including US government (defense and veterans health) deployments. Product naming may have changed."
+  },
+  {
+    "id": "co-doximity",
+    "name": "Doximity",
+    "website": "https://www.doximity.com",
+    "description": "Doximity operates a professional network for US clinicians. Physicians, nurse practitioners and physician assistants use it to maintain a verified professional profile, read medical news tailored to their specialty, and communicate securely with colleagues. Its workflow tools include a telehealth feature for calling or video-visiting patients from a personal phone while displaying an office number, digital fax, scheduling, and AI-assisted drafting of administrative documents. Doximity earns most of its revenue from pharmaceutical manufacturers and health systems that pay for marketing and hiring services on the network.",
+    "headquarters": "San Francisco, United States",
+    "segments": [
+      "Telemedicine",
+      "Clinical AI"
+    ],
+    "products": [
+      "Clinician professional network",
+      "Doximity Dialer voice and video telehealth",
+      "Secure messaging and digital fax",
+      "Doximity GPT AI writing assistant",
+      "Marketing and hiring solutions for pharma and health systems",
+      "Residency Navigator"
+    ],
+    "targetCustomers": [
+      "Physicians and other clinicians",
+      "Pharmaceutical manufacturers",
+      "Hospitals and health systems"
+    ],
+    "domainIds": [
+      "d10",
+      "d08"
+    ],
+    "technologies": [
+      "Mobile applications",
+      "Large language models for clinical documentation",
+      "Video telehealth"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: DOCS",
+    "relatedCompanyIds": [
+      "co-amwell",
+      "co-teladoc-health",
+      "co-openevidence"
+    ],
+    "sourceUrls": [
+      "https://www.doximity.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "AI product names reflect knowledge as of 2025."
+  },
+  {
+    "id": "co-hims-and-hers-health",
+    "name": "Hims & Hers Health",
+    "website": "https://www.hims.com",
+    "description": "Hims & Hers Health is a direct-to-consumer telehealth company. Through its Hims and Hers websites and apps, customers complete online intake, are evaluated by licensed clinicians (largely through asynchronous visits), and, where appropriate, receive prescriptions that are filled by affiliated pharmacies and shipped to the home, usually on a subscription basis. Its treatment categories include hair loss, sexual health, dermatology, mental health and weight management. The company also sells over-the-counter wellness and personal care products and operates its own pharmacy and compounding facilities.",
+    "headquarters": "San Francisco, United States",
+    "segments": [
+      "Telemedicine",
+      "Pharmacy"
+    ],
+    "products": [
+      "Hims and Hers telehealth platforms",
+      "Subscription prescription treatments",
+      "Affiliated mail-order and compounding pharmacy fulfilment",
+      "Over-the-counter wellness and personal care products"
+    ],
+    "targetCustomers": [
+      "Consumers"
+    ],
+    "domainIds": [
+      "d10",
+      "d27",
+      "d25"
+    ],
+    "technologies": [
+      "Asynchronous telehealth",
+      "Mobile applications",
+      "Pharmacy fulfilment automation"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: HIMS",
+    "relatedCompanyIds": [
+      "co-teladoc-health",
+      "co-amazon-pharmacy",
+      "co-goodrx"
+    ],
+    "sourceUrls": [
+      "https://www.hims.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Compounded medication offerings (notably for weight management) have been subject to changing US regulatory conditions; current offerings should be confirmed (as of 2025)."
+  },
+  {
+    "id": "co-included-health",
+    "name": "Included Health",
+    "website": "https://includedhealth.com",
+    "description": "Included Health is a US healthcare navigation and virtual care company. It was formed in 2021 by the merger of Grand Rounds Health, which provided expert medical opinions and care navigation, and Doctor On Demand, a virtual care provider; the combined company later adopted the Included Health name. Its services help health plan and employer members understand benefits, find in-network high-quality clinicians and resolve billing questions, and provide virtual urgent care, primary care and behavioural health visits, expert second opinions and case management.",
+    "headquarters": "San Francisco, United States",
+    "segments": [
+      "Telemedicine",
+      "Health insurance"
+    ],
+    "products": [
+      "Care navigation and member advocacy",
+      "Virtual urgent and primary care",
+      "Virtual behavioural health",
+      "Expert medical opinion",
+      "Care and case management"
+    ],
+    "targetCustomers": [
+      "Employers",
+      "Health plans",
+      "Labour and public-sector benefit funds"
+    ],
+    "domainIds": [
+      "d10",
+      "d24"
+    ],
+    "technologies": [
+      "Video visit platform",
+      "Provider quality and matching analytics",
+      "Claims and benefits data integration"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-teladoc-health",
+      "co-amwell",
+      "co-lyra-health"
+    ],
+    "sourceUrls": [
+      "https://includedhealth.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Privately held as of 2025."
+  },
+  {
+    "id": "co-talkspace",
+    "name": "Talkspace",
+    "website": "https://www.talkspace.com",
+    "description": "Talkspace is a US virtual behavioural health provider. Through its website and mobile app, members are matched with licensed therapists for psychotherapy delivered by asynchronous text, audio and video messaging and by live video sessions, and with psychiatric prescribers for medication management. The service is offered to individuals, teens and couples, and much of its use is covered through health plans, employers, government programs and school or municipal partnerships. Talkspace was listed on Nasdaq from 2021 until it was acquired by the hospital and behavioural health operator Universal Health Services in 2026.",
+    "headquarters": "New York, United States",
+    "segments": [
+      "Telemedicine"
+    ],
+    "products": [
+      "Messaging-based and live video psychotherapy",
+      "Virtual psychiatry and medication management",
+      "Teen and couples therapy programs",
+      "Employer and health-plan behavioural health programs"
+    ],
+    "targetCustomers": [
+      "Health plans",
+      "Employers",
+      "Consumers",
+      "Government and education partners"
+    ],
+    "domainIds": [
+      "d10",
+      "d27"
+    ],
+    "technologies": [
+      "Asynchronous messaging therapy",
+      "Video visit platform",
+      "Mobile applications"
+    ],
+    "ownership": "subsidiary",
+    "parentOrTicker": "Universal Health Services, Inc. (NYSE: UHS)",
+    "relatedCompanyIds": [
+      "co-lyra-health",
+      "co-teladoc-health",
+      "co-amwell"
+    ],
+    "sourceUrls": [
+      "https://www.talkspace.com"
+    ],
+    "lastVerified": "2026-12-09",
+    "verificationStatus": "verified",
+    "notes": "Checked by web search on 2026-12-09: Universal Health Services announced a definitive agreement to acquire Talkspace in March 2026 and completed the acquisition in August 2026; Talkspace shares (former ticker TALK) ceased trading on Nasdaq."
+  },
+  {
+    "id": "co-lyra-health",
+    "name": "Lyra Health",
+    "website": "https://www.lyrahealth.com",
+    "description": "Lyra Health provides mental health benefits that employers offer to their workers and dependants. Members complete a digital assessment and are matched to an appropriate level of support: self-guided digital lessons, mental health coaching, therapy, or medication management, delivered by video or in person through a network of vetted providers. Lyra emphasizes evidence-based treatments such as cognitive behavioural therapy and tracks symptom measures over the course of care. It also offers services for children and teens, support for complex conditions, and workforce programs for managers.",
+    "headquarters": "Burlingame, United States",
+    "segments": [
+      "Telemedicine"
+    ],
+    "products": [
+      "Employer mental health benefit",
+      "Therapy and mental health coaching",
+      "Medication management",
+      "Digital self-care lessons",
+      "Child and family mental health care",
+      "Workforce and manager training programs"
+    ],
+    "targetCustomers": [
+      "Employers",
+      "Health plans",
+      "Employees and dependants"
+    ],
+    "domainIds": [
+      "d10",
+      "d27"
+    ],
+    "technologies": [
+      "Provider matching algorithms",
+      "Measurement-based care",
+      "Video visit platform"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-talkspace",
+      "co-included-health",
+      "co-teladoc-health"
+    ],
+    "sourceUrls": [
+      "https://www.lyrahealth.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Privately held as of 2025."
+  },
+  {
+    "id": "co-omada-health",
+    "name": "Omada Health",
+    "website": "https://www.omadahealth.com",
+    "description": "Omada Health is a US virtual care provider focused on chronic conditions. Its programs for prediabetes and weight management, diabetes, hypertension and musculoskeletal problems combine connected devices such as cellular scales, blood pressure cuffs and glucose monitors with a mobile app, structured curriculum and human care teams of health coaches and clinical specialists. The company began with a digital adaptation of the Diabetes Prevention Program. Programs are sold to employers, health plans and pharmacy benefit managers rather than directly to consumers, and include support for members taking GLP-1 medicines.",
+    "headquarters": "San Francisco, United States",
+    "segments": [
+      "Telemedicine",
+      "Remote patient monitoring"
+    ],
+    "products": [
+      "Prevention and weight health program",
+      "Diabetes program",
+      "Hypertension program",
+      "Musculoskeletal (virtual physical therapy) program",
+      "GLP-1 companion support"
+    ],
+    "targetCustomers": [
+      "Employers",
+      "Health plans",
+      "Pharmacy benefit managers",
+      "Health systems"
+    ],
+    "domainIds": [
+      "d10",
+      "d13",
+      "d27"
+    ],
+    "technologies": [
+      "Cellular-connected scales and blood pressure cuffs",
+      "Continuous glucose monitor integration",
+      "Health coaching platform"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "Nasdaq: OMDA",
+    "relatedCompanyIds": [
+      "co-hinge-health",
+      "co-sword-health",
+      "co-teladoc-health",
+      "co-dexcom"
+    ],
+    "sourceUrls": [
+      "https://www.omadahealth.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Omada completed an initial public offering on Nasdaq in June 2025 (seen in 2025 IPO coverage during a 2026-12-09 search); its listing status after 2025 was not separately confirmed."
+  },
+  {
+    "id": "co-hinge-health",
+    "name": "Hinge Health",
+    "website": "https://www.hingehealth.com",
+    "description": "Hinge Health provides digital care for musculoskeletal conditions such as back, knee, shoulder and pelvic pain. Members receive app-guided exercise therapy programs designed and supervised by licensed physical therapists and supported by health coaches. Exercise form is tracked through the phone camera using the company's computer-vision motion tracking technology, and some members receive Enso, a wearable electrical nerve stimulation device for pain relief. The service is offered as a benefit through employers and health plans, with the aim of reducing avoidable surgery, imaging and opioid use.",
+    "headquarters": "San Francisco, United States",
+    "segments": [
+      "Telemedicine",
+      "Remote patient monitoring"
+    ],
+    "products": [
+      "Digital musculoskeletal care program",
+      "Virtual physical therapy",
+      "Enso wearable pain relief device",
+      "TrueMotion computer-vision motion tracking",
+      "Women's pelvic health program"
+    ],
+    "targetCustomers": [
+      "Employers",
+      "Health plans",
+      "Members with musculoskeletal pain"
+    ],
+    "domainIds": [
+      "d10",
+      "d13",
+      "d09"
+    ],
+    "technologies": [
+      "Computer vision pose estimation",
+      "Wearable neurostimulation",
+      "Mobile applications"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: HNGE",
+    "relatedCompanyIds": [
+      "co-sword-health",
+      "co-omada-health"
+    ],
+    "sourceUrls": [
+      "https://www.hingehealth.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Hinge Health completed an initial public offering on the New York Stock Exchange in May 2025 (seen in 2025 IPO coverage during a 2026-12-09 search); its listing status after 2025 was not separately confirmed."
+  },
+  {
+    "id": "co-sword-health",
+    "name": "Sword Health",
+    "website": "https://swordhealth.com",
+    "description": "Sword Health is a digital health company founded in Portugal that delivers musculoskeletal and related care through a combination of software, sensors and licensed clinicians. Its core program provides home exercise therapy in which a tablet or phone gives real-time feedback on movement while a physical therapist designs and adjusts the plan remotely. The company has extended the model to pelvic health, injury prevention and mental health, and describes an AI care assistant that supports members during sessions. Programs are sold mainly to employers and health plans.",
+    "headquarters": null,
+    "segments": [
+      "Telemedicine",
+      "Remote patient monitoring",
+      "Clinical AI"
+    ],
+    "products": [
+      "Thrive digital physical therapy",
+      "Bloom pelvic health program",
+      "Move injury prevention program",
+      "Mind mental health program",
+      "Phoenix AI care assistant"
+    ],
+    "targetCustomers": [
+      "Employers",
+      "Health plans",
+      "Health systems"
+    ],
+    "domainIds": [
+      "d10",
+      "d13",
+      "d09"
+    ],
+    "technologies": [
+      "Motion sensing and computer vision",
+      "Conversational AI",
+      "Mobile applications"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-hinge-health",
+      "co-omada-health"
+    ],
+    "sourceUrls": [
+      "https://swordhealth.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-unreachable",
+    "notes": "Founded in Porto, Portugal, with major US operations; the registered headquarters location was not confirmed, so it is left null. Product names reflect knowledge as of 2025."
+  },
+  {
+    "id": "co-dexcom",
+    "name": "Dexcom",
+    "website": "https://www.dexcom.com",
+    "description": "Dexcom designs and manufactures continuous glucose monitoring (CGM) systems for people with diabetes. A small sensor worn on the body measures glucose in interstitial fluid every few minutes and transmits readings to a smartphone, receiver or smartwatch, where users see trends and receive alerts for high and low values. Readings can be shared with family members and clinicians, and the sensors integrate with automated insulin delivery systems from insulin pump manufacturers. Dexcom also sells Stelo, an over-the-counter glucose biosensor for adults in the United States who do not use insulin.",
+    "headquarters": "San Diego, United States",
+    "segments": [
+      "Remote patient monitoring",
+      "Medical devices"
+    ],
+    "products": [
+      "Dexcom G7 continuous glucose monitoring system",
+      "Dexcom G6 continuous glucose monitoring system",
+      "Stelo over-the-counter glucose biosensor",
+      "Dexcom Clarity data reporting software",
+      "Dexcom Follow remote data sharing"
+    ],
+    "targetCustomers": [
+      "People with diabetes",
+      "Endocrinologists and primary care clinicians",
+      "Health plans",
+      "Insulin pump manufacturers"
+    ],
+    "domainIds": [
+      "d13",
+      "d11",
+      "d09"
+    ],
+    "technologies": [
+      "Electrochemical interstitial glucose sensing",
+      "Bluetooth Low Energy",
+      "Cloud data sharing APIs"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "Nasdaq: DXCM",
+    "relatedCompanyIds": [
+      "co-abbott",
+      "co-insulet",
+      "co-tandem-diabetes-care",
+      "co-medtronic"
+    ],
+    "sourceUrls": [
+      "https://www.dexcom.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Device generations and regulatory indications change frequently; product list reflects knowledge as of 2025."
+  },
+  {
+    "id": "co-irhythm-technologies",
+    "name": "iRhythm Technologies",
+    "website": "https://www.irhythmtech.com",
+    "description": "iRhythm Technologies is a digital health company focused on detecting cardiac arrhythmias. Its Zio service uses a small adhesive patch that records a continuous single-lead electrocardiogram for up to about two weeks while the patient goes about normal life. The patch is returned or its data transmitted, deep-learning algorithms analyse the recording, certified cardiographic technicians review the findings, and the ordering clinician receives a report. A related mobile cardiac telemetry version transmits data during wear so that significant arrhythmias can be reported sooner.",
+    "headquarters": "San Francisco, United States",
+    "segments": [
+      "Remote patient monitoring",
+      "Medical devices",
+      "Clinical AI"
+    ],
+    "products": [
+      "Zio long-term continuous ECG monitor",
+      "Zio AT mobile cardiac telemetry",
+      "ZEUS ECG analysis system",
+      "Clinician reporting portal"
+    ],
+    "targetCustomers": [
+      "Cardiologists and electrophysiologists",
+      "Primary care clinicians",
+      "Hospitals and health systems",
+      "Patients with suspected arrhythmia"
+    ],
+    "domainIds": [
+      "d13",
+      "d11",
+      "d06"
+    ],
+    "technologies": [
+      "Wearable patch ECG",
+      "Deep learning ECG rhythm classification"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "Nasdaq: IRTC",
+    "relatedCompanyIds": [
+      "co-alivecor",
+      "co-philips",
+      "co-boston-scientific"
+    ],
+    "sourceUrls": [
+      "https://www.irhythmtech.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Product names reflect knowledge as of 2025."
+  },
+  {
+    "id": "co-biointellisense",
+    "name": "BioIntelliSense",
+    "website": "https://www.biointellisense.com",
+    "description": "BioIntelliSense develops wearable sensors and analytics for continuous patient monitoring. Its BioButton is a small, coin-sized adhesive device worn on the upper chest that measures vital-sign trends such as resting heart rate, respiratory rate and skin temperature, along with activity and body position, over multiple days. Data flow to a clinical dashboard where algorithms highlight patients whose trends are deteriorating. Health systems use it on general hospital wards, where vital signs are otherwise taken only intermittently, and for monitoring at home after discharge or in hospital-at-home programs.",
+    "headquarters": "Golden, United States",
+    "segments": [
+      "Remote patient monitoring",
+      "Medical devices"
+    ],
+    "products": [
+      "BioButton multi-parameter wearable",
+      "BioDashboard clinical monitoring software",
+      "Continuous in-hospital and at-home monitoring programs"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Hospital-at-home programs",
+      "Post-acute care providers",
+      "Clinical research sponsors"
+    ],
+    "domainIds": [
+      "d13",
+      "d14",
+      "d11"
+    ],
+    "technologies": [
+      "Wearable multi-parameter biosensors",
+      "Algorithmic early-warning analytics",
+      "Bluetooth and cellular gateways"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-masimo",
+      "co-philips",
+      "co-medtronic"
+    ],
+    "sourceUrls": [
+      "https://www.biointellisense.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Privately held as of 2025; headquarters reported in Golden, Colorado."
+  },
+  {
+    "id": "co-oura",
+    "name": "Oura",
+    "website": "https://ouraring.com",
+    "description": "Oura is a Finnish health technology company that makes the Oura Ring, a finger-worn wearable. Sensors inside the ring measure heart rate, heart rate variability, blood oxygen, skin temperature trends and movement, and the companion app turns these into daily sleep, readiness and activity scores as well as features such as menstrual cycle insights. It is sold primarily as a consumer wellness device with a membership subscription, not as a diagnostic medical device, although its data are used in research studies and some employer and health-plan wellness programs.",
+    "headquarters": "Oulu, Finland",
+    "segments": [
+      "Remote patient monitoring"
+    ],
+    "products": [
+      "Oura Ring",
+      "Oura app and membership",
+      "Sleep, readiness and activity scoring",
+      "Cycle and women's health insights",
+      "Research and enterprise wellness programs"
+    ],
+    "targetCustomers": [
+      "Consumers",
+      "Employers and health plans",
+      "Researchers"
+    ],
+    "domainIds": [
+      "d13",
+      "d27"
+    ],
+    "technologies": [
+      "Photoplethysmography (PPG)",
+      "Skin temperature sensing",
+      "Accelerometry",
+      "Sleep staging algorithms"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-whoop",
+      "co-apple",
+      "co-withings"
+    ],
+    "sourceUrls": [
+      "https://ouraring.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Corporate entity is Oura Health Oy, with significant US operations. Regulatory status of individual features varies by country and changes over time (as of 2025)."
+  },
+  {
+    "id": "co-whoop",
+    "name": "WHOOP",
+    "website": "https://www.whoop.com",
+    "description": "WHOOP makes a screenless wrist-worn wearable sold on a membership subscription model. The strap continuously measures heart rate, heart rate variability, skin temperature, blood oxygen and motion, and the app converts these into measures of sleep, physiological strain and recovery intended to guide training and rest. The product began in elite and collegiate sport and is now sold to general consumers and to teams and organizations. Newer hardware has added health-oriented features, some of which, such as electrocardiogram recording, are subject to medical device regulation.",
+    "headquarters": "Boston, United States",
+    "segments": [
+      "Remote patient monitoring"
+    ],
+    "products": [
+      "WHOOP wearable strap",
+      "WHOOP membership and mobile app",
+      "Sleep, strain and recovery analytics",
+      "Team and enterprise programs"
+    ],
+    "targetCustomers": [
+      "Consumers",
+      "Athletes and sports teams",
+      "Employers",
+      "Researchers"
+    ],
+    "domainIds": [
+      "d13",
+      "d27"
+    ],
+    "technologies": [
+      "Photoplethysmography (PPG)",
+      "Heart rate variability analytics",
+      "Accelerometry"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-oura",
+      "co-apple",
+      "co-withings"
+    ],
+    "sourceUrls": [
+      "https://www.whoop.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-unreachable",
+    "notes": "Feature regulatory status (for example ECG and blood-pressure-related features) reflects knowledge as of 2025 and should be confirmed."
+  },
+  {
+    "id": "co-withings",
+    "name": "Withings",
+    "website": "https://www.withings.com",
+    "description": "Withings is a French maker of connected health devices for home use. Its range includes smart scales that estimate body composition, hybrid smartwatches with electrocardiogram and blood oxygen features, wireless blood pressure monitors, an under-mattress sleep sensor and connected thermometers, all of which synchronize with a single mobile app. Several devices carry medical device clearances or CE marking for specific functions. Through its business-to-business unit, Withings supplies devices, cellular-connected versions and data integration services to remote patient monitoring programs, chronic care companies and clinical researchers.",
+    "headquarters": "Issy-les-Moulineaux, France",
+    "segments": [
+      "Remote patient monitoring",
+      "Medical devices"
+    ],
+    "products": [
+      "Body-series smart scales",
+      "ScanWatch hybrid smartwatches",
+      "BPM connected blood pressure monitors",
+      "Sleep Analyzer under-mattress sensor",
+      "Withings Health Solutions remote monitoring programs",
+      "Withings app"
+    ],
+    "targetCustomers": [
+      "Consumers",
+      "Remote patient monitoring and chronic care providers",
+      "Health systems",
+      "Clinical researchers"
+    ],
+    "domainIds": [
+      "d13",
+      "d27",
+      "d11"
+    ],
+    "technologies": [
+      "Bioelectrical impedance analysis",
+      "Single-lead ECG",
+      "Oscillometric blood pressure measurement",
+      "Cellular and Bluetooth device connectivity"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-oura",
+      "co-apple",
+      "co-omada-health"
+    ],
+    "sourceUrls": [
+      "https://www.withings.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Withings was owned by Nokia from 2016 to 2018 before returning to independent private ownership."
+  },
+  {
+    "id": "co-alivecor",
+    "name": "AliveCor",
+    "website": "https://www.alivecor.com",
+    "description": "AliveCor develops personal electrocardiogram (ECG) devices and associated software. Its KardiaMobile devices are pocket-sized electrode pads: a user rests fingers on the electrodes, and a smartphone app records a medical-grade ECG in about thirty seconds and applies algorithms that classify the rhythm, for example as normal sinus rhythm or possible atrial fibrillation. Versions exist with one and six leads, and the company has introduced a reduced-leadset twelve-lead system for clinicians. Recordings can be shared with physicians, and AliveCor offers subscription and clinician-review services.",
+    "headquarters": "Mountain View, United States",
+    "segments": [
+      "Remote patient monitoring",
+      "Medical devices",
+      "Clinical AI"
+    ],
+    "products": [
+      "KardiaMobile single-lead personal ECG",
+      "KardiaMobile 6L six-lead personal ECG",
+      "KardiaMobile Card",
+      "Kardia 12L clinical ECG system",
+      "Kardia app and KardiaCare subscription",
+      "KardiaPro clinician portal"
+    ],
+    "targetCustomers": [
+      "Consumers and cardiac patients",
+      "Cardiologists and primary care clinicians",
+      "Health systems",
+      "Clinical trial sponsors"
+    ],
+    "domainIds": [
+      "d13",
+      "d11",
+      "d06"
+    ],
+    "technologies": [
+      "Smartphone-connected ECG",
+      "Machine learning rhythm classification"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-irhythm-technologies",
+      "co-apple",
+      "co-eko-health"
+    ],
+    "sourceUrls": [
+      "https://www.alivecor.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Product availability and cleared indications vary by country; reflects knowledge as of 2025."
+  },
+  {
+    "id": "co-eko-health",
+    "name": "Eko Health",
+    "website": "https://www.ekohealth.com",
+    "description": "Eko Health makes digital stethoscopes and cardiopulmonary analysis software. Its devices amplify and digitize heart and lung sounds, and some models add a built-in single-lead electrocardiogram. Recordings stream to a mobile app, where machine learning algorithms that have received US FDA clearance assist clinicians in detecting signs such as heart murmurs suggestive of structural heart disease, atrial fibrillation and reduced left-ventricular ejection fraction. The tools are aimed at earlier detection of heart disease during routine physical examinations and also support auscultation during telehealth visits.",
+    "headquarters": null,
+    "segments": [
+      "Remote patient monitoring",
+      "Medical devices",
+      "Clinical AI"
+    ],
+    "products": [
+      "CORE 500 digital stethoscope",
+      "Eko CORE digital attachment",
+      "Eko DUO ECG and digital stethoscope",
+      "SENSORA cardiac disease detection platform",
+      "Eko mobile app"
+    ],
+    "targetCustomers": [
+      "Primary care clinicians",
+      "Cardiologists",
+      "Hospitals and health systems",
+      "Telehealth providers"
+    ],
+    "domainIds": [
+      "d13",
+      "d06",
+      "d11"
+    ],
+    "technologies": [
+      "Digital auscultation",
+      "Machine learning on heart sounds and ECG",
+      "Bluetooth audio streaming"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-alivecor",
+      "co-irhythm-technologies",
+      "co-solventum"
+    ],
+    "sourceUrls": [
+      "https://www.ekohealth.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Headquartered in the San Francisco Bay Area, California; exact city not confirmed so left null. Has co-developed stethoscopes with 3M Littmann (the Littmann brand moved to Solventum in 2024). As of 2025."
+  },
+  {
+    "id": "co-apple",
+    "name": "Apple",
+    "website": "https://www.apple.com",
+    "description": "Apple is a consumer technology company whose devices and software have become a significant platform for personal health data. Apple Watch includes sensors and regulated software features such as an electrocardiogram app, irregular rhythm notifications and, in some markets, sleep apnoea and hypertension notifications. The Health app on iPhone aggregates data from devices and apps and can download clinical records from participating providers using the FHIR standard. Developer frameworks, namely HealthKit, ResearchKit and CareKit, let third parties build health apps and large-scale research studies on these devices.",
+    "headquarters": "Cupertino, United States",
+    "segments": [
+      "Remote patient monitoring"
+    ],
+    "products": [
+      "Apple Watch health features (ECG app, irregular rhythm notifications, fall detection)",
+      "Health app and Health Records on iPhone",
+      "HealthKit",
+      "ResearchKit and CareKit",
+      "Hearing health features on AirPods Pro"
+    ],
+    "targetCustomers": [
+      "Consumers",
+      "Health app developers",
+      "Researchers",
+      "Hospitals and health systems"
+    ],
+    "domainIds": [
+      "d13",
+      "d27",
+      "d17"
+    ],
+    "technologies": [
+      "Photoplethysmography (PPG)",
+      "Single-lead ECG",
+      "HL7 FHIR",
+      "On-device machine learning"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "Nasdaq: AAPL",
+    "relatedCompanyIds": [
+      "co-oura",
+      "co-whoop",
+      "co-withings",
+      "co-alivecor",
+      "co-google-cloud"
+    ],
+    "sourceUrls": [
+      "https://www.apple.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Availability and regulatory authorization of individual health features differ by country and device model and change over time (as of 2025)."
+  },
+  {
+    "id": "co-amazon-web-services",
+    "name": "Amazon Web Services",
+    "website": "https://aws.amazon.com",
+    "description": "Amazon Web Services (AWS) is the cloud computing division of Amazon. Healthcare and life sciences organizations use its general compute, storage, database and machine learning services to host electronic health record systems, analytics platforms, genomics pipelines and research environments. AWS also offers purpose-built health services: managed FHIR data storage and query, petabyte-scale medical image storage, genomics and other omics workflow execution, extraction of medical concepts from clinical text, and generation of clinical notes from recorded conversations. Many services are eligible for use under a HIPAA business associate agreement.",
+    "headquarters": "Seattle, United States",
+    "segments": [
+      "Healthcare cloud infrastructure",
+      "Clinical AI"
+    ],
+    "products": [
+      "AWS HealthLake",
+      "AWS HealthOmics",
+      "AWS HealthImaging",
+      "AWS HealthScribe",
+      "Amazon Comprehend Medical",
+      "Amazon Bedrock and Amazon SageMaker"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Health IT vendors",
+      "Pharmaceutical and biotechnology companies",
+      "Payers",
+      "Research institutions"
+    ],
+    "domainIds": [
+      "d20",
+      "d18",
+      "d17",
+      "d02"
+    ],
+    "technologies": [
+      "Cloud infrastructure",
+      "HL7 FHIR",
+      "DICOM / DICOMweb",
+      "Managed machine learning and foundation model services"
+    ],
+    "ownership": "subsidiary",
+    "parentOrTicker": "Amazon.com, Inc. (Nasdaq: AMZN)",
+    "relatedCompanyIds": [
+      "co-amazon-pharmacy",
+      "co-google-cloud",
+      "co-microsoft",
+      "co-snowflake",
+      "co-databricks"
+    ],
+    "sourceUrls": [
+      "https://aws.amazon.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Service names reflect knowledge as of 2025; cloud service catalogues change frequently."
+  },
+  {
+    "id": "co-google-cloud",
+    "name": "Google Cloud",
+    "website": "https://cloud.google.com",
+    "description": "Google Cloud is the cloud computing business of Google. For healthcare it provides the Cloud Healthcare API, a managed service for ingesting, storing and exchanging data in FHIR, HL7 v2 and DICOM formats, and Healthcare Data Engine, which harmonizes records from multiple sources into a longitudinal FHIR-based view for analytics in BigQuery. Health systems, payers and life sciences companies also use its analytics, de-identification tooling and Vertex AI platform, including search and generative AI capabilities adapted to clinical records and medical text.",
+    "headquarters": "Mountain View, United States",
+    "segments": [
+      "Healthcare cloud infrastructure",
+      "Clinical AI",
+      "Healthcare interoperability"
+    ],
+    "products": [
+      "Cloud Healthcare API",
+      "Healthcare Data Engine",
+      "BigQuery",
+      "Vertex AI and Vertex AI Search for healthcare",
+      "De-identification tooling for FHIR and DICOM data"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Payers",
+      "Life sciences companies",
+      "Health IT vendors",
+      "Research institutions"
+    ],
+    "domainIds": [
+      "d20",
+      "d18",
+      "d17"
+    ],
+    "technologies": [
+      "Cloud infrastructure",
+      "HL7 FHIR",
+      "HL7 v2",
+      "DICOM / DICOMweb",
+      "Large language models"
+    ],
+    "ownership": "subsidiary",
+    "parentOrTicker": "Alphabet Inc. (Nasdaq: GOOGL)",
+    "relatedCompanyIds": [
+      "co-amazon-web-services",
+      "co-microsoft",
+      "co-isomorphic-labs",
+      "co-snowflake",
+      "co-databricks"
+    ],
+    "sourceUrls": [
+      "https://cloud.google.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Generative AI product names in healthcare have changed several times; list reflects knowledge as of 2025."
+  },
+  {
+    "id": "co-nvidia",
+    "name": "NVIDIA",
+    "website": "https://www.nvidia.com",
+    "description": "NVIDIA designs graphics processing units (GPUs) and accelerated computing systems, together with the software that runs on them. In healthcare its hardware underpins most training and deployment of deep learning models for medical imaging, clinical language processing, genomics and drug discovery. Under the Clara name it provides domain software: Parabricks for GPU-accelerated genomic analysis, BioNeMo for biomolecular generative models used in drug discovery, and Holoscan for real-time AI in medical devices. NVIDIA is also a founding contributor to MONAI, the open-source framework for medical imaging AI.",
+    "headquarters": "Santa Clara, United States",
+    "segments": [
+      "Healthcare cloud infrastructure",
+      "Medical imaging AI",
+      "AI drug discovery"
+    ],
+    "products": [
+      "GPUs and accelerated computing systems",
+      "NVIDIA Clara healthcare software",
+      "Parabricks genomic analysis",
+      "BioNeMo biomolecular AI platform",
+      "Holoscan medical device AI platform",
+      "MONAI (open-source, co-founded)"
+    ],
+    "targetCustomers": [
+      "Medical device and imaging manufacturers",
+      "Pharmaceutical and biotechnology companies",
+      "Cloud providers",
+      "Research institutions",
+      "Healthcare AI developers"
+    ],
+    "domainIds": [
+      "d20",
+      "d01",
+      "d06",
+      "d02",
+      "d12"
+    ],
+    "technologies": [
+      "GPU accelerated computing",
+      "Deep learning frameworks",
+      "Generative models for molecules and proteins",
+      "Edge AI computing"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "Nasdaq: NVDA",
+    "relatedCompanyIds": [
+      "co-amazon-web-services",
+      "co-google-cloud",
+      "co-microsoft",
+      "co-recursion"
+    ],
+    "sourceUrls": [
+      "https://www.nvidia.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Software branding reflects knowledge as of 2025."
+  },
+  {
+    "id": "co-snowflake",
+    "name": "Snowflake",
+    "website": "https://www.snowflake.com",
+    "description": "Snowflake provides a cloud data platform that separates storage from compute and runs on the major public clouds. Healthcare and life sciences organizations use it as a data warehouse or lakehouse to consolidate claims, clinical, operational and research data, run analytics and machine learning, and share governed data sets with partners without copying them. Its data sharing and clean-room features, plus a marketplace of third-party data sets, are used for real-world evidence collaborations between providers, payers and life sciences companies. Snowflake markets an industry offering for healthcare and life sciences.",
+    "headquarters": "Bozeman, United States",
+    "segments": [
+      "Healthcare cloud infrastructure",
+      "Healthcare analytics"
+    ],
+    "products": [
+      "Snowflake AI Data Cloud",
+      "Healthcare and life sciences industry offering",
+      "Secure data sharing and data clean rooms",
+      "Snowflake Marketplace",
+      "Snowflake Cortex AI"
+    ],
+    "targetCustomers": [
+      "Payers",
+      "Hospitals and health systems",
+      "Life sciences companies",
+      "Health IT and analytics vendors"
+    ],
+    "domainIds": [
+      "d20",
+      "d18"
+    ],
+    "technologies": [
+      "Cloud data warehousing",
+      "Governed data sharing",
+      "SQL and Python analytics"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: SNOW",
+    "relatedCompanyIds": [
+      "co-databricks",
+      "co-amazon-web-services",
+      "co-google-cloud",
+      "co-microsoft"
+    ],
+    "sourceUrls": [
+      "https://www.snowflake.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Principal executive office is listed in Bozeman, Montana, with a distributed workforce (as of 2025)."
+  },
+  {
+    "id": "co-databricks",
+    "name": "Databricks",
+    "website": "https://www.databricks.com",
+    "description": "Databricks provides a cloud data and AI platform built around the lakehouse architecture, which combines data-lake storage with warehouse-style governance and query performance. The company was founded by the creators of Apache Spark and maintains open-source projects including Delta Lake and MLflow. Healthcare and life sciences organizations use it to engineer pipelines over clinical, claims, imaging and genomic data, train and deploy machine learning models, and build generative AI applications. Databricks publishes healthcare-specific solution accelerators, for example for ingesting FHIR and HL7 data.",
+    "headquarters": "San Francisco, United States",
+    "segments": [
+      "Healthcare cloud infrastructure",
+      "Healthcare analytics"
+    ],
+    "products": [
+      "Databricks Data Intelligence Platform",
+      "Healthcare and life sciences solution accelerators",
+      "Delta Lake",
+      "MLflow",
+      "Unity Catalog data governance"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Payers",
+      "Pharmaceutical and biotechnology companies",
+      "Health IT and analytics vendors"
+    ],
+    "domainIds": [
+      "d20",
+      "d18"
+    ],
+    "technologies": [
+      "Apache Spark",
+      "Lakehouse architecture",
+      "Machine learning operations (MLOps)",
+      "Large language models"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-snowflake",
+      "co-amazon-web-services",
+      "co-google-cloud",
+      "co-microsoft"
+    ],
+    "sourceUrls": [
+      "https://www.databricks.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Privately held as of 2025; public-listing status should be confirmed."
+  },
+  {
+    "id": "co-palantir",
+    "name": "Palantir",
+    "website": "https://www.palantir.com",
+    "description": "Palantir Technologies builds data integration and operational analytics software. Its Foundry platform connects data from many source systems into a governed model of an organization's entities and processes, on which analysts and applications operate. In healthcare, hospitals use it for capacity, staffing and patient-flow management, public agencies have used it for pandemic response and vaccine distribution, and NHS England selected a Palantir-led group to deliver its Federated Data Platform. Life sciences companies and research agencies, including the US National Institutes of Health, use it for research data environments.",
+    "headquarters": "Denver, United States",
+    "segments": [
+      "Biomedical data platforms",
+      "Healthcare analytics"
+    ],
+    "products": [
+      "Palantir Foundry",
+      "Palantir Artificial Intelligence Platform (AIP)",
+      "Hospital operations applications",
+      "Public health and research data environments"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Government health agencies",
+      "Life sciences companies",
+      "Payers"
+    ],
+    "domainIds": [
+      "d18",
+      "d21",
+      "d26"
+    ],
+    "technologies": [
+      "Data integration and ontology modelling",
+      "Operational analytics",
+      "Large language model orchestration"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "Nasdaq: PLTR",
+    "relatedCompanyIds": [
+      "co-databricks",
+      "co-snowflake",
+      "co-innovaccer"
+    ],
+    "sourceUrls": [
+      "https://www.palantir.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Government contracts change over time; examples reflect knowledge as of 2025."
+  },
+  {
+    "id": "co-datavant",
+    "name": "Datavant",
+    "website": "https://www.datavant.com",
+    "description": "Datavant is a US health data logistics company. Its privacy-preserving record linkage technology replaces identifying fields with encrypted tokens so that de-identified records about the same person held by different organizations can be linked without exchanging names or other direct identifiers. Data owners and buyers connect through its ecosystem for real-world evidence, clinical research and analytics. After merging with Ciox Health in 2021, Datavant also became a large provider of medical record retrieval and release-of-information services for hospitals, payers and requesters such as law firms and insurers.",
+    "headquarters": null,
+    "segments": [
+      "Biomedical data platforms",
+      "Healthcare interoperability"
+    ],
+    "products": [
+      "Privacy-preserving tokenization and record linkage",
+      "Datavant Connect data collaboration platform",
+      "Release-of-information and medical record retrieval",
+      "Risk adjustment and quality record review services",
+      "Real-world data ecosystem"
+    ],
+    "targetCustomers": [
+      "Life sciences companies",
+      "Hospitals and health systems",
+      "Payers",
+      "Health data vendors",
+      "Government and academic researchers"
+    ],
+    "domainIds": [
+      "d18",
+      "d17",
+      "d05"
+    ],
+    "technologies": [
+      "Tokenization",
+      "Privacy-preserving record linkage",
+      "De-identification (HIPAA expert determination support)"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-healthverity",
+      "co-komodo-health",
+      "co-truveta",
+      "co-iqvia"
+    ],
+    "sourceUrls": [
+      "https://www.datavant.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Privately held as of 2025. Headquarters location not confirmed (the company has described itself as remote-first), so left null."
+  },
+  {
+    "id": "co-truveta",
+    "name": "Truveta",
+    "website": "https://www.truveta.com",
+    "description": "Truveta is a health data company formed and owned by a group of US health systems. Member systems contribute electronic health record data, which Truveta de-identifies, normalizes to common terminologies with the help of machine learning, and makes available as a regularly updated research data set. Researchers at life sciences companies, health systems, academic institutions and public agencies analyse the data in Truveta's cloud-based study environment for questions about treatment effectiveness, safety and care quality. The company has also announced a project with its members to add genomic data.",
+    "headquarters": "Bellevue, United States",
+    "segments": [
+      "Biomedical data platforms",
+      "Healthcare analytics"
+    ],
+    "products": [
+      "Truveta Data",
+      "Truveta Studio analytics environment",
+      "Truveta Language Model for data normalization",
+      "Truveta Genome Project"
+    ],
+    "targetCustomers": [
+      "Life sciences companies",
+      "Health systems",
+      "Academic researchers",
+      "Public health agencies"
+    ],
+    "domainIds": [
+      "d18",
+      "d05",
+      "d26"
+    ],
+    "technologies": [
+      "EHR data normalization",
+      "De-identification",
+      "Large language models",
+      "Cloud analytics"
+    ],
+    "ownership": "private",
+    "parentOrTicker": "Owned by member health systems and strategic investors",
+    "relatedCompanyIds": [
+      "co-datavant",
+      "co-komodo-health",
+      "co-healthverity",
+      "co-trinetx",
+      "co-flatiron-health"
+    ],
+    "sourceUrls": [
+      "https://www.truveta.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Member roster and project scope reflect knowledge as of 2025."
+  },
+  {
+    "id": "co-komodo-health",
+    "name": "Komodo Health",
+    "website": "https://www.komodohealth.com",
+    "description": "Komodo Health is a US healthcare data and software company. Its core asset, which it calls the Healthcare Map, is a de-identified, longitudinal data set of patient encounters assembled mainly from medical and pharmacy claims and linked to other sources. On top of this it sells analytics software and data products that life sciences companies use to understand patient journeys, find clinicians who treat particular conditions, plan and measure commercial launches, and generate real-world evidence. Payers, providers and patient advocacy groups also use its tools.",
+    "headquarters": "San Francisco, United States",
+    "segments": [
+      "Biomedical data platforms",
+      "Healthcare analytics"
+    ],
+    "products": [
+      "Healthcare Map de-identified patient-level data",
+      "MapLab analytics platform",
+      "Commercial and medical affairs analytics applications",
+      "Real-world evidence data products"
+    ],
+    "targetCustomers": [
+      "Pharmaceutical and biotechnology companies",
+      "Medical device companies",
+      "Payers",
+      "Health systems",
+      "Patient advocacy organizations"
+    ],
+    "domainIds": [
+      "d18",
+      "d05",
+      "d25"
+    ],
+    "technologies": [
+      "Claims data integration",
+      "De-identified patient linkage",
+      "Cloud analytics",
+      "Generative AI assistants"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-healthverity",
+      "co-datavant",
+      "co-truveta",
+      "co-iqvia",
+      "co-definitive-healthcare"
+    ],
+    "sourceUrls": [
+      "https://www.komodohealth.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Privately held as of 2025; product names may have changed."
+  },
+  {
+    "id": "co-healthverity",
+    "name": "HealthVerity",
+    "website": "https://healthverity.com",
+    "description": "HealthVerity is a US health data technology company. It operates a marketplace in which de-identified data sets from many suppliers, including medical and pharmacy claims, laboratory results, electronic health records and consumer data, are linked at the individual level using a common privacy-preserving identifier, so that buyers can license only the linked records relevant to a defined patient cohort. Its services cover identity resolution, privacy and consent governance, and data exchange. Customers are mainly pharmaceutical companies conducting real-world evidence studies, as well as payers and government agencies.",
+    "headquarters": "Philadelphia, United States",
+    "segments": [
+      "Biomedical data platforms"
+    ],
+    "products": [
+      "HealthVerity Marketplace",
+      "Identity resolution and privacy-preserving record linkage",
+      "Privacy, consent and governance services",
+      "Real-world data licensing for defined cohorts"
+    ],
+    "targetCustomers": [
+      "Pharmaceutical and biotechnology companies",
+      "Payers",
+      "Government health agencies",
+      "Health data suppliers"
+    ],
+    "domainIds": [
+      "d18",
+      "d05"
+    ],
+    "technologies": [
+      "Privacy-preserving record linkage",
+      "De-identification",
+      "Cloud data exchange"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-datavant",
+      "co-komodo-health",
+      "co-truveta"
+    ],
+    "sourceUrls": [
+      "https://healthverity.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Privately held as of 2025."
+  },
+  {
+    "id": "co-benchling",
+    "name": "Benchling",
+    "website": "https://www.benchling.com",
+    "description": "Benchling provides cloud software for biotechnology research and development. Scientists use it as an electronic lab notebook, to design and analyse DNA, RNA and protein sequences, to register biological entities such as plasmids, cell lines and antibodies in a structured database, to track sample inventory, and to manage experimental workflows and results. Because data are captured in a shared, structured model with programmatic access, organizations can trace how a candidate molecule was made and tested and analyse experiments across teams. Customers range from academic labs to large pharmaceutical companies.",
+    "headquarters": "San Francisco, United States",
+    "segments": [
+      "Biomedical data platforms",
+      "Biotechnology"
+    ],
+    "products": [
+      "Benchling Notebook",
+      "Molecular Biology sequence design tools",
+      "Registry and Inventory",
+      "Workflows and Results",
+      "Developer platform and APIs",
+      "Benchling AI features"
+    ],
+    "targetCustomers": [
+      "Biotechnology companies",
+      "Pharmaceutical companies",
+      "Academic and non-profit research labs",
+      "Industrial biotechnology companies"
+    ],
+    "domainIds": [
+      "d03",
+      "d01",
+      "d18"
+    ],
+    "technologies": [
+      "Cloud laboratory informatics (ELN and LIMS)",
+      "Sequence analysis",
+      "REST APIs and data warehouse access"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-dnanexus",
+      "co-veeva-systems",
+      "co-ginkgo-bioworks"
+    ],
+    "sourceUrls": [
+      "https://www.benchling.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Privately held as of 2025."
+  },
+  {
+    "id": "co-dnanexus",
+    "name": "DNAnexus",
+    "website": "https://www.dnanexus.com",
+    "description": "DNAnexus provides a cloud platform for managing and analysing genomic and other biomedical data at large scale. Users run bioinformatics pipelines for sequence alignment, variant calling and downstream analysis, organize data with access controls and audit trails suited to regulated work, and explore combined genomic and clinical data sets. The platform underlies the UK Biobank Research Analysis Platform, through which approved researchers analyse that cohort's data, and precisionFDA, a US Food and Drug Administration community environment for evaluating bioinformatics methods. Customers include pharmaceutical companies, clinical diagnostic laboratories and research consortia.",
+    "headquarters": "Mountain View, United States",
+    "segments": [
+      "Biomedical data platforms",
+      "Genomics"
+    ],
+    "products": [
+      "DNAnexus Platform",
+      "Apollo multi-omic data science environment",
+      "Titan pipeline and data management",
+      "UK Biobank Research Analysis Platform (operated for UK Biobank)",
+      "precisionFDA (operated for the US FDA)"
+    ],
+    "targetCustomers": [
+      "Pharmaceutical and biotechnology companies",
+      "Clinical diagnostic laboratories",
+      "Biobanks and research consortia",
+      "Government agencies"
+    ],
+    "domainIds": [
+      "d02",
+      "d03",
+      "d18",
+      "d20"
+    ],
+    "technologies": [
+      "Cloud bioinformatics workflow execution",
+      "Workflow Description Language and Nextflow pipelines",
+      "Secure trusted research environments"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-illumina",
+      "co-benchling",
+      "co-amazon-web-services"
+    ],
+    "sourceUrls": [
+      "https://www.dnanexus.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Privately held as of 2025; continuation of specific platform contracts should be confirmed."
+  },
+  {
+    "id": "co-innovaccer",
+    "name": "Innovaccer",
+    "website": "https://innovaccer.com",
+    "description": "Innovaccer is a healthcare data and AI company. Its platform ingests data from electronic health records, claims feeds, laboratories and other systems, resolves patient identities, and builds a unified longitudinal patient record. Applications on top of that record support population health and value-based care work: identifying care gaps, stratifying risk, coordinating care management, reporting quality measures and managing contract performance. The company also offers consumer engagement and customer relationship management tools, provider point-of-care insights embedded in the EHR workflow, and AI agents for administrative tasks.",
+    "headquarters": "San Francisco, United States",
+    "segments": [
+      "Healthcare analytics",
+      "Healthcare interoperability",
+      "Clinical AI"
+    ],
+    "products": [
+      "Healthcare data platform and unified patient record",
+      "Population health and value-based care applications",
+      "Care management software",
+      "Healthcare CRM and patient engagement",
+      "Point-of-care clinician insights",
+      "AI agents for administrative workflows"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Accountable care organizations and physician groups",
+      "Payers",
+      "Government health agencies",
+      "Life sciences companies"
+    ],
+    "domainIds": [
+      "d18",
+      "d21",
+      "d07",
+      "d24"
+    ],
+    "technologies": [
+      "Healthcare data lakehouse",
+      "Enterprise master patient index",
+      "HL7 FHIR",
+      "Large language model agents"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-arcadia",
+      "co-health-catalyst",
+      "co-palantir"
+    ],
+    "sourceUrls": [
+      "https://innovaccer.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Privately held as of 2025; platform branding has changed over time."
+  },
+  {
+    "id": "co-health-catalyst",
+    "name": "Health Catalyst",
+    "website": "https://www.healthcatalyst.com",
+    "description": "Health Catalyst provides data and analytics technology and services to healthcare organizations. Its cloud data platform aggregates clinical, financial and operational data from a health system's source systems into a common model, and a set of analytics applications and expert services are layered on top to support clinical quality improvement, population health, cost accounting, patient safety surveillance and patient engagement. The company also offers outsourced analytics and other tech-enabled managed services. Its customers are primarily US hospitals, health systems and other provider organizations.",
+    "headquarters": "South Jordan, United States",
+    "segments": [
+      "Healthcare analytics"
+    ],
+    "products": [
+      "Health Catalyst Ignite data and analytics platform",
+      "Clinical quality and population health analytics applications",
+      "Cost management and financial analytics",
+      "Patient engagement applications",
+      "Tech-enabled managed services and expert consulting"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Physician groups",
+      "Accountable care organizations"
+    ],
+    "domainIds": [
+      "d18",
+      "d21",
+      "d07"
+    ],
+    "technologies": [
+      "Cloud data platform",
+      "Healthcare data modelling",
+      "Machine learning analytics"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "Nasdaq: HCAT",
+    "relatedCompanyIds": [
+      "co-innovaccer",
+      "co-arcadia",
+      "co-premier-inc"
+    ],
+    "sourceUrls": [
+      "https://www.healthcatalyst.com"
+    ],
+    "lastVerified": "2026-12-09",
+    "verificationStatus": "verified",
+    "notes": "Checked by web search on 2026-12-09: Health Catalyst remained listed on Nasdaq (HCAT) and reported quarterly results in August 2026; during 2026 it divested some non-core businesses, so the application portfolio may be narrower than described."
+  },
+  {
+    "id": "co-arcadia",
+    "name": "Arcadia",
+    "website": "https://arcadia.io",
+    "description": "Arcadia provides a healthcare data platform and analytics for organizations engaged in value-based care. The platform aggregates electronic health record data from many different EHR products together with adjudicated claims and other sources, cleans and links them into a patient-level record, and delivers analytics on quality measure performance, risk adjustment, utilization and total cost of care. Care management workflow tools and insights delivered at the point of care help clinicians close care gaps. Customers include health systems, accountable care organizations, provider networks, health plans and government agencies.",
+    "headquarters": "Boston, United States",
+    "segments": [
+      "Healthcare analytics"
+    ],
+    "products": [
+      "Arcadia data platform",
+      "Value-based care and contract performance analytics",
+      "Quality measurement and risk adjustment analytics",
+      "Care management workflow tools",
+      "Point-of-care gap-closure insights"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Accountable care organizations",
+      "Health plans",
+      "Government health agencies"
+    ],
+    "domainIds": [
+      "d18",
+      "d21",
+      "d24"
+    ],
+    "technologies": [
+      "Multi-EHR data aggregation",
+      "Claims and clinical data integration",
+      "Data lakehouse analytics"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-innovaccer",
+      "co-health-catalyst",
+      "co-clarify-health"
+    ],
+    "sourceUrls": [
+      "https://arcadia.io"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-unreachable",
+    "notes": "Privately held with private equity backing as of 2025; current investors not verified."
+  },
+  {
+    "id": "co-clarify-health",
+    "name": "Clarify Health",
+    "website": "https://clarifyhealth.com",
+    "description": "Clarify Health is a US healthcare analytics company. It applies machine learning and risk adjustment to large claims-based and social-determinants data sets to produce case-mix-adjusted benchmarks of provider cost, quality and utilization. Health plans use these analytics to design provider networks, set up value-based payment incentives and identify variation in care; health systems use them to understand referral patterns, market share of services and physician performance. In 2026 the company acquired Loyal Health, a patient engagement and activation software company, to connect its referral analytics with patient outreach.",
+    "headquarters": "San Francisco, United States",
+    "segments": [
+      "Healthcare analytics",
+      "Health insurance"
+    ],
+    "products": [
+      "Clarify Atlas analytics platform",
+      "Provider performance and network analytics",
+      "Referral intelligence for health systems",
+      "Value-based care incentive programs",
+      "Loyal Health patient activation software"
+    ],
+    "targetCustomers": [
+      "Health plans",
+      "Hospitals and health systems",
+      "Provider groups",
+      "Life sciences companies"
+    ],
+    "domainIds": [
+      "d18",
+      "d24",
+      "d21"
+    ],
+    "technologies": [
+      "Machine learning risk adjustment",
+      "Claims data analytics",
+      "Cloud analytics"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-arcadia",
+      "co-definitive-healthcare",
+      "co-komodo-health",
+      "co-cotiviti"
+    ],
+    "sourceUrls": [
+      "https://clarifyhealth.com"
+    ],
+    "lastVerified": "2026-12-09",
+    "verificationStatus": "verified",
+    "notes": "Checked by web search on 2026-12-09: Clarify Health announced in June 2026 that it had completed the acquisition of Loyal Health Holdings, which operates as a wholly owned subsidiary; Clarify itself remained an independent private company at that time. Headquarters city not re-verified."
+  },
+  {
+    "id": "co-qventus",
+    "name": "Qventus",
+    "website": "https://qventus.com",
+    "description": "Qventus provides software that automates hospital operations. It integrates with the electronic health record and uses machine learning, behavioural science and, more recently, generative AI assistants to predict operational bottlenecks and prompt or carry out next steps. Its main applications address perioperative scheduling, where it identifies and fills unused operating room time and coordinates pre-surgical preparation, and inpatient flow, where it forecasts discharge dates and flags barriers to discharge so care teams can plan ahead. The goal is to increase capacity without adding beds or staff.",
+    "headquarters": "Mountain View, United States",
+    "segments": [
+      "Healthcare analytics",
+      "Clinical AI"
+    ],
+    "products": [
+      "Perioperative scheduling and operating room utilization solution",
+      "Inpatient capacity and discharge planning solution",
+      "AI operational assistants for care teams"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Ambulatory surgery centres"
+    ],
+    "domainIds": [
+      "d21"
+    ],
+    "technologies": [
+      "Machine learning forecasting",
+      "EHR integration",
+      "Generative AI agents"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-leantaas",
+      "co-palantir",
+      "co-epic-systems"
+    ],
+    "sourceUrls": [
+      "https://qventus.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Privately held as of 2025."
+  },
+  {
+    "id": "co-leantaas",
+    "name": "LeanTaaS",
+    "website": "https://leantaas.com",
+    "description": "LeanTaaS provides predictive analytics software for hospital capacity management under the iQueue name. Its tools apply forecasting, optimization and lean operations principles to scarce resources: operating rooms, where the software helps release, request and reallocate block time; infusion centres, where it builds appointment templates that smooth chair utilization through the day; and inpatient beds, where it predicts admissions and discharges to guide patient placement. The software draws on scheduling and census data from the electronic health record, and the company pairs it with change-management services.",
+    "headquarters": "Santa Clara, United States",
+    "segments": [
+      "Healthcare analytics"
+    ],
+    "products": [
+      "iQueue for Operating Rooms",
+      "iQueue for Infusion Centers",
+      "iQueue for Inpatient Flow",
+      "Transformation and change-management services"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Cancer centres and infusion centres",
+      "Academic medical centres"
+    ],
+    "domainIds": [
+      "d21"
+    ],
+    "technologies": [
+      "Predictive analytics",
+      "Mathematical optimization and simulation",
+      "EHR data integration"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-qventus",
+      "co-epic-systems",
+      "co-palantir"
+    ],
+    "sourceUrls": [
+      "https://leantaas.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Privately held with private equity ownership as of 2025; headquarters reported in Santa Clara, California with a major office in Charlotte, North Carolina."
+  },
+  {
+    "id": "co-definitive-healthcare",
+    "name": "Definitive Healthcare",
+    "website": "https://www.definitivehc.com",
+    "description": "Definitive Healthcare sells commercial intelligence about the US healthcare market. Its subscription platform combines reference data on hospitals, physician groups, clinicians, surgery centres and other organizations, including affiliations, technology installations and executive contacts, with claims-based analytics on procedure and diagnosis volumes and referral patterns. Companies that sell into healthcare, such as medical device, pharmaceutical, software and staffing firms, use it to size markets, segment and target accounts, and plan sales territories. Provider organizations also use the data for market and network analysis.",
+    "headquarters": "Framingham, United States",
+    "segments": [
+      "Healthcare analytics"
+    ],
+    "products": [
+      "Healthcare commercial intelligence platform",
+      "Provider and facility reference data",
+      "Claims-based market and referral analytics",
+      "Data integrations with CRM systems"
+    ],
+    "targetCustomers": [
+      "Life sciences companies",
+      "Medical device companies",
+      "Healthcare software and services vendors",
+      "Provider organizations"
+    ],
+    "domainIds": [
+      "d18",
+      "d21"
+    ],
+    "technologies": [
+      "Reference data curation",
+      "Claims analytics",
+      "CRM data integration"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "Nasdaq: DH",
+    "relatedCompanyIds": [
+      "co-komodo-health",
+      "co-iqvia",
+      "co-clarify-health"
+    ],
+    "sourceUrls": [
+      "https://www.definitivehc.com",
+      "https://ir.definitivehc.com/news-releases/news-release-details/special-committee-definitive-healthcare-board-confirms-receipt"
+    ],
+    "lastVerified": "2026-12-09",
+    "verificationStatus": "verified",
+    "notes": "Checked by web search on 2026-12-09: in September 2026 a special committee of the board confirmed receipt of a non-binding going-private proposal from its major shareholder Advent International; no signed agreement or completed transaction was found, so the company is recorded as public (Nasdaq: DH) as of that search. Status may change."
+  },
+  {
+    "id": "co-pointclickcare",
+    "name": "PointClickCare",
+    "website": "https://pointclickcare.com",
+    "description": "PointClickCare is a Canadian health technology company whose cloud-based electronic health record is widely used in long-term and post-acute care, particularly skilled nursing facilities and senior living communities in North America. The software covers clinical documentation, medication administration records, care planning, regulatory assessments, and billing. Through acquisitions it also operates care-collaboration networks that notify hospitals, health plans and accountable care organizations in real time when their patients are admitted, discharged or transferred, supporting transitions between acute and post-acute settings.",
+    "headquarters": "Mississauga, Canada",
+    "segments": [
+      "Senior care technology",
+      "EHR",
+      "Healthcare interoperability"
+    ],
+    "products": [
+      "Skilled nursing and senior living EHR",
+      "Electronic medication administration records",
+      "Billing and revenue cycle tools for long-term care",
+      "Real-time admission, discharge and transfer notification network",
+      "Care transition analytics for hospitals and health plans"
+    ],
+    "targetCustomers": [
+      "Skilled nursing facilities",
+      "Senior living operators",
+      "Home health providers",
+      "Hospitals and health systems",
+      "Health plans and accountable care organizations"
+    ],
+    "domainIds": [
+      "d28",
+      "d16",
+      "d17"
+    ],
+    "technologies": [
+      "Cloud-based EHR",
+      "ADT event notifications",
+      "HL7 interfaces"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-matrixcare",
+      "co-wellsky",
+      "co-netsmart"
+    ],
+    "sourceUrls": [
+      "https://pointclickcare.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Privately held as of 2025."
+  },
+  {
+    "id": "co-wellsky",
+    "name": "WellSky",
+    "website": "https://wellsky.com",
+    "description": "WellSky is a US health and community care technology company. It supplies software for home health, hospice, private-duty home care, rehabilitation and long-term acute care, behavioural health, and human and social services agencies, covering scheduling, clinical documentation at the point of care, regulatory assessments, billing and analytics. Its CarePort business provides care-transition software that hospitals use to refer discharged patients to post-acute providers and track their outcomes. WellSky also offers specialized systems such as blood bank and medication management software, and tech-enabled services.",
+    "headquarters": "Overland Park, United States",
+    "segments": [
+      "Senior care technology",
+      "EHR"
+    ],
+    "products": [
+      "Home health and hospice EHR",
+      "Personal care (private-duty home care) software",
+      "CarePort care transition and referral management",
+      "Rehabilitation and long-term acute care software",
+      "Human services and ageing-network case management software",
+      "Blood and biotherapies management software"
+    ],
+    "targetCustomers": [
+      "Home health and hospice agencies",
+      "Home care agencies",
+      "Hospitals and health systems",
+      "Post-acute facilities",
+      "State and community human services agencies",
+      "Health plans"
+    ],
+    "domainIds": [
+      "d28",
+      "d16",
+      "d21"
+    ],
+    "technologies": [
+      "Cloud-based EHR",
+      "Mobile point-of-care documentation",
+      "Predictive analytics for post-acute care"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-homecare-homebase",
+      "co-pointclickcare",
+      "co-matrixcare",
+      "co-alayacare",
+      "co-netsmart"
+    ],
+    "sourceUrls": [
+      "https://wellsky.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Privately held with private equity ownership as of 2025."
+  },
+  {
+    "id": "co-matrixcare",
+    "name": "MatrixCare",
+    "website": "https://www.matrixcare.com",
+    "description": "MatrixCare provides electronic health record and business software for out-of-hospital care settings in the United States: skilled nursing facilities, senior living and life plan communities, home health agencies, hospices and private-duty home care. Its systems handle resident and patient clinical documentation, medication management, federally required assessments, scheduling, billing and analytics, with interoperability features for exchanging records with hospitals, pharmacies and laboratories. MatrixCare was acquired by ResMed in 2018 and is part of ResMed's out-of-hospital software business alongside Brightree.",
+    "headquarters": "Bloomington, United States",
+    "segments": [
+      "Senior care technology",
+      "EHR"
+    ],
+    "products": [
+      "Skilled nursing EHR",
+      "Senior living and life plan community software",
+      "Home health and hospice EHR",
+      "Private-duty home care software",
+      "Analytics and interoperability services"
+    ],
+    "targetCustomers": [
+      "Skilled nursing facilities",
+      "Senior living operators",
+      "Home health and hospice agencies",
+      "Home care agencies"
+    ],
+    "domainIds": [
+      "d28",
+      "d16"
+    ],
+    "technologies": [
+      "Cloud-based EHR",
+      "HL7 interfaces",
+      "Mobile point-of-care documentation"
+    ],
+    "ownership": "subsidiary",
+    "parentOrTicker": "ResMed Inc. (NYSE: RMD)",
+    "relatedCompanyIds": [
+      "co-resmed",
+      "co-pointclickcare",
+      "co-wellsky",
+      "co-homecare-homebase"
+    ],
+    "sourceUrls": [
+      "https://www.matrixcare.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Headquartered in Bloomington, Minnesota. Brand structure within ResMed's software business reflects knowledge as of 2025."
+  },
+  {
+    "id": "co-hhaexchange",
+    "name": "HHAeXchange",
+    "website": "https://www.hhaexchange.com",
+    "description": "HHAeXchange provides homecare management software for Medicaid-funded personal care services in the United States. Its platform connects state Medicaid programs, managed care organizations and home care agencies: payers send authorizations and member placements, agencies schedule caregivers, and caregivers confirm visits through electronic visit verification (EVV), which federal law requires for Medicaid personal care and home health services. Verified visits flow into billing and claims submission. Several states have selected the company as their EVV vendor or aggregator, and it also supports self-directed care programs.",
+    "headquarters": "New York, United States",
+    "segments": [
+      "Senior care technology"
+    ],
+    "products": [
+      "Homecare agency management software",
+      "Electronic visit verification (EVV)",
+      "State and payer EVV aggregation portals",
+      "Billing and claims workflows for home and community-based services",
+      "Self-direction program tools"
+    ],
+    "targetCustomers": [
+      "Home care agencies",
+      "State Medicaid agencies",
+      "Medicaid managed care organizations",
+      "Caregivers"
+    ],
+    "domainIds": [
+      "d28",
+      "d23",
+      "d24"
+    ],
+    "technologies": [
+      "Electronic visit verification (GPS and telephony based)",
+      "Mobile caregiver applications",
+      "EDI claims submission"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-alayacare",
+      "co-wellsky",
+      "co-honor"
+    ],
+    "sourceUrls": [
+      "https://www.hhaexchange.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Privately held with private equity ownership as of 2025. EVV requirement is US federal law (21st Century Cures Act)."
+  },
+  {
+    "id": "co-honor",
+    "name": "Honor",
+    "website": "https://www.honorcare.com",
+    "description": "Honor is a US home care company that combines a technology and operations platform with non-medical in-home care for older adults. Its caregivers assist with daily activities such as bathing, meals, mobility, transportation and companionship. The company's software handles caregiver recruiting, matching caregivers to clients, scheduling, visit tracking and family communication. In 2021 Honor acquired Home Instead, a large franchised home care network operating in the United States and internationally, and has since extended its platform and tools to that franchise network.",
+    "headquarters": "San Francisco, United States",
+    "segments": [
+      "Senior care technology"
+    ],
+    "products": [
+      "Non-medical in-home care services",
+      "Honor Care Platform for care operations",
+      "Home Instead franchise network",
+      "Caregiver recruiting, matching and scheduling tools",
+      "Family and client mobile app"
+    ],
+    "targetCustomers": [
+      "Older adults and their families",
+      "Home care franchise owners",
+      "Caregivers"
+    ],
+    "domainIds": [
+      "d28"
+    ],
+    "technologies": [
+      "Workforce scheduling and matching algorithms",
+      "Mobile applications"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-papa",
+      "co-hhaexchange",
+      "co-alayacare"
+    ],
+    "sourceUrls": [
+      "https://www.honorcare.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Privately held as of 2025."
+  },
+  {
+    "id": "co-carepredict",
+    "name": "CarePredict",
+    "website": "https://www.carepredict.com",
+    "description": "CarePredict develops an AI-based monitoring system for older adults in senior living communities and at home. Residents wear its Tempo device on the wrist; sensors and indoor location beacons allow the system to recognize daily activity patterns such as eating, bathing, walking, sleeping and time spent in different rooms. Software learns each person's baseline and alerts staff to changes that may precede problems such as falls, malnutrition, urinary tract infections or depression. The system also provides a wearable call button, staff response tracking, contact tracing and keyless room entry.",
+    "headquarters": null,
+    "segments": [
+      "Senior care technology",
+      "Remote patient monitoring"
+    ],
+    "products": [
+      "Tempo wrist-worn wearable",
+      "Activity-pattern analytics and staff alerts",
+      "Real-time location and nurse-call functions",
+      "CarePredict@Home"
+    ],
+    "targetCustomers": [
+      "Senior living and memory care operators",
+      "Home care agencies",
+      "Older adults and their families"
+    ],
+    "domainIds": [
+      "d28",
+      "d13"
+    ],
+    "technologies": [
+      "Wearable activity recognition",
+      "Indoor real-time location systems",
+      "Machine learning anomaly detection"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-biointellisense",
+      "co-pointclickcare"
+    ],
+    "sourceUrls": [
+      "https://www.carepredict.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Based in Florida, United States; exact city not confirmed so headquarters is left null. Privately held as of 2025. Predictive claims are the company's descriptions; independent clinical validation varies by use case."
+  },
+  {
+    "id": "co-papa",
+    "name": "Papa",
+    "website": "https://www.papa.com",
+    "description": "Papa is a US company that provides companion care and social support as a health benefit. Health plans, particularly Medicare Advantage and Medicaid plans, and employers pay for members to receive visits from vetted companions, called Papa Pals, who help with transportation, errands, light household tasks, technology setup and conversation, either in person or by phone. The aim is to reduce loneliness and address social needs that affect health, and companions can also prompt members to complete preventive care. A technology platform handles matching, scheduling and visit reporting.",
+    "headquarters": "Miami, United States",
+    "segments": [
+      "Senior care technology"
+    ],
+    "products": [
+      "Companion care visits (Papa Pals)",
+      "Social care navigation",
+      "Health-plan care gap closure and member engagement programs",
+      "Scheduling and visit reporting platform"
+    ],
+    "targetCustomers": [
+      "Medicare Advantage plans",
+      "Medicaid managed care plans",
+      "Employers",
+      "Older adults and family caregivers"
+    ],
+    "domainIds": [
+      "d28",
+      "d27",
+      "d24"
+    ],
+    "technologies": [
+      "Marketplace matching and scheduling platform",
+      "Mobile applications"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-honor",
+      "co-hhaexchange"
+    ],
+    "sourceUrls": [
+      "https://www.papa.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Privately held as of knowledge cutoff. A 2026-12-09 web search showed continuing health-plan partnerships in 2026 but returned an ambiguous third-party database label of 'acquired' that could not be confirmed; ownership should be re-checked."
+  },
+  {
+    "id": "co-homecare-homebase",
+    "name": "Homecare Homebase",
+    "website": "https://hchb.com",
+    "description": "Homecare Homebase (HCHB) provides cloud-based software for home health and hospice agencies in the United States. Field clinicians document visits and required assessments on mobile devices at the point of care, while back-office staff manage intake and referrals, scheduling, physician orders, compliance checks, billing and payroll in a workflow-driven system. Analytics and interoperability services support referral exchange and reporting. The company is part of Hearst Health, the healthcare information group of Hearst, which acquired a majority stake in 2013.",
+    "headquarters": "Dallas, United States",
+    "segments": [
+      "Senior care technology",
+      "EHR"
+    ],
+    "products": [
+      "Home health EHR",
+      "Hospice EHR",
+      "Mobile point-of-care clinical documentation",
+      "Billing and revenue cycle tools",
+      "Analytics and interoperability services"
+    ],
+    "targetCustomers": [
+      "Home health agencies",
+      "Hospice organizations",
+      "Health-system-owned home care divisions"
+    ],
+    "domainIds": [
+      "d28",
+      "d16",
+      "d23"
+    ],
+    "technologies": [
+      "Cloud-based EHR",
+      "Mobile point-of-care applications",
+      "Workflow automation"
+    ],
+    "ownership": "subsidiary",
+    "parentOrTicker": "Hearst (Hearst Health)",
+    "relatedCompanyIds": [
+      "co-wellsky",
+      "co-matrixcare",
+      "co-alayacare"
+    ],
+    "sourceUrls": [
+      "https://hchb.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "A 2026-12-09 web search found no report of a change in ownership, but the most recent sources confirming Hearst ownership were from earlier years; treat as of 2025."
+  },
+  {
+    "id": "co-alayacare",
+    "name": "AlayaCare",
+    "website": "https://alayacare.com",
+    "description": "AlayaCare is a Canadian company that provides cloud-based software for home and community care providers. Its platform brings together back-office functions such as client intake, scheduling, route optimization, billing and payroll with clinical documentation, and offers a mobile app that caregivers and nurses use during visits, including electronic visit verification. Additional modules support family and client portals, remote patient monitoring and virtual visits, and analytics. It is used by private-duty home care, home health, community nursing and publicly funded home care organizations in Canada, the United States and Australia.",
+    "headquarters": "Montreal, Canada",
+    "segments": [
+      "Senior care technology",
+      "Remote patient monitoring"
+    ],
+    "products": [
+      "Home care back-office suite (scheduling, billing, payroll)",
+      "Clinical documentation",
+      "Caregiver mobile app with electronic visit verification",
+      "Family portal",
+      "Remote patient monitoring and virtual care modules",
+      "Analytics and optimization tools"
+    ],
+    "targetCustomers": [
+      "Home care agencies",
+      "Home health and community nursing providers",
+      "Publicly funded home care organizations"
+    ],
+    "domainIds": [
+      "d28",
+      "d13",
+      "d16"
+    ],
+    "technologies": [
+      "Cloud software",
+      "Mobile applications",
+      "Schedule and route optimization",
+      "Electronic visit verification"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-wellsky",
+      "co-hhaexchange",
+      "co-homecare-homebase",
+      "co-matrixcare"
+    ],
+    "sourceUrls": [
+      "https://alayacare.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Privately held as of 2025; maintains offices in Montreal and Toronto."
+  },
+  {
+    "id": "co-mayo-clinic",
+    "name": "Mayo Clinic",
+    "website": "https://www.mayoclinic.org",
+    "description": "Mayo Clinic is a US nonprofit academic medical centre that integrates clinical practice, education and research, with major campuses in Rochester, Minnesota; Jacksonville, Florida; and the Phoenix area of Arizona, plus a regional health system in the upper Midwest. It is organized as a salaried, physician-led multispecialty group practice known for complex and tertiary care. Mayo Clinic Laboratories provides reference testing to other hospitals, and Mayo Clinic Platform offers de-identified data and tools for developing and validating healthcare AI with external partners. It also publishes widely used consumer health information.",
+    "headquarters": "Rochester, United States",
+    "segments": [
+      "Care delivery and laboratories",
+      "Clinical AI"
+    ],
+    "products": [
+      "Multispecialty tertiary and quaternary patient care",
+      "Mayo Clinic Laboratories reference testing",
+      "Mayo Clinic Platform data and AI collaboration programs",
+      "Medical education and research",
+      "Consumer health information"
+    ],
+    "targetCustomers": [
+      "Patients",
+      "Referring physicians and hospitals",
+      "Health technology and life sciences collaborators",
+      "Medical trainees"
+    ],
+    "domainIds": [
+      "d09",
+      "d06",
+      "d05",
+      "d07"
+    ],
+    "technologies": [
+      "Electronic health records",
+      "De-identified data platforms for AI development",
+      "Clinical laboratory automation"
+    ],
+    "ownership": "nonprofit",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-cleveland-clinic",
+      "co-kaiser-permanente",
+      "co-hca-healthcare"
+    ],
+    "sourceUrls": [
+      "https://www.mayoclinic.org"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Campus and program details reflect knowledge as of 2025."
+  },
+  {
+    "id": "co-cleveland-clinic",
+    "name": "Cleveland Clinic",
+    "website": "https://my.clevelandclinic.org",
+    "description": "Cleveland Clinic is a US nonprofit academic medical centre and health system based in Cleveland, Ohio. It operates as a physician-led group practice with a main campus, regional hospitals and outpatient centres in Ohio, and additional locations including Florida, Nevada, Toronto, London and Abu Dhabi. It is particularly known for cardiovascular care and other complex specialty services, and combines patient care with research and the training of physicians and other health professionals. The organization also runs virtual second-opinion services and collaborates with technology companies on computing and AI research.",
+    "headquarters": "Cleveland, United States",
+    "segments": [
+      "Care delivery and laboratories"
+    ],
+    "products": [
+      "Multispecialty hospital and outpatient care",
+      "Heart, vascular and thoracic specialty programs",
+      "Virtual second opinions",
+      "Medical education and research",
+      "International hospital operations"
+    ],
+    "targetCustomers": [
+      "Patients",
+      "Referring physicians",
+      "Employers and health plans",
+      "Research collaborators"
+    ],
+    "domainIds": [
+      "d09",
+      "d06",
+      "d05"
+    ],
+    "technologies": [
+      "Electronic health records",
+      "Telehealth",
+      "Research computing"
+    ],
+    "ownership": "nonprofit",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-mayo-clinic",
+      "co-kaiser-permanente",
+      "co-hca-healthcare"
+    ],
+    "sourceUrls": [
+      "https://my.clevelandclinic.org"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Location list reflects knowledge as of 2025."
+  },
+  {
+    "id": "co-hca-healthcare",
+    "name": "HCA Healthcare",
+    "website": "https://www.hcahealthcare.com",
+    "description": "HCA Healthcare is one of the largest investor-owned hospital operators in the United States, with additional hospitals in the United Kingdom. It owns and runs general acute-care hospitals, freestanding emergency rooms, ambulatory surgery centres, urgent care clinics and physician practices, organized in regional networks concentrated in states such as Texas, Florida and Tennessee. Because of its scale, HCA applies standardized data, clinical protocols and purchasing across its facilities, conducts large pragmatic research on its own patient data, and operates a nursing college and graduate medical education programs.",
+    "headquarters": "Nashville, United States",
+    "segments": [
+      "Care delivery and laboratories"
+    ],
+    "products": [
+      "Acute-care hospitals",
+      "Freestanding emergency rooms and urgent care",
+      "Ambulatory surgery centres",
+      "Physician practices",
+      "Nursing and graduate medical education",
+      "Sarah Cannon cancer research and care network"
+    ],
+    "targetCustomers": [
+      "Patients",
+      "Health plans",
+      "Employers",
+      "Government payers (Medicare and Medicaid)"
+    ],
+    "domainIds": [
+      "d09",
+      "d14",
+      "d21"
+    ],
+    "technologies": [
+      "Electronic health records",
+      "Enterprise clinical data warehouse",
+      "Hospital operations analytics"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: HCA",
+    "relatedCompanyIds": [
+      "co-mayo-clinic",
+      "co-cleveland-clinic",
+      "co-kaiser-permanente"
+    ],
+    "sourceUrls": [
+      "https://www.hcahealthcare.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-unreachable",
+    "notes": "Facility mix reflects knowledge as of 2025."
+  },
+  {
+    "id": "co-davita",
+    "name": "DaVita",
+    "website": "https://www.davita.com",
+    "description": "DaVita is a US-based provider of kidney care services. Its core business is operating outpatient dialysis centres that deliver haemodialysis to people with end-stage kidney disease, together with training and support for home modalities, namely peritoneal dialysis and home haemodialysis, and dialysis services inside hospitals. It also runs integrated kidney care programs that take financial accountability for patients with chronic kidney disease under value-based arrangements, provides related laboratory and pharmacy services, conducts clinical research, and operates dialysis centres in several countries outside the United States.",
+    "headquarters": "Denver, United States",
+    "segments": [
+      "Care delivery and laboratories"
+    ],
+    "products": [
+      "In-centre haemodialysis",
+      "Home dialysis training and support",
+      "Hospital inpatient dialysis services",
+      "Integrated and value-based kidney care programs",
+      "Kidney-related laboratory services and clinical research"
+    ],
+    "targetCustomers": [
+      "People with chronic and end-stage kidney disease",
+      "Nephrologists",
+      "Hospitals",
+      "Medicare and commercial health plans"
+    ],
+    "domainIds": [
+      "d09",
+      "d11"
+    ],
+    "technologies": [
+      "Dialysis clinical information systems",
+      "Remote monitoring for home dialysis",
+      "Predictive analytics for kidney care management"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: DVA",
+    "relatedCompanyIds": [
+      "co-fresenius-medical-care",
+      "co-baxter-international",
+      "co-outset-medical"
+    ],
+    "sourceUrls": [
+      "https://www.davita.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Service mix reflects knowledge as of 2025."
+  },
+  {
+    "id": "co-labcorp",
+    "name": "Labcorp",
+    "website": "https://www.labcorp.com",
+    "description": "Labcorp (Laboratory Corporation of America Holdings) is a global laboratory services company. Its diagnostics business runs a network of clinical laboratories and patient service centres that perform routine tests such as blood chemistry and haematology as well as specialty and esoteric testing in genetics, oncology, women's health and toxicology, with results delivered electronically to clinicians and patients. Its central laboratory and early-development businesses support pharmaceutical companies running clinical trials. In 2023 Labcorp spun off its clinical development contract research business as the independent company Fortrea.",
+    "headquarters": "Burlington, United States",
+    "segments": [
+      "Care delivery and laboratories",
+      "Genomics",
+      "Clinical trials"
+    ],
+    "products": [
+      "Routine and specialty clinical laboratory testing",
+      "Genetic and oncology testing",
+      "Patient service centres and specimen collection",
+      "Central laboratory services for clinical trials",
+      "Early development research laboratories",
+      "Labcorp OnDemand consumer-initiated testing"
+    ],
+    "targetCustomers": [
+      "Physicians and hospitals",
+      "Patients and consumers",
+      "Health plans",
+      "Pharmaceutical and biotechnology companies",
+      "Employers"
+    ],
+    "domainIds": [
+      "d06",
+      "d02",
+      "d05"
+    ],
+    "technologies": [
+      "Clinical laboratory automation",
+      "Next-generation sequencing",
+      "HL7 and FHIR results interfaces",
+      "Digital pathology"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: LH",
+    "relatedCompanyIds": [
+      "co-quest-diagnostics",
+      "co-fortrea"
+    ],
+    "sourceUrls": [
+      "https://www.labcorp.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Headquartered in Burlington, North Carolina. Fortrea spin-off completed in 2023."
+  },
+  {
+    "id": "co-quest-diagnostics",
+    "name": "Quest Diagnostics",
+    "website": "https://www.questdiagnostics.com",
+    "description": "Quest Diagnostics is a US clinical laboratory company. It operates regional laboratories, rapid-response labs and a large network of patient service centres where specimens are collected, and performs routine testing as well as advanced diagnostics in areas such as molecular genetics, oncology, infectious disease, cardiometabolic health and drug monitoring. Results are delivered through interfaces to electronic health records and a patient portal. Quest also provides anatomic pathology, employer drug testing and wellness screening, consumer-initiated testing, and data and laboratory services for pharmaceutical companies and public health.",
+    "headquarters": "Secaucus, United States",
+    "segments": [
+      "Care delivery and laboratories",
+      "Genomics"
+    ],
+    "products": [
+      "Routine and advanced clinical laboratory testing",
+      "Anatomic pathology services",
+      "Molecular genetic and oncology testing",
+      "Employer drug testing and wellness screening",
+      "Consumer-initiated testing",
+      "MyQuest patient portal"
+    ],
+    "targetCustomers": [
+      "Physicians and hospitals",
+      "Patients and consumers",
+      "Health plans",
+      "Employers",
+      "Pharmaceutical companies",
+      "Public health agencies"
+    ],
+    "domainIds": [
+      "d06",
+      "d02",
+      "d26"
+    ],
+    "technologies": [
+      "Clinical laboratory automation",
+      "Next-generation sequencing",
+      "HL7 and FHIR results interfaces",
+      "Digital pathology"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: DGX",
+    "relatedCompanyIds": [
+      "co-labcorp"
+    ],
+    "sourceUrls": [
+      "https://www.questdiagnostics.com"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Service lines reflect knowledge as of 2025."
+  }
+]

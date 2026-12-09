@@ -1,0 +1,173 @@
+{
+  "id": "d27",
+  "summary": "Consumer health platforms, wearables, nutrition, fitness, coaching and mental health tools, together with screening programmes and lifestyle interventions, examined with a consistent distinction between wellness claims and clinically established, graded evidence.",
+  "relatedDomainIds": [
+    "d13",
+    "d10",
+    "d26",
+    "d25",
+    "d06",
+    "d16",
+    "d07",
+    "d28",
+    "d30",
+    "d29"
+  ],
+  "technologyIds": [
+    "tech-machine-learning",
+    "tech-medical-signal-processing",
+    "tech-large-language-models",
+    "tech-reinforcement-learning",
+    "tech-natural-language-processing",
+    "tech-computer-vision",
+    "tech-edge-ai",
+    "tech-causal-inference",
+    "tech-generative-ai",
+    "tech-survival-analysis"
+  ],
+  "stakeholderIds": [
+    "stk-patients-and-caregivers",
+    "stk-digital-health-companies",
+    "stk-employers",
+    "stk-commercial-insurers",
+    "stk-primary-care-clinics",
+    "stk-cdc",
+    "stk-ahrq",
+    "stk-fda",
+    "stk-physicians",
+    "stk-diagnostic-laboratories"
+  ],
+  "companyIds": [
+    "co-apple",
+    "co-oura",
+    "co-whoop",
+    "co-withings",
+    "co-omada-health",
+    "co-hinge-health",
+    "co-sword-health",
+    "co-lyra-health",
+    "co-talkspace",
+    "co-hims-and-hers-health",
+    "co-exact-sciences",
+    "co-dexcom",
+    "co-abbott",
+    "co-teladoc-health"
+  ],
+  "standardIds": [
+    "std-hl7-fhir",
+    "std-smart-on-fhir",
+    "std-loinc",
+    "std-uscdi",
+    "std-dicom"
+  ],
+  "datasetIds": [
+    "ds-cdc-data",
+    "ds-ahrq-data",
+    "ds-clinicaltrials-gov",
+    "ds-pubmed",
+    "ds-who-gho"
+  ],
+  "regulationIds": [
+    "reg-fda-medical-device-oversight",
+    "reg-samd",
+    "reg-hipaa-privacy-rule",
+    "reg-gdpr",
+    "reg-eu-mdr",
+    "reg-fda-cds-guidance"
+  ],
+  "workflowIds": [
+    "wf-patient-care-journey",
+    "wf-laboratory-testing-lifecycle",
+    "wf-medical-imaging-lifecycle"
+  ],
+  "keyTakeaways": [
+    "For any consumer health product, ask what is claimed, what outcome was measured, how it was compared and who assessed the evidence; popularity and personalization are not evidence.",
+    "The US Preventive Services Task Force grades preventive services A, B, C, D or I by certainty and size of net benefit; these grades are US-specific, population-specific and updated over time.",
+    "Screening healthy people always produces false positives, and when a condition is uncommon most positive results are false even with an accurate test, so confirmatory follow-up pathways are essential.",
+    "Under the US FDA general wellness policy, low-risk products making only wellness claims are not reviewed as medical devices, whereas products claiming to diagnose, treat or prevent disease are.",
+    "Structured, sustained lifestyle programmes have randomized-trial evidence (the Diabetes Prevention Program reduced diabetes incidence by 58% versus placebo); lighter app-only approaches have weaker evidence.",
+    "Most consumer health apps fall outside HIPAA; their data are governed by consumer-protection rules such as the FTC Health Breach Notification Rule in the US and the GDPR in the EU."
+  ],
+  "keyTerms": [
+    {
+      "term": "Primary prevention",
+      "definition": "Action taken to stop a disease from occurring in the first place, such as vaccination, tobacco control or regular physical activity."
+    },
+    {
+      "term": "Secondary prevention",
+      "definition": "Early detection of disease or risk before symptoms appear, chiefly through screening, so that treatment can begin when it is more effective."
+    },
+    {
+      "term": "General wellness product",
+      "definition": "Under US FDA policy, a low-risk product intended only to maintain or encourage a general state of health or healthy activity, which the agency does not examine as a medical device."
+    },
+    {
+      "term": "Structure–function claim",
+      "definition": "A statement on a US dietary supplement describing an effect on the body's structure or function, permitted without FDA pre-approval provided it does not claim to treat or prevent disease."
+    },
+    {
+      "term": "Patient-generated health data",
+      "definition": "Health-related data created, recorded or gathered by patients or their devices outside clinical settings, such as home blood pressure, activity or symptom logs."
+    },
+    {
+      "term": "Net benefit",
+      "definition": "The benefits of a preventive service minus its harms for a defined population, the quantity that evidence-grading bodies estimate when making recommendations."
+    },
+    {
+      "term": "Digital biomarker",
+      "definition": "A physiological or behavioural measure collected by digital devices that is used to indicate health status, requiring validation against clinical outcomes before clinical use."
+    },
+    {
+      "term": "Sensitivity and specificity",
+      "definition": "Sensitivity is the proportion of people with a condition whom a test correctly identifies as positive; specificity is the proportion without it correctly identified as negative."
+    }
+  ],
+  "knowledgeChecks": [
+    {
+      "question": "What does a USPSTF 'I' statement mean?",
+      "options": [
+        "The service is recommended",
+        "The service is recommended against",
+        "Current evidence is insufficient to assess the balance of benefits and harms",
+        "The service is investigational and illegal to offer"
+      ],
+      "answerIndex": 2,
+      "explanation": "An I statement signals insufficient evidence; it is neither a recommendation for nor against the service."
+    },
+    {
+      "question": "A screening test has 90% sensitivity and 95% specificity. In a population where 1% have the disease, roughly what share of positive results are true positives?",
+      "options": [
+        "About 15%",
+        "About 50%",
+        "About 90%",
+        "About 95%"
+      ],
+      "answerIndex": 0,
+      "explanation": "PPV = 0.009 / (0.009 + 0.0495) ≈ 15%; low prevalence means false positives outnumber true positives."
+    },
+    {
+      "question": "A sleep-tracking ring marketed only to 'help you understand your sleep habits' is most likely treated how under US FDA policy?",
+      "options": [
+        "As a high-risk device needing premarket approval",
+        "As a general wellness product not examined as a medical device",
+        "As a prescription drug",
+        "As a laboratory-developed test"
+      ],
+      "answerIndex": 1,
+      "explanation": "Low-risk products making only general wellness claims fall under the FDA's general wellness policy; a claim to diagnose or treat a sleep disorder would change that."
+    },
+    {
+      "question": "Why is longer survival after screen-detected diagnosis not proof that screening saves lives?",
+      "options": [
+        "Survival is never recorded",
+        "Lead-time and length-time bias can lengthen measured survival without delaying death",
+        "Screening always shortens life",
+        "Survival is the same as mortality"
+      ],
+      "answerIndex": 1,
+      "explanation": "Earlier diagnosis starts the survival clock sooner, and screening preferentially finds slow-growing disease, so mortality in randomized trials is the reliable measure."
+    }
+  ],
+  "reviewStatus": "ai-drafted-unreviewed",
+  "lastReviewedAt": null
+}

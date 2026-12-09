@@ -1,0 +1,168 @@
+{
+  "id": "d02",
+  "summary": "How DNA and RNA are read, how inherited and acquired genetic variation is interpreted, and how genomic information is used — and frequently over-interpreted — in diagnosis, drug selection, cancer treatment and gene therapy.",
+  "relatedDomainIds": ["d01", "d03", "d04", "d06", "d09"],
+  "technologyIds": [
+    "tech-bioinformatics",
+    "tech-machine-learning",
+    "tech-deep-learning",
+    "tech-biomedical-foundation-models",
+    "tech-bayesian-modeling",
+    "tech-knowledge-graphs",
+    "tech-causal-inference",
+    "tech-survival-analysis",
+    "tech-distributed-systems"
+  ],
+  "stakeholderIds": [
+    "stk-diagnostic-laboratories",
+    "stk-academic-medical-centers",
+    "stk-physicians",
+    "stk-patients-and-caregivers",
+    "stk-pharmaceutical-manufacturers",
+    "stk-biotechnology-companies",
+    "stk-fda",
+    "stk-cms",
+    "stk-nih",
+    "stk-pharmacists"
+  ],
+  "companyIds": [
+    "co-illumina",
+    "co-oxford-nanopore-technologies",
+    "co-pacbio",
+    "co-10x-genomics",
+    "co-tempus",
+    "co-foundation-medicine",
+    "co-guardant-health",
+    "co-natera",
+    "co-exact-sciences",
+    "co-genedx",
+    "co-roche",
+    "co-thermo-fisher-scientific",
+    "co-vertex-pharmaceuticals",
+    "co-crispr-therapeutics",
+    "co-intellia-therapeutics",
+    "co-alnylam-pharmaceuticals",
+    "co-dnanexus"
+  ],
+  "standardIds": [
+    "std-hl7-fhir",
+    "std-loinc",
+    "std-snomed-ct",
+    "std-icd-10-cm",
+    "std-rxnorm",
+    "std-omop-cdm",
+    "std-uscdi"
+  ],
+  "datasetIds": [
+    "ds-clinvar",
+    "ds-gnomad",
+    "ds-ensembl",
+    "ds-ncbi-gene",
+    "ds-uniprot",
+    "ds-gdc-tcga",
+    "ds-hpo",
+    "ds-mondo",
+    "ds-open-targets",
+    "ds-pubmed"
+  ],
+  "regulationIds": [
+    "reg-fda-medical-device-oversight",
+    "reg-samd",
+    "reg-hipaa-privacy-rule",
+    "reg-common-rule",
+    "reg-gdpr",
+    "reg-eu-ivdr",
+    "reg-21st-century-cures-act"
+  ],
+  "workflowIds": ["wf-laboratory-testing-lifecycle", "wf-patient-care-journey", "wf-clinical-trial-lifecycle"],
+  "keyTakeaways": [
+    "Sequencing produces a list of differences from a reference; almost all of the clinical difficulty lies in deciding which differences matter, not in generating them.",
+    "Variant classification is a structured evidence exercise with explicit criteria and defined uncertainty categories, and 'variant of uncertain significance' is the most common informative result for many genes [[ref-d01-d03-richards-2015-acmg]].",
+    "Germline and somatic testing answer different questions, use different evidence frameworks and carry different implications for relatives [[ref-d01-d03-li-2017-amp-somatic]].",
+    "Pharmacogenomics is the most operationally mature application, because a known genotype-drug pair can be acted on at the moment of prescribing [[ref-d01-d03-relling-2011-cpic]].",
+    "Genomic prediction is ancestry-dependent: models and variant databases built mainly in European-ancestry cohorts transfer poorly and can widen disparities [[ref-d01-d03-martin-2019-prs-disparities]].",
+    "Genomic data cannot be truly de-identified, because the sequence itself is an identifier and implicates biological relatives who never consented."
+  ],
+  "keyTerms": [
+    {
+      "term": "Germline variant",
+      "definition": "A genetic difference present in the cells a person inherited at conception, therefore present in essentially all their cells and transmissible to their children."
+    },
+    {
+      "term": "Somatic variant",
+      "definition": "A genetic change acquired by a cell during life and present only in that cell's descendants, such as the mutations that accumulate in a tumour."
+    },
+    {
+      "term": "Variant of uncertain significance",
+      "definition": "A sequence difference for which available evidence is insufficient to classify it as either disease-causing or benign, and which should therefore not drive clinical action."
+    },
+    {
+      "term": "Penetrance",
+      "definition": "The proportion of people carrying a given genetic variant who actually develop the associated condition, which is often far below 100 percent."
+    },
+    {
+      "term": "Polygenic risk score",
+      "definition": "A weighted sum across many common variants producing a single relative risk estimate for a trait, informative at population level but weakly predictive for an individual."
+    },
+    {
+      "term": "Variant allele frequency",
+      "definition": "The fraction of sequencing reads at a position carrying the variant, used in tumour testing to infer clonality, tumour content and whether a change is likely germline."
+    },
+    {
+      "term": "Companion diagnostic",
+      "definition": "A test formally required or recommended to select patients for a specific therapy, regulated as a device alongside the drug it supports."
+    },
+    {
+      "term": "Secondary finding",
+      "definition": "A medically relevant genetic result discovered incidentally while testing for an unrelated indication, raising questions about disclosure and consent."
+    }
+  ],
+  "knowledgeChecks": [
+    {
+      "question": "A patient's exome report lists a variant of uncertain significance in a gene related to their symptoms. What is the appropriate interpretation?",
+      "options": [
+        "The variant is the confirmed cause and treatment should be changed",
+        "Evidence is insufficient to call the variant causal or benign, so it should not drive clinical action",
+        "The variant has been proven harmless",
+        "The laboratory made a sequencing error"
+      ],
+      "answerIndex": 1,
+      "explanation": "Uncertain significance is a defined evidence category, not a provisional diagnosis. Acting on such variants is a recognised source of harm; reclassification may occur later as evidence accumulates [[ref-d01-d03-richards-2015-acmg]]."
+    },
+    {
+      "question": "Why do germline and somatic variant interpretation use different frameworks?",
+      "options": [
+        "Somatic sequencing is less accurate than germline sequencing",
+        "Germline results concern inherited disease risk and relatives, while somatic results concern a tumour's therapeutic vulnerabilities",
+        "Only germline testing requires laboratory accreditation",
+        "Somatic variants cannot be detected by short-read sequencing"
+      ],
+      "answerIndex": 1,
+      "explanation": "The clinical questions differ. Germline classification asks about heritable disease causation; somatic classification tiers variants by therapeutic, prognostic and diagnostic significance for that cancer [[ref-d01-d03-li-2017-amp-somatic]]."
+    },
+    {
+      "question": "A polygenic risk score for coronary disease was developed in a European-ancestry cohort. What should be expected when applying it to a patient of African ancestry?",
+      "options": [
+        "Identical predictive performance, since the variants are the same",
+        "Better performance, because African genomes carry more variation",
+        "Degraded and potentially misleading performance due to differing allele frequencies and linkage patterns",
+        "The score becomes a diagnostic rather than a risk estimate"
+      ],
+      "answerIndex": 2,
+      "explanation": "Scores depend on the correlation structure between measured variants and unmeasured causal variants, which differs across ancestries. Transfer degrades predictably and can exacerbate disparities [[ref-d01-d03-martin-2019-prs-disparities]]."
+    },
+    {
+      "question": "What makes genomic data especially difficult to de-identify?",
+      "options": [
+        "Files are too large to encrypt effectively",
+        "The sequence is itself a persistent identifier and also discloses information about relatives",
+        "Sequencing instruments embed patient names in output files",
+        "Variant identifiers are standardised across all laboratories"
+      ],
+      "answerIndex": 1,
+      "explanation": "Unlike a removable name field, a genome is intrinsically identifying and shared in part with biological relatives, so familial implications persist even after conventional identifiers are stripped."
+    }
+  ],
+  "reviewStatus": "ai-drafted-unreviewed",
+  "lastReviewedAt": null
+}

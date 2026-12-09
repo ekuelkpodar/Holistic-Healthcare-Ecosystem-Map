@@ -1,0 +1,1335 @@
+[
+  {
+    "id": "d01",
+    "number": 1,
+    "slug": "ai-drug-discovery-and-development",
+    "name": "AI drug discovery and development",
+    "layerId": "layer-1",
+    "macroSystemIds": [
+      "sys-biology",
+      "sys-digital",
+      "sys-governance"
+    ],
+    "scope": "How computational technologies accelerate the discovery and development of medicines. Cover small molecules, biologics, molecular docking, protein structure prediction, ADMET, QSAR, generative chemistry, preclinical development and experimental validation. Explain the complete drug development pipeline from biological hypothesis to clinical trials and regulatory review.",
+    "subdomains": [
+      {
+        "id": "d01-s1",
+        "number": 1,
+        "slug": "molecular-generation-and-design",
+        "name": "Molecular generation and design"
+      },
+      {
+        "id": "d01-s2",
+        "number": 2,
+        "slug": "drug-target-identification",
+        "name": "Drug-target identification"
+      },
+      {
+        "id": "d01-s3",
+        "number": 3,
+        "slug": "virtual-drug-screening",
+        "name": "Virtual drug screening"
+      },
+      {
+        "id": "d01-s4",
+        "number": 4,
+        "slug": "drug-repurposing",
+        "name": "Drug repurposing"
+      },
+      {
+        "id": "d01-s5",
+        "number": 5,
+        "slug": "toxicity-and-efficacy-prediction",
+        "name": "Toxicity and efficacy prediction"
+      }
+    ]
+  },
+  {
+    "id": "d02",
+    "number": 2,
+    "slug": "genomics-and-precision-medicine",
+    "name": "Genomics and precision medicine",
+    "layerId": "layer-1",
+    "macroSystemIds": [
+      "sys-biology",
+      "sys-clinical"
+    ],
+    "scope": "Explain DNA, RNA, genetic mutations, sequencing technologies, inherited disorders, somatic mutations, biomarkers, genetic testing and precision oncology. Explain how genomic information can influence clinical decisions and the limitations of genetic predictions.",
+    "subdomains": [
+      {
+        "id": "d02-s1",
+        "number": 1,
+        "slug": "genomic-sequencing",
+        "name": "Genomic sequencing"
+      },
+      {
+        "id": "d02-s2",
+        "number": 2,
+        "slug": "pharmacogenomics",
+        "name": "Pharmacogenomics"
+      },
+      {
+        "id": "d02-s3",
+        "number": 3,
+        "slug": "genetic-variant-interpretation",
+        "name": "Genetic variant interpretation"
+      },
+      {
+        "id": "d02-s4",
+        "number": 4,
+        "slug": "personalized-treatment-selection",
+        "name": "Personalized treatment selection"
+      },
+      {
+        "id": "d02-s5",
+        "number": 5,
+        "slug": "gene-therapy-informatics",
+        "name": "Gene therapy informatics"
+      }
+    ]
+  },
+  {
+    "id": "d03",
+    "number": 3,
+    "slug": "multi-omics-and-computational-biology",
+    "name": "Multi-omics and computational biology",
+    "layerId": "layer-1",
+    "macroSystemIds": [
+      "sys-biology",
+      "sys-digital"
+    ],
+    "scope": "Explain the different biological information layers and how they can be integrated. Cover experimental platforms, computational pipelines, dimensionality reduction, biological foundation models, batch effects and multimodal biological datasets.",
+    "subdomains": [
+      {
+        "id": "d03-s1",
+        "number": 1,
+        "slug": "proteomics",
+        "name": "Proteomics"
+      },
+      {
+        "id": "d03-s2",
+        "number": 2,
+        "slug": "transcriptomics",
+        "name": "Transcriptomics"
+      },
+      {
+        "id": "d03-s3",
+        "number": 3,
+        "slug": "metabolomics",
+        "name": "Metabolomics"
+      },
+      {
+        "id": "d03-s4",
+        "number": 4,
+        "slug": "epigenomics",
+        "name": "Epigenomics"
+      },
+      {
+        "id": "d03-s5",
+        "number": 5,
+        "slug": "single-cell-and-spatial-biology",
+        "name": "Single-cell and spatial biology"
+      }
+    ]
+  },
+  {
+    "id": "d04",
+    "number": 4,
+    "slug": "systems-biology-and-network-medicine",
+    "name": "Systems biology and network medicine",
+    "layerId": "layer-1",
+    "macroSystemIds": [
+      "sys-biology"
+    ],
+    "scope": "Explain biological networks, disease modules, network propagation, cellular signaling, feedback loops, emergence, dynamic systems and disease mechanisms. Distinguish statistical association from experimentally established causal mechanisms.",
+    "subdomains": [
+      {
+        "id": "d04-s1",
+        "number": 1,
+        "slug": "disease-interaction-networks",
+        "name": "Disease interaction networks"
+      },
+      {
+        "id": "d04-s2",
+        "number": 2,
+        "slug": "protein-interaction-networks",
+        "name": "Protein interaction networks"
+      },
+      {
+        "id": "d04-s3",
+        "number": 3,
+        "slug": "biological-pathway-modeling",
+        "name": "Biological pathway modeling"
+      },
+      {
+        "id": "d04-s4",
+        "number": 4,
+        "slug": "computational-disease-modeling",
+        "name": "Computational disease modeling"
+      },
+      {
+        "id": "d04-s5",
+        "number": 5,
+        "slug": "mechanistic-biological-simulations",
+        "name": "Mechanistic biological simulations"
+      }
+    ]
+  },
+  {
+    "id": "d05",
+    "number": 5,
+    "slug": "clinical-trials-and-research-intelligence",
+    "name": "Clinical trials and research intelligence",
+    "layerId": "layer-1",
+    "macroSystemIds": [
+      "sys-biology",
+      "sys-clinical",
+      "sys-governance"
+    ],
+    "scope": "Explain clinical trial phases, inclusion and exclusion criteria, randomization, placebo controls, statistical power, clinical endpoints, trial monitoring and regulatory submissions. Explain the roles of sponsors, investigators, contract research organizations, research sites and institutional review boards.",
+    "subdomains": [
+      {
+        "id": "d05-s1",
+        "number": 1,
+        "slug": "patient-recruitment-and-matching",
+        "name": "Patient recruitment and matching"
+      },
+      {
+        "id": "d05-s2",
+        "number": 2,
+        "slug": "clinical-trial-design",
+        "name": "Clinical trial design"
+      },
+      {
+        "id": "d05-s3",
+        "number": 3,
+        "slug": "synthetic-control-arms",
+        "name": "Synthetic control arms"
+      },
+      {
+        "id": "d05-s4",
+        "number": 4,
+        "slug": "real-world-evidence-analytics",
+        "name": "Real-world evidence analytics"
+      },
+      {
+        "id": "d05-s5",
+        "number": 5,
+        "slug": "decentralized-clinical-trials",
+        "name": "Decentralized clinical trials"
+      }
+    ]
+  },
+  {
+    "id": "d06",
+    "number": 6,
+    "slug": "medical-diagnostics",
+    "name": "Medical diagnostics",
+    "layerId": "layer-2",
+    "macroSystemIds": [
+      "sys-clinical",
+      "sys-devices",
+      "sys-digital"
+    ],
+    "scope": "Explain how diagnostic information is generated, interpreted and used. Cover CT, MRI, X-rays, ultrasound, pathology slides, blood tests and physiological measurements. Explain sensitivity, specificity, predictive values, diagnostic uncertainty, false positives and false negatives.",
+    "subdomains": [
+      {
+        "id": "d06-s1",
+        "number": 1,
+        "slug": "radiology-ai",
+        "name": "Radiology AI"
+      },
+      {
+        "id": "d06-s2",
+        "number": 2,
+        "slug": "digital-pathology",
+        "name": "Digital pathology"
+      },
+      {
+        "id": "d06-s3",
+        "number": 3,
+        "slug": "ecg-interpretation",
+        "name": "ECG interpretation"
+      },
+      {
+        "id": "d06-s4",
+        "number": 4,
+        "slug": "laboratory-diagnostics",
+        "name": "Laboratory diagnostics"
+      },
+      {
+        "id": "d06-s5",
+        "number": 5,
+        "slug": "multimodal-diagnostics",
+        "name": "Multimodal diagnostics"
+      }
+    ]
+  },
+  {
+    "id": "d07",
+    "number": 7,
+    "slug": "clinical-decision-support",
+    "name": "Clinical decision support",
+    "layerId": "layer-2",
+    "macroSystemIds": [
+      "sys-clinical",
+      "sys-digital",
+      "sys-governance"
+    ],
+    "scope": "Explain evidence-based medicine, decision trees, clinical rules, risk scores, predictive models, medical knowledge retrieval and clinician oversight. Explain why decision support is not equivalent to autonomous medical practice.",
+    "subdomains": [
+      {
+        "id": "d07-s1",
+        "number": 1,
+        "slug": "differential-diagnosis",
+        "name": "Differential diagnosis"
+      },
+      {
+        "id": "d07-s2",
+        "number": 2,
+        "slug": "treatment-recommendations",
+        "name": "Treatment recommendations"
+      },
+      {
+        "id": "d07-s3",
+        "number": 3,
+        "slug": "medication-safety",
+        "name": "Medication safety"
+      },
+      {
+        "id": "d07-s4",
+        "number": 4,
+        "slug": "clinical-risk-prediction",
+        "name": "Clinical risk prediction"
+      },
+      {
+        "id": "d07-s5",
+        "number": 5,
+        "slug": "clinical-guideline-intelligence",
+        "name": "Clinical guideline intelligence"
+      }
+    ]
+  },
+  {
+    "id": "d08",
+    "number": 8,
+    "slug": "clinical-documentation",
+    "name": "Clinical documentation",
+    "layerId": "layer-2",
+    "macroSystemIds": [
+      "sys-clinical",
+      "sys-digital",
+      "sys-operations"
+    ],
+    "scope": "Explain the clinical documentation lifecycle, SOAP notes, encounter records, discharge summaries, documentation requirements, coding dependencies and clinician review. Explain risks including hallucinations, omissions, inaccurate transcription and privacy violations.",
+    "subdomains": [
+      {
+        "id": "d08-s1",
+        "number": 1,
+        "slug": "ambient-ai-scribes",
+        "name": "Ambient AI scribes"
+      },
+      {
+        "id": "d08-s2",
+        "number": 2,
+        "slug": "medical-transcription",
+        "name": "Medical transcription"
+      },
+      {
+        "id": "d08-s3",
+        "number": 3,
+        "slug": "automated-clinical-notes",
+        "name": "Automated clinical notes"
+      },
+      {
+        "id": "d08-s4",
+        "number": 4,
+        "slug": "clinical-summarization",
+        "name": "Clinical summarization"
+      },
+      {
+        "id": "d08-s5",
+        "number": 5,
+        "slug": "documentation-quality",
+        "name": "Documentation quality"
+      }
+    ]
+  },
+  {
+    "id": "d09",
+    "number": 9,
+    "slug": "specialty-medicine",
+    "name": "Specialty medicine",
+    "layerId": "layer-2",
+    "macroSystemIds": [
+      "sys-clinical",
+      "sys-biology"
+    ],
+    "scope": "Explain the major specialty healthcare workflows, relevant diagnostic technologies, treatment systems and disease-specific datasets. Add a 'Related specialties' discussion covering endocrinology, gastroenterology, psychiatry, dermatology, pulmonology, orthopedics and obstetrics without modifying the five baseline subdomains.",
+    "subdomains": [
+      {
+        "id": "d09-s1",
+        "number": 1,
+        "slug": "oncology-ai",
+        "name": "Oncology AI"
+      },
+      {
+        "id": "d09-s2",
+        "number": 2,
+        "slug": "cardiovascular-ai",
+        "name": "Cardiovascular AI"
+      },
+      {
+        "id": "d09-s3",
+        "number": 3,
+        "slug": "neurological-ai",
+        "name": "Neurological AI"
+      },
+      {
+        "id": "d09-s4",
+        "number": 4,
+        "slug": "nephrology-ai",
+        "name": "Nephrology AI"
+      },
+      {
+        "id": "d09-s5",
+        "number": 5,
+        "slug": "ophthalmology-ai",
+        "name": "Ophthalmology AI"
+      }
+    ]
+  },
+  {
+    "id": "d10",
+    "number": 10,
+    "slug": "virtual-healthcare",
+    "name": "Virtual healthcare",
+    "layerId": "layer-2",
+    "macroSystemIds": [
+      "sys-clinical",
+      "sys-digital",
+      "sys-public-health"
+    ],
+    "scope": "Explain virtual care delivery, remote consultations, asynchronous care, home-based treatment, remote triage and digital health applications. Explain the differences between general wellness applications, clinical services and regulated medical software.",
+    "subdomains": [
+      {
+        "id": "d10-s1",
+        "number": 1,
+        "slug": "telemedicine",
+        "name": "Telemedicine"
+      },
+      {
+        "id": "d10-s2",
+        "number": 2,
+        "slug": "virtual-nursing",
+        "name": "Virtual nursing"
+      },
+      {
+        "id": "d10-s3",
+        "number": 3,
+        "slug": "remote-consultations",
+        "name": "Remote consultations"
+      },
+      {
+        "id": "d10-s4",
+        "number": 4,
+        "slug": "symptom-assessment",
+        "name": "Symptom assessment"
+      },
+      {
+        "id": "d10-s5",
+        "number": 5,
+        "slug": "digital-therapeutics",
+        "name": "Digital therapeutics"
+      }
+    ]
+  },
+  {
+    "id": "d11",
+    "number": 11,
+    "slug": "medical-devices",
+    "name": "Medical devices",
+    "layerId": "layer-3",
+    "macroSystemIds": [
+      "sys-devices",
+      "sys-governance",
+      "sys-clinical"
+    ],
+    "scope": "Explain device engineering, embedded systems, sensors, actuators, firmware, software validation, human factors, safety engineering, maintenance and regulatory pathways. Explain conceptually how dialysis machines, infusion pumps and physiological monitors operate.",
+    "subdomains": [
+      {
+        "id": "d11-s1",
+        "number": 1,
+        "slug": "ai-enabled-medical-devices",
+        "name": "AI-enabled medical devices"
+      },
+      {
+        "id": "d11-s2",
+        "number": 2,
+        "slug": "embedded-medical-software",
+        "name": "Embedded medical software"
+      },
+      {
+        "id": "d11-s3",
+        "number": 3,
+        "slug": "implantable-devices",
+        "name": "Implantable devices"
+      },
+      {
+        "id": "d11-s4",
+        "number": 4,
+        "slug": "smart-infusion-systems",
+        "name": "Smart infusion systems"
+      },
+      {
+        "id": "d11-s5",
+        "number": 5,
+        "slug": "dialysis-technology",
+        "name": "Dialysis technology"
+      }
+    ]
+  },
+  {
+    "id": "d12",
+    "number": 12,
+    "slug": "medical-robotics",
+    "name": "Medical robotics",
+    "layerId": "layer-3",
+    "macroSystemIds": [
+      "sys-devices",
+      "sys-clinical",
+      "sys-operations"
+    ],
+    "scope": "Explain robotic control systems, computer vision, motion planning, human-machine interfaces, sensor fusion and autonomous navigation. Explain the distinctions between robot-assisted procedures and autonomous procedures.",
+    "subdomains": [
+      {
+        "id": "d12-s1",
+        "number": 1,
+        "slug": "robotic-surgery",
+        "name": "Robotic surgery"
+      },
+      {
+        "id": "d12-s2",
+        "number": 2,
+        "slug": "rehabilitation-robotics",
+        "name": "Rehabilitation robotics"
+      },
+      {
+        "id": "d12-s3",
+        "number": 3,
+        "slug": "hospital-delivery-robots",
+        "name": "Hospital delivery robots"
+      },
+      {
+        "id": "d12-s4",
+        "number": 4,
+        "slug": "laboratory-automation",
+        "name": "Laboratory automation"
+      },
+      {
+        "id": "d12-s5",
+        "number": 5,
+        "slug": "assistive-robotics",
+        "name": "Assistive robotics"
+      }
+    ]
+  },
+  {
+    "id": "d13",
+    "number": 13,
+    "slug": "wearables-and-remote-monitoring",
+    "name": "Wearables and remote monitoring",
+    "layerId": "layer-3",
+    "macroSystemIds": [
+      "sys-devices",
+      "sys-digital",
+      "sys-public-health"
+    ],
+    "scope": "Explain physiological sensing, wireless communication, time-series analytics, signal processing, alert generation, device accuracy and remote patient monitoring workflows.",
+    "subdomains": [
+      {
+        "id": "d13-s1",
+        "number": 1,
+        "slug": "biosensors",
+        "name": "Biosensors"
+      },
+      {
+        "id": "d13-s2",
+        "number": 2,
+        "slug": "continuous-glucose-monitoring",
+        "name": "Continuous glucose monitoring"
+      },
+      {
+        "id": "d13-s3",
+        "number": 3,
+        "slug": "cardiac-monitoring",
+        "name": "Cardiac monitoring"
+      },
+      {
+        "id": "d13-s4",
+        "number": 4,
+        "slug": "sleep-analytics",
+        "name": "Sleep analytics"
+      },
+      {
+        "id": "d13-s5",
+        "number": 5,
+        "slug": "fall-detection",
+        "name": "Fall detection"
+      }
+    ]
+  },
+  {
+    "id": "d14",
+    "number": 14,
+    "slug": "emergency-and-critical-care-technology",
+    "name": "Emergency and critical care technology",
+    "layerId": "layer-3",
+    "macroSystemIds": [
+      "sys-clinical",
+      "sys-devices",
+      "sys-operations"
+    ],
+    "scope": "Explain emergency departments, intensive care units, patient acuity, emergency medical services, life-support equipment, alarm systems, escalation workflows and critical care monitoring.",
+    "subdomains": [
+      {
+        "id": "d14-s1",
+        "number": 1,
+        "slug": "icu-intelligence",
+        "name": "ICU intelligence"
+      },
+      {
+        "id": "d14-s2",
+        "number": 2,
+        "slug": "emergency-triage",
+        "name": "Emergency triage"
+      },
+      {
+        "id": "d14-s3",
+        "number": 3,
+        "slug": "ambulance-systems",
+        "name": "Ambulance systems"
+      },
+      {
+        "id": "d14-s4",
+        "number": 4,
+        "slug": "sepsis-prediction",
+        "name": "Sepsis prediction"
+      },
+      {
+        "id": "d14-s5",
+        "number": 5,
+        "slug": "continuous-vital-sign-analytics",
+        "name": "Continuous vital-sign analytics"
+      }
+    ]
+  },
+  {
+    "id": "d15",
+    "number": 15,
+    "slug": "healthcare-digital-twins",
+    "name": "Healthcare digital twins",
+    "layerId": "layer-3",
+    "macroSystemIds": [
+      "sys-devices",
+      "sys-digital",
+      "sys-biology"
+    ],
+    "scope": "Explain computational representations of physical and biological systems, mathematical models, simulation, calibration, uncertainty and validation. Distinguish conceptual research models from clinically validated digital twins.",
+    "subdomains": [
+      {
+        "id": "d15-s1",
+        "number": 1,
+        "slug": "patient-digital-twins",
+        "name": "Patient digital twins"
+      },
+      {
+        "id": "d15-s2",
+        "number": 2,
+        "slug": "organ-simulation",
+        "name": "Organ simulation"
+      },
+      {
+        "id": "d15-s3",
+        "number": 3,
+        "slug": "hospital-simulation",
+        "name": "Hospital simulation"
+      },
+      {
+        "id": "d15-s4",
+        "number": 4,
+        "slug": "surgical-simulation",
+        "name": "Surgical simulation"
+      },
+      {
+        "id": "d15-s5",
+        "number": 5,
+        "slug": "medical-device-simulation",
+        "name": "Medical device simulation"
+      }
+    ]
+  },
+  {
+    "id": "d16",
+    "number": 16,
+    "slug": "electronic-health-records",
+    "name": "Electronic health records",
+    "layerId": "layer-4",
+    "macroSystemIds": [
+      "sys-digital",
+      "sys-clinical",
+      "sys-operations"
+    ],
+    "scope": "Explain how healthcare information is created, stored, accessed and exchanged. Cover clinical documentation, medication orders, laboratory orders, scheduling, patient registration, allergies, diagnoses, audit logs, interoperability and clinical data repositories. Explain EHR implementation, migration, downtime, usability, vendor integration and patient safety risks.",
+    "subdomains": [
+      {
+        "id": "d16-s1",
+        "number": 1,
+        "slug": "ehr-platforms",
+        "name": "EHR platforms"
+      },
+      {
+        "id": "d16-s2",
+        "number": 2,
+        "slug": "electronic-medical-records",
+        "name": "Electronic medical records"
+      },
+      {
+        "id": "d16-s3",
+        "number": 3,
+        "slug": "computerized-physician-order-entry",
+        "name": "Computerized physician order entry"
+      },
+      {
+        "id": "d16-s4",
+        "number": 4,
+        "slug": "patient-portals",
+        "name": "Patient portals"
+      },
+      {
+        "id": "d16-s5",
+        "number": 5,
+        "slug": "longitudinal-patient-records",
+        "name": "Longitudinal patient records"
+      }
+    ]
+  },
+  {
+    "id": "d17",
+    "number": 17,
+    "slug": "healthcare-interoperability",
+    "name": "Healthcare interoperability",
+    "layerId": "layer-4",
+    "macroSystemIds": [
+      "sys-digital",
+      "sys-governance"
+    ],
+    "scope": "Explain how hospitals, laboratories, pharmacies, medical devices, insurers and government systems exchange information. Cover FHIR resources, REST APIs, HL7 messages, SMART on FHIR, C-CDA, USCDI, master patient indexes, terminology services, interface engines, TEFCA and patient identity matching.",
+    "subdomains": [
+      {
+        "id": "d17-s1",
+        "number": 1,
+        "slug": "hl7-fhir",
+        "name": "HL7 FHIR"
+      },
+      {
+        "id": "d17-s2",
+        "number": 2,
+        "slug": "hl7-v2",
+        "name": "HL7 v2"
+      },
+      {
+        "id": "d17-s3",
+        "number": 3,
+        "slug": "health-information-exchanges",
+        "name": "Health information exchanges"
+      },
+      {
+        "id": "d17-s4",
+        "number": 4,
+        "slug": "dicom",
+        "name": "DICOM"
+      },
+      {
+        "id": "d17-s5",
+        "number": 5,
+        "slug": "healthcare-api-infrastructure",
+        "name": "Healthcare API infrastructure"
+      }
+    ]
+  },
+  {
+    "id": "d18",
+    "number": 18,
+    "slug": "healthcare-data-engineering",
+    "name": "Healthcare data engineering",
+    "layerId": "layer-4",
+    "macroSystemIds": [
+      "sys-digital"
+    ],
+    "scope": "Explain clinical data models, structured and unstructured information, data quality, normalization, provenance, metadata, streaming architecture, data lineage and privacy-preserving analytics. Include the OMOP Common Data Model and FHIR-based data architecture.",
+    "subdomains": [
+      {
+        "id": "d18-s1",
+        "number": 1,
+        "slug": "clinical-data-warehouses",
+        "name": "Clinical data warehouses"
+      },
+      {
+        "id": "d18-s2",
+        "number": 2,
+        "slug": "healthcare-data-lakes",
+        "name": "Healthcare data lakes"
+      },
+      {
+        "id": "d18-s3",
+        "number": 3,
+        "slug": "etl-pipelines",
+        "name": "ETL pipelines"
+      },
+      {
+        "id": "d18-s4",
+        "number": 4,
+        "slug": "patient-identity-resolution",
+        "name": "Patient identity resolution"
+      },
+      {
+        "id": "d18-s5",
+        "number": 5,
+        "slug": "synthetic-healthcare-data",
+        "name": "Synthetic healthcare data"
+      }
+    ]
+  },
+  {
+    "id": "d19",
+    "number": 19,
+    "slug": "biomedical-knowledge-engineering",
+    "name": "Biomedical knowledge engineering",
+    "layerId": "layer-4",
+    "macroSystemIds": [
+      "sys-digital",
+      "sys-biology"
+    ],
+    "scope": "Explain RDF, OWL, SPARQL, graph databases, semantic relationships, entity resolution, terminology alignment, knowledge representation and biomedical information retrieval. Include MONDO, Human Phenotype Ontology, Gene Ontology, ChEBI, UMLS, SNOMED CT, LOINC and RxNorm, respecting the licensing restrictions of each terminology.",
+    "subdomains": [
+      {
+        "id": "d19-s1",
+        "number": 1,
+        "slug": "medical-ontologies",
+        "name": "Medical ontologies"
+      },
+      {
+        "id": "d19-s2",
+        "number": 2,
+        "slug": "disease-knowledge-graphs",
+        "name": "Disease knowledge graphs"
+      },
+      {
+        "id": "d19-s3",
+        "number": 3,
+        "slug": "semantic-search",
+        "name": "Semantic search"
+      },
+      {
+        "id": "d19-s4",
+        "number": 4,
+        "slug": "graphrag",
+        "name": "GraphRAG"
+      },
+      {
+        "id": "d19-s5",
+        "number": 5,
+        "slug": "medical-terminology-systems",
+        "name": "Medical terminology systems"
+      }
+    ]
+  },
+  {
+    "id": "d20",
+    "number": 20,
+    "slug": "healthcare-cloud-and-computing",
+    "name": "Healthcare cloud and computing",
+    "layerId": "layer-4",
+    "macroSystemIds": [
+      "sys-digital"
+    ],
+    "scope": "Explain healthcare infrastructure architecture, data centers, cloud storage, compute infrastructure, GPU workloads, distributed databases, edge devices, reliability, disaster recovery and privacy-preserving machine learning.",
+    "subdomains": [
+      {
+        "id": "d20-s1",
+        "number": 1,
+        "slug": "healthcare-cloud-platforms",
+        "name": "Healthcare cloud platforms"
+      },
+      {
+        "id": "d20-s2",
+        "number": 2,
+        "slug": "edge-computing",
+        "name": "Edge computing"
+      },
+      {
+        "id": "d20-s3",
+        "number": 3,
+        "slug": "distributed-systems",
+        "name": "Distributed systems"
+      },
+      {
+        "id": "d20-s4",
+        "number": 4,
+        "slug": "high-performance-computing",
+        "name": "High-performance computing"
+      },
+      {
+        "id": "d20-s5",
+        "number": 5,
+        "slug": "federated-learning",
+        "name": "Federated learning"
+      }
+    ]
+  },
+  {
+    "id": "d21",
+    "number": 21,
+    "slug": "hospital-operations-intelligence",
+    "name": "Hospital operations intelligence",
+    "layerId": "layer-5",
+    "macroSystemIds": [
+      "sys-operations",
+      "sys-economics"
+    ],
+    "scope": "Explain how hospitals operate as complex service delivery organizations. Include admissions, discharge planning, emergency department congestion, operating room scheduling, staffing, patient transfers, throughput, occupancy and operational bottlenecks.",
+    "subdomains": [
+      {
+        "id": "d21-s1",
+        "number": 1,
+        "slug": "bed-management",
+        "name": "Bed management"
+      },
+      {
+        "id": "d21-s2",
+        "number": 2,
+        "slug": "patient-flow-optimization",
+        "name": "Patient flow optimization"
+      },
+      {
+        "id": "d21-s3",
+        "number": 3,
+        "slug": "workforce-scheduling",
+        "name": "Workforce scheduling"
+      },
+      {
+        "id": "d21-s4",
+        "number": 4,
+        "slug": "capacity-forecasting",
+        "name": "Capacity forecasting"
+      },
+      {
+        "id": "d21-s5",
+        "number": 5,
+        "slug": "resource-allocation",
+        "name": "Resource allocation"
+      }
+    ]
+  },
+  {
+    "id": "d22",
+    "number": 22,
+    "slug": "healthcare-supply-chain",
+    "name": "Healthcare supply chain",
+    "layerId": "layer-5",
+    "macroSystemIds": [
+      "sys-operations",
+      "sys-economics"
+    ],
+    "scope": "Explain how pharmaceuticals, equipment, consumables, laboratory materials and other resources move through healthcare networks. Include manufacturing dependencies, supplier concentration, shortages, distribution networks, demand forecasting, inventory management and supply chain resilience.",
+    "subdomains": [
+      {
+        "id": "d22-s1",
+        "number": 1,
+        "slug": "pharmaceutical-logistics",
+        "name": "Pharmaceutical logistics"
+      },
+      {
+        "id": "d22-s2",
+        "number": 2,
+        "slug": "medical-equipment-procurement",
+        "name": "Medical equipment procurement"
+      },
+      {
+        "id": "d22-s3",
+        "number": 3,
+        "slug": "inventory-forecasting",
+        "name": "Inventory forecasting"
+      },
+      {
+        "id": "d22-s4",
+        "number": 4,
+        "slug": "supplier-intelligence",
+        "name": "Supplier intelligence"
+      },
+      {
+        "id": "d22-s5",
+        "number": 5,
+        "slug": "cold-chain-monitoring",
+        "name": "Cold-chain monitoring"
+      }
+    ]
+  },
+  {
+    "id": "d23",
+    "number": 23,
+    "slug": "revenue-cycle-management",
+    "name": "Revenue cycle management",
+    "layerId": "layer-5",
+    "macroSystemIds": [
+      "sys-economics",
+      "sys-operations",
+      "sys-digital"
+    ],
+    "scope": "Explain the entire revenue cycle from patient registration through insurance verification, clinical documentation, coding, claim submission, adjudication, remittance and payment collection. Explain ICD-10-CM, CPT, HCPCS, DRGs, clearinghouses, claim rejection, claim denial and appeals. (US-specific; label jurisdiction.)",
+    "subdomains": [
+      {
+        "id": "d23-s1",
+        "number": 1,
+        "slug": "medical-billing",
+        "name": "Medical billing"
+      },
+      {
+        "id": "d23-s2",
+        "number": 2,
+        "slug": "automated-medical-coding",
+        "name": "Automated medical coding"
+      },
+      {
+        "id": "d23-s3",
+        "number": 3,
+        "slug": "claims-processing",
+        "name": "Claims processing"
+      },
+      {
+        "id": "d23-s4",
+        "number": 4,
+        "slug": "denial-management",
+        "name": "Denial management"
+      },
+      {
+        "id": "d23-s5",
+        "number": 5,
+        "slug": "payment-reconciliation",
+        "name": "Payment reconciliation"
+      }
+    ]
+  },
+  {
+    "id": "d24",
+    "number": 24,
+    "slug": "health-insurance-technology",
+    "name": "Health insurance technology",
+    "layerId": "layer-5",
+    "macroSystemIds": [
+      "sys-economics",
+      "sys-governance"
+    ],
+    "scope": "Explain public insurance, private insurance, commercial health plans, Medicare, Medicaid, employer-sponsored insurance, managed care and provider networks. Explain premiums, deductibles, copayments, coinsurance, covered services, reimbursement and payer operations. Label jurisdiction-specific rules.",
+    "subdomains": [
+      {
+        "id": "d24-s1",
+        "number": 1,
+        "slug": "insurance-eligibility",
+        "name": "Insurance eligibility"
+      },
+      {
+        "id": "d24-s2",
+        "number": 2,
+        "slug": "prior-authorization",
+        "name": "Prior authorization"
+      },
+      {
+        "id": "d24-s3",
+        "number": 3,
+        "slug": "actuarial-modeling",
+        "name": "Actuarial modeling"
+      },
+      {
+        "id": "d24-s4",
+        "number": 4,
+        "slug": "fraud-detection",
+        "name": "Fraud detection"
+      },
+      {
+        "id": "d24-s5",
+        "number": 5,
+        "slug": "risk-adjustment",
+        "name": "Risk adjustment"
+      }
+    ]
+  },
+  {
+    "id": "d25",
+    "number": 25,
+    "slug": "pharmaceutical-and-pharmacy-technology",
+    "name": "Pharmaceutical and pharmacy technology",
+    "layerId": "layer-5",
+    "macroSystemIds": [
+      "sys-operations",
+      "sys-economics",
+      "sys-biology",
+      "sys-governance"
+    ],
+    "scope": "Explain medication manufacturing, distribution, prescribing, dispensing, medication reconciliation, prescription benefit management and drug safety surveillance. Include pharmacists, pharmaceutical manufacturers, wholesalers, pharmacy benefit managers and regulators.",
+    "subdomains": [
+      {
+        "id": "d25-s1",
+        "number": 1,
+        "slug": "electronic-prescribing",
+        "name": "Electronic prescribing"
+      },
+      {
+        "id": "d25-s2",
+        "number": 2,
+        "slug": "pharmacy-management",
+        "name": "Pharmacy management"
+      },
+      {
+        "id": "d25-s3",
+        "number": 3,
+        "slug": "medication-adherence",
+        "name": "Medication adherence"
+      },
+      {
+        "id": "d25-s4",
+        "number": 4,
+        "slug": "pharmacovigilance",
+        "name": "Pharmacovigilance"
+      },
+      {
+        "id": "d25-s5",
+        "number": 5,
+        "slug": "pharmaceutical-manufacturing",
+        "name": "Pharmaceutical manufacturing"
+      }
+    ]
+  },
+  {
+    "id": "d26",
+    "number": 26,
+    "slug": "public-health-intelligence",
+    "name": "Public health intelligence",
+    "layerId": "layer-6",
+    "macroSystemIds": [
+      "sys-public-health",
+      "sys-digital"
+    ],
+    "scope": "Explain disease incidence, prevalence, mortality, public health surveillance, infectious disease transmission, epidemiological studies and intervention evaluation. Reference the SIR and SEIR models (the app has a simulation at /simulations/disease-transmission).",
+    "subdomains": [
+      {
+        "id": "d26-s1",
+        "number": 1,
+        "slug": "epidemiological-modeling",
+        "name": "Epidemiological modeling"
+      },
+      {
+        "id": "d26-s2",
+        "number": 2,
+        "slug": "infectious-disease-surveillance",
+        "name": "Infectious disease surveillance"
+      },
+      {
+        "id": "d26-s3",
+        "number": 3,
+        "slug": "outbreak-prediction",
+        "name": "Outbreak prediction"
+      },
+      {
+        "id": "d26-s4",
+        "number": 4,
+        "slug": "environmental-health",
+        "name": "Environmental health"
+      },
+      {
+        "id": "d26-s5",
+        "number": 5,
+        "slug": "population-risk-assessment",
+        "name": "Population risk assessment"
+      }
+    ]
+  },
+  {
+    "id": "d27",
+    "number": 27,
+    "slug": "consumer-and-preventive-health",
+    "name": "Consumer and preventive health",
+    "layerId": "layer-6",
+    "macroSystemIds": [
+      "sys-public-health",
+      "sys-clinical"
+    ],
+    "scope": "Explain consumer health platforms, prevention, behavioral health, wellness applications, health literacy, screening programs and lifestyle interventions. Distinguish wellness claims from clinically established evidence.",
+    "subdomains": [
+      {
+        "id": "d27-s1",
+        "number": 1,
+        "slug": "personalized-nutrition",
+        "name": "Personalized nutrition"
+      },
+      {
+        "id": "d27-s2",
+        "number": 2,
+        "slug": "fitness-intelligence",
+        "name": "Fitness intelligence"
+      },
+      {
+        "id": "d27-s3",
+        "number": 3,
+        "slug": "mental-health-technology",
+        "name": "Mental health technology"
+      },
+      {
+        "id": "d27-s4",
+        "number": 4,
+        "slug": "preventive-screening",
+        "name": "Preventive screening"
+      },
+      {
+        "id": "d27-s5",
+        "number": 5,
+        "slug": "health-coaching",
+        "name": "Health coaching"
+      }
+    ]
+  },
+  {
+    "id": "d28",
+    "number": 28,
+    "slug": "aging-disability-and-long-term-care",
+    "name": "Aging, disability and long-term care",
+    "layerId": "layer-6",
+    "macroSystemIds": [
+      "sys-public-health",
+      "sys-clinical",
+      "sys-operations"
+    ],
+    "scope": "Explain aging populations, chronic illness, disability, rehabilitation, home care, skilled nursing facilities, hospice, caregiver management, mobility assistance and remote care coordination.",
+    "subdomains": [
+      {
+        "id": "d28-s1",
+        "number": 1,
+        "slug": "senior-care-technology",
+        "name": "Senior care technology"
+      },
+      {
+        "id": "d28-s2",
+        "number": 2,
+        "slug": "home-health-automation",
+        "name": "Home health automation"
+      },
+      {
+        "id": "d28-s3",
+        "number": 3,
+        "slug": "assisted-living-systems",
+        "name": "Assisted living systems"
+      },
+      {
+        "id": "d28-s4",
+        "number": 4,
+        "slug": "palliative-care-technology",
+        "name": "Palliative care technology"
+      },
+      {
+        "id": "d28-s5",
+        "number": 5,
+        "slug": "caregiver-coordination",
+        "name": "Caregiver coordination"
+      }
+    ]
+  },
+  {
+    "id": "d29",
+    "number": 29,
+    "slug": "healthcare-cybersecurity",
+    "name": "Healthcare cybersecurity",
+    "layerId": "layer-6",
+    "macroSystemIds": [
+      "sys-governance",
+      "sys-digital",
+      "sys-devices"
+    ],
+    "scope": "Explain healthcare threat exposure, connected medical devices, identity management, network segmentation, backup architecture, supply chain risk, incident response and business continuity. Explain how cybersecurity incidents can interrupt clinical care. Defensive framing only; no attack instructions.",
+    "subdomains": [
+      {
+        "id": "d29-s1",
+        "number": 1,
+        "slug": "medical-device-security",
+        "name": "Medical device security"
+      },
+      {
+        "id": "d29-s2",
+        "number": 2,
+        "slug": "ransomware-defense",
+        "name": "Ransomware defense"
+      },
+      {
+        "id": "d29-s3",
+        "number": 3,
+        "slug": "clinical-network-security",
+        "name": "Clinical network security"
+      },
+      {
+        "id": "d29-s4",
+        "number": 4,
+        "slug": "patient-data-protection",
+        "name": "Patient data protection"
+      },
+      {
+        "id": "d29-s5",
+        "number": 5,
+        "slug": "infrastructure-resilience",
+        "name": "Infrastructure resilience"
+      }
+    ]
+  },
+  {
+    "id": "d30",
+    "number": 30,
+    "slug": "healthcare-regulatory-intelligence",
+    "name": "Healthcare regulatory intelligence",
+    "layerId": "layer-6",
+    "macroSystemIds": [
+      "sys-governance"
+    ],
+    "scope": "Explain healthcare regulations, medical device oversight, privacy requirements, research ethics, clinical quality, AI transparency, risk management, regulatory reporting and post-market surveillance. Distinguish statutes, regulations, guidance, standards, voluntary frameworks and institutional policies.",
+    "subdomains": [
+      {
+        "id": "d30-s1",
+        "number": 1,
+        "slug": "hipaa-compliance",
+        "name": "HIPAA compliance"
+      },
+      {
+        "id": "d30-s2",
+        "number": 2,
+        "slug": "fda-regulatory-intelligence",
+        "name": "FDA regulatory intelligence"
+      },
+      {
+        "id": "d30-s3",
+        "number": 3,
+        "slug": "clinical-ai-governance",
+        "name": "Clinical AI governance"
+      },
+      {
+        "id": "d30-s4",
+        "number": 4,
+        "slug": "healthcare-auditing",
+        "name": "Healthcare auditing"
+      },
+      {
+        "id": "d30-s5",
+        "number": 5,
+        "slug": "patient-safety-monitoring",
+        "name": "Patient safety monitoring"
+      }
+    ]
+  }
+]

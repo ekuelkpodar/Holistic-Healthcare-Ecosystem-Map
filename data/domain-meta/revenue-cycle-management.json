@@ -1,0 +1,124 @@
+{
+  "id": "d23",
+  "summary": "Revenue cycle management (RCM) is the chain of administrative and clinical-financial steps by which a US healthcare provider turns a patient encounter into payment: registration, eligibility verification, documentation, coding, claim submission through a clearinghouse, payer adjudication, remittance and patient collection. This domain explains the code sets, electronic transactions, failure points (rejections and denials) and the automation applied to them. It is largely specific to the United States.",
+  "relatedDomainIds": ["d24", "d08", "d16", "d17", "d19", "d30", "d21", "d18", "d29", "d25"],
+  "technologyIds": [
+    "tech-natural-language-processing",
+    "tech-large-language-models",
+    "tech-machine-learning",
+    "tech-deep-learning",
+    "tech-anomaly-detection",
+    "tech-agentic-ai",
+    "tech-generative-ai",
+    "tech-retrieval-augmented-generation",
+    "tech-time-series-forecasting",
+    "tech-distributed-systems"
+  ],
+  "stakeholderIds": [
+    "stk-hospitals",
+    "stk-primary-care-clinics",
+    "stk-specialty-clinics",
+    "stk-physicians",
+    "stk-patients-and-caregivers",
+    "stk-claims-clearinghouses",
+    "stk-commercial-insurers",
+    "stk-government-insurance-programs",
+    "stk-managed-care-organizations",
+    "stk-third-party-administrators",
+    "stk-revenue-cycle-management-companies",
+    "stk-ehr-vendors",
+    "stk-cms"
+  ],
+  "companyIds": [
+    "co-waystar",
+    "co-availity",
+    "co-r1-rcm",
+    "co-optum",
+    "co-finthrive",
+    "co-ensemble-health-partners",
+    "co-akasa",
+    "co-experian-health",
+    "co-cedar",
+    "co-solventum",
+    "co-epic-systems",
+    "co-athenahealth"
+  ],
+  "standardIds": [
+    "std-x12-837",
+    "std-x12-835",
+    "std-x12-270-271",
+    "std-x12-276-277",
+    "std-x12-278",
+    "std-icd-10-cm",
+    "std-icd-10-pcs",
+    "std-cpt",
+    "std-hcpcs",
+    "std-hl7-fhir",
+    "std-hl7-v2"
+  ],
+  "datasetIds": ["ds-cms-open-data", "ds-medicare-public-use-files", "ds-nppes", "ds-ahrq-data", "ds-synthea", "ds-mimic-iv"],
+  "regulationIds": [
+    "reg-cms-administrative-simplification",
+    "reg-hipaa-privacy-rule",
+    "reg-hipaa-security-rule",
+    "reg-hipaa-breach-notification-rule",
+    "reg-cms-interoperability-rules"
+  ],
+  "workflowIds": ["wf-insurance-claims-lifecycle", "wf-patient-care-journey", "wf-healthcare-data-exchange"],
+  "keyTakeaways": [
+    "The revenue cycle is a pipeline with front-end (scheduling, registration, eligibility, authorization), mid-cycle (documentation, coding, charge capture) and back-end (claim submission, follow-up, posting, collections) stages; most back-end failures originate in front-end or mid-cycle errors.",
+    "In the US, diagnoses are reported with ICD-10-CM, hospital inpatient procedures with ICD-10-PCS, and professional and outpatient services with CPT and HCPCS Level II; Medicare pays most hospital inpatient stays by MS-DRG, a grouping derived from those codes.",
+    "A rejection is a claim that fails format or front-end edits and never enters adjudication; a denial is an adjudicated claim or line the payer decided not to pay. They are fixed by different processes: correct and resubmit versus corrected claim or appeal.",
+    "HIPAA administrative simplification makes the X12 transaction set (270/271, 837, 276/277, 278, 835) the mandated format for covered electronic exchanges, and clearinghouses translate, validate and route those transactions between many providers and many payers.",
+    "The billed charge, the contractually allowed amount, the payer payment and the patient responsibility are four different numbers; the 835 remittance explains the differences with standardized adjustment codes.",
+    "Automation such as computer-assisted coding and denial prediction can reduce manual work, but coding and billing carry legal accountability, so human review and compliance auditing remain essential."
+  ],
+  "keyTerms": [
+    { "term": "Clean claim", "definition": "A claim that passes all clearinghouse and payer edits and can be adjudicated without additional information or correction; the clean-claim rate is a core revenue cycle metric." },
+    { "term": "Clearinghouse", "definition": "An intermediary that receives claims and other administrative transactions from providers, validates and reformats them to each payer's requirements, routes them, and returns acknowledgements and remittances." },
+    { "term": "Chargemaster (charge description master)", "definition": "A hospital's master list of billable services and supplies, each with an internal charge code, a list price, a revenue code and usually a default CPT or HCPCS code." },
+    { "term": "Diagnosis-related group (DRG)", "definition": "A category that groups hospital inpatient stays with similar clinical characteristics and expected resource use; under prospective payment each DRG carries a relative weight that determines a fixed payment per stay." },
+    { "term": "Allowed amount", "definition": "The maximum amount a health plan recognizes for a covered service under its contract or fee schedule; the payer's payment plus the patient's cost sharing equals this amount for in-network claims." },
+    { "term": "Claim adjustment reason code (CARC)", "definition": "A standardized code on a remittance advice explaining why a claim or service line was paid differently from the amount billed, paired with a group code that assigns financial responsibility." },
+    { "term": "Days in accounts receivable", "definition": "A performance measure equal to total outstanding receivables divided by average daily net revenue, indicating how long on average it takes an organization to collect payment." },
+    { "term": "Electronic remittance advice (ERA)", "definition": "The electronic explanation of payment a payer sends a provider, in the US using the X12 835 transaction, detailing paid amounts, adjustments and patient responsibility for each claim." }
+  ],
+  "knowledgeChecks": [
+    {
+      "question": "A claim is returned by the clearinghouse because the subscriber ID has the wrong format. What is this, and how is it resolved?",
+      "options": [
+        "A denial; the provider must file a formal appeal with the payer",
+        "A rejection; the provider corrects the error and resubmits the claim, since it was never adjudicated",
+        "A write-off; the balance is transferred to the patient",
+        "A remittance; the payer has already paid the claim"
+      ],
+      "answerIndex": 1,
+      "explanation": "Rejections occur before adjudication when a claim fails format or front-end edits. Because the payer never processed it, the fix is to correct and resubmit within the timely filing limit, not to appeal."
+    },
+    {
+      "question": "Which code set is used in the United States to report diagnoses on both professional and institutional claims?",
+      "options": ["CPT", "HCPCS Level II", "ICD-10-CM", "MS-DRG"],
+      "answerIndex": 2,
+      "explanation": "ICD-10-CM is the US clinical modification of ICD-10 used for diagnoses in all care settings. CPT and HCPCS describe services and items; MS-DRGs are payment groups derived from codes, not codes submitted by the provider."
+    },
+    {
+      "question": "Which X12 transaction carries the payer's explanation of how a claim was paid?",
+      "options": ["270/271", "837", "278", "835"],
+      "answerIndex": 3,
+      "explanation": "The 835 is the health care claim payment/advice (electronic remittance advice). The 270/271 pair is eligibility, the 837 is the claim, and the 278 is used for authorization and referral requests."
+    },
+    {
+      "question": "Under Medicare's inpatient prospective payment system, what chiefly determines the base payment for a hospital stay?",
+      "options": [
+        "The sum of the hospital's itemized charges",
+        "The number of days the patient stayed",
+        "The MS-DRG assigned from diagnoses, procedures and discharge data, multiplied by the hospital's adjusted base rate",
+        "The physician's CPT evaluation and management level"
+      ],
+      "answerIndex": 2,
+      "explanation": "Each MS-DRG has a relative weight that is multiplied by a hospital-specific base rate with adjustments. Charges and length of stay influence only outlier and transfer adjustments; physician services are billed separately."
+    }
+  ],
+  "reviewStatus": "ai-drafted-unreviewed",
+  "lastReviewedAt": null
+}

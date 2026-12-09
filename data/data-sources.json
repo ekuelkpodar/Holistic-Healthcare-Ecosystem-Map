@@ -1,0 +1,1590 @@
+[
+  {
+    "id": "ds-cms-open-data",
+    "name": "CMS Open Data",
+    "url": "https://data.cms.gov/",
+    "maintainer": "Centers for Medicare & Medicaid Services (CMS), US Department of Health and Human Services",
+    "group": "Government and public health",
+    "description": "CMS Open Data (data.cms.gov) is the main public data portal of the US Centers for Medicare & Medicaid Services. It publishes aggregate and provider-level datasets describing the Medicare and Medicaid programs: enrollment summaries, provider utilization and payment summaries, Part D prescriber summaries, quality and compliance data, provider enrollment and ownership files, and program statistics. Analysts use it to study regional variation in utilization and spending, to profile providers and markets, to benchmark quality, and to build health-services research and business-intelligence datasets. The portal contains no beneficiary-level identifiable records; individual-level research files are distributed separately under data use agreements. Content is specific to US public insurance programs and should not be read as representing commercially insured populations.",
+    "dataCategories": [
+      "Medicare and Medicaid enrollment",
+      "Provider utilization and payment summaries",
+      "Prescriber summaries",
+      "Quality and compliance measures",
+      "Provider enrollment and ownership"
+    ],
+    "geographicCoverage": "United States",
+    "accessRequirements": "Open: no registration is required to browse or download public datasets.",
+    "apiAvailable": "yes",
+    "apiNote": "data.cms.gov exposes dataset APIs returning JSON; consult the portal's API documentation for current endpoints and limits.",
+    "dataFormats": [
+      "CSV",
+      "JSON"
+    ],
+    "updateFrequency": "Varies by dataset (many are annual; some quarterly or monthly)",
+    "licenseOrTerms": "US federal government data, generally not subject to copyright in the United States; check the provider's terms of use and any dataset-specific notices",
+    "redistributable": "check-terms",
+    "privacyClassification": "public-aggregate",
+    "domainIds": [
+      "d23",
+      "d24",
+      "d18",
+      "d21",
+      "d26"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-medicare-public-use-files",
+    "name": "Medicare public use files",
+    "url": "https://www.cms.gov/data-research",
+    "maintainer": "Centers for Medicare & Medicaid Services (CMS)",
+    "group": "Government and public health",
+    "description": "Medicare public use files (PUFs) are downloadable, non-identifiable datasets that CMS derives from Medicare administrative claims and enrollment data. Well-known examples include the Medicare Provider Utilization and Payment Data series (services and payments summarized by physician and other practitioner, by inpatient hospital and by Part D prescriber), geographic variation files, and cost report extracts. Small cells are suppressed to protect beneficiary privacy. Researchers and companies use PUFs to compare practice patterns, estimate service volumes, study payment policy and train or validate analytics without needing restricted claims. More detailed limited data sets and research identifiable files exist but require a data use agreement and are not public use files. The data describe fee-for-service Medicare most completely; Medicare Advantage activity is less fully represented.",
+    "dataCategories": [
+      "Provider-level service and payment summaries",
+      "Geographic variation",
+      "Hospital cost reports",
+      "Part D prescribing summaries"
+    ],
+    "geographicCoverage": "United States",
+    "accessRequirements": "Open for public use files. Limited data sets and research identifiable files are separate products that require a CMS data use agreement and fees.",
+    "apiAvailable": "partial",
+    "apiNote": "Many public use files are also published through data.cms.gov with API access; others are download-only.",
+    "dataFormats": [
+      "CSV",
+      "ZIP archives",
+      "SAS-ready text files"
+    ],
+    "updateFrequency": "Typically annual, with a lag of one to two years",
+    "licenseOrTerms": "US federal government data, generally not subject to copyright in the United States; check the provider's terms of use and any dataset-specific notices",
+    "redistributable": "check-terms",
+    "privacyClassification": "public-aggregate",
+    "domainIds": [
+      "d23",
+      "d24",
+      "d18",
+      "d21"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-nppes",
+    "name": "NPPES NPI Registry",
+    "url": "https://npiregistry.cms.hhs.gov/",
+    "maintainer": "Centers for Medicare & Medicaid Services (CMS)",
+    "group": "Government and public health",
+    "description": "The National Plan and Provider Enumeration System (NPPES) assigns National Provider Identifiers (NPIs), the ten-digit identifiers that US health care providers must use in HIPAA standard transactions. The public NPI Registry lets anyone look up an individual or organizational provider and see the information that is disclosable under the Freedom of Information Act: name, practice and mailing addresses, taxonomy (specialty) codes, other identifiers and enumeration dates. CMS also publishes full and incremental downloadable dissemination files. The registry is widely used for provider directory construction, claims validation, entity resolution and master data management. Records are self-reported by providers and are not a credential or licensure verification; addresses and specialties can be out of date.",
+    "dataCategories": [
+      "Provider identifiers",
+      "Provider names and practice locations",
+      "Provider taxonomy (specialty) codes"
+    ],
+    "geographicCoverage": "United States",
+    "accessRequirements": "Open: search, API and bulk dissemination files are available without registration.",
+    "apiAvailable": "yes",
+    "apiNote": "CMS provides a public NPI Registry read API returning JSON; check its documentation for the current version and result limits.",
+    "dataFormats": [
+      "JSON",
+      "CSV"
+    ],
+    "updateFrequency": "Registry is updated continuously; dissemination files are published monthly with weekly incremental files",
+    "licenseOrTerms": "US federal government data, generally not subject to copyright in the United States; check the provider's terms of use and any dataset-specific notices. Records describe identifiable professionals in their professional capacity.",
+    "redistributable": "check-terms",
+    "privacyClassification": "public-non-personal",
+    "domainIds": [
+      "d23",
+      "d24",
+      "d17",
+      "d18",
+      "d16"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-cdc-data",
+    "name": "CDC data (data.cdc.gov and CDC WONDER)",
+    "url": "https://data.cdc.gov/",
+    "maintainer": "Centers for Disease Control and Prevention (CDC)",
+    "group": "Government and public health",
+    "description": "The US Centers for Disease Control and Prevention publishes public health data through several channels. data.cdc.gov is an open data catalogue hosting surveillance and survey datasets on topics such as notifiable diseases, vaccination, chronic disease indicators, mortality and environmental health. CDC WONDER (Wide-ranging Online Data for Epidemiologic Research, wonder.cdc.gov) is a query system for vital statistics and other public health datasets, including underlying and multiple cause of death, natality and population estimates, returning tabulations with small counts suppressed. These resources support descriptive epidemiology, burden-of-disease estimates, forecasting, health equity analysis and teaching. Users should read each dataset's technical notes: case definitions, reporting completeness and provisional status differ between systems and over time.",
+    "dataCategories": [
+      "Mortality and natality statistics",
+      "Notifiable disease surveillance",
+      "Immunization coverage",
+      "Chronic disease and risk-factor indicators",
+      "Population estimates"
+    ],
+    "geographicCoverage": "United States (national, state and, for some datasets, county level)",
+    "accessRequirements": "Open. CDC WONDER requires users to accept data use restrictions (for example, no attempts to identify individuals) before querying some datasets.",
+    "apiAvailable": "partial",
+    "apiNote": "data.cdc.gov datasets are served through the Socrata Open Data API. CDC WONDER offers a more limited XML-based API that covers only some datasets and query types.",
+    "dataFormats": [
+      "CSV",
+      "JSON",
+      "XML",
+      "Tab-delimited text"
+    ],
+    "updateFrequency": "Varies by dataset (weekly provisional surveillance to annual final files)",
+    "licenseOrTerms": "US federal government data, generally not subject to copyright in the United States; check the provider's terms of use and any dataset-specific notices; CDC WONDER has explicit data use restrictions",
+    "redistributable": "check-terms",
+    "privacyClassification": "public-aggregate",
+    "domainIds": [
+      "d26",
+      "d27",
+      "d18",
+      "d28"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-nih-reporter",
+    "name": "NIH RePORTER",
+    "url": "https://reporter.nih.gov/",
+    "maintainer": "National Institutes of Health (NIH), Office of Extramural Research",
+    "group": "Government and public health",
+    "description": "NIH RePORTER (Research Portfolio Online Reporting Tools Expenditures and Results) is a searchable repository of research projects funded by the US National Institutes of Health and some other federal agencies. Each project record includes the title, abstract, principal investigators, awardee organization, funding institute, award amounts by fiscal year, and links to resulting publications, patents and clinical studies. The related ExPORTER service provides bulk downloads. RePORTER is used for research intelligence: mapping who is funded to work on a disease or method, identifying collaborators and research sites, analysing portfolio trends and tracing outputs back to grants. It describes funded awards rather than all biomedical research, and abstracts are written by applicants at the time of application.",
+    "dataCategories": [
+      "Research grant and contract awards",
+      "Project abstracts",
+      "Investigators and institutions",
+      "Linked publications and patents"
+    ],
+    "geographicCoverage": "United States (federally funded projects, including awards to some foreign institutions)",
+    "accessRequirements": "Open: no registration is required for search, API or ExPORTER bulk files.",
+    "apiAvailable": "yes",
+    "apiNote": "NIH provides a public RePORTER REST API for project and publication search; rate limits and usage guidance are documented by NIH.",
+    "dataFormats": [
+      "JSON",
+      "CSV"
+    ],
+    "updateFrequency": "Updated regularly (approximately weekly) as awards are issued",
+    "licenseOrTerms": "US federal government data, generally not subject to copyright in the United States; check the provider's terms of use and any dataset-specific notices",
+    "redistributable": "check-terms",
+    "privacyClassification": "public-non-personal",
+    "domainIds": [
+      "d05",
+      "d19",
+      "d01",
+      "d30"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-openfda",
+    "name": "openFDA",
+    "url": "https://open.fda.gov/",
+    "maintainer": "US Food and Drug Administration (FDA)",
+    "group": "Government and public health",
+    "description": "openFDA is an FDA initiative that makes selected public FDA datasets available through a harmonized, search-based application programming interface and bulk downloads. Endpoints cover drugs (adverse event reports, product labelling, NDC directory, recalls/enforcement reports, Drugs@FDA), medical devices (adverse event reports, 510(k) clearances, premarket approvals, classification, recalls, unique device identifiers), foods and other product areas. It is widely used for pharmacovigilance signal exploration, device safety surveillance, label mining and regulatory intelligence tools. FDA emphasizes important limitations: adverse event reports are spontaneous, unverified, may be duplicated, and do not establish that a product caused an event, so they cannot be used to calculate incidence rates. openFDA is a convenience layer over source systems and may lag them.",
+    "dataCategories": [
+      "Drug and device adverse event reports",
+      "Product labelling",
+      "Recalls and enforcement reports",
+      "Device clearances and approvals",
+      "Unique device identifiers"
+    ],
+    "geographicCoverage": "United States (reports may originate worldwide)",
+    "accessRequirements": "Open. An optional free API key raises rate limits.",
+    "apiAvailable": "yes",
+    "apiNote": "Elasticsearch-based REST API returning JSON at api.fda.gov, with documented query syntax and rate limits; bulk JSON downloads are also offered.",
+    "dataFormats": [
+      "JSON"
+    ],
+    "updateFrequency": "Varies by endpoint (some weekly, some quarterly)",
+    "licenseOrTerms": "openFDA terms of service state that, unless otherwise noted, content is public domain and offered under a CC0 1.0 dedication; some records may include third-party content. Check the openFDA terms of service",
+    "redistributable": "check-terms",
+    "privacyClassification": "de-identified-open",
+    "domainIds": [
+      "d25",
+      "d11",
+      "d30",
+      "d01",
+      "d07"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-ahrq-data",
+    "name": "AHRQ data (HCUP and MEPS)",
+    "url": "https://www.ahrq.gov/data/index.html",
+    "maintainer": "Agency for Healthcare Research and Quality (AHRQ)",
+    "group": "Government and public health",
+    "description": "The US Agency for Healthcare Research and Quality sponsors two major data families. The Healthcare Cost and Utilization Project (HCUP) is a set of all-payer databases built from hospital billing records collected through a federal-state-industry partnership, including national and state inpatient, emergency department and ambulatory surgery databases. The Medical Expenditure Panel Survey (MEPS) is a set of surveys of households, their medical providers and employers that measures health care use, spending, payment sources and insurance coverage. Health-services researchers use these resources to estimate utilization, costs, readmissions, access and disparities. HCUP discharge data are encounter-level and de-identified but restricted; MEPS household public use files are freely downloadable, with more detailed files available only in a secure data centre.",
+    "dataCategories": [
+      "Hospital inpatient and emergency department discharges",
+      "Health care expenditures",
+      "Insurance coverage",
+      "Utilization and access to care"
+    ],
+    "geographicCoverage": "United States",
+    "accessRequirements": "Mixed. MEPS public use files and the HCUPnet query tool are open. HCUP databases must be obtained through the HCUP Central Distributor after completing data use agreement training and signing a data use agreement; fees apply.",
+    "apiAvailable": "unknown",
+    "dataFormats": [
+      "ASCII/CSV with load programs",
+      "SAS",
+      "Stata",
+      "Excel summary tables"
+    ],
+    "updateFrequency": "Annual",
+    "licenseOrTerms": "HCUP: data use agreement prohibits redistribution and re-identification. MEPS public use files: US government data; check the provider's terms of use",
+    "redistributable": "no",
+    "privacyClassification": "de-identified-controlled-access",
+    "domainIds": [
+      "d21",
+      "d23",
+      "d24",
+      "d26",
+      "d18"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-who-gho",
+    "name": "WHO Global Health Observatory",
+    "url": "https://www.who.int/data/gho",
+    "maintainer": "World Health Organization (WHO)",
+    "group": "Government and public health",
+    "description": "The Global Health Observatory (GHO) is the World Health Organization's gateway to health-related statistics for its Member States. It organizes indicators by theme, including mortality and global health estimates, health systems and workforce, communicable and noncommunicable diseases, maternal and child health, environmental health and progress toward the health-related Sustainable Development Goals. Values are compiled from country reporting and WHO or interagency estimation processes and are presented with metadata describing definitions and methods. The GHO is used for cross-country comparison, global burden monitoring, policy analysis and teaching. Comparability depends on the indicator: some values are modelled estimates rather than direct country measurements, and national data quality and timeliness vary considerably.",
+    "dataCategories": [
+      "Country health indicators",
+      "Mortality and burden estimates",
+      "Health workforce and systems",
+      "Immunization and disease-specific indicators"
+    ],
+    "geographicCoverage": "Global (WHO Member States)",
+    "accessRequirements": "Open: no registration is required.",
+    "apiAvailable": "yes",
+    "apiNote": "WHO documents an OData API for GHO indicators; check WHO's data pages for current endpoints.",
+    "dataFormats": [
+      "JSON",
+      "CSV",
+      "Excel"
+    ],
+    "updateFrequency": null,
+    "licenseOrTerms": "WHO terms of use and data licensing policy apply (WHO publishes much material under Creative Commons IGO licences, some with non-commercial conditions); check the provider's terms of use",
+    "redistributable": "check-terms",
+    "privacyClassification": "public-aggregate",
+    "domainIds": [
+      "d26",
+      "d27",
+      "d28",
+      "d30"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-world-bank-health",
+    "name": "World Bank health indicators",
+    "url": "https://data.worldbank.org/topic/health",
+    "maintainer": "The World Bank Group",
+    "group": "Government and public health",
+    "description": "World Bank Open Data includes health, nutrition and population indicators drawn from the World Development Indicators and related collections. Series cover life expectancy, fertility and mortality, health expenditure by source, health workforce density, immunization, disease prevalence, nutrition and demographic structure, generally as annual country-level time series compiled from international agencies, national statistical offices and household surveys. Because the same platform carries economic, education and infrastructure indicators, it is commonly used to relate health outcomes to income, spending and development context in comparative health-systems and health-economics analysis. Many series are sourced from other organizations (for example WHO and United Nations agencies), so the original source and its methods should be checked; gaps and revisions are common for low-resource settings.",
+    "dataCategories": [
+      "Health expenditure",
+      "Demographics and mortality",
+      "Health workforce",
+      "Nutrition and disease indicators"
+    ],
+    "geographicCoverage": "Global (country and regional aggregates)",
+    "accessRequirements": "Open: no registration is required.",
+    "apiAvailable": "yes",
+    "apiNote": "The World Bank Indicators API provides programmatic access to indicator time series in JSON and XML.",
+    "dataFormats": [
+      "CSV",
+      "Excel",
+      "JSON",
+      "XML"
+    ],
+    "updateFrequency": "Periodic (major updates several times per year)",
+    "licenseOrTerms": "World Bank Open Data terms of use; most datasets are offered under CC BY 4.0, but some third-party series carry other terms. Check the dataset-level licence",
+    "redistributable": "with-conditions",
+    "privacyClassification": "public-aggregate",
+    "domainIds": [
+      "d26",
+      "d24",
+      "d27",
+      "d28"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-unreachable"
+  },
+  {
+    "id": "ds-oecd-health",
+    "name": "OECD Health Statistics",
+    "url": "https://www.oecd.org/health/",
+    "maintainer": "Organisation for Economic Co-operation and Development (OECD)",
+    "group": "Government and public health",
+    "description": "OECD Health Statistics is a comparative database on health and health systems in OECD member countries and selected partner economies. It covers health expenditure and financing (following the System of Health Accounts framework), health workforce, hospital beds and equipment, health care activity and utilization, pharmaceutical consumption and sales, quality and outcome indicators, waiting times, risk factors and health status. The data are submitted by national authorities and harmonized against common definitions, which makes the database a standard source for international comparison of spending levels, capacity and performance. It underlies the OECD publication series Health at a Glance. Coverage is concentrated on higher-income countries, and definitional breaks between countries or years are documented in the accompanying metadata and should be consulted.",
+    "dataCategories": [
+      "Health expenditure and financing",
+      "Health workforce and resources",
+      "Utilization and activity",
+      "Quality and outcome indicators",
+      "Pharmaceutical market indicators"
+    ],
+    "geographicCoverage": "OECD member countries and selected partner economies",
+    "accessRequirements": "Open for the public database via the OECD Data Explorer.",
+    "apiAvailable": "yes",
+    "apiNote": "OECD data are available programmatically through an SDMX-based API associated with the OECD Data Explorer.",
+    "dataFormats": [
+      "CSV",
+      "Excel",
+      "SDMX (XML/JSON)"
+    ],
+    "updateFrequency": "Annual main release with interim updates",
+    "licenseOrTerms": "OECD terms and conditions apply; check the provider's terms of use for the licence applicable to each dataset",
+    "redistributable": "check-terms",
+    "privacyClassification": "public-aggregate",
+    "domainIds": [
+      "d26",
+      "d24",
+      "d21",
+      "d25"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-unreachable"
+  },
+  {
+    "id": "ds-pubmed",
+    "name": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/",
+    "maintainer": "US National Library of Medicine (NLM), National Center for Biotechnology Information (NCBI)",
+    "group": "Biomedical research",
+    "description": "PubMed is a free search engine and citation database for biomedical and life-sciences literature maintained by the US National Library of Medicine. It comprises citations and, where available, abstracts from MEDLINE-indexed journals, PubMed Central articles and other life-science sources. MEDLINE records are indexed with Medical Subject Headings (MeSH), enabling structured retrieval by topic, publication type and other facets. PubMed is the default starting point for evidence searches, systematic reviews and literature-based discovery, and its records feed text mining, knowledge-graph construction and retrieval-augmented generation systems. PubMed holds citations and abstracts rather than full text; full text is available only where linked to PubMed Central or publishers. Inclusion in PubMed does not imply endorsement of an article's quality.",
+    "dataCategories": [
+      "Bibliographic citations",
+      "Abstracts",
+      "MeSH indexing",
+      "Links to full text and related databases"
+    ],
+    "geographicCoverage": "Global literature",
+    "accessRequirements": "Open. An optional free NCBI API key raises E-utilities rate limits.",
+    "apiAvailable": "yes",
+    "apiNote": "NCBI Entrez Programming Utilities (E-utilities) provide search and retrieval; annual baseline and daily update files are available for bulk download.",
+    "dataFormats": [
+      "XML",
+      "JSON",
+      "MEDLINE text format"
+    ],
+    "updateFrequency": "Daily",
+    "licenseOrTerms": "NLM terms and conditions apply. Citation metadata is freely available from NLM, but abstracts may be protected by publisher copyright. Check the provider's terms of use",
+    "redistributable": "check-terms",
+    "privacyClassification": "public-non-personal",
+    "domainIds": [
+      "d19",
+      "d05",
+      "d07",
+      "d01",
+      "d18"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-europe-pmc",
+    "name": "Europe PMC",
+    "url": "https://europepmc.org/",
+    "maintainer": "EMBL's European Bioinformatics Institute (EMBL-EBI), on behalf of the Europe PMC funders' group",
+    "group": "Biomedical research",
+    "description": "Europe PMC is an open literature database for the life sciences and a partner in the PubMed Central International network. It indexes abstracts from PubMed and other sources, full-text articles, preprints from multiple servers, patents and clinical guidelines, and adds text-mined annotations (for example genes, diseases, chemicals and accession numbers) that link articles to biological databases. Researchers use it for literature search, citation analysis, grant-to-publication linking and large-scale text mining; its open-access subset supports reuse in natural language processing and knowledge-graph pipelines. As with any literature index, licences are set per article: only the open-access subset may be reused according to each article's Creative Commons licence, and preprints are not peer reviewed.",
+    "dataCategories": [
+      "Abstracts and full-text articles",
+      "Preprints",
+      "Text-mined annotations",
+      "Citations and grant links"
+    ],
+    "geographicCoverage": "Global literature",
+    "accessRequirements": "Open: no registration is required for search or API use.",
+    "apiAvailable": "yes",
+    "apiNote": "RESTful web services for article search and retrieval, plus an annotations API and bulk downloads of the open-access subset.",
+    "dataFormats": [
+      "XML",
+      "JSON",
+      "PDF"
+    ],
+    "updateFrequency": "Daily",
+    "licenseOrTerms": "Per-article licences: open-access subset articles carry Creative Commons licences; other content remains under publisher copyright. Check the provider's terms of use",
+    "redistributable": "with-conditions",
+    "privacyClassification": "public-non-personal",
+    "domainIds": [
+      "d19",
+      "d05",
+      "d01",
+      "d03"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-unreachable"
+  },
+  {
+    "id": "ds-clinicaltrials-gov",
+    "name": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov/",
+    "maintainer": "US National Library of Medicine (NLM), National Institutes of Health",
+    "group": "Biomedical research",
+    "description": "ClinicalTrials.gov is a registry and results database of clinical studies conducted in the United States and around the world, operated by the US National Library of Medicine. Sponsors and investigators submit structured protocol information: conditions, interventions, design, eligibility criteria, outcome measures, locations, recruitment status and contacts. For many trials, summary results, adverse events and study documents are posted after completion. US law and regulation require registration and results reporting for certain applicable clinical trials. The registry supports patient recruitment and trial matching, competitive and pipeline analysis, site selection, evidence synthesis and detection of selective reporting. Information is provided by the study sponsor and is not verified by NLM for scientific validity; listing does not mean a study has been evaluated by the US government.",
+    "dataCategories": [
+      "Trial protocols and design",
+      "Eligibility criteria",
+      "Recruitment status and locations",
+      "Summary results and adverse events"
+    ],
+    "geographicCoverage": "Global (studies registered from many countries)",
+    "accessRequirements": "Open: no registration is required to search or download.",
+    "apiAvailable": "yes",
+    "apiNote": "The ClinicalTrials.gov REST API (version 2) returns study records as JSON; bulk downloads of all records are also available.",
+    "dataFormats": [
+      "JSON",
+      "CSV",
+      "XML (legacy)"
+    ],
+    "updateFrequency": "Daily (business days)",
+    "licenseOrTerms": "NLM terms and conditions apply; study records are generally available for reuse with attribution, though some submitted content may be third-party copyright. Check the provider's terms of use",
+    "redistributable": "check-terms",
+    "privacyClassification": "public-aggregate",
+    "domainIds": [
+      "d05",
+      "d01",
+      "d25",
+      "d30",
+      "d19"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-open-targets",
+    "name": "Open Targets Platform",
+    "url": "https://platform.opentargets.org/",
+    "maintainer": "Open Targets consortium (a public-private partnership including EMBL-EBI and the Wellcome Sanger Institute)",
+    "group": "Biomedical research",
+    "description": "The Open Targets Platform is an integrative resource for systematic drug target identification and prioritization. It aggregates evidence linking targets (genes and proteins) to diseases from human genetics, somatic mutations, known drugs, differential expression, pathways, animal models and text mining of the literature, and scores each target-disease association by data type. Target profiles add tractability, safety, expression and interaction information, and diseases are organized using an ontology. Drug discovery teams use the platform to generate and triage hypotheses, and its data are commonly loaded into knowledge graphs and machine-learning models. Association scores summarize the strength of available evidence; they are a prioritization heuristic, not proof of a causal or druggable relationship.",
+    "dataCategories": [
+      "Target-disease associations",
+      "Genetic evidence",
+      "Drug and clinical candidate annotations",
+      "Target tractability and safety"
+    ],
+    "geographicCoverage": "Global (aggregated public research data)",
+    "accessRequirements": "Open: no registration is required.",
+    "apiAvailable": "yes",
+    "apiNote": "GraphQL API for the platform, plus bulk data downloads and public cloud query access.",
+    "dataFormats": [
+      "JSON",
+      "Parquet"
+    ],
+    "updateFrequency": "Periodic releases (roughly quarterly)",
+    "licenseOrTerms": "The platform states its data are released under CC0 1.0; some integrated source datasets carry their own licences. Check the provider's licence page",
+    "redistributable": "check-terms",
+    "privacyClassification": "public-non-personal",
+    "domainIds": [
+      "d01",
+      "d02",
+      "d04",
+      "d19",
+      "d03"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-uniprot",
+    "name": "UniProt",
+    "url": "https://www.uniprot.org/",
+    "maintainer": "UniProt Consortium (EMBL-EBI, SIB Swiss Institute of Bioinformatics and the Protein Information Resource)",
+    "group": "Biomedical research",
+    "description": "UniProt is the central knowledgebase of protein sequences and functional annotation. Its core, UniProtKB, has two sections: Swiss-Prot, containing manually reviewed entries with curated function, domain structure, post-translational modifications, variants and disease associations, and TrEMBL, containing computationally annotated, unreviewed entries. Companion resources include UniRef sequence clusters and the UniParc sequence archive. Stable accession numbers make UniProt a common identifier hub that cross-references structure, pathway, interaction, genome and drug databases. It is used for target characterization, variant interpretation, proteomics search databases and as training data for protein language models. Users should distinguish reviewed from unreviewed entries, since automatically propagated annotation is less reliable than curated evidence.",
+    "dataCategories": [
+      "Protein sequences",
+      "Functional annotation",
+      "Variants and disease associations",
+      "Cross-references to other databases"
+    ],
+    "geographicCoverage": "Global (all species)",
+    "accessRequirements": "Open: no registration is required.",
+    "apiAvailable": "yes",
+    "apiNote": "UniProt REST API for search, retrieval and identifier mapping; a SPARQL endpoint and FTP bulk downloads are also provided.",
+    "dataFormats": [
+      "FASTA",
+      "TSV",
+      "JSON",
+      "XML",
+      "RDF"
+    ],
+    "updateFrequency": "Periodic releases (approximately every eight weeks)",
+    "licenseOrTerms": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+    "redistributable": "with-conditions",
+    "privacyClassification": "public-non-personal",
+    "domainIds": [
+      "d01",
+      "d03",
+      "d04",
+      "d19",
+      "d02"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-chembl",
+    "name": "ChEMBL",
+    "url": "https://www.ebi.ac.uk/chembl/",
+    "maintainer": "EMBL's European Bioinformatics Institute (EMBL-EBI)",
+    "group": "Biomedical research",
+    "description": "ChEMBL is a manually curated database of bioactive molecules with drug-like properties. It links chemical structures to quantitative bioactivity measurements (such as IC50, Ki and EC50 values) against biological targets, extracted mainly from the medicinal chemistry literature and supplemented by deposited datasets and patents-derived data. It also records approved drugs and clinical candidates with mechanisms of action, indications and calculated molecular properties. ChEMBL is a standard training and benchmarking source for quantitative structure-activity relationship models, target prediction, virtual screening and generative chemistry, and a reference for drug repurposing analyses. Bioactivity values come from heterogeneous assays run under different conditions, so careful filtering and standardization are required before values are compared or pooled.",
+    "dataCategories": [
+      "Compound structures",
+      "Bioactivity measurements",
+      "Targets and assays",
+      "Drug mechanisms and indications"
+    ],
+    "geographicCoverage": "Global (published literature and deposited datasets)",
+    "accessRequirements": "Open: no registration is required.",
+    "apiAvailable": "yes",
+    "apiNote": "ChEMBL web services (REST) for compounds, targets, activities and mechanisms; full database dumps are downloadable.",
+    "dataFormats": [
+      "JSON",
+      "XML",
+      "SDF",
+      "SQL database dumps (PostgreSQL, MySQL, SQLite)"
+    ],
+    "updateFrequency": "Periodic releases (roughly one to two per year)",
+    "licenseOrTerms": "Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+    "redistributable": "with-conditions",
+    "privacyClassification": "public-non-personal",
+    "domainIds": [
+      "d01",
+      "d25",
+      "d19",
+      "d04"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-pubchem",
+    "name": "PubChem",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/",
+    "maintainer": "US National Library of Medicine (NLM), National Center for Biotechnology Information (NCBI)",
+    "group": "Biomedical research",
+    "description": "PubChem is an open chemistry database at the US National Institutes of Health. It is organized into Substance records (as deposited by contributors), Compound records (standardized unique structures) and BioAssay records (descriptions and results of biological screening experiments). For each compound it aggregates identifiers, computed and experimental properties, safety and hazard information, patents, literature links and bioactivity outcomes contributed by hundreds of data sources. PubChem is used for structure and similarity search, compound identifier resolution, assembling screening libraries, toxicology look-ups and as input to cheminformatics and machine-learning workflows. Because content is contributed by many depositors with differing curation standards, provenance should be checked for each data point, and inactive or inconclusive assay outcomes interpreted with care.",
+    "dataCategories": [
+      "Chemical structures and identifiers",
+      "Physicochemical properties",
+      "Bioassay results",
+      "Safety and toxicity information",
+      "Literature and patent links"
+    ],
+    "geographicCoverage": "Global",
+    "accessRequirements": "Open: no registration is required.",
+    "apiAvailable": "yes",
+    "apiNote": "PUG REST and PUG View web services provide programmatic access; bulk FTP downloads are available. Usage policies limit request rates.",
+    "dataFormats": [
+      "JSON",
+      "XML",
+      "SDF",
+      "CSV",
+      "ASN.1"
+    ],
+    "updateFrequency": "Continuous (new depositions processed daily)",
+    "licenseOrTerms": "NLM/NCBI data usage policies apply; NCBI itself places no restrictions on most molecular data, but submitters may hold rights in some records. Check the provider's terms of use. Individual depositors may assert their own licence terms",
+    "redistributable": "check-terms",
+    "privacyClassification": "public-non-personal",
+    "domainIds": [
+      "d01",
+      "d25",
+      "d19",
+      "d03"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-ensembl",
+    "name": "Ensembl",
+    "url": "https://www.ensembl.org/",
+    "maintainer": "EMBL's European Bioinformatics Institute (EMBL-EBI)",
+    "group": "Biomedical research",
+    "description": "Ensembl is a genome browser and annotation system for vertebrate genomes, with sister sites covering other taxa. It provides reference genome assemblies together with gene, transcript and protein annotation, regulatory features, comparative genomics (orthologues, gene trees and alignments) and catalogues of sequence variation with predicted consequences. Stable Ensembl gene and transcript identifiers are a common coordinate system across bioinformatics pipelines. The Variant Effect Predictor, distributed by the project, is widely used to annotate variants from sequencing studies. Ensembl supports clinical and research genomics, RNA-sequencing quantification, primer and guide design and cross-species analysis. Annotation changes between releases and genome builds, so analyses should always record the Ensembl release and assembly version used.",
+    "dataCategories": [
+      "Genome assemblies",
+      "Gene and transcript annotation",
+      "Sequence variation",
+      "Comparative genomics",
+      "Regulatory features"
+    ],
+    "geographicCoverage": "Global (multiple species)",
+    "accessRequirements": "Open: no registration is required.",
+    "apiAvailable": "yes",
+    "apiNote": "Ensembl REST API for sequence, annotation, variation and comparative data; BioMart, Perl API and FTP downloads are also available.",
+    "dataFormats": [
+      "FASTA",
+      "GTF",
+      "GFF3",
+      "VCF",
+      "JSON",
+      "MySQL dumps"
+    ],
+    "updateFrequency": "Periodic releases (several per year)",
+    "licenseOrTerms": "Ensembl states that it imposes no restrictions on access to or use of its data, while some third-party datasets it displays have their own terms. Check the provider's legal and licence pages",
+    "redistributable": "check-terms",
+    "privacyClassification": "public-non-personal",
+    "domainIds": [
+      "d02",
+      "d03",
+      "d19",
+      "d01"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-ncbi-gene",
+    "name": "NCBI Gene",
+    "url": "https://www.ncbi.nlm.nih.gov/gene/",
+    "maintainer": "US National Library of Medicine (NLM), National Center for Biotechnology Information (NCBI)",
+    "group": "Biomedical research",
+    "description": "NCBI Gene is a gene-centred database that integrates information from a wide range of species. Each record has a stable integer GeneID and brings together nomenclature and aliases, reference sequences (RefSeq), genomic location, gene type, summaries of function, Gene Ontology annotations, pathways, interactions, phenotypes, orthologues and links to literature and variation resources. It acts as an identifier hub connecting NCBI resources and external databases, so GeneIDs appear widely in annotation files, knowledge graphs and analysis pipelines. Typical uses include mapping between gene symbols and identifiers, retrieving reference sequences and assembling background knowledge for gene-set analysis. Gene symbols are ambiguous and change over time, so stable identifiers rather than symbols should be used for data integration.",
+    "dataCategories": [
+      "Gene identifiers and nomenclature",
+      "Reference sequences",
+      "Functional summaries",
+      "Cross-references to pathways, phenotypes and literature"
+    ],
+    "geographicCoverage": "Global (multiple species)",
+    "accessRequirements": "Open. An optional free NCBI API key raises E-utilities rate limits.",
+    "apiAvailable": "yes",
+    "apiNote": "NCBI E-utilities and the NCBI Datasets API and command-line tools provide programmatic access; FTP bulk files are available.",
+    "dataFormats": [
+      "XML",
+      "JSON",
+      "Tab-delimited text",
+      "ASN.1"
+    ],
+    "updateFrequency": "Daily",
+    "licenseOrTerms": "NLM/NCBI data usage policies apply; NCBI itself places no restrictions on most molecular data, but submitters may hold rights in some records. Check the provider's terms of use",
+    "redistributable": "check-terms",
+    "privacyClassification": "public-non-personal",
+    "domainIds": [
+      "d02",
+      "d03",
+      "d19",
+      "d04"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-geo",
+    "name": "Gene Expression Omnibus (GEO)",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/",
+    "maintainer": "US National Library of Medicine (NLM), National Center for Biotechnology Information (NCBI)",
+    "group": "Biomedical research",
+    "description": "The Gene Expression Omnibus (GEO) is a public repository that archives and freely distributes functional genomics data submitted by the research community. It holds microarray, bulk and single-cell RNA sequencing, epigenomic (for example ChIP-seq and methylation) and other high-throughput datasets, organized as Platform, Sample and Series records with submitter-provided metadata; raw sequencing reads are typically stored in the linked Sequence Read Archive. Many journals require deposition in GEO or a comparable archive. Researchers reuse GEO data for meta-analysis, biomarker discovery, method benchmarking and training of expression-based models. Metadata are free text of variable quality and processing pipelines differ between submissions, so re-analysis generally requires careful curation and batch-effect handling.",
+    "dataCategories": [
+      "Gene expression (microarray and RNA-seq)",
+      "Epigenomic profiles",
+      "Single-cell datasets",
+      "Sample metadata"
+    ],
+    "geographicCoverage": "Global (submitted by researchers worldwide)",
+    "accessRequirements": "Open for download. Human data submitted to GEO are expected to be consented for public release; individual-level controlled-access data are held in other archives such as dbGaP.",
+    "apiAvailable": "partial",
+    "apiNote": "GEO records can be searched and retrieved through NCBI E-utilities and downloaded by FTP; there is no dedicated analysis API.",
+    "dataFormats": [
+      "SOFT",
+      "MINiML (XML)",
+      "Series matrix text",
+      "Supplementary files in submitter formats"
+    ],
+    "updateFrequency": "Continuous",
+    "licenseOrTerms": "NLM/NCBI data usage policies apply; NCBI itself places no restrictions on most molecular data, but submitters may hold rights in some records. Check the provider's terms of use",
+    "redistributable": "check-terms",
+    "privacyClassification": "de-identified-open",
+    "domainIds": [
+      "d03",
+      "d02",
+      "d04",
+      "d01"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-pdb",
+    "name": "Protein Data Bank (RCSB PDB / wwPDB)",
+    "url": "https://www.rcsb.org/",
+    "maintainer": "Worldwide Protein Data Bank (wwPDB) partnership; RCSB PDB is the US data centre",
+    "group": "Biomedical research",
+    "description": "The Protein Data Bank (PDB) is the single global archive of experimentally determined three-dimensional structures of proteins, nucleic acids and their complexes, including complexes with small-molecule ligands. Structures are determined mainly by X-ray crystallography, cryo-electron microscopy and nuclear magnetic resonance spectroscopy, and are deposited with experimental data and validation reports. The archive is managed by the wwPDB partners, with RCSB PDB operating the US portal. PDB structures underpin structure-based drug design, docking, mechanistic biology and education, and were the training data for protein structure prediction methods. Entries vary in resolution and local quality, so validation metrics should be consulted before using atomic details, and a structure captures specific experimental conditions rather than all physiological conformations.",
+    "dataCategories": [
+      "Macromolecular 3D structures",
+      "Ligand and binding-site information",
+      "Experimental data and validation reports"
+    ],
+    "geographicCoverage": "Global",
+    "accessRequirements": "Open: no registration is required.",
+    "apiAvailable": "yes",
+    "apiNote": "RCSB PDB provides Search and Data APIs (REST and GraphQL) and file download services.",
+    "dataFormats": [
+      "PDBx/mmCIF",
+      "PDB (legacy)",
+      "BinaryCIF",
+      "JSON"
+    ],
+    "updateFrequency": "Weekly",
+    "licenseOrTerms": "PDB archive data files are made available under a CC0 1.0 Universal public domain dedication; attribution of original structure authors is requested",
+    "redistributable": "yes",
+    "privacyClassification": "public-non-personal",
+    "domainIds": [
+      "d01",
+      "d03",
+      "d04",
+      "d19"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-alphafold-db",
+    "name": "AlphaFold Protein Structure Database",
+    "url": "https://alphafold.ebi.ac.uk/",
+    "maintainer": "Google DeepMind and EMBL's European Bioinformatics Institute (EMBL-EBI)",
+    "group": "Biomedical research",
+    "description": "The AlphaFold Protein Structure Database provides open access to protein structure predictions generated with the AlphaFold deep-learning system for a very large number of UniProt sequences, including the human proteome and the proteomes of many model organisms and pathogens. Each entry includes predicted atomic coordinates, a per-residue confidence score (pLDDT) and predicted aligned error estimates indicating confidence in the relative placement of domains. The database is used to generate structural hypotheses where no experimental structure exists, to support target assessment, variant interpretation and experimental structure determination. Predictions are computational models, not experimental observations: low-confidence regions may be disordered or wrong, and most entries are single chains without ligands, partners or alternative conformations.",
+    "dataCategories": [
+      "Predicted protein 3D structures",
+      "Per-residue confidence scores",
+      "Predicted aligned error"
+    ],
+    "geographicCoverage": "Global (many species)",
+    "accessRequirements": "Open: no registration is required.",
+    "apiAvailable": "yes",
+    "apiNote": "An API and bulk downloads are provided for retrieving predictions by UniProt accession.",
+    "dataFormats": [
+      "PDB",
+      "mmCIF",
+      "JSON"
+    ],
+    "updateFrequency": null,
+    "licenseOrTerms": "Creative Commons Attribution 4.0 International (CC BY 4.0), as stated by the provider; check the database's terms for the current licence",
+    "redistributable": "with-conditions",
+    "privacyClassification": "public-non-personal",
+    "domainIds": [
+      "d01",
+      "d03",
+      "d04",
+      "d02"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-reactome",
+    "name": "Reactome",
+    "url": "https://reactome.org/",
+    "maintainer": "Reactome project (a collaboration including the Ontario Institute for Cancer Research, EMBL-EBI, NYU Langone Health and Oregon Health & Science University)",
+    "group": "Biomedical research",
+    "description": "Reactome is an open, manually curated and peer-reviewed knowledgebase of biological pathways. It describes human biology as a network of reactions, in which molecules such as proteins, complexes, nucleic acids and small molecules participate as inputs, outputs, catalysts and regulators, organized hierarchically into pathways covering metabolism, signalling, immune function, cell cycle, disease processes and more. Each reaction is supported by literature citations, and orthology-based inference projects human pathways onto other species. Reactome offers pathway browsing, over-representation and expression analysis tools, and is a common backbone for pathway enrichment, systems biology models and knowledge graphs. Curated pathways are a simplified consensus view; coverage is incomplete and reflects the published, well-studied portion of biology.",
+    "dataCategories": [
+      "Curated pathways and reactions",
+      "Molecular participants and complexes",
+      "Literature evidence",
+      "Pathway analysis results"
+    ],
+    "geographicCoverage": "Global (human-centred, with inferred pathways for other species)",
+    "accessRequirements": "Open: no registration is required.",
+    "apiAvailable": "yes",
+    "apiNote": "Content Service and Analysis Service REST APIs; a downloadable graph database and standard exchange files are also offered.",
+    "dataFormats": [
+      "BioPAX",
+      "SBML",
+      "SBGN",
+      "JSON",
+      "Neo4j graph database dump",
+      "Tab-delimited text"
+    ],
+    "updateFrequency": "Periodic releases (roughly quarterly)",
+    "licenseOrTerms": "Reactome states that its data are available under CC0 1.0, with some materials such as illustrations under CC BY 4.0; check the provider's licence page",
+    "redistributable": "check-terms",
+    "privacyClassification": "public-non-personal",
+    "domainIds": [
+      "d04",
+      "d03",
+      "d01",
+      "d19"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-string",
+    "name": "STRING",
+    "url": "https://string-db.org/",
+    "maintainer": "STRING Consortium (including the SIB Swiss Institute of Bioinformatics, the Novo Nordisk Foundation Center for Protein Research at the University of Copenhagen and EMBL)",
+    "group": "Biomedical research",
+    "description": "STRING is a database of known and predicted protein-protein associations covering a large number of organisms. Associations include both direct physical interactions and indirect functional associations, and are derived from several evidence channels: curated pathway and complex databases, experimental interaction data, co-expression, genomic context (such as gene neighbourhood and co-occurrence), and automated text mining. Each association receives per-channel and combined confidence scores, which allows users to threshold networks by reliability. STRING is widely used to build interaction networks for gene lists, perform functional enrichment, and supply edges for network propagation, disease-module detection and graph machine learning. A high combined score indicates a likely functional association, not necessarily a physical or causal interaction, and text-mined links can reflect study bias.",
+    "dataCategories": [
+      "Protein-protein association networks",
+      "Evidence-channel confidence scores",
+      "Functional enrichment annotations"
+    ],
+    "geographicCoverage": "Global (many organisms)",
+    "accessRequirements": "Open: no registration is required for standard use.",
+    "apiAvailable": "yes",
+    "apiNote": "A REST API supports identifier mapping, network retrieval and enrichment; full network files can be downloaded.",
+    "dataFormats": [
+      "TSV",
+      "JSON",
+      "XML",
+      "PSI-MI TAB",
+      "Network images"
+    ],
+    "updateFrequency": "Periodic major versions (roughly every one to two years)",
+    "licenseOrTerms": "Creative Commons Attribution 4.0 International (CC BY 4.0), as stated by the provider; check the download page for current terms",
+    "redistributable": "with-conditions",
+    "privacyClassification": "public-non-personal",
+    "domainIds": [
+      "d04",
+      "d03",
+      "d01",
+      "d19"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-human-protein-atlas",
+    "name": "Human Protein Atlas",
+    "url": "https://www.proteinatlas.org/",
+    "maintainer": "Human Protein Atlas consortium (Sweden; including KTH Royal Institute of Technology, Uppsala University and SciLifeLab)",
+    "group": "Biomedical research",
+    "description": "The Human Protein Atlas (HPA) is a Swedish-based programme that maps human proteins in cells, tissues and organs by integrating antibody-based imaging, transcriptomics, mass spectrometry-based proteomics and systems biology. Its sections describe protein and RNA expression across normal tissues, the brain, immune and blood cells, single cell types, subcellular locations within cells, cancer tissue with associations to patient survival, and proteins detected in blood. Millions of annotated microscopy images are available alongside expression summaries. HPA is used to assess where a candidate drug target or biomarker is expressed, to anticipate on-target tissue liabilities, and to provide labelled images for computer-vision research. Antibody-based data depend on antibody specificity, so the reliability scores reported for each protein should be considered.",
+    "dataCategories": [
+      "Tissue and cell-type expression (RNA and protein)",
+      "Subcellular localization",
+      "Immunohistochemistry and immunofluorescence images",
+      "Cancer expression and prognostic associations"
+    ],
+    "geographicCoverage": "Global resource (human samples)",
+    "accessRequirements": "Open: no registration is required.",
+    "apiAvailable": "partial",
+    "apiNote": "Data can be retrieved programmatically through documented download URLs and per-gene export formats; there is no full query API comparable to a REST service.",
+    "dataFormats": [
+      "TSV",
+      "XML",
+      "JSON",
+      "RDF",
+      "Image files"
+    ],
+    "updateFrequency": "Periodic versions (roughly annual)",
+    "licenseOrTerms": "The provider releases the atlas under a Creative Commons Attribution-ShareAlike licence; check the provider's licence page for the current version and citation requirements",
+    "redistributable": "with-conditions",
+    "privacyClassification": "de-identified-open",
+    "domainIds": [
+      "d03",
+      "d01",
+      "d06",
+      "d04"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-human-cell-atlas",
+    "name": "Human Cell Atlas",
+    "url": "https://www.humancellatlas.org/",
+    "maintainer": "Human Cell Atlas consortium (international research collaboration)",
+    "group": "Biomedical research",
+    "description": "The Human Cell Atlas (HCA) is an international research consortium whose aim is to create comprehensive reference maps of all human cell types, as a basis for understanding health and diagnosing, monitoring and treating disease. Member laboratories profile tissues and organs with single-cell and spatial genomics methods, and contribute datasets to the HCA Data Portal, where raw sequencing data, processed expression matrices and standardized metadata can be explored and downloaded. Organ-focused biological networks are assembling integrated atlases. Reference atlases are used to annotate cell types in new datasets, locate where disease genes and drug targets are expressed, and train single-cell foundation models. The atlas is a work in progress: tissue coverage, donor ancestry and developmental stages are unevenly represented.",
+    "dataCategories": [
+      "Single-cell and single-nucleus transcriptomics",
+      "Spatial genomics",
+      "Cell-type annotations",
+      "Donor and specimen metadata"
+    ],
+    "geographicCoverage": "Global (donors and laboratories from multiple countries)",
+    "accessRequirements": "Mostly open through the HCA Data Portal. Some datasets are managed access and require an application to a data access committee because of donor consent conditions.",
+    "apiAvailable": "partial",
+    "apiNote": "The HCA Data Portal offers programmatic access to its data catalogue and file downloads; check the portal documentation for current interfaces.",
+    "dataFormats": [
+      "FASTQ",
+      "BAM",
+      "Loom",
+      "h5ad (AnnData)",
+      "Metadata as JSON/TSV"
+    ],
+    "updateFrequency": null,
+    "licenseOrTerms": "Terms vary by dataset; the consortium promotes open release, but check the portal's data use terms and each project's access conditions",
+    "redistributable": "check-terms",
+    "privacyClassification": "de-identified-open",
+    "domainIds": [
+      "d03",
+      "d02",
+      "d04",
+      "d01"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-hpo",
+    "name": "Human Phenotype Ontology",
+    "url": "https://hpo.jax.org/",
+    "maintainer": "Human Phenotype Ontology project, part of the Monarch Initiative (hosted at The Jackson Laboratory)",
+    "group": "Biomedical research",
+    "description": "The Human Phenotype Ontology (HPO) is a standardized vocabulary of phenotypic abnormalities encountered in human disease. Each term describes a clinical abnormality, such as an atrial septal defect, and terms are arranged in a hierarchy that supports computational reasoning from specific to general findings. The project also distributes annotations that link HPO terms to rare and common diseases and to genes. HPO is used for deep phenotyping in clinical genetics, for phenotype-driven prioritization of candidate variants in exome and genome analysis, for patient matching across registries, and as a component of data-exchange formats such as the GA4GH Phenopacket schema. Annotation completeness differs between diseases, and encoding free-text clinical observations as HPO terms requires trained judgement.",
+    "dataCategories": [
+      "Phenotype terms and hierarchy",
+      "Disease-phenotype annotations",
+      "Gene-phenotype associations"
+    ],
+    "geographicCoverage": "Global",
+    "accessRequirements": "Open download; use is subject to the HPO licence terms.",
+    "apiAvailable": "partial",
+    "apiNote": "Ontology and annotation files are downloadable, and the ontology can be queried through third-party ontology services such as the EMBL-EBI Ontology Lookup Service; check the HPO site for its own current web services.",
+    "dataFormats": [
+      "OBO",
+      "OWL",
+      "JSON",
+      "Tab-delimited annotation files"
+    ],
+    "updateFrequency": "Periodic releases (several per year)",
+    "licenseOrTerms": "HPO-specific licence: free to use with attribution and version citation, with conditions on modification and derivative works. Check the provider's licence page",
+    "redistributable": "with-conditions",
+    "privacyClassification": "documentation",
+    "domainIds": [
+      "d02",
+      "d19",
+      "d06",
+      "d07",
+      "d09"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-mondo",
+    "name": "Mondo Disease Ontology",
+    "url": "https://mondo.monarchinitiative.org/",
+    "maintainer": "Monarch Initiative",
+    "group": "Biomedical research",
+    "description": "The Mondo Disease Ontology (Mondo) is a semi-automatically constructed ontology that harmonizes disease definitions across many existing resources. Different terminologies, including OMIM, Orphanet, the Disease Ontology, NCI Thesaurus and others, describe overlapping diseases with different identifiers and granularity; Mondo provides a single coherent hierarchy with precise, curated mappings that state whether a Mondo class is exactly equivalent to, or merely related to, an external term. This makes it possible to merge disease-level data from genetics, clinical and drug resources without silently conflating distinct conditions. Mondo is used by rare-disease programmes, gene curation efforts and biomedical knowledge graphs as a disease identifier backbone. It is a research and data-integration ontology, not a billing or statistical classification such as ICD.",
+    "dataCategories": [
+      "Disease terms and hierarchy",
+      "Cross-terminology mappings",
+      "Disease definitions and synonyms"
+    ],
+    "geographicCoverage": "Global",
+    "accessRequirements": "Open: freely downloadable without registration.",
+    "apiAvailable": "partial",
+    "apiNote": "Distributed as ontology files via GitHub and OBO Foundry; queryable through third-party ontology services such as the EMBL-EBI Ontology Lookup Service.",
+    "dataFormats": [
+      "OWL",
+      "OBO",
+      "JSON"
+    ],
+    "updateFrequency": "Periodic releases (approximately monthly)",
+    "licenseOrTerms": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+    "redistributable": "with-conditions",
+    "privacyClassification": "documentation",
+    "domainIds": [
+      "d19",
+      "d02",
+      "d04",
+      "d06",
+      "d18"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-gene-ontology",
+    "name": "Gene Ontology",
+    "url": "https://geneontology.org/",
+    "maintainer": "Gene Ontology Consortium",
+    "group": "Biomedical research",
+    "description": "The Gene Ontology (GO) resource provides a structured, computable representation of gene function. The ontology itself defines terms in three aspects: molecular function (the activities of gene products), biological process (the larger programmes those activities contribute to) and cellular component (where gene products act). GO annotations then link specific gene products from many species to these terms, each with an evidence code and a supporting reference indicating whether the statement rests on experiment, phylogenetic inference or automated prediction. GO is the standard basis for gene-set enrichment analysis of omics experiments, for functional prediction benchmarks and for functional edges in knowledge graphs. Annotations are incomplete and biased toward well-studied genes, which affects the interpretation of enrichment results.",
+    "dataCategories": [
+      "Ontology of molecular functions, biological processes and cellular components",
+      "Gene product annotations with evidence codes"
+    ],
+    "geographicCoverage": "Global (many species)",
+    "accessRequirements": "Open: no registration is required.",
+    "apiAvailable": "yes",
+    "apiNote": "A GO API and browser tools (such as AmiGO) are provided, together with bulk ontology and annotation downloads.",
+    "dataFormats": [
+      "OBO",
+      "OWL",
+      "JSON",
+      "GAF",
+      "GPAD/GPI"
+    ],
+    "updateFrequency": "Periodic releases (approximately monthly)",
+    "licenseOrTerms": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+    "redistributable": "with-conditions",
+    "privacyClassification": "documentation",
+    "domainIds": [
+      "d03",
+      "d04",
+      "d19",
+      "d02"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-clinvar",
+    "name": "ClinVar",
+    "url": "https://www.ncbi.nlm.nih.gov/clinvar/",
+    "maintainer": "US National Library of Medicine (NLM), National Center for Biotechnology Information (NCBI)",
+    "group": "Biomedical research",
+    "description": "ClinVar is a freely accessible public archive of reports on the relationships between human genetic variants and conditions, with supporting evidence. Clinical testing laboratories, research groups, expert panels and other submitters deposit their classifications of variants, for example pathogenic, likely pathogenic, uncertain significance, likely benign or benign for germline variants, together with the condition, the assertion criteria and, where provided, evidence summaries. ClinVar aggregates submissions for the same variant, assigns a review status reflecting the level of supporting review, and makes conflicts between submitters visible. It is used in clinical variant interpretation, laboratory quality improvement and as labelled data for variant-effect predictors. ClinVar archives submitter assertions and does not itself adjudicate them; it is not intended for direct diagnostic use without professional review.",
+    "dataCategories": [
+      "Variant-condition classifications",
+      "Submitter evidence and assertion criteria",
+      "Review status and conflicts"
+    ],
+    "geographicCoverage": "Global (submitters from many countries)",
+    "accessRequirements": "Open. An optional free NCBI API key raises E-utilities rate limits.",
+    "apiAvailable": "yes",
+    "apiNote": "NCBI E-utilities for search and retrieval; full releases are downloadable by FTP.",
+    "dataFormats": [
+      "XML",
+      "VCF",
+      "Tab-delimited text"
+    ],
+    "updateFrequency": "Weekly website updates with monthly archived releases",
+    "licenseOrTerms": "NLM/NCBI data usage policies apply; NCBI itself places no restrictions on most molecular data, but submitters may hold rights in some records. Check the provider's terms of use",
+    "redistributable": "check-terms",
+    "privacyClassification": "public-aggregate",
+    "domainIds": [
+      "d02",
+      "d06",
+      "d07",
+      "d19"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-gnomad",
+    "name": "gnomAD",
+    "url": "https://gnomad.broadinstitute.org/",
+    "maintainer": "Genome Aggregation Database consortium, coordinated at the Broad Institute",
+    "group": "Biomedical research",
+    "description": "The Genome Aggregation Database (gnomAD) aggregates and harmonizes exome and genome sequencing data from a wide range of large-scale sequencing projects and releases summary statistics for the scientific community. For each variant it reports allele counts and frequencies overall and within genetic ancestry groups, quality metrics and functional annotations; gene-level constraint metrics estimate how intolerant each gene is to loss-of-function and other variant classes. gnomAD is a core reference in clinical genomics, where a variant that is common in the general population is unlikely to cause a severe early-onset Mendelian disorder. Only aggregate data are released, not individual genotypes. Ancestry groups are unevenly represented, and the cohort is not a healthy-control set, since it includes participants from disease-focused studies.",
+    "dataCategories": [
+      "Variant allele frequencies",
+      "Genetic ancestry group frequencies",
+      "Gene constraint metrics",
+      "Structural and copy-number variants"
+    ],
+    "geographicCoverage": "Global (aggregated from international studies; ancestry representation is uneven)",
+    "accessRequirements": "Open: browser and summary downloads are available without registration.",
+    "apiAvailable": "partial",
+    "apiNote": "The gnomAD browser is backed by a GraphQL API that can be queried directly, though it is intended primarily for the browser; bulk files are hosted on public cloud storage.",
+    "dataFormats": [
+      "VCF",
+      "Hail Table",
+      "TSV"
+    ],
+    "updateFrequency": "Periodic major and minor releases",
+    "licenseOrTerms": "The provider states that gnomAD summary data are released for the benefit of the wider community without restriction on use; check the gnomAD terms and policies page for current terms",
+    "redistributable": "check-terms",
+    "privacyClassification": "public-aggregate",
+    "domainIds": [
+      "d02",
+      "d06",
+      "d03",
+      "d19"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-gdc-tcga",
+    "name": "NCI Genomic Data Commons (TCGA)",
+    "url": "https://portal.gdc.cancer.gov/",
+    "maintainer": "US National Cancer Institute (NCI), National Institutes of Health",
+    "group": "Biomedical research",
+    "description": "The NCI Genomic Data Commons (GDC) is a data-sharing platform that stores, harmonizes and distributes cancer genomic and clinical data from NCI-supported programmes. Its best-known collection is The Cancer Genome Atlas (TCGA), a landmark programme that molecularly characterized thousands of primary tumours and matched normal samples across dozens of cancer types; other programmes such as TARGET (paediatric cancers) and CPTAC are also hosted. Data types include somatic mutations, copy number, gene expression, DNA methylation, clinical and biospecimen data and diagnostic slide images, reprocessed through uniform pipelines against a common reference genome. The GDC is used in cancer biology, biomarker discovery, survival modelling and computational pathology. Open-access data are de-identified summaries; individual-level sequence data are controlled.",
+    "dataCategories": [
+      "Somatic mutations and copy number",
+      "Gene expression and methylation",
+      "Clinical and biospecimen data",
+      "Pathology slide images"
+    ],
+    "geographicCoverage": "Primarily United States (with international contributing sites)",
+    "accessRequirements": "Two tiers. Open-access data need no registration. Controlled-access data (for example aligned reads and germline variants) require an eRA Commons account and approved dbGaP authorization under a data use certification.",
+    "apiAvailable": "yes",
+    "apiNote": "The GDC REST API supports search, metadata retrieval and download; the GDC Data Transfer Tool handles large files.",
+    "dataFormats": [
+      "BAM",
+      "VCF",
+      "MAF",
+      "TSV",
+      "JSON",
+      "SVS (slide images)"
+    ],
+    "updateFrequency": "Periodic data releases",
+    "licenseOrTerms": "NIH Genomic Data Sharing Policy and GDC data access policies apply; open-access data may be used subject to those policies, controlled data under the dbGaP data use certification. Check the provider's terms of use",
+    "redistributable": "check-terms",
+    "privacyClassification": "de-identified-controlled-access",
+    "domainIds": [
+      "d02",
+      "d03",
+      "d06",
+      "d09",
+      "d01"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-umls",
+    "name": "UMLS",
+    "url": "https://www.nlm.nih.gov/research/umls/index.html",
+    "maintainer": "US National Library of Medicine (NLM)",
+    "group": "Biomedical research",
+    "description": "The Unified Medical Language System (UMLS) is a set of files and software from the US National Library of Medicine that brings together many health and biomedical vocabularies to enable interoperability between computer systems. Its three knowledge sources are the Metathesaurus, which groups synonymous terms from source vocabularies (such as SNOMED CT, ICD-10-CM, LOINC, RxNorm and MeSH) under concept unique identifiers; the Semantic Network, which assigns broad semantic types and relationships; and the SPECIALIST Lexicon and lexical tools for natural language processing. UMLS is used for terminology mapping, clinical concept extraction, entity linking and knowledge-graph construction. Synonymy in the Metathesaurus is editorially asserted and is not a guarantee that two codes are interchangeable for clinical or billing purposes.",
+    "dataCategories": [
+      "Biomedical concepts and synonyms",
+      "Cross-vocabulary mappings",
+      "Semantic types and relationships",
+      "Lexical resources"
+    ],
+    "geographicCoverage": "Global (many source vocabularies; some content is US-specific)",
+    "accessRequirements": "Licence required: users must create a UMLS Terminology Services (UTS) account and accept the UMLS Metathesaurus License Agreement, which is free of charge. Some source vocabularies carry additional restrictions that depend on the user's country and intended use, and licensees submit a brief annual usage report.",
+    "apiAvailable": "yes",
+    "apiNote": "The UTS REST API provides search and retrieval of concepts and source content for licensed users with an API key.",
+    "dataFormats": [
+      "Rich Release Format (RRF)",
+      "JSON",
+      "MySQL/Oracle load scripts"
+    ],
+    "updateFrequency": "Twice yearly",
+    "licenseOrTerms": "UMLS Metathesaurus License Agreement; source vocabularies (for example SNOMED CT and CPT) retain their own copyright and additional licence conditions. Redistribution of Metathesaurus content is restricted to licensees under the agreement",
+    "redistributable": "no",
+    "privacyClassification": "documentation",
+    "domainIds": [
+      "d19",
+      "d17",
+      "d16",
+      "d08",
+      "d18"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-synthea",
+    "name": "Synthea",
+    "url": "https://synthetichealth.github.io/synthea/",
+    "maintainer": "The MITRE Corporation (open-source project)",
+    "group": "Healthcare engineering",
+    "description": "Synthea is an open-source synthetic patient generator that models the medical history of artificial patients from birth to death. Its generic module framework encodes disease progression and care pathways as state machines informed by published clinical guidelines and public statistics, and demographic inputs are drawn from census-style data so that generated populations resemble a chosen region. Outputs are complete longitudinal records, including encounters, conditions, medications, observations, procedures, immunizations and claims. Because the records describe no real person, they can be shared freely for software development, interoperability testing, education, hackathons and demonstrations of FHIR applications. Synthea data are realistic in structure but not a statistically faithful substitute for real-world data: they should not be used to draw clinical or epidemiological conclusions.",
+    "dataCategories": [
+      "Synthetic longitudinal patient records",
+      "Synthetic encounters, medications and observations",
+      "Synthetic claims"
+    ],
+    "geographicCoverage": "Configurable; default demographic models are based on United States geographies",
+    "accessRequirements": "Open: the software and sample datasets are freely downloadable; users can generate their own populations locally.",
+    "apiAvailable": "no",
+    "apiNote": "Synthea is a locally run generator rather than a hosted service; data are produced as files.",
+    "dataFormats": [
+      "HL7 FHIR (R4 and other versions)",
+      "C-CDA",
+      "CSV"
+    ],
+    "updateFrequency": null,
+    "licenseOrTerms": "Software is released under the Apache License 2.0; generated data describe no real individuals. Check the project repository for the terms applied to pre-generated sample datasets",
+    "redistributable": "check-terms",
+    "privacyClassification": "synthetic",
+    "domainIds": [
+      "d16",
+      "d17",
+      "d18",
+      "d07",
+      "d15"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-hl7-fhir-docs",
+    "name": "HL7 FHIR specification",
+    "url": "https://hl7.org/fhir/",
+    "maintainer": "Health Level Seven International (HL7)",
+    "group": "Healthcare engineering",
+    "description": "The HL7 Fast Healthcare Interoperability Resources (FHIR) specification is the normative documentation for the FHIR standard for exchanging health care information electronically. It defines modular resources such as Patient, Observation, Condition, MedicationRequest and Claim, their data elements and data types, a RESTful application programming interface, search parameters, terminology binding, profiling and extension mechanisms, and messaging and document paradigms. The site publishes each release (for example R4, R4B and R5) with machine-readable definitions, examples, schemas and validation artefacts; implementation guides such as US Core build on it. Engineers use the specification as the authoritative reference when building or testing FHIR servers, clients and mappings. It is documentation and example material, not a dataset of patient records, and maturity varies by resource.",
+    "dataCategories": [
+      "Resource definitions and data types",
+      "API and search specification",
+      "Example resources and schemas",
+      "Terminology value sets"
+    ],
+    "geographicCoverage": "International standard (national profiles are published separately)",
+    "accessRequirements": "Open: freely readable and downloadable without registration.",
+    "apiAvailable": "no",
+    "apiNote": "The specification is documentation with downloadable machine-readable definitions; it is not itself a data API. Public test servers are operated separately by third parties.",
+    "dataFormats": [
+      "HTML",
+      "JSON",
+      "XML",
+      "RDF (Turtle)",
+      "NPM packages of definitions"
+    ],
+    "updateFrequency": "New major releases every few years, with interim ballots and technical corrections",
+    "licenseOrTerms": "The FHIR specification is published under a Creative Commons CC0 public domain dedication; FHIR is a registered trademark of HL7, and externally referenced terminologies carry their own licences",
+    "redistributable": "yes",
+    "privacyClassification": "documentation",
+    "domainIds": [
+      "d17",
+      "d16",
+      "d18",
+      "d20",
+      "d07"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-ohdsi",
+    "name": "OHDSI resources",
+    "url": "https://www.ohdsi.org/",
+    "maintainer": "Observational Health Data Sciences and Informatics (OHDSI) collaborative",
+    "group": "Healthcare engineering",
+    "description": "Observational Health Data Sciences and Informatics (OHDSI) is an international, open-science collaborative that develops methods and open-source software for generating evidence from observational health data standardized to the OMOP Common Data Model. Its resources include the ATHENA service for downloading standardized vocabularies, the ATLAS web application for cohort definition and characterization, the HADES collection of R packages for population-level effect estimation and patient-level prediction, data quality tools, the Book of OHDSI and community study protocols. OHDSI operates as a distributed research network: analysis code is shared and executed locally at each data partner, and only aggregate results are returned. OHDSI provides tools and conventions rather than a central patient database; access to any underlying patient data remains with each institution.",
+    "dataCategories": [
+      "Open-source analytics software",
+      "Standardized vocabularies",
+      "Study protocols and methods documentation",
+      "Synthetic and demonstration datasets"
+    ],
+    "geographicCoverage": "International collaborative",
+    "accessRequirements": "Open for software and documentation. Vocabulary downloads from ATHENA require a free account, and some vocabularies (for example CPT) require the user to hold a separate licence.",
+    "apiAvailable": "partial",
+    "apiNote": "OHDSI tools expose their own interfaces (for example the WebAPI behind ATLAS) for locally deployed instances; there is no central API to patient data.",
+    "dataFormats": [
+      "R packages",
+      "SQL",
+      "CSV vocabulary files",
+      "JSON cohort definitions"
+    ],
+    "updateFrequency": null,
+    "licenseOrTerms": "OHDSI software is open source, generally under the Apache License 2.0; vocabularies distributed through ATHENA retain their source licences. Check each repository and vocabulary for its terms",
+    "redistributable": "check-terms",
+    "privacyClassification": "documentation",
+    "domainIds": [
+      "d18",
+      "d05",
+      "d19",
+      "d26",
+      "d16"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-omop-cdm-docs",
+    "name": "OMOP Common Data Model documentation",
+    "url": "https://ohdsi.github.io/CommonDataModel/",
+    "maintainer": "Observational Health Data Sciences and Informatics (OHDSI) collaborative, CDM Working Group",
+    "group": "Healthcare engineering",
+    "description": "The OMOP Common Data Model (CDM) documentation is the reference specification for the person-centric relational data model used across the OHDSI community. It defines the standardized clinical data tables (such as PERSON, VISIT_OCCURRENCE, CONDITION_OCCURRENCE, DRUG_EXPOSURE, MEASUREMENT and OBSERVATION), health system and health economics tables, derived era tables and the standardized vocabulary tables, with field-level conventions describing how source data should be transformed. The site also provides data definition language scripts for several database platforms and guidance on extract-transform-load design. Data engineers use it to convert electronic health record and claims data into a common structure so that the same analytic code can run across institutions. It is documentation, not data; conformance to the model does not by itself guarantee data quality.",
+    "dataCategories": [
+      "Data model table and field specifications",
+      "Vocabulary conventions",
+      "Database DDL scripts",
+      "ETL guidance"
+    ],
+    "geographicCoverage": "International (used by data partners in many countries)",
+    "accessRequirements": "Open: freely readable without registration.",
+    "apiAvailable": "no",
+    "apiNote": "Documentation and scripts are published as a website and GitHub repository rather than through a data API.",
+    "dataFormats": [
+      "HTML",
+      "SQL DDL",
+      "CSV specification files"
+    ],
+    "updateFrequency": "Updated with each CDM version and periodic documentation revisions",
+    "licenseOrTerms": "Open-source documentation and scripts published by OHDSI; check the GitHub repository for the applicable licence",
+    "redistributable": "check-terms",
+    "privacyClassification": "documentation",
+    "domainIds": [
+      "d18",
+      "d16",
+      "d05",
+      "d19",
+      "d17"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-fda-ai-device-list",
+    "name": "FDA AI-enabled medical device list",
+    "url": "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices",
+    "maintainer": "US Food and Drug Administration (FDA), Center for Devices and Radiological Health",
+    "group": "Healthcare engineering",
+    "description": "The FDA publishes a public list of medical devices that incorporate artificial intelligence and that have been authorized for marketing in the United States through the 510(k), De Novo or premarket approval pathways. For each device the list gives the submission number, device and company name, the reviewing medical specialty panel, the product code and the decision date, with links to the public decision summaries in FDA databases. The list is used to study trends in AI-enabled device authorization, the distribution across specialties (radiology accounts for the largest share) and regulatory precedents for new products. FDA describes the list as a transparency resource that is not exhaustive: it is compiled from information in public summaries, and inclusion says nothing about a device's reimbursement, adoption or real-world clinical performance.",
+    "dataCategories": [
+      "Authorized AI-enabled devices",
+      "Submission numbers and regulatory pathway",
+      "Specialty panel and product codes",
+      "Decision dates"
+    ],
+    "geographicCoverage": "United States",
+    "accessRequirements": "Open: no registration is required.",
+    "apiAvailable": "no",
+    "apiNote": "The list is published as a web table with a downloadable file; related device records can be queried through openFDA device endpoints.",
+    "dataFormats": [
+      "HTML table",
+      "Excel/CSV download"
+    ],
+    "updateFrequency": "Periodic (updated by FDA at intervals, not on a fixed public schedule)",
+    "licenseOrTerms": "US federal government data, generally not subject to copyright in the United States; check the provider's terms of use and any dataset-specific notices",
+    "redistributable": "check-terms",
+    "privacyClassification": "public-non-personal",
+    "domainIds": [
+      "d11",
+      "d30",
+      "d06",
+      "d07",
+      "d12"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-fda-device-databases",
+    "name": "FDA device databases (510(k), PMA, MAUDE, GUDID)",
+    "url": "https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/medical-device-databases",
+    "maintainer": "US Food and Drug Administration (FDA), Center for Devices and Radiological Health; AccessGUDID is hosted with the National Library of Medicine",
+    "group": "Healthcare engineering",
+    "description": "FDA maintains several public databases covering the medical device life cycle in the United States. The 510(k) Premarket Notification and Premarket Approval (PMA) databases record marketing clearances and approvals with decision summaries. The Manufacturer and User Facility Device Experience (MAUDE) database contains medical device reports of suspected device-associated deaths, serious injuries and malfunctions. The Global Unique Device Identification Database (GUDID) holds device identification attributes submitted by labelers under the unique device identification system. Other databases cover product classification, establishment registration and listing, and recalls. They are used for predicate research, post-market surveillance, supply-chain master data and competitive intelligence. MAUDE reports are passive surveillance data: they may be incomplete, inaccurate or unverified and cannot establish event rates or causation.",
+    "dataCategories": [
+      "Premarket clearances and approvals",
+      "Adverse event (medical device) reports",
+      "Unique device identifiers",
+      "Product classification",
+      "Recalls and establishment registrations"
+    ],
+    "geographicCoverage": "United States",
+    "accessRequirements": "Open: no registration is required for searching or downloading public releases.",
+    "apiAvailable": "partial",
+    "apiNote": "Many of these datasets are exposed through openFDA device endpoints, and AccessGUDID offers its own lookup API and downloads; the FDA web search interfaces themselves are not APIs.",
+    "dataFormats": [
+      "HTML search results",
+      "Delimited text downloads",
+      "JSON (via openFDA)",
+      "XML (GUDID releases)"
+    ],
+    "updateFrequency": "Varies by database (weekly to monthly)",
+    "licenseOrTerms": "US federal government data, generally not subject to copyright in the United States; check the provider's terms of use and any dataset-specific notices",
+    "redistributable": "check-terms",
+    "privacyClassification": "de-identified-open",
+    "domainIds": [
+      "d11",
+      "d30",
+      "d12",
+      "d22",
+      "d13"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-fda-drug-databases",
+    "name": "FDA drug databases (Drugs@FDA, Orange Book, NDC, FAERS)",
+    "url": "https://www.fda.gov/drugs/drug-approvals-and-databases",
+    "maintainer": "US Food and Drug Administration (FDA), Center for Drug Evaluation and Research",
+    "group": "Healthcare engineering",
+    "description": "FDA publishes a family of drug databases for the United States. Drugs@FDA lists approved human drug and biological products with approval histories, labels and review documents. The Orange Book (Approved Drug Products with Therapeutic Equivalence Evaluations) identifies approved products, therapeutic equivalence codes used in generic substitution, and associated patent and exclusivity information. The National Drug Code (NDC) Directory lists marketed products with their labeler, product and package codes. The FDA Adverse Event Reporting System (FAERS) holds spontaneous adverse event and medication error reports used in post-marketing safety surveillance. These resources support pharmacy systems, formulary and generic-entry analysis, regulatory intelligence and pharmacovigilance. FAERS reports are unverified and subject to reporting biases, so they cannot be used to compute incidence or prove causation.",
+    "dataCategories": [
+      "Drug approvals and labels",
+      "Therapeutic equivalence, patents and exclusivity",
+      "National Drug Codes",
+      "Adverse event reports"
+    ],
+    "geographicCoverage": "United States (FAERS includes foreign reports)",
+    "accessRequirements": "Open: no registration is required for public search tools and downloadable files.",
+    "apiAvailable": "partial",
+    "apiNote": "Several of these datasets are exposed through openFDA drug endpoints; the source systems mainly provide web search and downloadable data files, and FAERS has a public dashboard.",
+    "dataFormats": [
+      "Delimited text downloads",
+      "Excel",
+      "XML/ASCII quarterly extracts (FAERS)",
+      "JSON (via openFDA)"
+    ],
+    "updateFrequency": "Varies by database (daily to quarterly)",
+    "licenseOrTerms": "US federal government data, generally not subject to copyright in the United States; check the provider's terms of use and any dataset-specific notices",
+    "redistributable": "check-terms",
+    "privacyClassification": "de-identified-open",
+    "domainIds": [
+      "d25",
+      "d30",
+      "d01",
+      "d05",
+      "d22"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-mimic-iv",
+    "name": "MIMIC-IV",
+    "url": "https://physionet.org/content/mimiciv/",
+    "maintainer": "MIT Laboratory for Computational Physiology, with Beth Israel Deaconess Medical Center; distributed via PhysioNet",
+    "group": "Healthcare engineering",
+    "description": "MIMIC-IV (Medical Information Mart for Intensive Care) is a large, de-identified electronic health record dataset describing patients admitted to the emergency department or an intensive care unit at Beth Israel Deaconess Medical Center in Boston, Massachusetts. It is organized into modules covering hospital-wide data (admissions, diagnoses, procedures, laboratory results, medication orders and administration) and intensive care data (charted vital signs, fluid inputs and outputs, and procedures), with linked modules for emergency department stays, chest X-rays and clinical notes released separately. Dates are shifted and identifiers removed. MIMIC is among the most widely used resources for critical care research, clinical prediction modelling and reproducible machine-learning benchmarks. It reflects a single academic centre in one country, which limits generalizability.",
+    "dataCategories": [
+      "ICU and hospital electronic health records",
+      "Laboratory results and vital signs",
+      "Medication orders and administration",
+      "Diagnoses and procedures"
+    ],
+    "geographicCoverage": "United States (single academic medical centre in Boston, Massachusetts)",
+    "accessRequirements": "Credentialed access: users must become credentialed PhysioNet users, complete required human-subjects research training (CITI 'Data or Specimens Only Research') and sign the data use agreement for the project before downloading.",
+    "apiAvailable": "no",
+    "apiNote": "Data are distributed as downloadable files; credentialed users can also access the data through cloud platforms. There is no public query API.",
+    "dataFormats": [
+      "Compressed CSV",
+      "Cloud database tables (for example BigQuery)"
+    ],
+    "updateFrequency": "Periodic versioned releases",
+    "licenseOrTerms": "PhysioNet Credentialed Health Data License and data use agreement; sharing the data with others and attempting re-identification are prohibited",
+    "redistributable": "no",
+    "privacyClassification": "de-identified-controlled-access",
+    "domainIds": [
+      "d14",
+      "d07",
+      "d16",
+      "d18",
+      "d06"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-physionet",
+    "name": "PhysioNet",
+    "url": "https://physionet.org/",
+    "maintainer": "MIT Laboratory for Computational Physiology",
+    "group": "Healthcare engineering",
+    "description": "PhysioNet is a repository of freely available medical research data, managed by the MIT Laboratory for Computational Physiology and long supported by the US National Institutes of Health. It hosts recorded physiological signals such as electrocardiograms, electroencephalograms, photoplethysmograms and polysomnograms, clinical databases including the MIMIC family and the eICU Collaborative Research Database, and open-source software such as the WFDB tools for reading waveform data. PhysioNet also runs annual open challenges, in collaboration with the Computing in Cardiology conference, that pose clinically motivated signal-processing and machine-learning problems. The classic MIT-BIH Arrhythmia Database is a long-standing reference for evaluating arrhythmia detectors. Each project has its own access level and licence, so conditions must be checked project by project.",
+    "dataCategories": [
+      "Physiological waveforms (ECG, EEG, PPG and others)",
+      "Clinical databases",
+      "Challenge datasets",
+      "Open-source signal-processing software"
+    ],
+    "geographicCoverage": "Global (contributed by institutions in multiple countries)",
+    "accessRequirements": "Tiered by project: open access (no registration), restricted access (account and agreement to a data use agreement) or credentialed access (identity verification, human-subjects training and a signed data use agreement).",
+    "apiAvailable": "no",
+    "apiNote": "Files are downloaded over HTTP or with tools such as wget and the WFDB software; some datasets are mirrored on public cloud platforms. No general query API is offered.",
+    "dataFormats": [
+      "WFDB waveform formats",
+      "EDF",
+      "CSV",
+      "DICOM (some imaging projects)"
+    ],
+    "updateFrequency": "Continuous (new projects and versions are published as accepted)",
+    "licenseOrTerms": "Licence varies by project (for example Open Data Commons licences for open datasets and the PhysioNet Credentialed Health Data License for credentialed ones). Check each project's licence",
+    "redistributable": "check-terms",
+    "privacyClassification": "de-identified-controlled-access",
+    "domainIds": [
+      "d13",
+      "d14",
+      "d11",
+      "d06",
+      "d18"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-tcia",
+    "name": "The Cancer Imaging Archive",
+    "url": "https://www.cancerimagingarchive.net/",
+    "maintainer": "Funded by the Cancer Imaging Program of the US National Cancer Institute (NCI)",
+    "group": "Healthcare engineering",
+    "description": "The Cancer Imaging Archive (TCIA) is a service that de-identifies and hosts a large archive of medical images of cancer accessible for public download. Images are organized into collections, typically defined by a common disease, imaging modality (such as CT, MRI, PET, digital radiography or digitized histopathology) or research focus, and stored primarily in DICOM format. Many collections include supporting data such as patient outcomes, treatment details, genomics links (for example to TCGA cases held in the Genomic Data Commons) and expert annotations or segmentations. TCIA is a principal source of data for radiomics, computer-aided detection and segmentation research and for public imaging challenges. Collections differ in acquisition protocols, annotation quality and licence, and a small number are restricted because of re-identification risk.",
+    "dataCategories": [
+      "Radiology images (CT, MRI, PET and others)",
+      "Digitized histopathology",
+      "Segmentations and annotations",
+      "Linked clinical and genomic metadata"
+    ],
+    "geographicCoverage": "Primarily United States, with international contributing sites",
+    "accessRequirements": "Mostly open download without registration. A limited number of collections (for example those where facial features could be reconstructed) require an account and acceptance of a restricted-use agreement.",
+    "apiAvailable": "yes",
+    "apiNote": "A REST API (built on the NBIA software) supports programmatic query and download of DICOM series; a downloadable data retriever application is also provided.",
+    "dataFormats": [
+      "DICOM",
+      "NIfTI (some analysis results)",
+      "SVS and other whole-slide formats",
+      "CSV/Excel metadata"
+    ],
+    "updateFrequency": "Continuous (new collections are added as they are curated)",
+    "licenseOrTerms": "Licence is set per collection; many use Creative Commons Attribution licences, some add non-commercial terms, and some are restricted. Check each collection's data usage policy and citation requirements",
+    "redistributable": "check-terms",
+    "privacyClassification": "de-identified-open",
+    "domainIds": [
+      "d06",
+      "d09",
+      "d02",
+      "d18",
+      "d11"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "ds-dailymed",
+    "name": "DailyMed",
+    "url": "https://dailymed.nlm.nih.gov/",
+    "maintainer": "US National Library of Medicine (NLM)",
+    "group": "Healthcare engineering",
+    "description": "DailyMed is the official provider of FDA label information (package inserts) in the United States, operated by the National Library of Medicine. It publishes the labelling that companies submit to FDA in Structured Product Labeling (SPL) format for prescription and over-the-counter human drugs, biologics, animal drugs and certain other products. Each label contains sections such as indications and usage, dosage and administration, contraindications, warnings (including boxed warnings), adverse reactions, drug interactions and clinical pharmacology, together with product data elements such as ingredients, strengths and National Drug Codes. DailyMed content feeds drug knowledge bases, clinical decision support, pharmacy systems and natural language processing research. Labels are posted as submitted; some marketed products listed have not been approved by FDA, which the site flags.",
+    "dataCategories": [
+      "Drug labelling (package inserts)",
+      "Structured product data (ingredients, strengths, NDCs)",
+      "Boxed warnings and safety sections",
+      "RxNorm and pharmacologic class mappings"
+    ],
+    "geographicCoverage": "United States",
+    "accessRequirements": "Open: no registration is required.",
+    "apiAvailable": "yes",
+    "apiNote": "DailyMed provides RESTful web services for SPL documents and related look-ups, plus bulk downloads of all labels.",
+    "dataFormats": [
+      "HL7 Structured Product Labeling (XML)",
+      "JSON",
+      "PDF",
+      "ZIP bulk archives"
+    ],
+    "updateFrequency": "Daily",
+    "licenseOrTerms": "NLM terms and conditions apply; labelling text is submitted by manufacturers to FDA and published by NLM. Check the provider's terms of use before large-scale redistribution",
+    "redistributable": "check-terms",
+    "privacyClassification": "documentation",
+    "domainIds": [
+      "d25",
+      "d07",
+      "d19",
+      "d30",
+      "d16"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  }
+]
