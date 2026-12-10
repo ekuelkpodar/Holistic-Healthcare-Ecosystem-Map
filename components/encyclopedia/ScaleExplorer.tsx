@@ -40,17 +40,17 @@ export default function ScaleExplorer({ levels, concepts, cases, names }: { leve
         {cur && (
           <div role="tabpanel" className="card" aria-live="polite">
             <p className="label">Level {cur.level} of 7 · {cur.characteristicScale}</p>
-            <h3 className="h2">{cur.name}</h3>
+            <h2 className="h2">{cur.name}</h2>
             <p className="mt-2 text-sm leading-relaxed">{cur.explanation}</p>
             <div className="mt-4 grid gap-4 text-sm md:grid-cols-2">
-              <div><h4 className="label mb-1">Entities</h4><ul className="flex flex-wrap gap-1.5">{cur.entities.map((e) => <li key={e} className="chip">{e}</li>)}</ul></div>
-              <div><h4 className="label mb-1">Characteristic dynamics</h4><ul className="list-disc space-y-0.5 pl-5">{cur.dynamics.map((e) => <li key={e}>{e}</li>)}</ul></div>
-              <div><h4 className="label mb-1">↑ How it shapes larger scales</h4><p>{cur.upwardLinks}</p></div>
-              <div><h4 className="label mb-1">↓ How larger scales shape it</h4><p>{cur.downwardLinks}</p></div>
+              <div><h3 className="label mb-1">Entities</h3><ul className="flex flex-wrap gap-1.5">{cur.entities.map((e) => <li key={e} className="chip">{e}</li>)}</ul></div>
+              <div><h3 className="label mb-1">Characteristic dynamics</h3><ul className="list-disc space-y-0.5 pl-5">{cur.dynamics.map((e) => <li key={e}>{e}</li>)}</ul></div>
+              <div><h3 className="label mb-1">↑ How it shapes larger scales</h3><p>{cur.upwardLinks}</p></div>
+              <div><h3 className="label mb-1">↓ How larger scales shape it</h3><p>{cur.downwardLinks}</p></div>
             </div>
-            <div className="mt-4"><h4 className="label mb-1">Explore at this scale</h4>
+            <div className="mt-4"><h3 className="label mb-1">Explore at this scale</h3>
               <ul className="flex flex-wrap gap-1.5">{[...cur.domainIds, ...cur.disciplineIds].map((i) => names[i] && <li key={i}><Link className="chip" href={names[i].href}>{names[i].name}</Link></li>)}</ul></div>
-            <div className="mt-4"><h4 className="label mb-1">Complexity concepts most visible here</h4>
+            <div className="mt-4"><h3 className="label mb-1">Complexity concepts most visible here</h3>
               <ul className="flex flex-wrap gap-1.5">{concepts.filter((c) => c.levels.includes(cur.level)).map((c) => <li key={c.id}><a className="chip" href={`#${c.id}`}>{c.name}</a></li>)}</ul></div>
           </div>
         )}

@@ -1,6 +1,8 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { getStats } from "@/lib/stats";
+import { getReviewCoverage, REVIEW_STATUSES } from "@/lib/review";
+import { STALE_AFTER_DAYS } from "@/lib/freshness";
 import { PageHeader, Section } from "@/components/ui/primitives";
 import { RELATIONSHIP_TYPES, EVIDENCE_TYPES } from "@/lib/schemas";
 
@@ -8,6 +10,8 @@ export const metadata: Metadata = { title: "Methodology" };
 
 export default function MethodologyPage() {
   const s = getStats();
+  const rc = getReviewCoverage();
+  const STATUS_LABEL: Record<string, string> = { "ai-drafted-unreviewed": "AI-drafted, unreviewed", "editor-reviewed": "Editor-reviewed", "expert-reviewed": "Expert-reviewed" };
   const pct = (n: number) => (s.references ? `${Math.round((n / s.references) * 100)}%` : "0%");
   return (
     <>
@@ -39,6 +43,24 @@ export default function MethodologyPage() {
         </div>
       </Section>
 
+      <Section title="Review coverage" id="review-coverage" description="Generated from the review status recorded on each article when the site was built. Nothing in this table is typed by hand.">
+        <p className="notice mb-3" role="note" data-testid="review-coverage-summary"><strong>{rc.totals.reviewed} of {rc.totals.articles} articles have been reviewed by a person.</strong> {rc.totals.reviewed === 0 ? "Every article is an unreviewed AI draft." : "The rest are unreviewed AI drafts."}</p>
+        <div className="overflow-x-auto rounded-xl border border-border bg-surface">
+          <table className="table-atlas" data-testid="review-coverage">
+            <caption className="sr-only">Articles by review status</caption>
+            <thead><tr><th scope="col">Content</th><th scope="col" className="text-right">Total</th>{REVIEW_STATUSES.map((st) => <th key={st} scope="col" className="text-right">{STATUS_LABEL[st]}</th>)}</tr></thead>
+            <tbody>
+              {rc.articles.map((r) => (<tr key={r.label}><th scope="row" className="!bg-transparent">{r.label}</th><td className="text-right font-mono">{r.total}</td>{REVIEW_STATUSES.map((st) => <td key={st} className="text-right font-mono">{r.counts[st]}</td>)}</tr>))}
+              {rc.byLayer.map((r) => (<tr key={r.label}><th scope="row" className="!bg-transparent pl-6 font-normal text-muted">{r.label}</th><td className="text-right font-mono">{r.total}</td>{REVIEW_STATUSES.map((st) => <td key={st} className="text-right font-mono">{r.counts[st]}</td>)}</tr>))}
+            </tbody>
+          </table>
+        </div>
+        <div className="prose-atlas mt-3 max-w-3xl">
+          <p>The structured entries do not carry a per-entry review field, and none has been through human review: {rc.untracked.map((u) => `${u.total.toLocaleString("en-US")} ${u.label.toLowerCase()}`).join(", ")}.</p>
+          <p>Regulation entries additionally record when their status was last compared with the primary source. Of {rc.regulationChecks.total} entries, {rc.regulationChecks.fresh} were checked in the {STALE_AFTER_DAYS} days before this build, {rc.regulationChecks.stale} were checked longer ago and {rc.regulationChecks.never} have never been checked. Each regulation page shows its own date and warns when it is out of date.</p>
+        </div>
+      </Section>
+
       <Section title="Source verification" id="sources" description="A citation is only as good as the check behind it. The Atlas records what was actually done for each reference.">
         <div className="overflow-x-auto rounded-xl border border-border bg-surface"><table className="table-atlas" data-testid="verification-table">
           <thead><tr><th scope="col">Status</th><th scope="col">What it means</th><th scope="col" className="text-right">References</th><th scope="col" className="text-right">Share</th></tr></thead>
@@ -57,12 +79,14 @@ export default function MethodologyPage() {
         <div className="prose-atlas max-w-3xl">
           <p>The <Link href="/knowledge-graph">knowledge graph</Link> is generated at build time from the same canonical files that produce the pages, plus a curated set of biomedical and industry example entities. Nothing is stored in an external database. Every edge has a type from a fixed vocabulary of {RELATIONSHIP_TYPES.length} relationships, a direction, a description, a provenance note and an evidence class:</p>
           <ul>
-            <li><strong>factual</strong> — a relationship established in the cited or widely documented record (for example, a regulator regulates a product class).</li>
-            <li><strong>inferred</strong> — derived automatically from the Atlas’s own structured data (for example, a domain uses a technology because its metadata lists it).</li>
-            <li><strong>conceptual</strong> — an explanatory relationship in the Atlas’s teaching model (for example, flows between macro-systems).</li>
+            <li><strong>factual</strong> (shown as “Cited”) — carries at least one entry from the reference list that supports the relationship. The content validator rejects a factual edge with no source.</li>
+            <li><strong>curated</strong> — a hand-written, textbook-level statement that has no source attached yet.</li>
+            <li><strong>structural</strong> — membership in the Atlas’s own taxonomy (system, layer, domain, subdomain). True by definition of this custom framework; not a fact about the outside world.</li>
+            <li><strong>inferred</strong> — derived automatically from the Atlas’s own AI-drafted metadata (for example, a domain uses a technology because its metadata lists it). Not individually checked.</li>
+            <li><strong>conceptual</strong> — an editorial “related to” link or a flow in the Atlas’s teaching model.</li>
             <li><strong>synthetic</strong> — involves an invented entity, used only for illustration.</li>
           </ul>
-          <p>Evidence classes in the schema: {EVIDENCE_TYPES.join(", ")}. The graph is an educational model of the industry, not a clinical knowledge base, and must not be used for clinical reasoning. Schema and export formats: <code>docs/ONTOLOGY.md</code>.</p>
+          <p>The graph explorer opens on the first three tiers only; inferred, conceptual and synthetic relationships are an opt-in layer, because they are generated or editorial rather than sourced. Tiers in the schema, strongest first: {EVIDENCE_TYPES.join(", ")}. Where an entity has been matched to an external registry (MONDO, ChEMBL, RxNorm, HGNC, UniProt, Wikidata), the identifier was confirmed by looking the record up and is exported as <code>skos:exactMatch</code>. The graph is an educational model of the industry, not a clinical knowledge base, and must not be used for clinical reasoning. Schema and export formats: <code>docs/ONTOLOGY.md</code>.</p>
         </div>
       </Section>
 

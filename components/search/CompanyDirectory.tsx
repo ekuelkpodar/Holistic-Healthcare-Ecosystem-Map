@@ -41,7 +41,7 @@ export default function CompanyDirectory({ companies, segments }: { companies: C
         {shown.map((c) => (
           <li key={c.id} className="card" data-testid="company-card">
             <div className="flex items-start justify-between gap-2">
-              <h3 className="h3"><Link className="hover:text-accent" href={`/companies/${c.slug}`}>{c.name}</Link></h3>
+              <h2 className="h3"><Link className="hover:text-accent" href={`/companies/${c.slug}`}>{c.name}</Link></h2>
               <label className="flex shrink-0 items-center gap-1 text-xs text-muted"><input type="checkbox" checked={picked.includes(c.id)} onChange={() => toggle(c.id)} aria-label={`Select ${c.name} for comparison`} />Compare</label>
             </div>
             <p className="mt-1 line-clamp-3 text-sm text-muted">{c.description}</p>

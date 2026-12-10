@@ -12,6 +12,7 @@ import * as D from "../lib/data";
 import { DOMAIN_SECTIONS, SUBDOMAIN_SECTIONS, splitSections } from "../lib/sections";
 import { DIAGRAM_NAMES } from "../lib/diagram-names";
 import { STATIC_ROUTES } from "../lib/routes";
+import { buildGraph, checkEdgeEvidence } from "../lib/graph";
 
 export type Report = { errors: string[]; incomplete: string[]; counts: Record<string, number> };
 
@@ -138,7 +139,7 @@ export function validate(): Report {
   const fhir = D.getFhirExamples(); fhir.forEach((f) => check(S.FhirExample, f, `fhir-examples/${f.resourceType}`));
   for (const rt of ["Patient", "Practitioner", "Organization", "Encounter", "Observation", "Condition", "MedicationRequest", "Procedure", "Claim", "DiagnosticReport"]) if (!fhir.some((f) => f.resourceType === rt)) inc("fhir-examples", `missing ${rt}`);
   const regs = D.getRegulations(); coverage("regulations", reg.regulations, regs);
-  for (const t of regs) { const loc = `regulations/${t.id}`; check(S.Regulation, t, loc); need(loc, t.domainIds, "d"); need(loc, t.relatedRegulationIds, "reg-"); needRefs(loc, t.referenceIds); }
+  for (const t of regs) { const loc = `regulations/${t.id}`; check(S.Regulation, t, loc); need(loc, t.domainIds, "d"); need(loc, t.relatedRegulationIds, "reg-"); needRefs(loc, t.referenceIds); if (t.lastChecked && (Number.isNaN(Date.parse(t.lastChecked)) || t.lastChecked > new Date().toISOString().slice(0, 10))) err(loc, `lastChecked "${t.lastChecked}" is not a real past date`); if (t.lastCheckedNote && !t.lastChecked) err(loc, "lastCheckedNote without lastChecked"); }
   const stk = D.getStakeholders(); coverage("stakeholders", reg.stakeholders, stk);
   for (const t of stk) { const loc = `stakeholders/${t.id}`; check(S.Stakeholder, t, loc); need(loc, t.domainIds, "d"); need(loc, t.exampleCompanyIds, "co-"); need(loc, t.regulationIds, "reg-"); need(loc, t.relationships?.map((r) => r.targetId), "stk-"); }
   const cos = D.getCompanies(); coverage("companies", reg.companies, cos);
@@ -185,7 +186,11 @@ export function validate(): Report {
     if (!(S.RELATIONSHIP_TYPES as readonly string[]).includes(e.relationshipType)) err(loc, `unknown relationship type ${e.relationshipType}`);
     if (!(S.EVIDENCE_TYPES as readonly string[]).includes(e.evidenceType)) err(loc, `unknown evidence type ${e.evidenceType}`);
     needRefs(loc, e.referenceIds);
+    for (const problem of checkEdgeEvidence(e)) err(loc, `${e.sourceNodeId} ${e.relationshipType} ${e.targetNodeId}: ${problem}`);
+    if (e.evidenceType === "structural") err(loc, "structural is reserved for the Atlas taxonomy and cannot be used in the curated layer");
   });
+  // Every edge of the derived graph, whatever produced it, obeys the same evidence rule.
+  for (const e of buildGraph().edges) for (const problem of checkEdgeEvidence(e)) err(`graph/${e.id}`, problem);
 
   // ---- Glossary ----
   for (const f of fs.existsSync(path.join(D.ROOT, "data/glossary")) ? fs.readdirSync(path.join(D.ROOT, "data/glossary")) : [])

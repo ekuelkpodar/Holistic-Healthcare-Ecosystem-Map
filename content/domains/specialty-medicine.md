@@ -1,6 +1,8 @@
 ---
 id: d09
 referenceIds:
+  - ref-chk-repici-2020-colonoscopy-cade
+  - ref-chk-hassan-2023-colonoscopy-cade-meta
   - ref-d07-d09-mckinney-2020-breast
   - ref-d07-d09-campanella-2019-pathology
   - ref-d07-d09-attia-2019-ecg-af
@@ -132,7 +134,7 @@ Hypothetical example: A synthetic patient, "Patient C", aged 58 with diabetes, a
 The five baseline subdomains do not exhaust specialty medicine. Seven further specialties illustrate the same patterns:
 
 - **Endocrinology**: diabetes care is the clearest example of closed-loop technology. [Continuous glucose monitoring](/domains/wearables-and-remote-monitoring/continuous-glucose-monitoring) feeds control algorithms that adjust insulin pump delivery, with products from companies such as [Dexcom](/companies/dexcom), [Insulet](/companies/insulet) and [Tandem Diabetes Care](/companies/tandem-diabetes-care).
-- **Gastroenterology**: endoscopy is a video specialty. Computer-aided detection overlays boxes on suspected polyps in real time during colonoscopy; randomized trials have reported higher adenoma detection, while effects on long-term cancer outcomes are less certain. Endoscope makers such as [Olympus](/companies/olympus) are central.
+- **Gastroenterology**: endoscopy is a video specialty. Computer-aided detection overlays boxes on suspected polyps in real time during colonoscopy; randomized trials have reported higher adenoma detection [[ref-chk-repici-2020-colonoscopy-cade]] [[ref-chk-hassan-2023-colonoscopy-cade-meta]], while effects on long-term cancer outcomes are less certain. Endoscope makers such as [Olympus](/companies/olympus) are central.
 - **Psychiatry**: diagnosis rests on interview and rating scales, not imaging or laboratory biomarkers, so technology concentrates on access and delivery: tele-psychiatry, [digital therapeutics](/domains/virtual-healthcare/digital-therapeutics) and [mental health technology](/domains/consumer-and-preventive-health/mental-health-technology). Evidence for passive "digital phenotyping" is preliminary, and privacy stakes are high.
 - **Dermatology**: lesion classification from clinical and dermoscopic photographs reached specialist-level accuracy in a landmark study [[ref-d07-d09-esteva-2017-skin]], but image quality in real use and under-representation of darker skin in training data limit generalization. Store-and-forward tele-dermatology is well established.
 - **Pulmonology**: tools include spirometry interpretation, CT-based nodule detection for lung cancer screening, and sleep-disordered breathing therapy with connected devices from companies such as [ResMed](/companies/resmed); see [sleep analytics](/domains/wearables-and-remote-monitoring/sleep-analytics).

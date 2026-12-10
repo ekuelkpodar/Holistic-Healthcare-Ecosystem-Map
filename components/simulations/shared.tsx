@@ -201,7 +201,7 @@ export function Interpretation({ children }: { children: React.ReactNode }) {
 export function ChartFigure({ title, summary, children }: { title: string; summary: string; children: React.ReactNode }) {
   const id = useId();
   return (
-    <figure className="card" role="group" aria-labelledby={`${id}-t`} aria-describedby={`${id}-s`}>
+    <figure className="card" aria-labelledby={`${id}-t`} aria-describedby={`${id}-s`}>
       <figcaption>
         <span id={`${id}-t`} className="h3 block">{title}</span>
         <span id={`${id}-s`} className="mt-1 block text-sm text-muted">{summary}</span>

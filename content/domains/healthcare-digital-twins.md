@@ -61,6 +61,8 @@ Mechanistic models encode physical and physiological laws and extrapolate more d
 
 A twin is built and operated in a loop:
 
+{{diagram:digital-twin-loop}}
+
 1. **Define the question and context of use.** What decision will the model inform, and how much will it be relied on?
 2. **Acquire data.** Imaging, physiological signals, laboratory values, device telemetry or operational event logs.
 3. **Construct the model.** Segment anatomy and mesh it, or define compartments, agents or process maps; select governing equations.

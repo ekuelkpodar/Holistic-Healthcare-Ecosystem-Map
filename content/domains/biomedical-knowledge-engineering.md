@@ -1,6 +1,7 @@
 ---
 id: d19
 referenceIds:
+  - ref-chk-chebi-license
   - ref-d19-d21-w3c-rdf11-concepts
   - ref-d19-d21-w3c-owl2-overview
   - ref-d19-d21-w3c-sparql11-query
@@ -69,7 +70,7 @@ The major vocabularies divide the territory roughly as follows, and each has a d
 | MONDO | Harmonised disease classes | Monarch Initiative | Open (Creative Commons Attribution) [[ref-d19-d21-mondo-home]] |
 | HPO | Phenotypic abnormalities | Monarch Initiative | Freely available under its own licence, with attribution and conditions on modified versions [[ref-d19-d21-kohler-2021-hpo]] |
 | GO | Gene product function, process and location | GO Consortium | Open (Creative Commons Attribution) [[ref-d19-d21-gene-ontology-home]] |
-| ChEBI | Small molecules and chemical roles | EMBL-EBI | Open Creative Commons terms [[ref-d19-d21-hastings-2016-chebi]] |
+| ChEBI | Small molecules and chemical roles | EMBL-EBI | Open Creative Commons terms [[ref-d19-d21-hastings-2016-chebi]] [[ref-chk-chebi-license]] |
 
 A minimal illustration in Turtle, a text syntax for RDF, using an invented namespace:
 

@@ -62,6 +62,8 @@ Waiting does not rise in proportion to utilisation; it accelerates as utilisatio
 
 The ED crowding model divides causes into input, throughput and output [[ref-d19-d21-asplin-2003-ed-crowding]]. Input is the demand for emergency care. Throughput is the ED's internal process of triage, assessment, testing and treatment. Output is the ability to move patients onward, by discharge or by admission. A systematic review identified inpatient boarding and hospital bed shortages among commonly studied causes of crowding, and treatment delays and ambulance diversion among its effects [[ref-d19-d21-hoot-2008-ed-crowding-review]].
 
+{{diagram:patient-flow-capacity}}
+
 Inpatient capacity is managed through a daily cycle. Teams estimate an expected discharge date at admission, review barriers in multidisciplinary rounds and arrange post-acute services early. A central bed management function matches pending admissions to beds as discharges occur. Because admissions tend to arrive through the day while discharges cluster in the afternoon, there is a daily mismatch that produces midday peaks in occupancy.
 
 Surgical flow is shaped by the block schedule, which allocates operating room time to services or surgeons. Scheduling decisions determine not only room utilisation but also downstream demand for recovery, intensive care and ward beds. Smoothing elective admissions across the week is advocated as a way to reduce peaks in bed demand without adding capacity [[ref-d19-d21-litvak-2011-hospital-efficiency]].

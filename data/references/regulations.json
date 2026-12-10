@@ -44,12 +44,12 @@
     "authorOrOrganization": "U.S. Department of Health and Human Services, via Office of the Federal Register (FederalRegister.gov)",
     "sourceType": "regulation",
     "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23429/hipaa-privacy-rule-changes-to-support-coordinated-care-and-individual-engagement-and-reduce",
-    "identifier": null,
+    "identifier": "FR Doc. 2026-23429; 91 FR 74848",
     "publicationDate": "2026-11-19",
-    "accessDate": "2026-12-09",
+    "accessDate": "2026-12-10",
     "license": null,
     "verificationStatus": "verified",
-    "verificationNote": "Retrieved via the Federal Register API and full text on 2026-12-09; title, publication date, effective and compliance dates and the summary of major provisions were read. The full rule was not reviewed."
+    "verificationNote": "Record retrieved from the Federal Register API on 2026-12-10: title, document type (Rule), citation and publication date match; effective date 2027-01-19. Rule text was read in part by a research agent in the same session, not line by line."
   },
   {
     "id": "ref-reg-hhs-hipaa-security-rule",
@@ -278,12 +278,12 @@
     "authorOrOrganization": "U.S. Food and Drug Administration",
     "sourceType": "government",
     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cybersecurity-medical-devices-quality-system-considerations-and-content-premarket-submissions",
-    "identifier": null,
+    "identifier": "Docket FDA-2021-D-1158",
     "publicationDate": "2026-02",
-    "accessDate": "2026-12-09",
+    "accessDate": "2026-12-10",
     "license": null,
     "verificationStatus": "verified",
-    "verificationNote": "Page fetched on 2026-12-09; confirmed the current version is dated February 2026, supersedes the 27 June 2025 version and addresses section 524B. Guidance text itself not reviewed."
+    "verificationNote": "Guidance page retrieved on 2026-12-10: shows 'February 2026' and 'Final', and states that the document supersedes the earlier final guidance of the same subject. The PDF body was not read."
   },
   {
     "id": "ref-reg-ecfr-21-cfr-312",
@@ -395,12 +395,12 @@
     "authorOrOrganization": "Centers for Medicare & Medicaid Services, via Office of the Federal Register (FederalRegister.gov)",
     "sourceType": "regulation",
     "url": "https://www.federalregister.gov/documents/2026/04/14/2026-07205/medicare-and-medicaid-programs-patient-protection-and-affordable-care-act-interoperability-standards",
-    "identifier": null,
+    "identifier": "FR Doc. 2026-07205; 91 FR 19890",
     "publicationDate": "2026-04-14",
-    "accessDate": "2026-12-09",
+    "accessDate": "2026-12-10",
     "license": null,
     "verificationStatus": "verified",
-    "verificationNote": "Federal Register API record (title, type, publication date, abstract) read on 2026-12-09; the document body was not reviewed."
+    "verificationNote": "Record retrieved from the Federal Register API on 2026-12-10: title, document type (Proposed Rule), citation and publication date match. Rule text was read in part by a research agent in the same session, not line by line."
   },
   {
     "id": "ref-reg-healthit-gov-hti-1",
@@ -421,12 +421,12 @@
     "authorOrOrganization": "U.S. Department of Health and Human Services, ASTP/ONC, via Office of the Federal Register (FederalRegister.gov)",
     "sourceType": "regulation",
     "url": "https://www.federalregister.gov/documents/2026/10/28/2026-21943/health-data-technology-and-interoperability-onc-deregulatory-actions-to-unleash-prosperity",
-    "identifier": null,
+    "identifier": "FR Doc. 2026-21943; 91 FR 67916",
     "publicationDate": "2026-10-28",
-    "accessDate": "2026-12-09",
+    "accessDate": "2026-12-10",
     "license": null,
     "verificationStatus": "verified",
-    "verificationNote": "Retrieved via the Federal Register API and full text on 2026-12-09; title, dates, summary and preamble passages on the decision support interventions criterion were read. The full rule was not reviewed."
+    "verificationNote": "Record retrieved from the Federal Register API on 2026-12-10: title, document type (Rule), citation and publication date match; effective date 2026-12-28. Rule text was read in part by a research agent in the same session, not line by line."
   },
   {
     "id": "ref-reg-eur-lex-gdpr",

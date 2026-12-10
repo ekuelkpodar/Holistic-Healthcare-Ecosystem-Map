@@ -7,7 +7,7 @@ export function Diagram({ name }: { name: DiagramName }) {
   const C = d.component;
   return (
     <figure className="diagram my-5 rounded-xl border border-border bg-surface p-4">
-      <div className="overflow-x-auto"><div style={{ minWidth: 620 }}><C /></div></div>
+      <div className="overflow-x-auto" tabIndex={0} role="group" aria-label={`${d.title} diagram (scrolls horizontally on narrow screens)`}><div style={{ minWidth: 620 }}><C /></div></div>
       <figcaption className="mt-2 text-sm text-muted"><strong className="text-fg">{d.title}.</strong> {d.caption}</figcaption>
     </figure>
   );

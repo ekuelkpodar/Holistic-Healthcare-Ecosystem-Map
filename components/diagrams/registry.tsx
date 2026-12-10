@@ -11,6 +11,16 @@ import { PatientMonitor } from "./PatientMonitor";
 import { RevenueCycle } from "./RevenueCycle";
 import { RoboticTeleoperation } from "./RoboticTeleoperation";
 import { SirCompartments } from "./SirCompartments";
+import { EhrArchitecture } from "./EhrArchitecture";
+import { CoverageClaimFlow } from "./CoverageClaimFlow";
+import { SecurityProgrammeFunctions } from "./SecurityProgrammeFunctions";
+import { DigitalTwinLoop } from "./DigitalTwinLoop";
+import { RegulatoryIntelligenceCycle } from "./RegulatoryIntelligenceCycle";
+import { HospitalSupplyCycle } from "./HospitalSupplyCycle";
+import { PatientFlowCapacity } from "./PatientFlowCapacity";
+import { PrescriptionFlow } from "./PrescriptionFlow";
+import { NetworkMedicinePipeline } from "./NetworkMedicinePipeline";
+import { VideoVisitWorkflow } from "./VideoVisitWorkflow";
 
 export type DiagramDef = { title: string; caption: string; component: React.ComponentType };
 
@@ -84,5 +94,65 @@ export const DIAGRAMS: Record<DiagramName, DiagramDef> = {
     caption:
       "People move from susceptible to infectious to recovered at rates set by transmission (β) and recovery (γ); the SEIR variant adds an exposed, not-yet-infectious stage left at rate σ. These are the simplest textbook forms, assuming a closed, well-mixed population.",
     component: SirCompartments,
+  },
+  "ehr-architecture": {
+    title: "Electronic health record architecture",
+    caption:
+      "Tightly integrated application modules read and write a central transactional database, which is copied to a reporting replica for analytic queries. An integration layer connects the EHR to other systems through an interface engine (HL7 v2 messages), C-CDA document exchange and a FHIR API secured with SMART on FHIR. Conceptual diagram; real deployments vary.",
+    component: EhrArchitecture,
+  },
+  "coverage-claim-flow": {
+    title: "Coverage, authorization and claim flow",
+    caption:
+      "The member enrolls and receives an ID card; at the point of care the provider checks eligibility, obtains any authorization, delivers care and submits a claim; the health plan adjudicates it, pays the provider and sends the member an explanation of benefits. Conceptual diagram; pharmacy claims follow a separate real-time path that is not shown.",
+    component: CoverageClaimFlow,
+  },
+  "security-programme-functions": {
+    title: "Security programme functions",
+    caption:
+      "Governance sets direction for the Identify, Protect, Detect, Respond and Recover functions, downtime procedures keep care moving while systems are restored, and lessons learned feed back into risk analysis. Conceptual diagram of how a security programme is organized, not a description of any particular organization's controls.",
+    component: SecurityProgrammeFunctions,
+  },
+  "digital-twin-loop": {
+    title: "Digital twin build-and-update loop",
+    caption:
+      "A twin is defined, fed with data from the physical system, constructed, calibrated, simulated and reported with its uncertainty before someone decides and acts. New observations then update the model through data assimilation, which is what separates a twin from a one-off simulation. Conceptual diagram.",
+    component: DigitalTwinLoop,
+  },
+  "regulatory-intelligence-cycle": {
+    title: "Regulatory intelligence cycle",
+    caption:
+      "The cycle runs from scoping and monitoring through interpretation, mapping obligations to controls, implementation, verification and reporting to learning. Each obligation is recorded with its requirement, owner, control and evidence, which verification later checks. Conceptual diagram of a generic process; it does not state any specific legal requirement.",
+    component: RegulatoryIntelligenceCycle,
+  },
+  "hospital-supply-cycle": {
+    title: "Hospital supply cycle",
+    caption:
+      "The typical hospital cycle from value-analysis approval and contracting, through requisition, purchase order, delivery, receiving with a three-way match and put-away, to documented use at the point of care, with recalls and expiries handled in reverse. Documented use feeds the electronic health record and the charge, and consumption triggers the next requisition. Conceptual diagram; real cycles vary by organization and product.",
+    component: HospitalSupplyCycle,
+  },
+  "patient-flow-capacity": {
+    title: "Patient flow from emergency department to inpatient bed",
+    caption:
+      "The input, throughput and output model of emergency department crowding, joined to the inpatient bed cycle: a decision to admit creates a bed request, bed management assigns a bed, and a discharge followed by room cleaning releases the bed for the next admission. When no bed is free the patient boards in the emergency department and output is blocked. Conceptual diagram; volumes and timings are deliberately not shown.",
+    component: PatientFlowCapacity,
+  },
+  "prescription-flow": {
+    title: "Prescription flow from prescribing to dispensing",
+    caption:
+      "An outpatient prescription moves from prescribing in the EHR, as an NCPDP SCRIPT NewRx message, to the pharmacy system, which submits a claim for real-time benefit adjudication before the medicine is dispensed and the patient counselled. The lower row shows the equivalent hospital loop from order to medication administration record. Conceptual diagram; not for clinical use.",
+    component: PrescriptionFlow,
+  },
+  "network-medicine-pipeline": {
+    title: "Network medicine analysis pipeline",
+    caption:
+      "Six steps from assembling a network and seeding it with disease-implicated entities, through propagation, null-model testing and dynamic modelling, to experimental validation, after which the analysis is refined. The inset shows how a node that is not a seed becomes a candidate by accumulating score from its seed neighbours. Simplified conceptual diagram; the toy network does not represent real genes or proteins.",
+    component: NetworkMedicinePipeline,
+  },
+  "video-visit-workflow": {
+    title: "Video visit workflow",
+    caption:
+      "A typical video visit follows the same numbered steps as an in-person visit, from scheduling and intake through the encounter to documentation, orders and billing. The top row shows the steps distinctive to virtual care: identity and location verification, a technical check, and an escalation path when in-person examination is needed. Conceptual diagram; actual workflows vary by service and jurisdiction.",
+    component: VideoVisitWorkflow,
   },
 };

@@ -52,6 +52,15 @@
     "jurisdiction": "FHIR itself is a voluntary international standard. In the United States, ONC health IT certification criteria (45 CFR Part 170) require certified products to offer a standardized API based on FHIR R4, US Core, SMART App Launch and Bulk Data Access, and CMS interoperability rules require certain regulated payers to offer FHIR-based APIs; these rules name specific versions and apply only to the entities they cover. Other countries set their own requirements and national profiles, and many have none; no single FHIR version is legally mandated everywhere.",
     "licensing": "The FHIR specification is published by HL7 under a Creative Commons CC0 public-domain dedication and is free to read and implement. \"FHIR\" and the flame icon are HL7 trademarks with their own usage policy. Terminologies referenced from FHIR (SNOMED CT, CPT and others) keep their own licences, so a free specification does not make all content carried in it free.",
     "officialUrl": "https://hl7.org/fhir/",
+    "externalIds": {
+      "uri": "https://hl7.org/fhir/"
+    },
+    "maintainerOrganizations": [
+      {
+        "name": "Health Level Seven International",
+        "wikidata": "Q17054989"
+      }
+    ],
     "domainIds": [
       "d17",
       "d16",
@@ -111,6 +120,12 @@
     "jurisdiction": "HL7 v2 is a voluntary standard used worldwide. In the United States, ONC certification criteria and CDC implementation guides name specific v2 versions (commonly 2.5.1) for particular purposes such as immunization submission, electronic laboratory reporting and syndromic surveillance; those requirements apply to certified health IT and to participants in programmes that reference them, not to every v2 interface. Other countries maintain their own national v2 profiles or have none.",
     "licensing": "HL7 International owns the standard. Since 2013 HL7 has licensed its standards at no cost, but users must accept HL7's licence terms (and typically register) to download them; redistribution of the specification text is restricted. Some embedded vocabularies carry their own licences.",
     "officialUrl": "https://www.hl7.org/implement/standards/product_brief.cfm?product_id=185",
+    "maintainerOrganizations": [
+      {
+        "name": "Health Level Seven International",
+        "wikidata": "Q17054989"
+      }
+    ],
     "domainIds": [
       "d17",
       "d16",
@@ -169,6 +184,16 @@
     "jurisdiction": "C-CDA is a US-realm guide. ONC certification criteria require certified health IT to create and receive specific C-CDA document types for transitions of care and patient access; these requirements bind developers of certified products, not every organization. Other countries use their own CDA R2 implementation guides (or FHIR documents) and are not subject to C-CDA.",
     "licensing": "Owned by HL7 International and available at no cost under HL7's licence terms (registration or acceptance of the licence is required to download). Coded content inside documents (SNOMED CT, CPT and other terminologies) is subject to those terminologies' own licences.",
     "officialUrl": "https://www.hl7.org/implement/standards/product_brief.cfm?product_id=492",
+    "maintainerOrganizations": [
+      {
+        "name": "Health Level Seven International",
+        "wikidata": "Q17054989"
+      },
+      {
+        "name": "Integrating the Healthcare Enterprise",
+        "wikidata": "Q1653657"
+      }
+    ],
     "domainIds": [
       "d17",
       "d16",
@@ -222,6 +247,15 @@
     "jurisdiction": "A voluntary specification internationally. In the United States, ONC certification criteria for the standardized API reference specific SMART App Launch versions and capabilities (version 1.0.0 in the 2020 Cures Act Final Rule, with version 2 adopted by the later HTI-1 rule on a transition timeline); this binds certified health IT developers. Elsewhere, use of SMART depends on national programme or procurement requirements.",
     "licensing": "Published openly by HL7 as a FHIR implementation guide and free to implement; no licence fee. The underlying OAuth 2.0 and OpenID Connect specifications are open standards from the IETF and the OpenID Foundation. Individual EHR vendors may impose their own app registration terms, which are commercial arrangements rather than part of the standard.",
     "officialUrl": "https://hl7.org/fhir/smart-app-launch/",
+    "externalIds": {
+      "uri": "https://hl7.org/fhir/smart-app-launch/"
+    },
+    "maintainerOrganizations": [
+      {
+        "name": "Health Level Seven International",
+        "wikidata": "Q17054989"
+      }
+    ],
     "domainIds": [
       "d17",
       "d16",
@@ -278,6 +312,15 @@
     "jurisdiction": "USCDI is specific to the United States. It is a standard adopted in federal regulation (45 CFR Part 170) and binds developers of certified health IT and, indirectly, entities subject to rules that reference it; it is not a law that every provider must hold every element. Other countries define their own core data sets (for example the International Patient Summary or national core profiles).",
     "licensing": "A US federal government publication, freely available without a licence or fee. The vocabularies it references are licensed separately: SNOMED CT and RxNorm source content via the NLM UMLS licence, LOINC under Regenstrief's free licence, and CPT under AMA licence where applicable.",
     "officialUrl": "https://www.healthit.gov/isa/united-states-core-data-interoperability-uscdi",
+    "externalIds": {
+      "uri": "https://www.healthit.gov/isa/united-states-core-data-interoperability-uscdi"
+    },
+    "maintainerOrganizations": [
+      {
+        "name": "Office of the National Coordinator for Health Information Technology",
+        "wikidata": "Q7079383"
+      }
+    ],
     "domainIds": [
       "d17",
       "d16",
@@ -333,6 +376,15 @@
     "jurisdiction": "DICOM is a voluntary international standard, used essentially worldwide for medical imaging. It is not itself mandated by a general US statute; regulators and purchasers reference it in specific contexts (for example, the FDA recognizes it as a consensus standard for device submissions, and procurement specifications commonly require conformance). National requirements vary by country.",
     "licensing": "The standard is copyrighted by NEMA and published free of charge online; no licence fee is required to implement it. \"DICOM\" is a registered trademark of NEMA. Some compression schemes referenced as transfer syntaxes are defined by other bodies and may carry their own terms.",
     "officialUrl": "https://www.dicomstandard.org/current",
+    "maintainerOrganizations": [
+      {
+        "name": "National Electrical Manufacturers Association",
+        "wikidata": "Q1967109"
+      },
+      {
+        "name": "DICOM Standards Committee"
+      }
+    ],
     "domainIds": [
       "d06",
       "d17",
@@ -392,6 +444,11 @@
     "jurisdiction": "US-specific. Under HIPAA regulations (45 CFR Part 162), covered entities that conduct a claim transaction electronically must use the adopted 837 version and implementation guide; health plans must be able to accept it. Retail pharmacy drug claims use an NCPDP standard instead. The requirement attaches to electronic transactions between covered entities, not to every exchange of billing data, and it has no force outside the United States.",
     "licensing": "X12 standards and the Technical Report Type 3 (TR3) implementation guides are copyrighted by X12 and are not free: implementers obtain them through a paid X12 licence or subscription. Segment and element definitions, code lists and guide text must not be reproduced without permission; the snippet shown here is a short synthetic structural illustration only. Codes carried in a claim have their own terms (CPT requires an AMA licence).",
     "officialUrl": "https://x12.org/",
+    "maintainerOrganizations": [
+      {
+        "name": "X12"
+      }
+    ],
     "domainIds": [
       "d23",
       "d24",
@@ -448,6 +505,19 @@
     "jurisdiction": "US-specific. Under HIPAA, a health plan that sends remittance advice electronically to a provider must use the adopted 835 standard, and US federal operating rules (authored by CAQH CORE and adopted by HHS) govern electronic funds transfer and remittance enrolment, reassociation and uniform use of adjustment codes. These obligations apply to HIPAA covered entities and not outside the United States.",
     "licensing": "X12 standards and the Technical Report Type 3 (TR3) implementation guides are copyrighted by X12 and are not free: implementers obtain them through a paid X12 licence or subscription. Segment and element definitions, code lists and guide text must not be reproduced without permission; the snippet shown here is a short synthetic structural illustration only.",
     "officialUrl": "https://x12.org/",
+    "maintainerOrganizations": [
+      {
+        "name": "X12"
+      },
+      {
+        "name": "CAQH",
+        "wikidata": "Q5008780"
+      },
+      {
+        "name": "Centers for Medicare & Medicaid Services",
+        "wikidata": "Q5060058"
+      }
+    ],
     "domainIds": [
       "d23",
       "d24",
@@ -502,6 +572,15 @@
     "jurisdiction": "US-specific. HIPAA regulations require health plans to support the adopted 270/271 standard and covered entities to use it when they conduct eligibility inquiries electronically; federally adopted operating rules add data-content and connectivity requirements. Providers may still use portals or telephone for individual checks. The transaction has no regulatory status outside the US.",
     "licensing": "X12 standards and the Technical Report Type 3 (TR3) implementation guides are copyrighted by X12 and are not free: implementers obtain them through a paid X12 licence or subscription. Segment and element definitions, code lists and guide text must not be reproduced without permission; the snippet shown here is a short synthetic structural illustration only.",
     "officialUrl": "https://x12.org/",
+    "maintainerOrganizations": [
+      {
+        "name": "X12"
+      },
+      {
+        "name": "CAQH",
+        "wikidata": "Q5008780"
+      }
+    ],
     "domainIds": [
       "d24",
       "d23",
@@ -554,6 +633,15 @@
     "jurisdiction": "US-specific. Under HIPAA, covered entities that conduct claim status inquiries electronically must use the adopted 276/277 standard, and health plans must support it; federally adopted operating rules address connectivity and response times. The 277CA claim acknowledgement is widely used but is not itself one of the HIPAA-mandated transactions as of 2025.",
     "licensing": "X12 standards and the Technical Report Type 3 (TR3) implementation guides are copyrighted by X12 and are not free: implementers obtain them through a paid X12 licence or subscription. Segment and element definitions, code lists and guide text must not be reproduced without permission; the snippet shown here is a short synthetic structural illustration only.",
     "officialUrl": "https://x12.org/",
+    "maintainerOrganizations": [
+      {
+        "name": "X12"
+      },
+      {
+        "name": "CAQH",
+        "wikidata": "Q5008780"
+      }
+    ],
     "domainIds": [
       "d23",
       "d24"
@@ -610,6 +698,15 @@
     "jurisdiction": "US-specific. The 278 is the HIPAA-adopted standard when covered entities conduct referral certification and authorization electronically, but HIPAA does not require providers to submit authorizations electronically, which partly explains low adoption. Separate CMS rules on prior authorization apply only to the payer types they name (such as Medicare Advantage organizations, Medicaid and CHIP programmes and plans on the federal exchanges), and state laws add their own requirements.",
     "licensing": "X12 standards and the Technical Report Type 3 (TR3) implementation guides are copyrighted by X12 and are not free: implementers obtain them through a paid X12 licence or subscription. Segment and element definitions, code lists and guide text must not be reproduced without permission; the snippet shown here is a short synthetic structural illustration only.",
     "officialUrl": "https://x12.org/",
+    "maintainerOrganizations": [
+      {
+        "name": "X12"
+      },
+      {
+        "name": "CAQH",
+        "wikidata": "Q5008780"
+      }
+    ],
     "domainIds": [
       "d24",
       "d23",
@@ -665,6 +762,12 @@
     "jurisdiction": "US-specific in practice. Federal regulations name particular SCRIPT versions for e-prescribing under Medicare Part D and for ONC health IT certification; the US Drug Enforcement Administration separately sets security requirements for electronic prescribing of controlled substances, and many states mandate e-prescribing for some or all prescriptions. Other countries use different national e-prescription standards.",
     "licensing": "Owned and copyrighted by NCPDP. Access to the standard, schemas and implementation guides generally requires NCPDP membership or a purchased licence, and the content may not be reproduced; for that reason only a schematic, non-conformant sketch is shown here.",
     "officialUrl": "https://standards.ncpdp.org/",
+    "maintainerOrganizations": [
+      {
+        "name": "National Council for Prescription Drug Programs",
+        "wikidata": "Q6971890"
+      }
+    ],
     "domainIds": [
       "d25",
       "d17",
@@ -723,6 +826,23 @@
     "jurisdiction": "US-specific. ICD-10-CM is an adopted HIPAA code set (45 CFR Part 162): covered entities must use it for diagnoses in standard electronic transactions. Other countries use WHO ICD-10, their own modifications or ICD-11, and ICD-10-CM codes are not valid there.",
     "licensing": "The ICD-10-CM files are published by the US government (NCHS and CMS) and can be downloaded and used without a fee. The underlying ICD-10 is copyrighted by the World Health Organization, which authorized the US modification; WHO's own ICD publications have separate licence terms for use outside that arrangement.",
     "officialUrl": "https://www.cdc.gov/nchs/icd/icd-10-cm/index.html",
+    "maintainerOrganizations": [
+      {
+        "name": "National Center for Health Statistics"
+      },
+      {
+        "name": "US Centers for Disease Control and Prevention",
+        "wikidata": "Q583725"
+      },
+      {
+        "name": "World Health Organization",
+        "wikidata": "Q7817"
+      },
+      {
+        "name": "Centers for Medicare & Medicaid Services",
+        "wikidata": "Q5060058"
+      }
+    ],
     "domainIds": [
       "d23",
       "d19",
@@ -780,6 +900,15 @@
     "jurisdiction": "US-specific. ICD-10-PCS is the HIPAA-adopted code set for hospital inpatient procedures reported by facilities; it is not used for physician billing or outpatient services, which use CPT/HCPCS. Other countries use their own procedure classifications (for example OPCS-4 in England, CCI in Canada, ACHI in Australia).",
     "licensing": "Published by CMS, a US federal agency; the code tables, index and guidelines are freely downloadable and usable without a licence fee.",
     "officialUrl": "https://www.cms.gov/medicare/coding-billing/icd-10-codes",
+    "maintainerOrganizations": [
+      {
+        "name": "National Center for Health Statistics"
+      },
+      {
+        "name": "Centers for Medicare & Medicaid Services",
+        "wikidata": "Q5060058"
+      }
+    ],
     "domainIds": [
       "d23",
       "d19",
@@ -831,6 +960,15 @@
     "jurisdiction": "US-specific. CPT (as part of HCPCS) is the HIPAA-adopted code set for physician services and other health care services in standard electronic transactions. It has no regulatory status in most other countries, which use their own procedure classifications or fee schedules.",
     "licensing": "CPT is copyrighted by the American Medical Association and is a registered AMA trademark. Using CPT codes and descriptors in software, publications or datasets requires an AMA licence, normally with fees, even though US regulations mandate its use on claims. Because descriptors are licensed content, the Atlas shows no CPT example here; elsewhere only a few well-known code numbers are mentioned illustratively, without official descriptors.",
     "officialUrl": "https://www.ama-assn.org/practice-management/cpt",
+    "externalIds": {
+      "uri": "http://www.ama-assn.org/go/cpt"
+    },
+    "maintainerOrganizations": [
+      {
+        "name": "American Medical Association",
+        "wikidata": "Q465697"
+      }
+    ],
     "domainIds": [
       "d23",
       "d24",
@@ -886,6 +1024,16 @@
     "jurisdiction": "US-specific. HCPCS (together with CPT) is a HIPAA-adopted code set for health care services, supplies and equipment in standard electronic transactions. Individual payers decide which codes they recognize and cover. The system is not used outside the United States.",
     "licensing": "Level II codes and descriptors are published by CMS and are free to download and use. Level I (CPT) is AMA copyright and requires a licence, and dental D codes (CDT) are copyrighted by the American Dental Association.",
     "officialUrl": "https://www.cms.gov/medicare/coding-billing/healthcare-common-procedure-system",
+    "maintainerOrganizations": [
+      {
+        "name": "Centers for Medicare & Medicaid Services",
+        "wikidata": "Q5060058"
+      },
+      {
+        "name": "American Medical Association",
+        "wikidata": "Q465697"
+      }
+    ],
     "domainIds": [
       "d23",
       "d24",
@@ -946,6 +1094,18 @@
     "jurisdiction": "An international standard governed by member countries. In the United States, federal health IT certification rules and USCDI name the US Edition of SNOMED CT for particular data elements such as problems; this binds certified health IT rather than mandating its use everywhere. Other member countries mandate or recommend it to varying degrees, and some countries are not members.",
     "licensing": "Owned by SNOMED International. Use is free of charge within member countries under the affiliate licence (in the US, obtained through the NLM's UMLS Metathesaurus licence); in non-member territories fees generally apply, with exemptions for some low-income countries and for a free Global Patient Set subset. Redistribution of content requires compliance with the licence.",
     "officialUrl": "https://www.snomed.org/",
+    "externalIds": {
+      "uri": "http://snomed.info/sct"
+    },
+    "maintainerOrganizations": [
+      {
+        "name": "SNOMED International"
+      },
+      {
+        "name": "US National Library of Medicine",
+        "wikidata": "Q611833"
+      }
+    ],
     "domainIds": [
       "d19",
       "d16",
@@ -1005,6 +1165,15 @@
     "jurisdiction": "A voluntary international standard used in many countries. In the United States, health IT certification rules and USCDI name LOINC for laboratory tests and other elements, and public health reporting guides require it; these apply to the programmes that reference them. Some other countries mandate LOINC for laboratory reporting and others use national laboratory code systems.",
     "licensing": "Copyright Regenstrief Institute. LOINC is available worldwide at no cost under the LOINC licence, which permits commercial and non-commercial use subject to conditions including attribution and not creating a competing code system; a free account is needed to download the full distribution. Some third-party survey instruments included in LOINC carry additional copyright notices.",
     "officialUrl": "https://loinc.org/",
+    "externalIds": {
+      "uri": "http://loinc.org"
+    },
+    "maintainerOrganizations": [
+      {
+        "name": "Regenstrief Institute",
+        "wikidata": "Q7308063"
+      }
+    ],
     "domainIds": [
       "d19",
       "d06",
@@ -1062,6 +1231,15 @@
     "jurisdiction": "RxNorm is oriented to drugs marketed in the United States. US health IT certification rules and USCDI name it as the vocabulary for medications, and Medicare e-prescribing rules reference it within NCPDP SCRIPT. Other countries use their own medicinal product dictionaries (for example dm+d in the UK or AMT in Australia) or the ISO IDMP family.",
     "licensing": "Produced by the US government. RxNorm's own normalized names and identifiers are free to use, but the full release files also contain content from proprietary source vocabularies, so downloading them requires a (free) UMLS Metathesaurus licence and compliance with each source's restrictions. The public APIs expose the freely usable subset.",
     "officialUrl": "https://www.nlm.nih.gov/research/umls/rxnorm/index.html",
+    "externalIds": {
+      "uri": "http://www.nlm.nih.gov/research/umls/rxnorm"
+    },
+    "maintainerOrganizations": [
+      {
+        "name": "US National Library of Medicine",
+        "wikidata": "Q611833"
+      }
+    ],
     "domainIds": [
       "d25",
       "d19",
@@ -1119,6 +1297,15 @@
     "jurisdiction": "A voluntary, community-governed standard with international use; no jurisdiction mandates it by law. Research funders, networks and some regulators' research programmes encourage or require it for participation in particular projects. Converting data to OMOP does not change the privacy rules that apply to the underlying data.",
     "licensing": "The CDM specification and OHDSI tools are open source (the tools under the Apache 2.0 licence) and free to use. The standardized vocabularies bundle third-party terminologies with their own terms: most are downloadable from Athena after free registration, but some, notably CPT, require the user to hold a separate licence.",
     "officialUrl": "https://ohdsi.github.io/CommonDataModel/",
+    "externalIds": {
+      "uri": "https://ohdsi.github.io/CommonDataModel/"
+    },
+    "maintainerOrganizations": [
+      {
+        "name": "Observational Health Data Sciences and Informatics",
+        "wikidata": "Q124661109"
+      }
+    ],
     "domainIds": [
       "d18",
       "d05",
@@ -1173,6 +1360,16 @@
     "jurisdiction": "Requirements are agency-specific. In the United States, FDA guidance issued under section 745A(a) of the Federal Food, Drug, and Cosmetic Act requires study data in certain submissions (for studies starting after 17 December 2016 for NDAs, BLAs and ANDAs) to use the standards listed in the FDA Data Standards Catalog. Japan's PMDA has comparable requirements; other regulators, including the EMA, have accepted or piloted CDISC data without, as of 2025, an identical general mandate. Academic trials are not generally obliged to use CDISC unless a funder or regulator requires it.",
     "licensing": "CDISC owns the standards and makes them freely available to download and implement under its intellectual-property policy; membership fees fund the organization and give access to additional tools and benefits. Controlled Terminology is published free through NCI EVS. Coding dictionaries commonly used with CDISC data (MedDRA, WHODrug) require separate licences.",
     "officialUrl": "https://www.cdisc.org/standards",
+    "maintainerOrganizations": [
+      {
+        "name": "Clinical Data Interchange Standards Consortium",
+        "wikidata": "Q571067"
+      },
+      {
+        "name": "US National Cancer Institute",
+        "wikidata": "Q664846"
+      }
+    ],
     "domainIds": [
       "d05",
       "d01",
@@ -1225,6 +1422,15 @@
     "jurisdiction": "RDF is a voluntary, domain-neutral international web standard. No healthcare regulation mandates it; its use in health is a design choice by terminology publishers, research infrastructures and software developers.",
     "licensing": "Published by the W3C under the W3C Document License and developed under the W3C royalty-free Patent Policy; free to read and implement. Data published in RDF carries whatever licence its publisher assigns.",
     "officialUrl": "https://www.w3.org/TR/rdf11-concepts/",
+    "externalIds": {
+      "uri": "https://www.w3.org/TR/rdf11-concepts/"
+    },
+    "maintainerOrganizations": [
+      {
+        "name": "World Wide Web Consortium",
+        "wikidata": "Q37033"
+      }
+    ],
     "domainIds": [
       "d19",
       "d18",
@@ -1278,6 +1484,15 @@
     "jurisdiction": "A voluntary, domain-neutral international web standard with no healthcare-specific legal mandate. Its use is determined by ontology publishers and by projects that choose to adopt those ontologies.",
     "licensing": "Published by the W3C under the W3C Document License and royalty-free Patent Policy; free to use. Ontologies written in OWL have their own licences, which range from fully open (many OBO Foundry ontologies) to restricted (SNOMED CT).",
     "officialUrl": "https://www.w3.org/TR/owl2-overview/",
+    "externalIds": {
+      "uri": "https://www.w3.org/TR/owl2-overview/"
+    },
+    "maintainerOrganizations": [
+      {
+        "name": "World Wide Web Consortium",
+        "wikidata": "Q37033"
+      }
+    ],
     "domainIds": [
       "d19",
       "d02",
@@ -1328,6 +1543,15 @@
     "jurisdiction": "A voluntary, domain-neutral international web standard; nothing in healthcare regulation requires it. Queries against endpoints holding personal health data are subject to the same privacy and security rules as any other access to that data.",
     "licensing": "Published by the W3C under the W3C Document License and royalty-free Patent Policy; free to implement. Open-source and commercial implementations exist, and each public endpoint sets its own usage terms and data licence.",
     "officialUrl": "https://www.w3.org/TR/sparql11-query/",
+    "externalIds": {
+      "uri": "https://www.w3.org/TR/sparql11-query/"
+    },
+    "maintainerOrganizations": [
+      {
+        "name": "World Wide Web Consortium",
+        "wikidata": "Q37033"
+      }
+    ],
     "domainIds": [
       "d19",
       "d18",

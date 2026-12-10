@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { getStandards, getRegistry, getWorkflows } from "@/lib/data";
-import { PageHeader, Section, Chips, Bullets, TextChips, Ext, ReviewBadge, Missing } from "@/components/ui/primitives";
+import { PageHeader, Section, Chips, Bullets, TextChips, Ext, ReviewBadge, Missing, Field } from "@/components/ui/primitives";
 import { ReferenceList } from "@/components/encyclopedia/ReferenceList";
 import { Markdown } from "@/components/encyclopedia/Markdown";
 import { TwoCol, AsideBlock } from "@/components/encyclopedia/render";
@@ -30,6 +30,12 @@ export default async function StandardPage({ params }: P) {
       <TwoCol aside={
         <>
           <AsideBlock title="Maintained by"><TextChips items={s.maintainers} /></AsideBlock>
+          {(s.externalIds?.uri || (s.maintainerOrganizations ?? []).some((m) => m.wikidata)) && (
+            <AsideBlock title="Identifiers"><dl className="space-y-3">
+              {s.externalIds?.uri && <Field label="Official URI"><code className="break-all text-xs">{s.externalIds.uri}</code></Field>}
+              {(s.maintainerOrganizations ?? []).filter((m) => m.wikidata).map((m) => <Field key={m.name} label={m.name}><Ext href={`https://www.wikidata.org/wiki/${m.wikidata}`}>Wikidata {m.wikidata}</Ext></Field>)}
+            </dl></AsideBlock>
+          )}
           <AsideBlock title="Related standards"><Chips ids={s.relatedStandardIds} empty="None recorded." /></AsideBlock>
           <AsideBlock title="Used in domains"><Chips ids={s.domainIds} /></AsideBlock>
           {wfs.length > 0 && <AsideBlock title="Appears in workflows"><Chips ids={wfs} /></AsideBlock>}

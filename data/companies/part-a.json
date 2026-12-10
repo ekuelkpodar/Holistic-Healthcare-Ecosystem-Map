@@ -55,6 +55,9 @@
     ],
     "lastVerified": null,
     "verificationStatus": "url-resolved",
+    "externalIds": {
+      "wikidata": "Q5382468"
+    },
     "notes": "Product names reflect the vendor's public naming as of 2025; module branding changes frequently."
   },
   {
@@ -161,6 +164,9 @@
     ],
     "lastVerified": null,
     "verificationStatus": "url-resolved",
+    "externalIds": {
+      "wikidata": "Q6715304"
+    },
     "notes": "Headquarters given at state level; the company relocated its main campus within Massachusetts in recent years, so the exact city should be confirmed against the official site."
   },
   {
@@ -214,6 +220,9 @@
     ],
     "lastVerified": null,
     "verificationStatus": "url-resolved",
+    "externalIds": {
+      "wikidata": "Q4813401"
+    },
     "notes": "Ownership reflects the acquisition announced in late 2021 and completed in 2022; confirm current investors and headquarters (Boston area) against the official site."
   },
   {
@@ -317,6 +326,9 @@
     ],
     "lastVerified": null,
     "verificationStatus": "url-resolved",
+    "externalIds": {
+      "wikidata": "Q17109731"
+    },
     "notes": "Taken private by Thoma Bravo in 2023; ownership stated as of that transaction. The company has described itself as remote-first, so no headquarters city is given. Licensing of Mirth Connect changed in 2025 (newer versions moved to a commercial licence); confirm current terms."
   },
   {
@@ -417,6 +429,9 @@
     ],
     "lastVerified": null,
     "verificationStatus": "url-resolved",
+    "externalIds": {
+      "wikidata": "Q7937039"
+    },
     "notes": "Ownership and product line-up stated as of 2024; newer cloud EHR branding should be confirmed on the official site."
   },
   {
@@ -1117,6 +1132,9 @@
     ],
     "lastVerified": null,
     "verificationStatus": "url-resolved",
+    "externalIds": {
+      "wikidata": "Q2283"
+    },
     "notes": "Nuance was acquired in 2022; Dragon Copilot was announced in 2025 as the successor branding to DAX Copilot and Dragon Medical One. Product names as of 2025."
   },
   {
@@ -1206,6 +1224,9 @@
     ],
     "lastVerified": null,
     "verificationStatus": "url-unreachable",
+    "externalIds": {
+      "wikidata": "Q136445924"
+    },
     "notes": "Founded in the Boston area; current headquarters location (reported as Miami, Florida) not confirmed, so left null. Feature set as of 2025."
   },
   {
@@ -1338,6 +1359,9 @@
     ],
     "lastVerified": null,
     "verificationStatus": "url-resolved",
+    "externalIds": {
+      "wikidata": "Q93757659"
+    },
     "notes": "FDA-cleared indications are algorithm-specific (computer-aided triage and notification, and some detection); check the FDA device database for current scope."
   },
   {
@@ -1385,6 +1409,9 @@
     ],
     "lastVerified": null,
     "verificationStatus": "url-resolved",
+    "externalIds": {
+      "wikidata": "Q139819329"
+    },
     "notes": "Cleared or authorized indications differ by module; not all modules are diagnostic devices."
   },
   {
@@ -1433,6 +1460,9 @@
     ],
     "lastVerified": null,
     "verificationStatus": "url-resolved",
+    "externalIds": {
+      "wikidata": "Q131188279"
+    },
     "notes": "Regulatory status varies by product and country (several products hold FDA 510(k) clearance and CE marking; pathology products are largely research use)."
   },
   {
@@ -1773,6 +1803,9 @@
     ],
     "lastVerified": "2026-12-09",
     "verificationStatus": "verified",
+    "externalIds": {
+      "wikidata": "Q642189"
+    },
     "notes": "Checked December 2026: Medtronic newsroom and SEC filings show the MiniMed IPO (NASDAQ: MMED) in March 2026 and completion of the exchange-offer split-off in October 2026, after which Medtronic held no MiniMed stock (some diabetes operations remained with Medtronic in jurisdictions pending transfer). Medtronic plc is domiciled in Ireland."
   },
   {
@@ -1834,6 +1867,9 @@
     ],
     "lastVerified": null,
     "verificationStatus": "url-resolved",
+    "externalIds": {
+      "wikidata": "Q306764"
+    },
     "notes": "An agreement to acquire Exact Sciences was announced in late 2025; completion status not confirmed here."
   },
   {
@@ -1890,6 +1926,9 @@
     ],
     "lastVerified": null,
     "verificationStatus": "url-resolved",
+    "externalIds": {
+      "wikidata": "Q1152374"
+    },
     "notes": "Spun off from General Electric in January 2023."
   },
   {
@@ -1948,6 +1987,9 @@
     ],
     "lastVerified": null,
     "verificationStatus": "url-resolved",
+    "externalIds": {
+      "wikidata": "Q472451"
+    },
     "notes": "Siemens AG has historically been the majority shareholder; in 2025 it announced plans to reduce its stake substantially, so the current ownership structure should be confirmed."
   },
   {
@@ -2005,6 +2047,9 @@
     ],
     "lastVerified": null,
     "verificationStatus": "url-resolved",
+    "externalIds": {
+      "wikidata": "Q170416"
+    },
     "notes": "The Respironics recall began in 2021 and a US consent decree was finalized in 2024; availability of affected product lines varies by country."
   },
   {
@@ -2055,6 +2100,9 @@
     ],
     "lastVerified": null,
     "verificationStatus": "url-resolved",
+    "externalIds": {
+      "wikidata": "Q894585"
+    },
     "notes": "Acquisition activity is frequent; portfolio as of 2025."
   },
   {
@@ -2114,6 +2162,9 @@
     ],
     "lastVerified": "2026-12-09",
     "verificationStatus": "verified",
+    "externalIds": {
+      "wikidata": "Q813780"
+    },
     "notes": "Checked December 2026: BD's newsroom confirms the Biosciences and Diagnostic Solutions business combined with Waters Corporation on 9 February 2026; some transferred products may carry BD branding during a transition period."
   },
   {
@@ -2170,6 +2221,9 @@
     ],
     "lastVerified": "2026-12-09",
     "verificationStatus": "verified",
+    "externalIds": {
+      "wikidata": "Q761965"
+    },
     "notes": "Checked December 2026 against Baxter's SEC annual report for fiscal 2025: Kidney Care sale to Carlyle completed 31 January 2025 (now Vantive); three reportable segments. Headquarters city (Deerfield, Illinois) was not re-confirmed in this check."
   },
   {
@@ -2323,6 +2377,9 @@
     ],
     "lastVerified": null,
     "verificationStatus": "url-resolved",
+    "externalIds": {
+      "wikidata": "Q2357515"
+    },
     "notes": "Portfolio changes (Inari acquisition, US spinal implants divestiture) stated as of 2025."
   },
   {
@@ -2425,7 +2482,10 @@
       "https://www.resmed.com/"
     ],
     "lastVerified": null,
-    "verificationStatus": "url-resolved"
+    "verificationStatus": "url-resolved",
+    "externalIds": {
+      "wikidata": "Q7314903"
+    }
   },
   {
     "id": "co-insulet",
@@ -2525,6 +2585,9 @@
     ],
     "lastVerified": "2026-12-09",
     "verificationStatus": "verified",
+    "externalIds": {
+      "wikidata": "Q6783278"
+    },
     "notes": "Checked December 2026: Danaher's investor site confirms the February 2026 agreement, shareholder approval was reported in May 2026, and a press release hosted on masimo.com is titled as announcing completion of the acquisition in June 2026. Completion rests on that single source in this check; reconfirm before relying on subsidiary status. Masimo was previously listed as NASDAQ: MASI."
   },
   {
@@ -2573,6 +2636,9 @@
     ],
     "lastVerified": null,
     "verificationStatus": "url-resolved",
+    "externalIds": {
+      "wikidata": "Q22121872"
+    },
     "notes": "Compatible sensors and cleared indications vary by country and change with new clearances."
   },
   {
@@ -2622,6 +2688,9 @@
     ],
     "lastVerified": null,
     "verificationStatus": "url-resolved",
+    "externalIds": {
+      "wikidata": "Q688619"
+    },
     "notes": "Availability of AI detection products differs by market."
   },
   {
@@ -2741,6 +2810,9 @@
     ],
     "lastVerified": null,
     "verificationStatus": "url-resolved",
+    "externalIds": {
+      "wikidata": "Q1159256"
+    },
     "notes": "Masimo acquisition: agreement confirmed on Danaher's investor site (February 2026); completion in June 2026 reported via a press release hosted on masimo.com. Other details not re-verified; entry marked unverified overall."
   },
   {
@@ -2857,6 +2929,9 @@
     ],
     "lastVerified": "2026-12-09",
     "verificationStatus": "verified",
+    "externalIds": {
+      "wikidata": "Q5884072"
+    },
     "notes": "Checked December 2026: Hologic's own press release and wire coverage confirm Blackstone and TPG completed the acquisition in April 2026 and that the shares (formerly NASDAQ: HOLX) were delisted."
   },
   {
@@ -2955,6 +3030,9 @@
     ],
     "lastVerified": null,
     "verificationStatus": "url-resolved",
+    "externalIds": {
+      "wikidata": "Q2743863"
+    },
     "notes": "Cleared procedures and system availability vary by country."
   },
   {
@@ -2997,6 +3075,9 @@
     ],
     "lastVerified": null,
     "verificationStatus": "url-resolved",
+    "externalIds": {
+      "wikidata": "Q60775579"
+    },
     "notes": "US authorization (2024) covered a limited initial indication; confirm current US indications and commercial availability. Ownership private as of 2025."
   },
   {
@@ -3059,6 +3140,9 @@
     ],
     "lastVerified": null,
     "verificationStatus": "url-resolved",
+    "externalIds": {
+      "wikidata": "Q333718"
+    },
     "notes": "A December 2026 web search confirmed the October 2025 announcement of the intended DePuy Synthes orthopaedics separation (expected to take 18 to 24 months) but did not establish its current status, nor the regulatory status of OTTAVA; entry therefore left unverified. Registry classifies J&J under medical robotics; it is primarily a diversified pharmaceutical and medical technology company."
   },
   {
@@ -3109,6 +3193,9 @@
     ],
     "lastVerified": null,
     "verificationStatus": "url-resolved",
+    "externalIds": {
+      "wikidata": "Q18344949"
+    },
     "notes": "NuVasive merger completed 2023; Nevro acquisition completed 2025."
   },
   {
@@ -3154,6 +3241,9 @@
     ],
     "lastVerified": null,
     "verificationStatus": "url-resolved",
+    "externalIds": {
+      "wikidata": "Q137831822"
+    },
     "notes": "Use in prostate cancer is investigational as of 2025. Headquarters moved from Redwood City to San Jose, California around 2024; confirm on official site."
   },
   {
@@ -3198,6 +3288,9 @@
     ],
     "lastVerified": "2026-12-09",
     "verificationStatus": "verified",
+    "externalIds": {
+      "wikidata": "Q116185071"
+    },
     "notes": "Checked December 2026: Serve Robotics announced the acquisition on 20 January 2026 and its SEC filing reports completion on 27 January 2026, with Diligent continuing as a wholly owned subsidiary."
   },
   {
@@ -3243,6 +3336,9 @@
     ],
     "lastVerified": "2026-12-09",
     "verificationStatus": "verified",
+    "externalIds": {
+      "wikidata": "Q5350582"
+    },
     "notes": "Checked December 2026: the official site states that Wandercraft and Ekso Bionics have joined forces and links a release titled 'Wandercraft Acquires Ekso Bionics'; trade press dates the deal to early October 2026, with the seller a subsidiary of ChronoScale (the renamed former Ekso Bionics Holdings, previously NASDAQ: EKSO). Exact legal structure post-acquisition not confirmed. The site lists a San Rafael, California address."
   },
   {
@@ -3345,6 +3441,9 @@
     ],
     "lastVerified": null,
     "verificationStatus": "url-resolved",
+    "externalIds": {
+      "wikidata": "Q104481307"
+    },
     "notes": "Product branding as of 2025."
   }
 ]

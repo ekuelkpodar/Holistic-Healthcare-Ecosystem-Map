@@ -65,6 +65,8 @@ Financial protection for households; a financing mechanism for providers; purcha
 
 A member enrolls during an open or special enrollment period; the sponsor sends an enrollment file to the plan; the plan issues an ID card. At the point of care the provider checks eligibility, obtains any authorization, delivers care and submits a claim. The plan adjudicates it against benefits and contract, pays the provider, and sends the member an explanation of benefits. Pharmacy claims follow a parallel real-time path through [pharmacy benefit managers](/stakeholders/pharmacy-benefit-managers); see the [electronic prescription lifecycle](/workflows/electronic-prescription-lifecycle).
 
+{{diagram:coverage-claim-flow}}
+
 ## Stakeholders
 
 [Commercial insurers](/stakeholders/commercial-insurers), [government insurance programs](/stakeholders/government-insurance-programs) and [managed care organizations](/stakeholders/managed-care-organizations) bear or administer risk. [Employers](/stakeholders/employers) sponsor plans. [CMS](/stakeholders/cms) runs Medicare, oversees Medicaid and the federal marketplace; state insurance departments and Medicaid agencies regulate locally. [Physicians](/stakeholders/physicians) and [hospitals](/stakeholders/hospitals) contract as network providers. [Patients](/stakeholders/patients-and-caregivers) are members, and sometimes appellants.

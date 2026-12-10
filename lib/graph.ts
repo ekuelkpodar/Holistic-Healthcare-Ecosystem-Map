@@ -4,6 +4,7 @@
  * (data/graph/curated.json). Runs server-side / at build time; no external graph database is required.
  */
 import * as D from "./data";
+import { EVIDENCE_TYPES } from "./schemas";
 import type { TGraphEdge, TGraphNode } from "./schemas";
 
 export type Graph = { nodes: TGraphNode[]; edges: TGraphEdge[] };
@@ -23,7 +24,9 @@ export function buildGraph(): Graph {
 
   const node = (id: string, type: string, label: string, description = "", extra: Partial<TGraphNode> = {}) => {
     if (nodes.has(id)) return;
-    nodes.set(id, { id, type, label, description, properties: {}, domainIds: [], sourceIds: [], status: "canonical", href: idx.get(id)?.href, ...extra });
+    const n: TGraphNode = { id, type, label, description, properties: {}, domainIds: [], sourceIds: [], status: "canonical", href: idx.get(id)?.href, ...extra };
+    if (!n.externalIds || Object.keys(n.externalIds).length === 0) delete n.externalIds;
+    nodes.set(id, n);
   };
   const edge = (s: string, t: string, rel: TGraphEdge["relationshipType"], evidenceType: TGraphEdge["evidenceType"], description = "", extra: Partial<TGraphEdge> = {}) => {
     if (!nodes.has(s) || !nodes.has(t) || s === t) return;
@@ -50,13 +53,13 @@ export function buildGraph(): Graph {
   const techs = new Map(D.getTechnologies().map((t) => [t.id, t]));
   for (const r of reg.technologies) node(r.id, "Technology", r.name, short(techs.get(r.id)?.definition ?? ""), { properties: { category: techs.get(r.id)?.category } });
   const stds = new Map(D.getStandards().map((t) => [t.id, t]));
-  for (const r of reg.standards) node(r.id, "Data standard", r.name, stds.get(r.id)?.primarySubject ?? "", { properties: { category: stds.get(r.id)?.category } });
+  for (const r of reg.standards) node(r.id, "Data standard", r.name, stds.get(r.id)?.primarySubject ?? "", { properties: { category: stds.get(r.id)?.category, maintainerOrganizations: (stds.get(r.id)?.maintainerOrganizations ?? []).filter((m) => m.wikidata) }, externalIds: stds.get(r.id)?.externalIds });
   const regs = new Map(D.getRegulations().map((t) => [t.id, t]));
   for (const r of reg.regulations) node(r.id, "Regulation", r.name, short(regs.get(r.id)?.purpose ?? ""), { properties: { instrumentType: regs.get(r.id)?.instrumentType, jurisdiction: regs.get(r.id)?.jurisdiction } });
   const stks = new Map(D.getStakeholders().map((t) => [t.id, t]));
   for (const r of reg.stakeholders) node(r.id, "Stakeholder", r.name, short(stks.get(r.id)?.purpose ?? ""), { properties: { category: r.category } });
   const cos = new Map(D.getCompanies().map((t) => [t.id, t]));
-  for (const r of reg.companies) node(r.id, "Company", r.name, short(cos.get(r.id)?.description ?? ""), { properties: { segment: r.primarySegment } });
+  for (const r of reg.companies) node(r.id, "Company", r.name, short(cos.get(r.id)?.description ?? ""), { properties: { segment: r.primarySegment }, externalIds: cos.get(r.id)?.externalIds });
   const dss = new Map(D.getDataSources().map((t) => [t.id, t]));
   for (const r of reg.dataSources) node(r.id, "Dataset", r.name, short(dss.get(r.id)?.description ?? ""));
   const wfs = new Map(D.getWorkflows().map((t) => [t.id, t]));
@@ -65,15 +68,15 @@ export function buildGraph(): Graph {
   const discMap = new Map(disc.disciplines.map((t) => [t.id, t]));
   for (const r of reg.disciplines) node(r.id, "Scientific discipline", r.name, short(discMap.get(r.id)?.definition ?? ""));
   const curated = D.getCuratedGraph();
-  for (const n of curated.nodes) node(n.id, n.type, n.label, n.description ?? "", { properties: n.properties ?? {}, domainIds: n.domainIds ?? [], sourceIds: n.sourceIds ?? [], status: n.status ?? "curated", href: undefined });
+  for (const n of curated.nodes) node(n.id, n.type, n.label, n.description ?? "", { properties: n.properties ?? {}, domainIds: n.domainIds ?? [], sourceIds: n.sourceIds ?? [], status: n.status ?? "curated", href: undefined, externalIds: n.externalIds });
 
   // ---- Taxonomy edges ----
   const tax = { provenance: TAXONOMY_PROVENANCE };
-  for (const s of D.getSystems()) edge(s.id, ATLAS_ROOT, "PART_OF", "conceptual", "One of the eight macro-system perspectives on healthcare.", tax);
+  for (const s of D.getSystems()) edge(s.id, ATLAS_ROOT, "PART_OF", "structural", "One of the eight macro-system perspectives on healthcare.", tax);
   for (const d of D.getDomains()) {
-    edge(d.id, d.layerId, "PART_OF", "conceptual", "Domain belongs to this taxonomy layer.", tax);
-    for (const s of d.macroSystemIds) edge(d.id, s, "PART_OF", "conceptual", "Domain is viewed through this macro-system (many-to-many).", tax);
-    for (const s of d.subdomains) edge(s.id, d.id, "PART_OF", "conceptual", "Canonical subdomain of this domain.", tax);
+    edge(d.id, d.layerId, "PART_OF", "structural", "Domain belongs to this taxonomy layer.", tax);
+    for (const s of d.macroSystemIds) edge(d.id, s, "PART_OF", "structural", "Domain is viewed through this macro-system (many-to-many).", tax);
+    for (const s of d.subdomains) edge(s.id, d.id, "PART_OF", "structural", "Canonical subdomain of this domain.", tax);
   }
 
   // ---- Domain metadata edges ----
@@ -171,23 +174,30 @@ export function shortestPath(g: Graph, from: string, to: string): string[] | nul
   return null;
 }
 
-/** RDF/Turtle export using an example namespace; relationship metadata is reified as RDF-star-free annotations. */
-export function toTurtle(g: Graph): string {
-  const esc = (s: string) => s.replace(/\\/g, "\\\\").replace(/"/g, '\\"').replace(/\n/g, "\\n");
-  const iri = (id: string) => `atlas:${id.replace(/[^A-Za-z0-9_-]/g, "_")}`;
-  const cls = (t: string) => `atlas:${t.replace(/[^A-Za-z0-9]+(.)?/g, (_m, c: string | undefined) => (c ? c.toUpperCase() : "")).replace(/^./, (c) => c.toUpperCase())}`;
-  const lines = [
-    "@prefix atlas: <https://example.org/healthcare-atlas/> .",
-    "@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .",
-    "@prefix dcterms: <http://purl.org/dc/terms/> .",
-    "# Healthcare Ecosystem Atlas knowledge graph export. Educational; AI-drafted; see /methodology.",
-    "",
-  ];
-  for (const n of g.nodes) lines.push(`${iri(n.id)} a ${cls(n.type)} ; rdfs:label "${esc(n.label)}"${n.description ? ` ; dcterms:description "${esc(n.description)}"` : ""} .`);
-  lines.push("");
-  g.edges.forEach((e, i) => {
-    lines.push(`${iri(e.sourceNodeId)} atlas:${e.relationshipType} ${iri(e.targetNodeId)} .`);
-    lines.push(`atlas:edge_${i} a atlas:Relationship ; atlas:source ${iri(e.sourceNodeId)} ; atlas:target ${iri(e.targetNodeId)} ; atlas:type "${e.relationshipType}" ; atlas:evidenceType "${e.evidenceType}" ; dcterms:provenance "${esc(e.provenance)}" .`);
-  });
-  return lines.join("\n") + "\n";
+export { toTurtle } from "./graph-export";
+
+/** Integrity rules for a single edge; shared by the validator and the unit tests. Returns problems found. */
+export function checkEdgeEvidence(e: Pick<TGraphEdge, "evidenceType" | "referenceIds">): string[] {
+  const problems: string[] = [];
+  if (e.evidenceType === "factual" && !(e.referenceIds ?? []).some((r) => r.startsWith("ref-")))
+    problems.push("a factual edge must carry at least one ref- source (attach a confirmed reference or downgrade it to curated)");
+  return problems;
+}
+
+/** Edge counts per evidence tier, in the canonical tier order. */
+export function evidenceCounts(g: Graph): [TGraphEdge["evidenceType"], number][] {
+  const m = new Map<string, number>();
+  for (const e of g.edges) m.set(e.evidenceType, (m.get(e.evidenceType) ?? 0) + 1);
+  return EVIDENCE_TYPES.map((t) => [t, m.get(t) ?? 0]);
+}
+
+/**
+ * The part of the graph needed to paint the ecosystem map before anything is expanded: the taxonomy skeleton
+ * (ecosystem, macro-systems, layers, domains, subdomains) and the structural edges between them.
+ */
+export function ecosystemSkeleton(g: Graph): Graph {
+  const types = new Set(["Ecosystem", "Macro-system", "Taxonomy layer", "Domain", "Subdomain"]);
+  const nodes = g.nodes.filter((n) => types.has(n.type));
+  const ids = new Set(nodes.map((n) => n.id));
+  return { nodes, edges: g.edges.filter((e) => e.evidenceType === "structural" && ids.has(e.sourceNodeId) && ids.has(e.targetNodeId)) };
 }

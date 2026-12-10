@@ -19,18 +19,30 @@ export default function SearchClient({ kinds, layers }: { kinds: string[]; layer
   const [kind, setKind] = useState("All");
   const [layer, setLayer] = useState("All");
   const [index, setIndex] = useState<MiniSearch<SearchDoc> | null>(null);
+  /** none: nothing downloaded yet · lite: titles, tags and summaries · full: article text too */
+  const [stage, setStage] = useState<"none" | "lite" | "full">("none");
   const [error, setError] = useState<string | null>(null);
   const [titles, setTitles] = useState<string[]>([]);
   const inputRef = useRef<HTMLInputElement>(null);
+  const started = useRef(false);
 
   useEffect(() => {
     const p = new URLSearchParams(window.location.search);
     setQ(p.get("q") ?? ""); if (p.get("type")) setKind(p.get("type")!); if (p.get("layer")) setLayer(p.get("layer")!);
-    fetch("/api/search-index").then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
-      .then((j: { docs: SearchDoc[] }) => { setIndex(createIndex(j.docs)); setTitles(j.docs.filter((d) => d.kind !== "Glossary").map((d) => d.title)); })
-      .catch(() => setError("The search index could not be loaded. Reload the page to try again."));
     inputRef.current?.focus();
   }, []);
+  // The corpus is not part of first paint. It is fetched the first time there is a query: the small
+  // title-and-summary index first, so results appear quickly, then the full text in the background.
+  const wanted = q.trim().length > 0;
+  useEffect(() => {
+    if (!wanted || started.current) return;
+    started.current = true;
+    const load = (url: string) => fetch(url).then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json() as Promise<{ docs: SearchDoc[] }>; });
+    load("/api/search-index/lite")
+      .then((j) => { setIndex(createIndex(j.docs)); setStage((s) => (s === "full" ? s : "lite")); setTitles(j.docs.filter((d) => d.kind !== "Glossary").map((d) => d.title)); return load("/api/search-index"); })
+      .then((j) => { setIndex(createIndex(j.docs)); setStage("full"); })
+      .catch(() => { started.current = false; setError("The search index could not be loaded. Reload the page to try again."); });
+  }, [wanted]);
   useEffect(() => {
     const url = new URL(window.location.href);
     const set = (k: string, v: string, def: string) => { if (v && v !== def) url.searchParams.set(k, v); else url.searchParams.delete(k); };
@@ -44,19 +56,20 @@ export default function SearchClient({ kinds, layers }: { kinds: string[]; layer
   const complete = useMemo(() => { const n = q.trim().toLowerCase(); return n.length < 2 ? [] : titles.filter((t) => t.toLowerCase().startsWith(n) && t.toLowerCase() !== n).slice(0, 6); }, [q, titles]);
 
   return (
-    <div data-testid="search">
-      <form role="search" onSubmit={(e) => e.preventDefault()} className="card !p-3">
+    <div data-testid="search" data-stage={stage}>
+      <form role="search" aria-label="Search the Atlas" onSubmit={(e) => e.preventDefault()} className="card !p-3">
         <div className="flex flex-wrap items-end gap-3">
-          <label className="flex min-w-64 flex-1 flex-col gap-1 text-sm"><span className="label">Search the Atlas</span>
+          <label className="flex min-w-0 flex-1 basis-64 flex-col gap-1 text-sm"><span className="label">Search the Atlas</span>
             <input ref={inputRef} className="input w-full" type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Domains, technologies, companies, standards, regulations, terms…" data-testid="search-input" autoComplete="off" /></label>
-          <label className="flex flex-col gap-1 text-sm"><span className="label">Taxonomy layer</span>
-            <select className="input" value={layer} onChange={(e) => setLayer(e.target.value)} data-testid="search-layer"><option>All</option>{layers.map((l) => <option key={l}>{l}</option>)}</select></label>
+          <label className="flex min-w-0 max-w-full flex-col gap-1 text-sm"><span className="label">Taxonomy layer</span>
+            <select className="input w-full max-w-full" value={layer} onChange={(e) => setLayer(e.target.value)} data-testid="search-layer"><option>All</option>{layers.map((l) => <option key={l}>{l}</option>)}</select></label>
         </div>
         {complete.length > 0 && <p className="mt-2 flex flex-wrap items-center gap-1.5 text-sm"><span className="label">Complete</span>{complete.map((s) => <button key={s} type="button" className="chip" onClick={() => setQ(s)}>{s}</button>)}</p>}
         {!q.trim() && <p className="mt-2 flex flex-wrap items-center gap-1.5 text-sm"><span className="label">Try</span>{SUGGESTIONS.map((s) => <button key={s} type="button" className="chip" onClick={() => setQ(s)} data-testid="search-suggestion">{s}</button>)}</p>}
       </form>
       {error && <p className="notice mt-3" role="alert">{error}</p>}
-      {!index && !error && <p className="mt-3 text-sm text-muted" role="status">Loading search index…</p>}
+      {wanted && !index && !error && <p className="mt-3 text-sm text-muted" role="status">Loading search index…</p>}
+      {index && wanted && stage === "lite" && <p className="mt-3 text-sm text-muted" role="status" data-testid="search-stage">Showing matches in titles and summaries; loading full article text…</p>}
       {index && q.trim() && (
         <>
           <div className="mt-4 flex flex-wrap gap-1.5" role="group" aria-label="Filter by content type">

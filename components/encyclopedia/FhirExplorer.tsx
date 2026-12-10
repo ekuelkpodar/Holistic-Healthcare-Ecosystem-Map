@@ -38,7 +38,7 @@ export default function FhirExplorer({ examples }: { examples: TFhirExample[] })
         </div>
         <div className="space-y-4">
           <div className="card !p-4">
-            <h3 className="label mb-2">Key elements</h3>
+            <h2 className="label mb-2">Key elements</h2>
             <ul className="space-y-1.5 text-sm">
               {ex.keyElements.map((k) => (
                 <li key={k.path}><button type="button" className="w-full rounded-lg border border-border p-2 text-left hover:border-accent" aria-pressed={path === k.path} onClick={() => setPath(path === k.path ? null : k.path)}>
@@ -48,13 +48,13 @@ export default function FhirExplorer({ examples }: { examples: TFhirExample[] })
             <p className="mt-2 text-xs text-muted">Select an element to highlight it in the JSON.</p>
           </div>
           <div className="card !p-4">
-            <h3 className="label mb-2">References to other resources</h3>
+            <h2 className="label mb-2">References to other resources</h2>
             {refTargets.length ? <ul className="flex flex-wrap gap-1.5">{refTargets.map((t) => <li key={t}><button type="button" className="chip" onClick={() => choose(t)}>→ {t}</button></li>)}</ul> : <p className="text-sm text-muted">This example does not reference other example resources.</p>}
-            <h3 className="label mb-2 mt-4">Referenced by</h3>
+            <h2 className="label mb-2 mt-4">Referenced by</h2>
             {referencedBy.length ? <ul className="flex flex-wrap gap-1.5">{referencedBy.map((t) => <li key={t}><button type="button" className="chip" onClick={() => choose(t)}>← {t}</button></li>)}</ul> : <p className="text-sm text-muted">No other example resource points to this one.</p>}
           </div>
           <div className="card !p-4 text-sm">
-            <h3 className="label mb-2">How it would be requested</h3>
+            <h2 className="label mb-2">How it would be requested</h2>
             <pre className="overflow-x-auto rounded bg-surface-2 p-2 text-xs"><code>{`GET [base]/${active}/${String((ex.json as { id?: string }).id ?? "example-id")}\nAccept: application/fhir+json`}</code></pre>
             <p className="mt-2 text-xs text-muted">Illustrative RESTful read interaction against a hypothetical server base URL. No network request is made.</p>
           </div>

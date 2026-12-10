@@ -2,6 +2,7 @@
   "name": "healthcare-ecosystem-atlas",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -14,6 +15,9 @@
     "build:graph": "tsx scripts/generate.ts graph",
     "report": "tsx scripts/generate.ts report",
     "check:links": "tsx scripts/check-links.ts",
+    "check:claims": "tsx scripts/check-claims.ts",
+    "eval:tutor": "tsx scripts/eval-tutor.ts",
+    "measure:weight": "node scripts/measure-page-weight.mjs",
     "test": "vitest run",
     "test:e2e": "playwright test",
     "prebuild": "tsx scripts/validate-content.ts"
@@ -34,14 +38,17 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
     "@playwright/test": "^1.65.2",
     "@tailwindcss/turbopack": "4.3.3",
     "@types/d3-sankey": "^0.12.5",
+    "@types/n3": "^1.26.6",
     "@types/node": "^22.20.7",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^10",
     "eslint-config-next": "16.5.1",
+    "n3": "^2.13.12",
     "tailwindcss": "4.3.3",
     "tsx": "^4.23.15",
     "typescript": "^5",

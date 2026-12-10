@@ -42,6 +42,8 @@ The domain rests on [pharmacology](/disciplines) (dose–response, pharmacokinet
 
 ## How it works
 
+{{diagram:prescription-flow}}
+
 **Manufacturing.** Active ingredients are made by chemical synthesis or, for biologics, in living cells, then formulated into dosage forms. Current good manufacturing practice (cGMP) requires validated processes, controlled materials, batch records and independent quality release [[ref-d25-d27-fda-cgmp]]. See [pharmaceutical manufacturing](/domains/pharmaceutical-and-pharmacy-technology/pharmaceutical-manufacturing).
 
 **Distribution.** Manufacturers ship to wholesalers, which supply pharmacies and hospitals; trading partners exchange transaction data and verify product identifiers so a suspect package can be traced and quarantined [[ref-d25-d27-fda-dscsa]]. Temperature-sensitive products add [cold-chain monitoring](/domains/healthcare-supply-chain/cold-chain-monitoring).

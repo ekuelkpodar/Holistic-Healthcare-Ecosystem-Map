@@ -15,6 +15,7 @@ keyTerms:
   - term: Fractional flow reserve (FFR)
     definition: The ratio of pressure beyond a coronary narrowing to pressure before it during maximal flow, used to judge whether the narrowing limits blood supply; it can be measured invasively or estimated by simulation from CT images.
 referenceIds:
+  - ref-chk-fda-den130045-ffrct
   - ref-d13-d15-niederer-2019-cardiac-models
   - ref-d13-d15-corral-acero-2020-digital-twin
   - ref-d13-d15-asme-vv40
@@ -46,7 +47,7 @@ For authorised clinical services, a [physician](/stakeholders/physicians) orders
 
 ## Data, algorithms and AI
 
-**Established clinical use.** CT-derived fractional flow reserve applies computational fluid dynamics to coronary anatomy from CT angiography to estimate the haemodynamic significance of narrowings; it received FDA De Novo authorisation in 2014 and is a regulated service from [HeartFlow](/companies/heartflow). Image-based planning tools for structural heart and orthopaedic procedures use patient-specific geometry, with varying degrees of physics.
+**Established clinical use.** CT-derived fractional flow reserve applies computational fluid dynamics to coronary anatomy from CT angiography to estimate the haemodynamic significance of narrowings; it received FDA De Novo authorisation in 2014 [[ref-chk-fda-den130045-ffrct]] and is a regulated service from [HeartFlow](/companies/heartflow). Image-based planning tools for structural heart and orthopaedic procedures use patient-specific geometry, with varying degrees of physics.
 
 **Research and early clinical evaluation.** Reviews of computational cardiology describe patient-specific electrophysiology models for predicting arrhythmia risk and guiding ablation, mechanics models for cardiac resynchronisation therapy, and models of heart failure [[ref-d13-d15-niederer-2019-cardiac-models]]. These are physics-based models that can reveal information otherwise concealed, but most are supported by small studies and are not yet routine care [[ref-d13-d15-corral-acero-2020-digital-twin]]. Comparable work exists for aneurysm rupture risk, airway flow, liver surgery planning and bone fracture risk.
 

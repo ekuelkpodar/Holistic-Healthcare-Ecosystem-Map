@@ -10,8 +10,19 @@ export const RELATIONSHIP_TYPES = [
 ] as const;
 export const RelationshipType = z.enum(RELATIONSHIP_TYPES);
 
-export const EVIDENCE_TYPES = ["factual", "inferred", "conceptual", "synthetic"] as const;
+/**
+ * Evidence tiers for graph edges, strongest first.
+ *  - factual:    carries at least one `ref-` source that supports the relationship (enforced by the validator)
+ *  - curated:    hand-written, textbook-level statement with no source attached yet
+ *  - structural: membership in the Atlas's own taxonomy (true by definition of this custom framework)
+ *  - inferred:   derived mechanically from AI-drafted entity metadata
+ *  - conceptual: editorial "related to" style links and teaching-model flows
+ *  - synthetic:  involves an invented example entity
+ */
+export const EVIDENCE_TYPES = ["factual", "curated", "structural", "inferred", "conceptual", "synthetic"] as const;
 export const EvidenceType = z.enum(EVIDENCE_TYPES);
+/** Tiers shown by default in the graph explorer; the rest are an explicit opt-in. */
+export const DEFAULT_EVIDENCE_TIERS: readonly (typeof EVIDENCE_TYPES)[number][] = ["factual", "curated", "structural"];
 
 export const ReviewStatus = z.enum(["ai-drafted-unreviewed", "editor-reviewed", "expert-reviewed"]);
 export const VerificationStatus = z.enum(["unverified", "url-resolved", "url-unreachable", "verified"]);
@@ -21,6 +32,22 @@ const id = z.string().regex(/^[a-z0-9][a-z0-9-]*$/, "ids are lowercase kebab-cas
 const ids = z.array(id).default([]);
 const strs = z.array(z.string().min(1)).default([]);
 const isoDate = z.string().regex(/^\d{4}(-\d{2}(-\d{2})?)?$/);
+
+/**
+ * Identifiers in external registries. Every field is optional and is filled in only when the identifier
+ * was confirmed by looking the record up in the registry itself (see docs/ONTOLOGY.md, "External identifiers").
+ */
+export const ExternalIds = z.object({
+  mondo: z.string().regex(/^MONDO:\d{7}$/).optional(),      // diseases
+  chembl: z.string().regex(/^CHEMBL\d+$/).optional(),       // drugs (ChEMBL molecule)
+  rxnorm: z.string().regex(/^\d+$/).optional(),             // drugs (RxNorm ingredient RxCUI)
+  hgnc: z.string().regex(/^HGNC:\d+$/).optional(),          // genes
+  ncbiGene: z.string().regex(/^\d+$/).optional(),           // genes (NCBI Gene id)
+  uniprot: z.string().regex(/^[A-Z][0-9][A-Z0-9]{3}[0-9]([A-Z][A-Z0-9]{2}[0-9])?$/).optional(), // proteins (UniProtKB accession)
+  wikidata: z.string().regex(/^Q\d+$/).optional(),          // organizations, standards bodies
+  uri: z.string().url().optional(),                          // official URI of a standard or code system
+}).strict();
+export type TExternalIds = z.infer<typeof ExternalIds>;
 
 export const MacroSystem = z.object({
   id, slug: id, number: z.number().int(), name: z.string(), summary: z.string(), topics: z.array(z.string()),
@@ -126,6 +153,9 @@ export const Standard = z.object({
   jurisdiction: z.string().min(20),
   licensing: z.string().min(20),
   officialUrl: z.string().url(),
+  externalIds: ExternalIds.optional(),
+  /** Standards bodies named in `maintainers`, with a confirmed Wikidata item where one was found. */
+  maintainerOrganizations: z.array(z.object({ name: z.string().min(2), wikidata: z.string().regex(/^Q\d+$/).optional() })).default([]),
   domainIds: z.array(id).min(1),
   referenceIds: ids,
 });
@@ -150,6 +180,10 @@ export const Regulation = z.object({
   status: z.string().min(10),
   explanation: z.string().min(300),
   primarySourceUrl: z.string().url(),
+  /** Day on which status and key dates were last compared with the primary source; null if that has never been done. */
+  lastChecked: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).nullable(),
+  /** What that check covered, in one or two sentences. */
+  lastCheckedNote: z.string().min(10).optional(),
   domainIds: z.array(id).min(1),
   relatedRegulationIds: ids,
   limitations: z.string().min(30),
@@ -192,6 +226,7 @@ export const Company = z.object({
   sourceUrls: z.array(z.string().url()).min(1),
   lastVerified: isoDate.nullable(),
   verificationStatus: VerificationStatus,
+  externalIds: ExternalIds.optional(),
   notes: z.string().optional(),
 });
 
@@ -337,6 +372,7 @@ export const GraphNode = z.object({
   domainIds: ids, sourceIds: ids,
   status: z.enum(["canonical", "curated", "synthetic"]).default("canonical"),
   href: z.string().optional(),
+  externalIds: ExternalIds.optional(),
 });
 export const GraphEdge = z.object({
   id: z.string(), sourceNodeId: id, targetNodeId: id, relationshipType: RelationshipType,
