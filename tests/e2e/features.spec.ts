@@ -22,6 +22,9 @@ test("search: query, acronym expansion, type filter, URL state", async ({ page }
   for (const r of await page.getByTestId("search-result").all()) await expect(r).toContainText("Standard");
   await page.reload();
   await expect(page.getByTestId("search-input")).toHaveValue("FHIR");
+  // Wait until the page has restored the query from the URL and rendered results. Safari restores the field's
+  // value on reload before the app starts, so the value alone does not show the app is ready for typing.
+  await expect(page.getByTestId("search-count")).toContainText("FHIR");
   await page.getByTestId("search-input").fill("zzqxjv");
   await expect(page.getByTestId("search-count")).toContainText("0 results");
 });
@@ -67,9 +70,8 @@ test("ecosystem graph: canvas, search-select, expansion, filters, table alternat
 test("knowledge graph: opens on cited relationships; relationship filter changes the visible edge set", async ({ page }) => {
   await page.goto("/knowledge-graph");
   const status = page.getByTestId("graph-status");
-  await expect(status).toContainText(/\d+/);
-  const before = await status.textContent();
-  expect(before).not.toMatch(/ 0 of [\d,]+ relationships/);
+  // The status line reads "0 of …" until the graph data has loaded, so wait for it rather than reading it once.
+  await expect(status).toContainText(/ [1-9][\d,]* of [\d,]+ relationships/);
   await page.getByTestId("graph-table-toggle").click();
   const tiers = await page.getByTestId("graph-table").locator("table").nth(1).locator("tbody tr td:nth-child(4)").allTextContents();
   expect(tiers.length).toBeGreaterThan(0);
