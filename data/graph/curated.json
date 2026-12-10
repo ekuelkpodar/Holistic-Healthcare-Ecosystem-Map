@@ -15,7 +15,11 @@
       "sourceIds": [
         "ref-sys-ncbi-gene"
       ],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "hgnc": "HGNC:1100",
+        "ncbiGene": "672"
+      }
     },
     {
       "id": "gene-brca2",
@@ -32,7 +36,11 @@
       "sourceIds": [
         "ref-sys-ncbi-gene"
       ],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "hgnc": "HGNC:1101",
+        "ncbiGene": "675"
+      }
     },
     {
       "id": "gene-egfr",
@@ -49,7 +57,11 @@
       "sourceIds": [
         "ref-sys-ncbi-gene"
       ],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "hgnc": "HGNC:3236",
+        "ncbiGene": "1956"
+      }
     },
     {
       "id": "gene-erbb2",
@@ -66,7 +78,11 @@
       "sourceIds": [
         "ref-sys-ncbi-gene"
       ],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "hgnc": "HGNC:3430",
+        "ncbiGene": "2064"
+      }
     },
     {
       "id": "gene-cftr",
@@ -82,7 +98,11 @@
       "sourceIds": [
         "ref-sys-ncbi-gene"
       ],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "hgnc": "HGNC:1884",
+        "ncbiGene": "1080"
+      }
     },
     {
       "id": "gene-pcsk9",
@@ -99,7 +119,11 @@
       "sourceIds": [
         "ref-sys-ncbi-gene"
       ],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "hgnc": "HGNC:20001",
+        "ncbiGene": "255738"
+      }
     },
     {
       "id": "gene-abl1",
@@ -116,7 +140,11 @@
       "sourceIds": [
         "ref-sys-ncbi-gene"
       ],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "hgnc": "HGNC:76",
+        "ncbiGene": "25"
+      }
     },
     {
       "id": "gene-cyp2c19",
@@ -132,7 +160,11 @@
       "sourceIds": [
         "ref-sys-ncbi-gene"
       ],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "hgnc": "HGNC:2621",
+        "ncbiGene": "1557"
+      }
     },
     {
       "id": "protein-bcr-abl",
@@ -162,7 +194,10 @@
       "sourceIds": [
         "ref-sys-uniprot"
       ],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "uniprot": "P00533"
+      }
     },
     {
       "id": "protein-her2",
@@ -177,7 +212,10 @@
       "sourceIds": [
         "ref-sys-uniprot"
       ],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "uniprot": "P04626"
+      }
     },
     {
       "id": "protein-pcsk9",
@@ -192,7 +230,10 @@
       "sourceIds": [
         "ref-sys-uniprot"
       ],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "uniprot": "Q8NBP7"
+      }
     },
     {
       "id": "protein-ldl-receptor",
@@ -206,7 +247,10 @@
       "sourceIds": [
         "ref-sys-uniprot"
       ],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "uniprot": "P01130"
+      }
     },
     {
       "id": "protein-hmg-coa-reductase",
@@ -221,7 +265,10 @@
       "sourceIds": [
         "ref-sys-uniprot"
       ],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "uniprot": "P04035"
+      }
     },
     {
       "id": "protein-insulin",
@@ -235,7 +282,10 @@
       "sourceIds": [
         "ref-sys-uniprot"
       ],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "uniprot": "P01308"
+      }
     },
     {
       "id": "protein-insulin-receptor",
@@ -249,7 +299,10 @@
       "sourceIds": [
         "ref-sys-uniprot"
       ],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "uniprot": "P06213"
+      }
     },
     {
       "id": "protein-ace",
@@ -264,7 +317,10 @@
       "sourceIds": [
         "ref-sys-uniprot"
       ],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "uniprot": "P12821"
+      }
     },
     {
       "id": "protein-cftr",
@@ -279,7 +335,10 @@
       "sourceIds": [
         "ref-sys-uniprot"
       ],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "uniprot": "P13569"
+      }
     },
     {
       "id": "drug-imatinib",
@@ -296,7 +355,11 @@
       "sourceIds": [
         "ref-sys-dailymed"
       ],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "chembl": "CHEMBL941",
+        "rxnorm": "282388"
+      }
     },
     {
       "id": "drug-trastuzumab",
@@ -313,7 +376,11 @@
       "sourceIds": [
         "ref-sys-dailymed"
       ],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "chembl": "CHEMBL1201585",
+        "rxnorm": "224905"
+      }
     },
     {
       "id": "drug-osimertinib",
@@ -330,7 +397,11 @@
       "sourceIds": [
         "ref-sys-dailymed"
       ],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "chembl": "CHEMBL3353410",
+        "rxnorm": "1721560"
+      }
     },
     {
       "id": "drug-atorvastatin",
@@ -347,7 +418,11 @@
       "sourceIds": [
         "ref-sys-dailymed"
       ],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "chembl": "CHEMBL1487",
+        "rxnorm": "83367"
+      }
     },
     {
       "id": "drug-evolocumab",
@@ -364,7 +439,11 @@
       "sourceIds": [
         "ref-sys-dailymed"
       ],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "chembl": "CHEMBL2364655",
+        "rxnorm": "1665684"
+      }
     },
     {
       "id": "drug-metformin",
@@ -380,7 +459,11 @@
       "sourceIds": [
         "ref-sys-dailymed"
       ],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "chembl": "CHEMBL1431",
+        "rxnorm": "6809"
+      }
     },
     {
       "id": "drug-insulin-glargine",
@@ -396,7 +479,11 @@
       "sourceIds": [
         "ref-sys-dailymed"
       ],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "chembl": "CHEMBL1201497",
+        "rxnorm": "274783"
+      }
     },
     {
       "id": "drug-lisinopril",
@@ -412,7 +499,11 @@
       "sourceIds": [
         "ref-sys-dailymed"
       ],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "chembl": "CHEMBL419213",
+        "rxnorm": "29046"
+      }
     },
     {
       "id": "drug-ivacaftor",
@@ -429,7 +520,11 @@
       "sourceIds": [
         "ref-sys-dailymed"
       ],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "chembl": "CHEMBL2010601",
+        "rxnorm": "1243041"
+      }
     },
     {
       "id": "drug-clopidogrel",
@@ -446,7 +541,11 @@
       "sourceIds": [
         "ref-sys-dailymed"
       ],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "chembl": "CHEMBL1771",
+        "rxnorm": "32968"
+      }
     },
     {
       "id": "disease-chronic-myeloid-leukemia",
@@ -459,7 +558,10 @@
         "d02"
       ],
       "sourceIds": [],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "mondo": "MONDO:0011996"
+      }
     },
     {
       "id": "disease-breast-cancer",
@@ -472,7 +574,10 @@
         "d06"
       ],
       "sourceIds": [],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "mondo": "MONDO:0007254"
+      }
     },
     {
       "id": "disease-non-small-cell-lung-cancer",
@@ -485,7 +590,10 @@
         "d06"
       ],
       "sourceIds": [],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "mondo": "MONDO:0005233"
+      }
     },
     {
       "id": "disease-familial-hypercholesterolemia",
@@ -498,7 +606,10 @@
         "d02"
       ],
       "sourceIds": [],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "mondo": "MONDO:0005439"
+      }
     },
     {
       "id": "disease-coronary-artery-disease",
@@ -510,7 +621,10 @@
         "d09"
       ],
       "sourceIds": [],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "mondo": "MONDO:0005010"
+      }
     },
     {
       "id": "disease-myocardial-infarction",
@@ -523,7 +637,10 @@
         "d14"
       ],
       "sourceIds": [],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "mondo": "MONDO:0005068"
+      }
     },
     {
       "id": "disease-type-1-diabetes",
@@ -536,7 +653,10 @@
         "d27"
       ],
       "sourceIds": [],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "mondo": "MONDO:0005147"
+      }
     },
     {
       "id": "disease-type-2-diabetes",
@@ -549,7 +669,10 @@
         "d27"
       ],
       "sourceIds": [],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "mondo": "MONDO:0005148"
+      }
     },
     {
       "id": "disease-hypertension",
@@ -575,7 +698,10 @@
         "d13"
       ],
       "sourceIds": [],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "mondo": "MONDO:0005252"
+      }
     },
     {
       "id": "disease-cystic-fibrosis",
@@ -587,7 +713,10 @@
         "d02"
       ],
       "sourceIds": [],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "mondo": "MONDO:0009061"
+      }
     },
     {
       "id": "disease-sepsis",
@@ -612,7 +741,10 @@
         "d11"
       ],
       "sourceIds": [],
-      "status": "curated"
+      "status": "curated",
+      "externalIds": {
+        "mondo": "MONDO:0005300"
+      }
     },
     {
       "id": "pathway-mapk-signaling",
@@ -1734,9 +1866,11 @@
       "relationshipType": "RELATED_TO",
       "description": "The EGFR gene encodes the epidermal growth factor receptor protein.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-sys-uniprot"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: HGNC:3236 EGFR maps to UniProtKB P00533",
       "validFrom": null,
       "validTo": null
     },
@@ -1746,9 +1880,11 @@
       "relationshipType": "RELATED_TO",
       "description": "The ERBB2 gene encodes the HER2 receptor protein.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-sys-uniprot"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: HGNC:3430 ERBB2 maps to UniProtKB P04626",
       "validFrom": null,
       "validTo": null
     },
@@ -1758,9 +1894,11 @@
       "relationshipType": "RELATED_TO",
       "description": "The PCSK9 gene encodes the PCSK9 protein.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-sys-uniprot"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: HGNC:20001 PCSK9 maps to UniProtKB Q8NBP7",
       "validFrom": null,
       "validTo": null
     },
@@ -1770,9 +1908,11 @@
       "relationshipType": "RELATED_TO",
       "description": "The CFTR gene encodes the CFTR channel protein.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-sys-uniprot"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: HGNC:1884 CFTR maps to UniProtKB P13569",
       "validFrom": null,
       "validTo": null
     },
@@ -1796,9 +1936,11 @@
       "relationshipType": "ASSOCIATED_WITH",
       "description": "Inherited pathogenic variants in BRCA1 are associated with substantially increased lifetime risk of breast cancer.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-sys-uniprot"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: UniProtKB P38398 disease annotation \"Breast cancer\"",
       "validFrom": null,
       "validTo": null
     },
@@ -1808,9 +1950,11 @@
       "relationshipType": "ASSOCIATED_WITH",
       "description": "Inherited pathogenic variants in BRCA2 are associated with increased lifetime risk of breast cancer.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-sys-uniprot"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: UniProtKB P51587 disease annotation \"Breast cancer\"",
       "validFrom": null,
       "validTo": null
     },
@@ -1820,9 +1964,11 @@
       "relationshipType": "ASSOCIATED_WITH",
       "description": "ERBB2 amplification is found in a subset of breast cancers and defines the HER2-positive subtype.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-sys-ncbi-gene"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: NCBI Gene 2064 summary: amplification/overexpression reported in cancers including breast tumours",
       "validFrom": null,
       "validTo": null
     },
@@ -1832,9 +1978,12 @@
       "relationshipType": "ASSOCIATED_WITH",
       "description": "Somatic activating EGFR mutations are found in a subset of non-small cell lung cancers.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-sys-ncbi-gene",
+        "ref-sys-uniprot"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: UniProtKB P00533 disease annotation \"Lung cancer\" (describes NSCLC); NCBI Gene 1956 summary",
       "validFrom": null,
       "validTo": null
     },
@@ -1844,9 +1993,11 @@
       "relationshipType": "ASSOCIATED_WITH",
       "description": "Cystic fibrosis is an autosomal recessive condition in which both copies of CFTR carry pathogenic variants.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-sys-uniprot"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: UniProtKB P13569 disease annotation \"Cystic fibrosis\"",
       "validFrom": null,
       "validTo": null
     },
@@ -1856,9 +2007,11 @@
       "relationshipType": "ASSOCIATED_WITH",
       "description": "Gain-of-function PCSK9 variants are one recognised genetic basis of familial hypercholesterolaemia.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-sys-uniprot"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: UniProtKB Q8NBP7 disease annotation \"Hypercholesterolemia, familial, 3\"",
       "validFrom": null,
       "validTo": null
     },
@@ -1868,9 +2021,11 @@
       "relationshipType": "ASSOCIATED_WITH",
       "description": "The BCR-ABL1 fusion involving ABL1 is the defining genetic abnormality of chronic myeloid leukaemia.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-sys-uniprot"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: UniProtKB P00519 disease annotation \"Leukemia, chronic myeloid\" and t(9;22) BCR translocation note",
       "validFrom": null,
       "validTo": null
     },
@@ -1880,9 +2035,11 @@
       "relationshipType": "PARTICIPATES_IN",
       "description": "The BRCA1 gene product takes part in homologous-recombination repair of DNA double-strand breaks.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-sys-reactome"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: Reactome R-HSA-5685942 \"HDR through Homologous Recombination (HRR)\" includes BRCA1 (P38398)",
       "validFrom": null,
       "validTo": null
     },
@@ -1892,9 +2049,11 @@
       "relationshipType": "PARTICIPATES_IN",
       "description": "The BRCA2 gene product is required for homologous-recombination repair.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-sys-reactome"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: Reactome R-HSA-5685942 \"HDR through Homologous Recombination (HRR)\" includes BRCA2 (P51587)",
       "validFrom": null,
       "validTo": null
     },
@@ -1904,9 +2063,11 @@
       "relationshipType": "AFFECTS",
       "description": "The CYP2C19 enzyme contributes to converting clopidogrel to its active form, so reduced-function variants lower active-drug exposure.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-sys-cpic"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: CPIC gene-drug pair CYP2C19-clopidogrel, CPIC level A, guideline \"CYP2C19 and Clopidogrel\"",
       "validFrom": null,
       "validTo": null
     },
@@ -1984,9 +2145,11 @@
       "relationshipType": "PARTICIPATES_IN",
       "description": "Activated EGFR signals through RAS to the MAPK cascade.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-sys-reactome"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: Reactome R-HSA-5673001 \"RAF/MAP kinase cascade\" includes EGFR (P00533)",
       "validFrom": null,
       "validTo": null
     },
@@ -1996,9 +2159,11 @@
       "relationshipType": "PARTICIPATES_IN",
       "description": "Activated EGFR also signals through the PI3K–AKT pathway.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-sys-reactome"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: Reactome R-HSA-1257604 \"PIP3 activates AKT signaling\" includes EGFR (P00533)",
       "validFrom": null,
       "validTo": null
     },
@@ -2008,9 +2173,11 @@
       "relationshipType": "PARTICIPATES_IN",
       "description": "HER2-containing receptor dimers activate MAPK signalling.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-sys-reactome"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: Reactome R-HSA-5673001 \"RAF/MAP kinase cascade\" includes ERBB2 (P04626)",
       "validFrom": null,
       "validTo": null
     },
@@ -2019,10 +2186,10 @@
       "targetNodeId": "pathway-mapk-signaling",
       "relationshipType": "AFFECTS",
       "description": "The constitutively active BCR-ABL kinase persistently activates downstream pathways including RAS–MAPK.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2032,9 +2199,11 @@
       "relationshipType": "TARGETS",
       "description": "Insulin acts by binding and activating the insulin receptor.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-sys-uniprot"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: UniProtKB P01308 function: insulin binds and activates the insulin receptor INSR",
       "validFrom": null,
       "validTo": null
     },
@@ -2044,9 +2213,11 @@
       "relationshipType": "PARTICIPATES_IN",
       "description": "The insulin receptor initiates the insulin signalling pathway.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-sys-reactome"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: Reactome R-HSA-74752 \"Signaling by Insulin receptor\" includes INSR (P06213)",
       "validFrom": null,
       "validTo": null
     },
@@ -2056,9 +2227,11 @@
       "relationshipType": "RELATED_TO",
       "description": "Metabolic actions of insulin are mediated largely through the PI3K–AKT branch.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-sys-uniprot"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: UniProtKB P01308 function: metabolic actions via the PI3K/AKT pathway",
       "validFrom": null,
       "validTo": null
     },
@@ -2068,9 +2241,12 @@
       "relationshipType": "PARTICIPATES_IN",
       "description": "HMG-CoA reductase catalyses the rate-limiting step of cholesterol biosynthesis.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-sys-reactome",
+        "ref-sys-uniprot"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: UniProtKB P04035 function: rate-limiting step in cholesterol synthesis; Reactome R-HSA-191273 \"Cholesterol biosynthesis\"",
       "validFrom": null,
       "validTo": null
     },
@@ -2080,9 +2256,11 @@
       "relationshipType": "PARTICIPATES_IN",
       "description": "ACE converts angiotensin I to angiotensin II within the renin–angiotensin system.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-sys-uniprot"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: UniProtKB P12821 function and catalytic activity: converts angiotensin I to angiotensin II",
       "validFrom": null,
       "validTo": null
     },
@@ -2092,9 +2270,11 @@
       "relationshipType": "AFFECTS",
       "description": "Angiotensin II raises blood pressure through vasoconstriction and aldosterone-mediated sodium retention.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-sys-uniprot"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: UniProtKB P12821 function: the angiotensin-renin system regulates blood pressure and sodium retention",
       "validFrom": null,
       "validTo": null
     },
@@ -2104,9 +2284,11 @@
       "relationshipType": "AFFECTS",
       "description": "PCSK9 binds the LDL receptor and promotes its degradation, reducing receptor numbers on the cell surface.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-sys-uniprot"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: UniProtKB Q8NBP7 function: binds LDLR and promotes its degradation",
       "validFrom": null,
       "validTo": null
     },
@@ -2116,9 +2298,11 @@
       "relationshipType": "AFFECTS",
       "description": "LDL receptors clear LDL particles from blood, so fewer receptors mean higher LDL cholesterol.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-sys-uniprot"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: UniProtKB P01130 function: binds LDL and transports it into cells",
       "validFrom": null,
       "validTo": null
     },
@@ -2128,9 +2312,11 @@
       "relationshipType": "RELATED_TO",
       "description": "Pancreatic beta cells synthesise and secrete insulin.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-sys-uniprot"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: UniProtKB P01308 function and tissue specificity: secreted by pancreatic islet beta cells",
       "validFrom": null,
       "validTo": null
     },
@@ -2192,9 +2378,11 @@
       "relationshipType": "TARGETS",
       "description": "Trastuzumab binds the extracellular domain of HER2.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-tech2-chembl-database"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: ChEMBL mechanism CHEMBL1201585 -> CHEMBL1824 (P04626), inhibitor",
       "validFrom": null,
       "validTo": null
     },
@@ -2204,9 +2392,11 @@
       "relationshipType": "TREATS",
       "description": "Trastuzumab is approved for HER2-positive breast cancer.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-tech2-chembl-database"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: ChEMBL drug indication CHEMBL1201585: breast cancer (MONDO:0007254), max phase 4",
       "validFrom": null,
       "validTo": null
     },
@@ -2215,10 +2405,10 @@
       "targetNodeId": "drug-trastuzumab",
       "relationshipType": "RELATED_TO",
       "description": "HER2 status is tested to identify patients eligible for HER2-directed therapy such as trastuzumab.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2228,9 +2418,11 @@
       "relationshipType": "TARGETS",
       "description": "Osimertinib inhibits mutant forms of the EGFR kinase.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-tech2-chembl-database"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: ChEMBL mechanism CHEMBL3353410 -> CHEMBL203 (P00533), inhibitor",
       "validFrom": null,
       "validTo": null
     },
@@ -2240,9 +2432,11 @@
       "relationshipType": "TREATS",
       "description": "Osimertinib is approved for non-small cell lung cancer with specific EGFR mutations.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-tech2-chembl-database"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: ChEMBL drug indication CHEMBL3545063 (osimertinib mesylate): non-small cell lung carcinoma (EFO:0003060), max phase 4",
       "validFrom": null,
       "validTo": null
     },
@@ -2252,9 +2446,11 @@
       "relationshipType": "TARGETS",
       "description": "Atorvastatin competitively inhibits HMG-CoA reductase.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-tech2-chembl-database"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: ChEMBL mechanism CHEMBL393220 (atorvastatin calcium) -> CHEMBL402 (P04035), inhibitor",
       "validFrom": null,
       "validTo": null
     },
@@ -2264,9 +2460,12 @@
       "relationshipType": "AFFECTS",
       "description": "Statins lower LDL cholesterol.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-sys-uniprot",
+        "ref-tech2-chembl-database"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: ChEMBL drug indication CHEMBL393220: hypercholesterolemia, max phase 4; UniProtKB P04035 function: HMGCR is the main target of statins, cholesterol-lowering drugs",
       "validFrom": null,
       "validTo": null
     },
@@ -2276,9 +2475,11 @@
       "relationshipType": "TREATS",
       "description": "Atorvastatin is approved to lower LDL cholesterol, including in familial hypercholesterolaemia.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-tech2-chembl-database"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: ChEMBL drug indication CHEMBL393220: familial hypercholesterolemia (EFO:0004911), max phase 4",
       "validFrom": null,
       "validTo": null
     },
@@ -2288,9 +2489,11 @@
       "relationshipType": "TARGETS",
       "description": "Evolocumab binds PCSK9 and prevents it from binding LDL receptors.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-tech2-chembl-database"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: ChEMBL mechanism CHEMBL2364655 -> CHEMBL2929 (Q8NBP7), inhibitor",
       "validFrom": null,
       "validTo": null
     },
@@ -2300,9 +2503,11 @@
       "relationshipType": "TREATS",
       "description": "Evolocumab is approved as LDL-lowering therapy, including for familial hypercholesterolaemia.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-tech2-chembl-database"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: ChEMBL drug indication CHEMBL2364655: familial hypercholesterolemia (EFO:0004911), max phase 4",
       "validFrom": null,
       "validTo": null
     },
@@ -2312,9 +2517,11 @@
       "relationshipType": "TREATS",
       "description": "Metformin is an approved and widely used glucose-lowering treatment for type 2 diabetes.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-tech2-chembl-database"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: ChEMBL drug indication CHEMBL1703 (metformin hydrochloride): type 2 diabetes mellitus (MONDO:0005148), max phase 4",
       "validFrom": null,
       "validTo": null
     },
@@ -2324,9 +2531,11 @@
       "relationshipType": "TARGETS",
       "description": "Insulin glargine acts as an agonist at the insulin receptor.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-tech2-chembl-database"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: ChEMBL mechanism CHEMBL1201497 -> CHEMBL1981 (P06213), agonist",
       "validFrom": null,
       "validTo": null
     },
@@ -2336,9 +2545,11 @@
       "relationshipType": "TREATS",
       "description": "Insulin glargine is approved as basal insulin for type 1 diabetes.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-tech2-chembl-database"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: ChEMBL drug indication CHEMBL1201497: type 1 diabetes mellitus (MONDO:0005147), max phase 4",
       "validFrom": null,
       "validTo": null
     },
@@ -2348,9 +2559,11 @@
       "relationshipType": "TREATS",
       "description": "Insulin glargine is approved as basal insulin for type 2 diabetes.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-tech2-chembl-database"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: ChEMBL drug indication CHEMBL1201497: type 2 diabetes mellitus (MONDO:0005148), max phase 4",
       "validFrom": null,
       "validTo": null
     },
@@ -2360,9 +2573,11 @@
       "relationshipType": "TARGETS",
       "description": "Lisinopril inhibits angiotensin-converting enzyme.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-tech2-chembl-database"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: ChEMBL mechanism CHEMBL419213 -> CHEMBL1808 (P12821), inhibitor",
       "validFrom": null,
       "validTo": null
     },
@@ -2372,9 +2587,11 @@
       "relationshipType": "TREATS",
       "description": "Lisinopril is approved for the treatment of hypertension.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-tech2-chembl-database"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: ChEMBL drug indication CHEMBL419213: hypertension (EFO:0000537), max phase 4",
       "validFrom": null,
       "validTo": null
     },
@@ -2384,9 +2601,11 @@
       "relationshipType": "TREATS",
       "description": "Lisinopril is approved as adjunctive therapy in heart failure.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-tech2-chembl-database"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: ChEMBL drug indication CHEMBL419213: heart failure (EFO:0003144), max phase 4",
       "validFrom": null,
       "validTo": null
     },
@@ -2396,9 +2615,11 @@
       "relationshipType": "TARGETS",
       "description": "Ivacaftor potentiates channel opening of certain mutant CFTR proteins.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-tech2-chembl-database"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: ChEMBL mechanism CHEMBL2010601 -> CHEMBL4051 (P13569), positive modulator",
       "validFrom": null,
       "validTo": null
     },
@@ -2408,9 +2629,11 @@
       "relationshipType": "TREATS",
       "description": "Ivacaftor is approved for cystic fibrosis in patients with specified responsive CFTR variants.",
       "evidenceType": "factual",
-      "referenceIds": [],
+      "referenceIds": [
+        "ref-tech2-chembl-database"
+      ],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated (AI-drafted, unreviewed); relationship confirmed against the source record on 2026-12-10: ChEMBL drug indication CHEMBL2010601: cystic fibrosis (MONDO:0009061), max phase 4",
       "validFrom": null,
       "validTo": null
     },
@@ -2431,10 +2654,10 @@
       "targetNodeId": "drug-atorvastatin",
       "relationshipType": "MANUFACTURES",
       "description": "Atorvastatin is produced by pharmaceutical manufacturers, including generic manufacturers.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2443,10 +2666,10 @@
       "targetNodeId": "drug-imatinib",
       "relationshipType": "REGULATES",
       "description": "In the United States, medicines such as imatinib require FDA approval before marketing.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2455,10 +2678,10 @@
       "targetNodeId": "drug-metformin",
       "relationshipType": "DISTRIBUTES",
       "description": "Wholesalers distribute medicines such as metformin from manufacturers to pharmacies and hospitals.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2467,10 +2690,10 @@
       "targetNodeId": "drug-insulin-glargine",
       "relationshipType": "DISTRIBUTES",
       "description": "Pharmacies dispense prescribed medicines such as insulin glargine to patients.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2493,10 +2716,10 @@
       "targetNodeId": "cell-hematopoietic-stem-cell",
       "relationshipType": "AFFECTS",
       "description": "Chronic myeloid leukaemia arises from a haematopoietic stem cell carrying the BCR-ABL1 fusion.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2505,10 +2728,10 @@
       "targetNodeId": "cell-pancreatic-beta-cell",
       "relationshipType": "AFFECTS",
       "description": "Type 1 diabetes results from autoimmune destruction of pancreatic beta cells.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2517,10 +2740,10 @@
       "targetNodeId": "cell-cardiomyocyte",
       "relationshipType": "AFFECTS",
       "description": "Myocardial infarction is death of cardiomyocytes due to prolonged ischaemia.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2529,10 +2752,10 @@
       "targetNodeId": "disease-myocardial-infarction",
       "relationshipType": "ASSOCIATED_WITH",
       "description": "Coronary artery disease is the usual underlying condition in myocardial infarction.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2541,10 +2764,10 @@
       "targetNodeId": "organ-heart",
       "relationshipType": "AFFECTS",
       "description": "Coronary artery disease restricts blood supply to heart muscle.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2553,10 +2776,10 @@
       "targetNodeId": "organ-heart",
       "relationshipType": "AFFECTS",
       "description": "Heart failure is a syndrome of impaired cardiac pumping or filling.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2565,10 +2788,10 @@
       "targetNodeId": "organ-kidney",
       "relationshipType": "AFFECTS",
       "description": "Chronic kidney disease is a persistent loss of kidney structure or function.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2577,10 +2800,10 @@
       "targetNodeId": "organ-lung",
       "relationshipType": "AFFECTS",
       "description": "Cystic fibrosis causes thick airway secretions and progressive lung disease.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2589,10 +2812,10 @@
       "targetNodeId": "organ-pancreas",
       "relationshipType": "AFFECTS",
       "description": "Cystic fibrosis commonly impairs pancreatic exocrine function.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2601,10 +2824,10 @@
       "targetNodeId": "organ-lung",
       "relationshipType": "AFFECTS",
       "description": "Non-small cell lung cancer arises in lung tissue.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2613,10 +2836,10 @@
       "targetNodeId": "organ-kidney",
       "relationshipType": "AFFECTS",
       "description": "Sepsis can cause acute dysfunction of organs including the kidneys.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2625,10 +2848,10 @@
       "targetNodeId": "disease-chronic-kidney-disease",
       "relationshipType": "ASSOCIATED_WITH",
       "description": "Hypertension is both a major risk factor for and a consequence of chronic kidney disease.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2637,10 +2860,10 @@
       "targetNodeId": "disease-coronary-artery-disease",
       "relationshipType": "ASSOCIATED_WITH",
       "description": "Higher LDL cholesterol is an established risk factor for atherosclerotic coronary artery disease.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2649,10 +2872,10 @@
       "targetNodeId": "disease-coronary-artery-disease",
       "relationshipType": "ASSOCIATED_WITH",
       "description": "Familial hypercholesterolaemia is associated with premature coronary artery disease.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2661,10 +2884,10 @@
       "targetNodeId": "organ-pancreas",
       "relationshipType": "PART_OF",
       "description": "Beta cells reside in the islets of the pancreas.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2673,10 +2896,10 @@
       "targetNodeId": "organ-heart",
       "relationshipType": "PART_OF",
       "description": "Cardiomyocytes make up the contractile muscle of the heart.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2685,10 +2908,10 @@
       "targetNodeId": "disease-cystic-fibrosis",
       "relationshipType": "RELATED_TO",
       "description": "The Mondo Disease Ontology provides a harmonised identifier and classification for diseases such as cystic fibrosis.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2697,10 +2920,10 @@
       "targetNodeId": "disease-type-2-diabetes",
       "relationshipType": "RELATED_TO",
       "description": "ICD-10-CM provides diagnosis codes used to record conditions such as type 2 diabetes on US claims and records.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2769,10 +2992,10 @@
       "targetNodeId": "disease-type-2-diabetes",
       "relationshipType": "DIAGNOSES",
       "description": "HbA1c is one of the laboratory criteria used to diagnose diabetes and to monitor glycaemic control.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2781,10 +3004,10 @@
       "targetNodeId": "disease-myocardial-infarction",
       "relationshipType": "DIAGNOSES",
       "description": "A rise and/or fall of cardiac troponin is central to the diagnosis of myocardial infarction.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2793,10 +3016,10 @@
       "targetNodeId": "biomarker-cardiac-troponin",
       "relationshipType": "RELATED_TO",
       "description": "Injured cardiomyocytes release cardiac troponin into the blood.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2805,10 +3028,10 @@
       "targetNodeId": "disease-chronic-kidney-disease",
       "relationshipType": "DIAGNOSES",
       "description": "A persistently reduced eGFR is one criterion for diagnosing and staging chronic kidney disease.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2817,10 +3040,10 @@
       "targetNodeId": "organ-kidney",
       "relationshipType": "MONITORS",
       "description": "eGFR is the standard summary measure of kidney filtering function.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2829,10 +3052,10 @@
       "targetNodeId": "disease-sepsis",
       "relationshipType": "ASSOCIATED_WITH",
       "description": "Elevated lactate in sepsis is associated with greater severity and is used in assessment.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2841,10 +3064,10 @@
       "targetNodeId": "disease-chronic-myeloid-leukemia",
       "relationshipType": "MONITORS",
       "description": "BCR-ABL1 transcript levels are measured serially to monitor treatment response in CML.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2853,10 +3076,10 @@
       "targetNodeId": "biomarker-hba1c",
       "relationshipType": "RELATED_TO",
       "description": "LOINC provides standard codes identifying laboratory tests such as HbA1c in results messages.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2865,10 +3088,10 @@
       "targetNodeId": "biomarker-cardiac-troponin",
       "relationshipType": "GENERATES_DATA",
       "description": "Clinical laboratories measure and report cardiac troponin results.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2913,10 +3136,10 @@
       "targetNodeId": "disease-myocardial-infarction",
       "relationshipType": "ASSOCIATED_WITH",
       "description": "Chest pain is a common presenting symptom of myocardial infarction, though it has many other causes.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2925,10 +3148,10 @@
       "targetNodeId": "disease-heart-failure",
       "relationshipType": "ASSOCIATED_WITH",
       "description": "Shortness of breath is a cardinal symptom of heart failure.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2937,10 +3160,10 @@
       "targetNodeId": "disease-sepsis",
       "relationshipType": "ASSOCIATED_WITH",
       "description": "Fever is a common, though not universal, feature of sepsis.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2973,10 +3196,10 @@
       "targetNodeId": "signal-ecg",
       "relationshipType": "GENERATES_DATA",
       "description": "Electrocardiography records the ECG signal.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2985,10 +3208,10 @@
       "targetNodeId": "disease-myocardial-infarction",
       "relationshipType": "DIAGNOSES",
       "description": "The 12-lead ECG is a first-line test in suspected myocardial infarction.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -2997,10 +3220,10 @@
       "targetNodeId": "disease-myocardial-infarction",
       "relationshipType": "TREATS",
       "description": "Primary PCI is an established reperfusion treatment for ST-elevation myocardial infarction.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3009,10 +3232,10 @@
       "targetNodeId": "disease-chronic-kidney-disease",
       "relationshipType": "TREATS",
       "description": "Haemodialysis is a kidney replacement therapy for kidney failure, the most advanced stage of CKD.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3021,10 +3244,10 @@
       "targetNodeId": "disease-breast-cancer",
       "relationshipType": "DIAGNOSES",
       "description": "Mammography is used to screen for and help diagnose breast cancer.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3081,10 +3304,10 @@
       "targetNodeId": "signal-spo2",
       "relationshipType": "MONITORS",
       "description": "A pulse oximeter estimates peripheral oxygen saturation.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3093,10 +3316,10 @@
       "targetNodeId": "signal-heart-rate",
       "relationshipType": "MONITORS",
       "description": "A pulse oximeter also reports pulse rate.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3105,10 +3328,10 @@
       "targetNodeId": "signal-interstitial-glucose",
       "relationshipType": "MONITORS",
       "description": "A CGM sensor measures glucose in interstitial fluid.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3117,10 +3340,10 @@
       "targetNodeId": "signal-ecg",
       "relationshipType": "MONITORS",
       "description": "Bedside monitors display continuous ECG.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3129,10 +3352,10 @@
       "targetNodeId": "signal-blood-pressure",
       "relationshipType": "MONITORS",
       "description": "Bedside monitors measure blood pressure non-invasively or via an arterial line.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3141,10 +3364,10 @@
       "targetNodeId": "signal-heart-rate",
       "relationshipType": "RELATED_TO",
       "description": "Heart rate can be derived from the intervals between beats on the ECG.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3153,10 +3376,10 @@
       "targetNodeId": "organ-heart",
       "relationshipType": "SUPPORTS",
       "description": "A pacemaker maintains an adequate heart rate by electrically stimulating the heart.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3165,10 +3388,10 @@
       "targetNodeId": "organ-lung",
       "relationshipType": "SUPPORTS",
       "description": "A ventilator supports or replaces the work of breathing.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3177,10 +3400,10 @@
       "targetNodeId": "procedure-computed-tomography",
       "relationshipType": "ENABLES",
       "description": "CT examinations are performed on a CT scanner.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3203,10 +3426,10 @@
       "targetNodeId": "procedure-hemodialysis",
       "relationshipType": "ENABLES",
       "description": "Haemodialysis is delivered with a haemodialysis machine.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3215,10 +3438,10 @@
       "targetNodeId": "device-infusion-pump",
       "relationshipType": "OPERATES",
       "description": "Hospitals operate large fleets of infusion pumps.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3227,10 +3450,10 @@
       "targetNodeId": "device-ct-scanner",
       "relationshipType": "OPERATES",
       "description": "Imaging centres operate CT scanners.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3239,10 +3462,10 @@
       "targetNodeId": "device-hemodialysis-machine",
       "relationshipType": "OPERATES",
       "description": "Dialysis centres operate haemodialysis machines.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3265,10 +3488,10 @@
       "targetNodeId": "device-mechanical-ventilator",
       "relationshipType": "REGULATES",
       "description": "In the EU, ventilators are medical devices within the scope of the Medical Device Regulation.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3277,10 +3500,10 @@
       "targetNodeId": "device-patient-monitor",
       "relationshipType": "GOVERNS",
       "description": "The IEC 60601 series sets safety and essential-performance requirements for medical electrical equipment such as patient monitors.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3289,10 +3512,10 @@
       "targetNodeId": "device-infusion-pump",
       "relationshipType": "GOVERNS",
       "description": "FDA device cybersecurity expectations apply to networked devices such as connected infusion pumps (US).",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3397,10 +3620,10 @@
       "targetNodeId": "disease-hypertension",
       "relationshipType": "MONITORS",
       "description": "Repeated blood pressure measurement is how hypertension is diagnosed and monitored.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3409,10 +3632,10 @@
       "targetNodeId": "disease-sepsis",
       "relationshipType": "RELATED_TO",
       "description": "The Surviving Sepsis Campaign guidelines give recommendations for managing sepsis and septic shock.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3421,10 +3644,10 @@
       "targetNodeId": "disease-type-2-diabetes",
       "relationshipType": "RELATED_TO",
       "description": "The ADA Standards of Care give recommendations for diagnosing and managing diabetes.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3433,10 +3656,10 @@
       "targetNodeId": "disease-chronic-kidney-disease",
       "relationshipType": "RELATED_TO",
       "description": "The KDIGO guideline defines and stages chronic kidney disease.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3567,10 +3790,10 @@
       "targetNodeId": "d06-s1",
       "relationshipType": "ENABLES",
       "description": "Convolutional neural networks underpin much of radiology image analysis.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3579,10 +3802,10 @@
       "targetNodeId": "tech-deep-learning",
       "relationshipType": "PART_OF",
       "description": "Convolutional neural networks are a class of deep learning model.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3591,10 +3814,10 @@
       "targetNodeId": "tech-large-language-models",
       "relationshipType": "ENABLES",
       "description": "Large language models are built on the transformer architecture.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3615,10 +3838,10 @@
       "targetNodeId": "d07-s4",
       "relationshipType": "APPLIED_IN",
       "description": "Logistic regression is the classical method behind many clinical risk scores.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3627,10 +3850,10 @@
       "targetNodeId": "tech-survival-analysis",
       "relationshipType": "PART_OF",
       "description": "The Cox model is the most widely used regression method in survival analysis.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3639,10 +3862,10 @@
       "targetNodeId": "d26-s1",
       "relationshipType": "ENABLES",
       "description": "Compartmental models such as SEIR are a foundation of epidemiological modelling.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3663,10 +3886,10 @@
       "targetNodeId": "d21-s2",
       "relationshipType": "APPLIED_IN",
       "description": "Discrete-event simulation is a standard method for studying patient flow.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3687,10 +3910,10 @@
       "targetNodeId": "d18-s4",
       "relationshipType": "ENABLES",
       "description": "Probabilistic record linkage is a core technique in patient identity resolution.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3699,10 +3922,10 @@
       "targetNodeId": "system-master-patient-index",
       "relationshipType": "ENABLES",
       "description": "Master patient indexes commonly use probabilistic matching to link records.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3725,10 +3948,10 @@
       "targetNodeId": "std-hl7-v2",
       "relationshipType": "USES_STANDARD",
       "description": "EHR systems exchange orders, results and admission events with other systems using HL7 v2 messages.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3737,10 +3960,10 @@
       "targetNodeId": "system-cpoe",
       "relationshipType": "CONTAINS",
       "description": "Order entry is a core module of an EHR system.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3749,10 +3972,10 @@
       "targetNodeId": "system-lis",
       "relationshipType": "EXCHANGES_DATA_WITH",
       "description": "The EHR sends laboratory orders to, and receives results from, the LIS.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3761,10 +3984,10 @@
       "targetNodeId": "system-ris",
       "relationshipType": "EXCHANGES_DATA_WITH",
       "description": "The EHR sends imaging orders to, and receives reports from, the RIS.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3773,10 +3996,10 @@
       "targetNodeId": "system-pharmacy-information-system",
       "relationshipType": "EXCHANGES_DATA_WITH",
       "description": "Medication orders flow from the EHR to the pharmacy system for verification and dispensing.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3785,10 +4008,10 @@
       "targetNodeId": "system-master-patient-index",
       "relationshipType": "DEPENDS_ON",
       "description": "Correct linking of a patient's records across systems relies on the master patient index.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3797,10 +4020,10 @@
       "targetNodeId": "system-pacs",
       "relationshipType": "EXCHANGES_DATA_WITH",
       "description": "The RIS and PACS exchange order and study information so that images are matched to the correct examination.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3823,10 +4046,10 @@
       "targetNodeId": "system-pacs",
       "relationshipType": "EXCHANGES_DATA_WITH",
       "description": "CT scanners send acquired images to the PACS.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3835,10 +4058,10 @@
       "targetNodeId": "std-hl7-v2",
       "relationshipType": "USES_STANDARD",
       "description": "Laboratory results are commonly transmitted as HL7 v2 result messages.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3847,10 +4070,10 @@
       "targetNodeId": "std-loinc",
       "relationshipType": "USES_STANDARD",
       "description": "Laboratory tests in result messages are identified with LOINC codes.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3859,10 +4082,10 @@
       "targetNodeId": "system-ehr",
       "relationshipType": "EXCHANGES_DATA_WITH",
       "description": "The interface engine routes messages to and from the EHR.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3871,10 +4094,10 @@
       "targetNodeId": "std-hl7-v2",
       "relationshipType": "USES_STANDARD",
       "description": "Interface engines primarily parse, transform and route HL7 v2 messages.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3883,10 +4106,10 @@
       "targetNodeId": "std-ncpdp-script",
       "relationshipType": "USES_STANDARD",
       "description": "In the US, outpatient pharmacy systems receive electronic prescriptions as NCPDP SCRIPT messages.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3943,10 +4166,10 @@
       "targetNodeId": "system-ehr",
       "relationshipType": "MAINTAINS",
       "description": "EHR vendors develop and maintain EHR software.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3955,10 +4178,10 @@
       "targetNodeId": "system-ehr",
       "relationshipType": "OPERATES",
       "description": "Hospitals operate EHR systems as their core clinical information system.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3981,10 +4204,10 @@
       "targetNodeId": "fin-claim",
       "relationshipType": "ADJUDICATES",
       "description": "Commercial insurers adjudicate claims submitted by providers.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -3993,10 +4216,10 @@
       "targetNodeId": "fin-claim",
       "relationshipType": "GENERATES_DATA",
       "description": "Hospitals generate claims for the services they provide.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -4005,10 +4228,10 @@
       "targetNodeId": "fin-claim",
       "relationshipType": "DISTRIBUTES",
       "description": "Clearinghouses validate and route claims from providers to payers (US).",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -4017,10 +4240,10 @@
       "targetNodeId": "std-x12-837",
       "relationshipType": "USES_STANDARD",
       "description": "In the US, electronic claims use the X12 837 transaction.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -4029,10 +4252,10 @@
       "targetNodeId": "std-x12-835",
       "relationshipType": "USES_STANDARD",
       "description": "In the US, electronic remittance advice uses the X12 835 transaction.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -4041,10 +4264,10 @@
       "targetNodeId": "fin-claim",
       "relationshipType": "CONSUMES_DATA",
       "description": "The adjudication system takes claims as input.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -4053,10 +4276,10 @@
       "targetNodeId": "fin-remittance-advice",
       "relationshipType": "GENERATES_DATA",
       "description": "Adjudication produces a remittance advice explaining the payment decision.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -4065,10 +4288,10 @@
       "targetNodeId": "fin-payment",
       "relationshipType": "RELATED_TO",
       "description": "A remittance advice explains the corresponding payment so the provider can post it.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -4077,10 +4300,10 @@
       "targetNodeId": "stk-hospitals",
       "relationshipType": "REIMBURSES",
       "description": "Claim payments reimburse providers such as hospitals for services delivered.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -4089,10 +4312,10 @@
       "targetNodeId": "fin-payment",
       "relationshipType": "GOVERNS",
       "description": "The payer–provider contract sets the rates at which claims are paid.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -4101,10 +4324,10 @@
       "targetNodeId": "fin-claim",
       "relationshipType": "GOVERNS",
       "description": "The member's plan benefits determine what a claim covers and the patient's share of cost.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -4113,10 +4336,10 @@
       "targetNodeId": "fin-insurance-plan",
       "relationshipType": "MAINTAINS",
       "description": "Commercial insurers design and administer insurance plans.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -4125,10 +4348,10 @@
       "targetNodeId": "fin-claim",
       "relationshipType": "GOVERNS",
       "description": "Under fee-for-service, each billable service generates a separately paid claim line.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -4137,10 +4360,10 @@
       "targetNodeId": "fin-fee-for-service",
       "relationshipType": "RELATED_TO",
       "description": "Bundled payment replaces separate service payments with one payment per episode.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -4187,10 +4410,10 @@
       "targetNodeId": "fin-claim",
       "relationshipType": "GOVERNS",
       "description": "US administrative simplification rules adopt standard formats and code sets for electronic claims.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -4225,10 +4448,10 @@
       "targetNodeId": "activity-medication-reconciliation",
       "relationshipType": "PARTICIPATES_IN",
       "description": "Pharmacists frequently perform or support medication reconciliation at transitions of care.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -4249,10 +4472,10 @@
       "targetNodeId": "activity-triage",
       "relationshipType": "PARTICIPATES_IN",
       "description": "Triage in emergency departments is usually performed by nurses.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -4261,10 +4484,10 @@
       "targetNodeId": "std-x12-278",
       "relationshipType": "USES_STANDARD",
       "description": "In the US, the X12 278 transaction is the adopted standard for electronic prior authorization requests.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -4273,10 +4496,10 @@
       "targetNodeId": "std-icd-10-cm",
       "relationshipType": "USES_STANDARD",
       "description": "Coders assign ICD-10-CM diagnosis codes from clinical documentation (US).",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -4285,10 +4508,10 @@
       "targetNodeId": "fin-claim",
       "relationshipType": "GENERATES_DATA",
       "description": "Assigned codes populate the claim.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -4297,10 +4520,10 @@
       "targetNodeId": "std-x12-270-271",
       "relationshipType": "USES_STANDARD",
       "description": "In the US, electronic eligibility inquiry and response use the X12 270/271 transactions.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -4549,10 +4772,10 @@
       "targetNodeId": "gene-cftr",
       "relationshipType": "RELATED_TO",
       "description": "ClinVar aggregates submitted clinical-significance interpretations of variants in genes such as CFTR.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -4561,10 +4784,10 @@
       "targetNodeId": "gene-pcsk9",
       "relationshipType": "RELATED_TO",
       "description": "Open Targets aggregates target–disease evidence for genes such as PCSK9.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -4597,10 +4820,10 @@
       "targetNodeId": "protein-insulin-receptor",
       "relationshipType": "RELATED_TO",
       "description": "STRING catalogues known and predicted interaction partners of proteins such as the insulin receptor.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -4693,10 +4916,10 @@
       "targetNodeId": "cell-pancreatic-beta-cell",
       "relationshipType": "RELATED_TO",
       "description": "The Human Cell Atlas aims to build reference maps of human cell types, including pancreatic islet cells.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -4777,10 +5000,10 @@
       "targetNodeId": "system-claims-adjudication-system",
       "relationshipType": "OPERATES",
       "description": "Insurers operate claims adjudication systems.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },
@@ -4789,10 +5012,10 @@
       "targetNodeId": "fin-payer-provider-contract",
       "relationshipType": "PARTICIPATES_IN",
       "description": "Hospitals negotiate and enter into reimbursement contracts with payers.",
-      "evidenceType": "factual",
+      "evidenceType": "curated",
       "referenceIds": [],
       "confidence": null,
-      "provenance": "curated: textbook-level knowledge, AI-drafted, unreviewed",
+      "provenance": "curated: textbook-level statement, AI-drafted, unreviewed; no source attached (downgraded from factual on 2026-12-10)",
       "validFrom": null,
       "validTo": null
     },

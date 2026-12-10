@@ -43,7 +43,7 @@ Generated 2026-12-10 by `npm run report`. Do not edit by hand.
 | knowledgeGraphNodes (derived) | 774 |
 | knowledgeGraphEdges (derived) | 8881 |
 
-Knowledge-graph edges by evidence type: conceptual 3164, inferred 5514, factual 178, synthetic 25.
+Knowledge-graph edges by evidence type: structural 261, conceptual 2903, inferred 5514, factual 66, curated 112, synthetic 25.
 
 ## Articles per domain
 

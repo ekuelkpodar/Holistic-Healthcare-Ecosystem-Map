@@ -31,6 +31,7 @@ export function buildStatusBlock(): string {
     ["Entities", `${c.technologies} technologies, ${c.standards} standards, ${c.regulations} regulations, ${c.stakeholders} stakeholder types, ${c.companies} organizations, ${c.dataSources} data sources, ${c.workflows} workflows, ${c.disciplines} disciplines`],
     ["Glossary", `${n(c.glossaryTerms)} terms`],
     ["Knowledge graph", `${n(g.nodes.length)} nodes, ${n(g.edges.length)} edges (${Array.from(ev).sort((a, b) => b[1] - a[1]).map(([k, x]) => `${k} ${n(x)}`).join(", ")})`],
+    ["External identifiers", identifierCoverage().map((x) => `${x.type} ${x.scheme} ${x.have}/${x.total}`).join(", ")],
     ["References", `${n(c.references)}: ${tally(D.getReferences())}`],
     ["Organizations", `${n(c.companies)}: ${tally(D.getCompanies())}`],
     ["Data sources", `${n(c.dataSources)}: ${tally(D.getDataSources())}`],
@@ -50,4 +51,27 @@ export function writeStatusBlock(): void {
   const a = text.indexOf(START), b = text.indexOf(END);
   if (a < 0 || b < a) throw new Error(`${STATUS_DOC} has no generated counts block`);
   fs.writeFileSync(p, text.slice(0, a) + buildStatusBlock() + text.slice(b + END.length));
+}
+
+export type Coverage = { type: string; scheme: string; have: number; total: number };
+/** How many entities of each type carry a confirmed external identifier. */
+export function identifierCoverage(): Coverage[] {
+  const rows: Coverage[] = [];
+  const nodes = D.getCuratedGraph().nodes;
+  const ofType = (t: string) => nodes.filter((x) => x.type === t);
+  const add = (type: string, scheme: string, items: { externalIds?: Record<string, string | undefined> }[], key: string) =>
+    rows.push({ type, scheme, have: items.filter((i) => i.externalIds?.[key]).length, total: items.length });
+  add("Disease", "MONDO", ofType("Disease"), "mondo");
+  add("Medication", "ChEMBL", ofType("Medication"), "chembl");
+  add("Medication", "RxNorm", ofType("Medication"), "rxnorm");
+  add("Gene", "HGNC", ofType("Gene"), "hgnc");
+  add("Gene", "NCBI Gene", ofType("Gene"), "ncbiGene");
+  add("Protein", "UniProtKB", ofType("Protein"), "uniprot");
+  add("Organization", "Wikidata", D.getCompanies(), "wikidata");
+  const stds = D.getStandards();
+  add("Standard", "Official URI", stds, "uri");
+  const bodies = new Map<string, boolean>();
+  for (const s of stds) for (const m of s.maintainerOrganizations ?? []) bodies.set(m.name, bodies.get(m.name) || Boolean(m.wikidata));
+  rows.push({ type: "Standards body", scheme: "Wikidata", have: [...bodies.values()].filter(Boolean).length, total: bodies.size });
+  return rows;
 }

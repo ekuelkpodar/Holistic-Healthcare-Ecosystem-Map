@@ -36,6 +36,7 @@ export default async function CompanyPage({ params }: P) {
             <Field label="Headquarters">{c.headquarters ?? "Not verified"}</Field>
             <Field label="Ownership">{c.ownership ?? "Not verified"}{c.parentOrTicker ? ` · ${c.parentOrTicker}` : ""}</Field>
             <Field label="Last verified">{c.lastVerified ?? "Never (AI-drafted from model knowledge)"}</Field>
+            {c.externalIds?.wikidata && <Field label="Wikidata"><Ext href={`https://www.wikidata.org/wiki/${c.externalIds.wikidata}`}>{c.externalIds.wikidata}</Ext><span className="block text-xs text-muted">Matched on official website and name</span></Field>}
           </dl></AsideBlock>
           <AsideBlock title="Healthcare domains"><Chips ids={c.domainIds} /></AsideBlock>
           {types.length > 0 && <AsideBlock title="Stakeholder type"><Chips ids={types} /></AsideBlock>}

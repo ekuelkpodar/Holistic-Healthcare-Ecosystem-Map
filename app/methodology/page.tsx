@@ -57,12 +57,14 @@ export default function MethodologyPage() {
         <div className="prose-atlas max-w-3xl">
           <p>The <Link href="/knowledge-graph">knowledge graph</Link> is generated at build time from the same canonical files that produce the pages, plus a curated set of biomedical and industry example entities. Nothing is stored in an external database. Every edge has a type from a fixed vocabulary of {RELATIONSHIP_TYPES.length} relationships, a direction, a description, a provenance note and an evidence class:</p>
           <ul>
-            <li><strong>factual</strong> — a relationship established in the cited or widely documented record (for example, a regulator regulates a product class).</li>
-            <li><strong>inferred</strong> — derived automatically from the Atlas’s own structured data (for example, a domain uses a technology because its metadata lists it).</li>
-            <li><strong>conceptual</strong> — an explanatory relationship in the Atlas’s teaching model (for example, flows between macro-systems).</li>
+            <li><strong>factual</strong> (shown as “Cited”) — carries at least one entry from the reference list that supports the relationship. The content validator rejects a factual edge with no source.</li>
+            <li><strong>curated</strong> — a hand-written, textbook-level statement that has no source attached yet.</li>
+            <li><strong>structural</strong> — membership in the Atlas’s own taxonomy (system, layer, domain, subdomain). True by definition of this custom framework; not a fact about the outside world.</li>
+            <li><strong>inferred</strong> — derived automatically from the Atlas’s own AI-drafted metadata (for example, a domain uses a technology because its metadata lists it). Not individually checked.</li>
+            <li><strong>conceptual</strong> — an editorial “related to” link or a flow in the Atlas’s teaching model.</li>
             <li><strong>synthetic</strong> — involves an invented entity, used only for illustration.</li>
           </ul>
-          <p>Evidence classes in the schema: {EVIDENCE_TYPES.join(", ")}. The graph is an educational model of the industry, not a clinical knowledge base, and must not be used for clinical reasoning. Schema and export formats: <code>docs/ONTOLOGY.md</code>.</p>
+          <p>The graph explorer opens on the first three tiers only; inferred, conceptual and synthetic relationships are an opt-in layer, because they are generated or editorial rather than sourced. Tiers in the schema, strongest first: {EVIDENCE_TYPES.join(", ")}. Where an entity has been matched to an external registry (MONDO, ChEMBL, RxNorm, HGNC, UniProt, Wikidata), the identifier was confirmed by looking the record up and is exported as <code>skos:exactMatch</code>. The graph is an educational model of the industry, not a clinical knowledge base, and must not be used for clinical reasoning. Schema and export formats: <code>docs/ONTOLOGY.md</code>.</p>
         </div>
       </Section>
 

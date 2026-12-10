@@ -10,7 +10,8 @@ Status on 2026-12-09. Counts are not restated by hand: the block below is rewrit
 | Subdomain articles | 150 articles, 123,975 words (article body, front matter excluded) |
 | Entities | 40 technologies, 24 standards, 34 regulations, 54 stakeholder types, 213 organizations, 44 data sources, 12 workflows, 32 disciplines |
 | Glossary | 1,021 terms |
-| Knowledge graph | 774 nodes, 8,881 edges (inferred 5,514, conceptual 3,164, factual 178, synthetic 25) |
+| Knowledge graph | 774 nodes, 8,881 edges (inferred 5,514, conceptual 2,903, structural 261, curated 112, factual 66, synthetic 25) |
+| External identifiers | Disease MONDO 11/13, Medication ChEMBL 10/10, Medication RxNorm 10/10, Gene HGNC 8/8, Gene NCBI Gene 8/8, Protein UniProtKB 9/10, Organization Wikidata 121/213, Standard Official URI 11/24, Standards body Wikidata 16/20 |
 | References | 845: 266 verified, 514 URL-resolved, 65 unreachable, 0 unverified |
 | Organizations | 213: 31 verified, 166 URL-resolved, 16 unreachable, 0 unverified |
 | Data sources | 44: 0 verified, 41 URL-resolved, 3 unreachable, 0 unverified |

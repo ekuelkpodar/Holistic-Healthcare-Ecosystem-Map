@@ -64,6 +64,9 @@ test("security headers are set", async ({ request }) => {
 test("graph and search APIs serve JSON; tutor is disabled by default", async ({ request }) => {
   const g = await (await request.get("/api/graph")).json(); expect(g.nodes.length).toBeGreaterThan(500); expect(g.edges.length).toBeGreaterThan(1000);
   expect(await (await request.get("/api/graph/turtle")).text()).toContain("@prefix");
+  const core = await (await request.get("/api/graph/core")).json(); expect(core.nodes.length).toBe(g.nodes.length); expect(core.edges.length).toBeLessThan(g.edges.length / 5);
+  expect(core.edges.every((e: { evidenceType: string }) => ["factual", "curated", "structural"].includes(e.evidenceType))).toBe(true);
+  const eco = await (await request.get("/api/graph/ecosystem")).json(); expect(eco.nodes.length).toBe(195);
   const s = await (await request.get("/api/search-index")).json(); expect(s.docs.length).toBeGreaterThan(1000);
   const t = await request.get("/api/tutor"); expect((await t.json()).enabled).toBe(false);
   const p = await request.post("/api/tutor", { data: { question: "What is FHIR?" } }); expect(p.status()).toBe(503);

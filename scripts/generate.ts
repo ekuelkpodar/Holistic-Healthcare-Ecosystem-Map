@@ -9,7 +9,8 @@
 import fs from "node:fs";
 import path from "node:path";
 import * as D from "../lib/data";
-import { buildGraph, toTurtle } from "../lib/graph";
+import { buildGraph, toTurtle, evidenceCounts } from "../lib/graph";
+import { identifierCoverage } from "./status-block";
 import { buildSearchDocs } from "../lib/search/docs";
 import { validate } from "./validate-content";
 import { STATUS_DOC, writeStatusBlock } from "./status-block";
@@ -29,6 +30,14 @@ function graph() {
 
 function tally<T>(items: T[], key: (t: T) => string) { const m = new Map<string, number>(); for (const i of items) m.set(key(i), (m.get(key(i)) ?? 0) + 1); return m; }
 const STATUSES = ["verified", "url-resolved", "url-unreachable", "unverified"];
+const TIER_MEANING: Record<string, string> = {
+  factual: "Carries at least one reference that supports the relationship",
+  curated: "Hand-written, textbook-level statement; no source attached",
+  structural: "Membership in the Atlas's own taxonomy",
+  inferred: "Derived mechanically from AI-drafted entity metadata",
+  conceptual: "Editorial related-to links and teaching-model flows",
+  synthetic: "Involves an invented example entity",
+};
 
 function report() {
   const v = validate();
@@ -115,6 +124,44 @@ ${perFile.join("\n")}
 
 - Domains with editor or expert review: **${reviewed} of ${domains.length}**. All other content is \`ai-drafted-unreviewed\`.
 - No article, regulation entry or organization profile has been reviewed by a subject-matter expert.
+`);
+  const idx = D.getIdIndex();
+  const label = (id: string) => g.nodes.find((n) => n.id === id)?.label ?? idx.get(id)?.name ?? id;
+  const curatedEdges = D.getCuratedGraph().edges;
+  const row = (e: (typeof curatedEdges)[number]) => `| ${label(e.sourceNodeId)} | ${e.relationshipType} | ${label(e.targetNodeId)} | ${(e.referenceIds ?? []).join(", ") || "—"} |`;
+  out("reports/graph-evidence.md", `# Knowledge graph evidence report
+
+Generated ${today} by \`npm run report\`. Do not edit by hand.
+
+## Edges by evidence tier
+
+| Tier | Edges | Shown by default | Meaning |
+|---|---|---|---|
+${evidenceCounts(g).map(([t, n]) => `| ${t} | ${n} | ${["factual", "curated", "structural"].includes(t) ? "yes" : "opt-in"} | ${TIER_MEANING[t]} |`).join("\n")}
+
+The validator rejects any \`factual\` edge without a \`ref-\` source.
+
+## External identifier coverage
+
+An identifier is recorded only when the record was looked up in the registry and matched (method in \`docs/ONTOLOGY.md\`). Empty means "not confirmed", not "does not exist".
+
+| Entity type | Identifier | With identifier | Total | Coverage |
+|---|---|---|---|---|
+${identifierCoverage().map((c) => `| ${c.type} | ${c.scheme} | ${c.have} | ${c.total} | ${c.total ? Math.round((100 * c.have) / c.total) : 0}% |`).join("\n")}
+
+## Cited edges (factual)
+
+| Source | Relationship | Target | References |
+|---|---|---|---|
+${curatedEdges.filter((e) => e.evidenceType === "factual").map(row).join("\n")}
+
+## Curated edges with no source attached
+
+These are hand-written, textbook-level statements. They were labelled \`factual\` in the first build and were downgraded because no source had been confirmed for them. Attaching a confirmed reference promotes an edge back to \`factual\`.
+
+| Source | Relationship | Target | References |
+|---|---|---|---|
+${curatedEdges.filter((e) => e.evidenceType === "curated").map(row).join("\n")}
 `);
   writeStatusBlock();
   console.log(`updated generated counts in ${STATUS_DOC}`);

@@ -47,14 +47,41 @@ test("ecosystem graph: canvas, search-select, expansion, filters, table alternat
   await expect(page.getByTestId("sankey-view")).toBeVisible();
 });
 
-test("knowledge graph: relationship filter changes the visible edge set", async ({ page }) => {
+test("knowledge graph: opens on cited relationships; relationship filter changes the visible edge set", async ({ page }) => {
   await page.goto("/knowledge-graph");
   const status = page.getByTestId("graph-status");
   await expect(status).toContainText(/\d+/);
   const before = await status.textContent();
-  expect(before).not.toMatch(/ 0 of \d+ relationships/);
+  expect(before).not.toMatch(/ 0 of [\d,]+ relationships/);
+  await page.getByTestId("graph-table-toggle").click();
+  const tiers = await page.getByTestId("graph-table").locator("table").nth(1).locator("tbody tr td:nth-child(4)").allTextContents();
+  expect(tiers.length).toBeGreaterThan(0);
+  for (const t of tiers) expect(["Cited", "Curated", "Atlas structure"]).toContain(t);
   for (const box of await page.locator('[data-testid^="rel-filter-"]').all()) await box.uncheck();
-  await expect(status).toContainText(/ 0 of \d+ relationships/);
+  await expect(status).toContainText(/ 0 of [\d,]+ relationships/);
+});
+
+test("graph evidence tiers: inferred and conceptual edges are an explicit opt-in, mirrored in the table", async ({ page }) => {
+  const graphCalls: string[] = [];
+  page.on("request", (r) => { if (r.url().includes("/api/graph")) graphCalls.push(new URL(r.url()).pathname); });
+  await page.goto("/knowledge-graph?focus=d06");
+  const status = page.getByTestId("graph-status");
+  await expect(page.getByTestId("graph-selected-label")).toContainText(/Diagnostics/i);
+  for (const t of ["factual", "curated", "structural"]) await expect(page.getByTestId(`tier-${t}`)).toBeChecked();
+  for (const t of ["inferred", "conceptual", "synthetic"]) await expect(page.getByTestId(`tier-${t}`)).not.toBeChecked();
+  await expect(page.getByTestId("evidence-tiers")).toContainText("Opt-in layers");
+  expect(graphCalls).toContain("/api/graph/core");
+  expect(graphCalls).not.toContain("/api/graph");
+  const count = async () => Number(((await status.textContent()) ?? "").match(/and ([\d,]+) of/)?.[1].replace(/,/g, ""));
+  const base = await count();
+  await page.getByTestId("tier-inferred").check();
+  await page.getByTestId("graph-expand-all").click();
+  await expect.poll(count).toBeGreaterThan(base);
+  expect(graphCalls).toContain("/api/graph");
+  await page.getByTestId("graph-table-toggle").click();
+  await expect(page.getByTestId("graph-table").locator("table").nth(1)).toContainText("Inferred");
+  await page.getByTestId("tier-inferred").uncheck();
+  await expect(page.getByTestId("graph-table").locator("table").nth(1)).not.toContainText("Inferred");
 });
 
 test("domain article: reading modes, knowledge check, references", async ({ page }) => {
