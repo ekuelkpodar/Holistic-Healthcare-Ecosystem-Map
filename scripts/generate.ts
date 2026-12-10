@@ -11,6 +11,8 @@ import path from "node:path";
 import * as D from "../lib/data";
 import { buildGraph, toTurtle, evidenceCounts } from "../lib/graph";
 import { identifierCoverage } from "./status-block";
+import { getReviewCoverage, REVIEW_STATUSES } from "../lib/review";
+import { STALE_AFTER_DAYS, freshness } from "../lib/freshness";
 import { buildSearchDocs } from "../lib/search/docs";
 import { validate } from "./validate-content";
 import { STATUS_DOC, writeStatusBlock } from "./status-block";
@@ -162,6 +164,36 @@ These are hand-written, textbook-level statements. They were labelled \`factual\
 | Source | Relationship | Target | References |
 |---|---|---|---|
 ${curatedEdges.filter((e) => e.evidenceType === "curated").map(row).join("\n")}
+`);
+  const rc = getReviewCoverage();
+  const rrow = (r: { label: string; total: number; counts: Record<string, number> }) => `| ${r.label} | ${r.total} | ${REVIEW_STATUSES.map((st) => r.counts[st]).join(" | ")} |`;
+  out("reports/review-coverage.md", `# Review coverage report
+
+Generated ${today} by \`npm run report\`. Do not edit by hand.
+
+**${rc.totals.reviewed} of ${rc.totals.articles} articles have been reviewed by a person.**
+
+## Articles by review status
+
+| Content | Total | ${REVIEW_STATUSES.join(" | ")} |
+|---|---|---|---|---|
+${[...rc.articles, ...rc.byLayer].map(rrow).join("\n")}
+
+## Entries without a per-entry review field
+
+None of these has been through human review.
+
+| Collection | Entries |
+|---|---|
+${rc.untracked.map((u) => `| ${u.label} | ${u.total} |`).join("\n")}
+
+## Regulation entries: last checked against the primary source
+
+Checked within ${STALE_AFTER_DAYS} days of ${today}: **${rc.regulationChecks.fresh}** · older: **${rc.regulationChecks.stale}** · never: **${rc.regulationChecks.never}** (of ${rc.regulationChecks.total}).
+
+| Entry | Last checked | State | What the check covered |
+|---|---|---|---|
+${D.getRegulations().map((r) => `| ${r.name} | ${r.lastChecked ?? "never"} | ${freshness(r.lastChecked).state} | ${r.lastCheckedNote ?? "—"} |`).join("\n")}
 `);
   writeStatusBlock();
   console.log(`updated generated counts in ${STATUS_DOC}`);

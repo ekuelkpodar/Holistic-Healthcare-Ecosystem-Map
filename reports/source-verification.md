@@ -13,7 +13,7 @@ Generated 2026-12-10 by `npm run report`. Do not edit by hand.
 
 | Collection | Total | verified | url-resolved | url-unreachable | unverified |
 |---|---|---|---|---|---|
-| References | 845 | 266 | 514 | 65 | 0 |
+| References | 866 | 288 | 513 | 65 | 0 |
 | Organizations | 213 | 31 | 166 | 16 | 0 |
 | Data sources | 44 | 0 | 41 | 3 | 0 |
 
@@ -21,9 +21,10 @@ Generated 2026-12-10 by `npm run report`. Do not edit by hand.
 
 | File | Total | verified | url-resolved | url-unreachable | unverified |
 |---|---|---|---|---|---|
+| claims-check.json | 21 | 21 | 0 | 0 | 0 |
 | d01-d03.json | 54 | 26 | 27 | 1 | 0 |
 | d04-d06.json | 42 | 20 | 22 | 0 | 0 |
-| d07-d09.json | 55 | 35 | 19 | 1 | 0 |
+| d07-d09.json | 55 | 36 | 18 | 1 | 0 |
 | d10-d12.json | 44 | 14 | 27 | 3 | 0 |
 | d13-d15.json | 40 | 23 | 15 | 2 | 0 |
 | d16-d18.json | 38 | 8 | 26 | 4 | 0 |

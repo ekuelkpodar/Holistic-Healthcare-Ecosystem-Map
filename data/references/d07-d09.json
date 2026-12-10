@@ -460,12 +460,12 @@
     "authorOrOrganization": "US Food and Drug Administration",
     "sourceType": "government",
     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/clinical-decision-support-software",
-    "identifier": null,
+    "identifier": "Docket FDA-2017-D-6569",
     "publicationDate": "2026-01",
-    "accessDate": "2026-12-09",
+    "accessDate": "2026-12-10",
     "license": null,
-    "verificationStatus": "url-resolved",
-    "verificationNote": "Automated link check 2026-12-09: HTTP 200. URL resolved; page content was not reviewed."
+    "verificationStatus": "verified",
+    "verificationNote": "Guidance page retrieved on 2026-12-10: shows 'January 2026' and 'Final'. A research agent read the linked PDF in the same session and reports that it was issued on 29 January 2026 and supersedes a version issued on 6 January 2026."
   },
   {
     "id": "ref-d07-d09-hl7-cds-hooks",

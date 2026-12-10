@@ -18,9 +18,9 @@ Generated 2026-12-10 by `npm run report`. Do not edit by hand.
 | subdomains | 150 |
 | domainMeta | 30 |
 | domainArticles | 30 |
-| domainWords | 62389 |
+| domainWords | 62392 |
 | subdomainArticles | 150 |
-| subdomainWords | 123975 |
+| subdomainWords | 123985 |
 | technologies | 40 |
 | standards | 24 |
 | fhirExamples | 10 |
@@ -37,7 +37,7 @@ Generated 2026-12-10 by `npm run report`. Do not edit by hand.
 | caseStudies | 8 |
 | infrastructureDependencies | 12 |
 | glossaryTerms | 1021 |
-| references | 845 |
+| references | 866 |
 | curatedGraphNodes | 126 |
 | curatedGraphEdges | 258 |
 | knowledgeGraphNodes (derived) | 774 |
@@ -59,17 +59,17 @@ Target lengths: domain article 1,000–2,000 words; subdomain article 400–800 
 | d06 | Medical diagnostics | 1843 | 5/5 | 756–835 | 4 | 8 | ai-drafted-unreviewed |
 | d07 | Clinical decision support | 2311 | 5/5 | 683–768 | 4 | 8 | ai-drafted-unreviewed |
 | d08 | Clinical documentation | 1994 | 5/5 | 783–825 | 4 | 8 | ai-drafted-unreviewed |
-| d09 | Specialty medicine | 1982 | 5/5 | 786–889 | 4 | 8 | ai-drafted-unreviewed |
+| d09 | Specialty medicine | 1984 | 5/5 | 786–889 | 4 | 8 | ai-drafted-unreviewed |
 | d10 | Virtual healthcare | 2005 | 5/5 | 693–768 | 4 | 8 | ai-drafted-unreviewed |
 | d11 | Medical devices | 1992 | 5/5 | 724–797 | 4 | 8 | ai-drafted-unreviewed |
 | d12 | Medical robotics | 1908 | 5/5 | 749–769 | 4 | 8 | ai-drafted-unreviewed |
 | d13 | Wearables and remote monitoring | 2555 | 5/5 | 820–930 | 4 | 8 | ai-drafted-unreviewed |
-| d14 | Emergency and critical care technology | 2177 | 5/5 | 803–1106 | 4 | 8 | ai-drafted-unreviewed |
-| d15 | Healthcare digital twins | 2245 | 5/5 | 903–1131 | 4 | 8 | ai-drafted-unreviewed |
+| d14 | Emergency and critical care technology | 2177 | 5/5 | 803–1107 | 4 | 8 | ai-drafted-unreviewed |
+| d15 | Healthcare digital twins | 2245 | 5/5 | 904–1131 | 4 | 8 | ai-drafted-unreviewed |
 | d16 | Electronic health records | 1989 | 5/5 | 673–727 | 4 | 8 | ai-drafted-unreviewed |
 | d17 | Healthcare interoperability | 2039 | 5/5 | 705–783 | 4 | 8 | ai-drafted-unreviewed |
 | d18 | Healthcare data engineering | 1889 | 5/5 | 687–817 | 4 | 8 | ai-drafted-unreviewed |
-| d19 | Biomedical knowledge engineering | 2230 | 5/5 | 794–871 | 4 | 8 | ai-drafted-unreviewed |
+| d19 | Biomedical knowledge engineering | 2231 | 5/5 | 794–871 | 4 | 8 | ai-drafted-unreviewed |
 | d20 | Healthcare cloud and computing | 2032 | 5/5 | 818–892 | 4 | 8 | ai-drafted-unreviewed |
 | d21 | Hospital operations intelligence | 2035 | 5/5 | 844–919 | 4 | 8 | ai-drafted-unreviewed |
 | d22 | Healthcare supply chain | 2051 | 5/5 | 772–869 | 4 | 8 | ai-drafted-unreviewed |

@@ -1,6 +1,8 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { getStats } from "@/lib/stats";
+import { getReviewCoverage, REVIEW_STATUSES } from "@/lib/review";
+import { STALE_AFTER_DAYS } from "@/lib/freshness";
 import { PageHeader, Section } from "@/components/ui/primitives";
 import { RELATIONSHIP_TYPES, EVIDENCE_TYPES } from "@/lib/schemas";
 
@@ -8,6 +10,8 @@ export const metadata: Metadata = { title: "Methodology" };
 
 export default function MethodologyPage() {
   const s = getStats();
+  const rc = getReviewCoverage();
+  const STATUS_LABEL: Record<string, string> = { "ai-drafted-unreviewed": "AI-drafted, unreviewed", "editor-reviewed": "Editor-reviewed", "expert-reviewed": "Expert-reviewed" };
   const pct = (n: number) => (s.references ? `${Math.round((n / s.references) * 100)}%` : "0%");
   return (
     <>
@@ -36,6 +40,24 @@ export default function MethodologyPage() {
             <li><strong>Expert-reviewed</strong> — checked by a named domain expert, with a review date.</li>
           </ul>
           <p>Authoring rules (in <code>docs/CONTENT_GUIDELINES.md</code>) prohibited invented statistics, market sizes, funding, revenue, customer counts and regulatory decisions. Where a number appears it is either attributed to a cited source or explicitly labelled synthetic. Examples involving patients, organizations or products inside articles are hypothetical and labelled as such. AI-drafted text can still contain errors, outdated statements or misattributions; treat it as a starting point and check the primary sources.</p>
+        </div>
+      </Section>
+
+      <Section title="Review coverage" id="review-coverage" description="Generated from the review status recorded on each article when the site was built. Nothing in this table is typed by hand.">
+        <p className="notice mb-3" role="note" data-testid="review-coverage-summary"><strong>{rc.totals.reviewed} of {rc.totals.articles} articles have been reviewed by a person.</strong> {rc.totals.reviewed === 0 ? "Every article is an unreviewed AI draft." : "The rest are unreviewed AI drafts."}</p>
+        <div className="overflow-x-auto rounded-xl border border-border bg-surface">
+          <table className="table-atlas" data-testid="review-coverage">
+            <caption className="sr-only">Articles by review status</caption>
+            <thead><tr><th scope="col">Content</th><th scope="col" className="text-right">Total</th>{REVIEW_STATUSES.map((st) => <th key={st} scope="col" className="text-right">{STATUS_LABEL[st]}</th>)}</tr></thead>
+            <tbody>
+              {rc.articles.map((r) => (<tr key={r.label}><th scope="row" className="!bg-transparent">{r.label}</th><td className="text-right font-mono">{r.total}</td>{REVIEW_STATUSES.map((st) => <td key={st} className="text-right font-mono">{r.counts[st]}</td>)}</tr>))}
+              {rc.byLayer.map((r) => (<tr key={r.label}><th scope="row" className="!bg-transparent pl-6 font-normal text-muted">{r.label}</th><td className="text-right font-mono">{r.total}</td>{REVIEW_STATUSES.map((st) => <td key={st} className="text-right font-mono">{r.counts[st]}</td>)}</tr>))}
+            </tbody>
+          </table>
+        </div>
+        <div className="prose-atlas mt-3 max-w-3xl">
+          <p>The structured entries do not carry a per-entry review field, and none has been through human review: {rc.untracked.map((u) => `${u.total.toLocaleString("en-US")} ${u.label.toLowerCase()}`).join(", ")}.</p>
+          <p>Regulation entries additionally record when their status was last compared with the primary source. Of {rc.regulationChecks.total} entries, {rc.regulationChecks.fresh} were checked in the {STALE_AFTER_DAYS} days before this build, {rc.regulationChecks.stale} were checked longer ago and {rc.regulationChecks.never} have never been checked. Each regulation page shows its own date and warns when it is out of date.</p>
         </div>
       </Section>
 

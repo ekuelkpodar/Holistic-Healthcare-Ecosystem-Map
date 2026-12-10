@@ -15,6 +15,8 @@ keyTerms:
   - term: OBO Foundry
     definition: A community of biological and biomedical ontology developers that follows shared principles so that its ontologies are open, non-overlapping and interoperable.
 referenceIds:
+  - ref-chk-chebi-license
+  - ref-chk-go-citation-policy
   - ref-d19-d21-w3c-owl2-overview
   - ref-d19-d21-smith-2007-obo-foundry
   - ref-d19-d21-ashburner-2000-gene-ontology
@@ -38,10 +40,10 @@ Most biomedical ontologies are written in the [Web Ontology Language (OWL)](/sta
 
 Four open ontologies recur across the Atlas:
 
-- **Gene Ontology (GO)** describes gene products along three aspects: molecular function, biological process and cellular component [[ref-d19-d21-ashburner-2000-gene-ontology]]. It is published under a Creative Commons Attribution licence [[ref-d19-d21-gene-ontology-home]].
+- **Gene Ontology (GO)** describes gene products along three aspects: molecular function, biological process and cellular component [[ref-d19-d21-ashburner-2000-gene-ontology]]. It is published under a Creative Commons Attribution licence [[ref-d19-d21-gene-ontology-home]] [[ref-chk-go-citation-policy]].
 - **Human Phenotype Ontology (HPO)** describes phenotypic abnormalities seen in human disease and is used to encode patient features in rare-disease diagnostics [[ref-d19-d21-kohler-2021-hpo]]. It is free to use under its own licence, which sets conditions on attribution and on distributing modified versions.
 - **Mondo Disease Ontology (MONDO)** merges several disease resources into a single hierarchy with precise equivalence statements, openly licensed [[ref-d19-d21-mondo-home]].
-- **Chemical Entities of Biological Interest (ChEBI)** classifies small molecules by structure and by biological or chemical role, under open Creative Commons terms [[ref-d19-d21-hastings-2016-chebi]].
+- **Chemical Entities of Biological Interest (ChEBI)** classifies small molecules by structure and by biological or chemical role, under open Creative Commons terms [[ref-d19-d21-hastings-2016-chebi]] [[ref-chk-chebi-license]].
 
 The OBO Foundry coordinates these and many other ontologies around shared principles, including a common set of relations and a commitment to open availability [[ref-d19-d21-smith-2007-obo-foundry]].
 

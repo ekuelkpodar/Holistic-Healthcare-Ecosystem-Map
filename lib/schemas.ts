@@ -180,6 +180,10 @@ export const Regulation = z.object({
   status: z.string().min(10),
   explanation: z.string().min(300),
   primarySourceUrl: z.string().url(),
+  /** Day on which status and key dates were last compared with the primary source; null if that has never been done. */
+  lastChecked: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).nullable(),
+  /** What that check covered, in one or two sentences. */
+  lastCheckedNote: z.string().min(10).optional(),
   domainIds: z.array(id).min(1),
   relatedRegulationIds: ids,
   limitations: z.string().min(30),

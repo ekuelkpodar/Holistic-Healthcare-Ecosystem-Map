@@ -15,6 +15,9 @@ keyTerms:
   - term: Kidney Failure Risk Equation
     definition: A validated prediction model that estimates the probability of progression to kidney failure from age, sex, eGFR and urine albumin-to-creatinine ratio.
 referenceIds:
+  - ref-chk-wilson-2015-aki-alerts
+  - ref-chk-wilson-2021-aki-alerts
+  - ref-chk-selby-2019-aki-programme
   - ref-d07-d09-tomasev-2019-aki
   - ref-d07-d09-tangri-2011-kfre
   - ref-d07-d09-inker-2021-egfr
@@ -54,7 +57,7 @@ Results are coded with [LOINC](/standards/loinc) and exchanged by [HL7 v2](/stan
 
 ## Regulation, privacy and risk
 
-Dialysis machines are medical devices. Software that predicts AKI from record data may or may not be a device depending on its intended use and transparency under the US FDA [CDS guidance](/regulations/fda-cds-guidance). The main clinical risk of AKI alerting is that an alert without an effective response adds burden without benefit; trials of electronic AKI alerts have produced mixed results.
+Dialysis machines are medical devices. Software that predicts AKI from record data may or may not be a device depending on its intended use and transparency under the US FDA [CDS guidance](/regulations/fda-cds-guidance). The main clinical risk of AKI alerting is that an alert without an effective response adds burden without benefit; trials of electronic AKI alerts have produced mixed results [[ref-chk-wilson-2015-aki-alerts]] [[ref-chk-wilson-2021-aki-alerts]] [[ref-chk-selby-2019-aki-programme]].
 
 ## Limitations and challenges
 

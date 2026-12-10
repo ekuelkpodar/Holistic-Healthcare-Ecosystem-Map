@@ -8,6 +8,7 @@ import path from "node:path";
 import * as D from "../lib/data";
 import { buildGraph } from "../lib/graph";
 import { validate } from "./validate-content";
+import { getReviewCoverage } from "../lib/review";
 
 export const STATUS_DOC = "docs/IMPLEMENTATION_STATUS.md";
 const START = "<!-- generated:counts:start (npm run report) -->";
@@ -31,6 +32,7 @@ export function buildStatusBlock(): string {
     ["Entities", `${c.technologies} technologies, ${c.standards} standards, ${c.regulations} regulations, ${c.stakeholders} stakeholder types, ${c.companies} organizations, ${c.dataSources} data sources, ${c.workflows} workflows, ${c.disciplines} disciplines`],
     ["Glossary", `${n(c.glossaryTerms)} terms`],
     ["Knowledge graph", `${n(g.nodes.length)} nodes, ${n(g.edges.length)} edges (${Array.from(ev).sort((a, b) => b[1] - a[1]).map(([k, x]) => `${k} ${n(x)}`).join(", ")})`],
+    ["Human review", `${getReviewCoverage().totals.reviewed} of ${getReviewCoverage().totals.articles} articles reviewed by a person`],
     ["External identifiers", identifierCoverage().map((x) => `${x.type} ${x.scheme} ${x.have}/${x.total}`).join(", ")],
     ["References", `${n(c.references)}: ${tally(D.getReferences())}`],
     ["Organizations", `${n(c.companies)}: ${tally(D.getCompanies())}`],

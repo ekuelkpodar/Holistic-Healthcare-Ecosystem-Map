@@ -6,6 +6,8 @@ import { PageHeader, Section, Chips, Bullets, Ext, ReviewBadge, Missing, Field }
 import { ReferenceList } from "@/components/encyclopedia/ReferenceList";
 import { Markdown } from "@/components/encyclopedia/Markdown";
 import { TwoCol, AsideBlock } from "@/components/encyclopedia/render";
+import FreshnessNotice from "@/components/encyclopedia/FreshnessNotice";
+import { freshness } from "@/lib/freshness";
 
 type P = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
@@ -27,6 +29,7 @@ export default async function RegulationPage({ params }: P) {
         <div className="mt-3 flex flex-wrap items-center gap-2"><Ext href={r.primarySourceUrl}>Primary source</Ext><ReviewBadge /></div>
       </PageHeader>
       <p className="notice mb-4" role="note">Educational summary, not legal advice. Status and dates reflect AI-drafted knowledge with a cutoff; confirm against the primary source.</p>
+      <FreshnessNotice date={r.lastChecked} initial={freshness(r.lastChecked)} subject="This entry" />
       <TwoCol aside={
         <>
           <AsideBlock title="At a glance"><dl className="space-y-3">
@@ -34,6 +37,7 @@ export default async function RegulationPage({ params }: P) {
             <Field label="Instrument type">{r.instrumentType.replace(/-/g, " ")}</Field>
             <Field label="Regulating organization">{r.regulator}</Field>
             <Field label="Status">{r.status}</Field>
+            <Field label="Last checked against primary source"><span data-testid="last-checked">{r.lastChecked ?? "Never"}</span>{r.lastCheckedNote && <span className="mt-1 block text-xs text-muted">{r.lastCheckedNote}</span>}</Field>
           </dl></AsideBlock>
           <AsideBlock title="Related healthcare domains"><Chips ids={r.domainIds} /></AsideBlock>
           <AsideBlock title="Related instruments"><Chips ids={r.relatedRegulationIds} empty="None recorded." /></AsideBlock>

@@ -139,7 +139,7 @@ export function validate(): Report {
   const fhir = D.getFhirExamples(); fhir.forEach((f) => check(S.FhirExample, f, `fhir-examples/${f.resourceType}`));
   for (const rt of ["Patient", "Practitioner", "Organization", "Encounter", "Observation", "Condition", "MedicationRequest", "Procedure", "Claim", "DiagnosticReport"]) if (!fhir.some((f) => f.resourceType === rt)) inc("fhir-examples", `missing ${rt}`);
   const regs = D.getRegulations(); coverage("regulations", reg.regulations, regs);
-  for (const t of regs) { const loc = `regulations/${t.id}`; check(S.Regulation, t, loc); need(loc, t.domainIds, "d"); need(loc, t.relatedRegulationIds, "reg-"); needRefs(loc, t.referenceIds); }
+  for (const t of regs) { const loc = `regulations/${t.id}`; check(S.Regulation, t, loc); need(loc, t.domainIds, "d"); need(loc, t.relatedRegulationIds, "reg-"); needRefs(loc, t.referenceIds); if (t.lastChecked && (Number.isNaN(Date.parse(t.lastChecked)) || t.lastChecked > new Date().toISOString().slice(0, 10))) err(loc, `lastChecked "${t.lastChecked}" is not a real past date`); if (t.lastCheckedNote && !t.lastChecked) err(loc, "lastCheckedNote without lastChecked"); }
   const stk = D.getStakeholders(); coverage("stakeholders", reg.stakeholders, stk);
   for (const t of stk) { const loc = `stakeholders/${t.id}`; check(S.Stakeholder, t, loc); need(loc, t.domainIds, "d"); need(loc, t.exampleCompanyIds, "co-"); need(loc, t.regulationIds, "reg-"); need(loc, t.relationships?.map((r) => r.targetId), "stk-"); }
   const cos = D.getCompanies(); coverage("companies", reg.companies, cos);

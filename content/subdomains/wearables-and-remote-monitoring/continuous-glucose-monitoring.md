@@ -15,6 +15,7 @@ keyTerms:
   - term: Ambulatory glucose profile (AGP)
     definition: A standardised one-page report that overlays many days of glucose data onto a single 24-hour graph with percentile bands and summary metrics.
 referenceIds:
+  - ref-chk-fda-2024-first-otc-cgm
   - ref-d13-d15-battelino-2019-time-in-range
   - ref-d13-d15-brown-2019-closed-loop
   - ref-d13-d15-fda-icgm-special-controls
@@ -53,7 +54,7 @@ Sensors transmit by Bluetooth Low Energy to phones, receivers and pumps. Clinica
 
 ## Regulation, privacy and risk
 
-In the United States, "integrated" CGMs (iCGMs) are Class II devices under special controls that specify accuracy performance across glucose ranges and require reliable, secure data transmission to connected devices [[ref-d13-d15-fda-icgm-special-controls]]. The FDA cleared the first over-the-counter CGM in 2024. Because AID systems deliver a drug with a narrow safety margin, cybersecurity ([device cybersecurity](/regulations/fda-device-cybersecurity)) and [software lifecycle](/regulations/iec-62304) controls are safety issues, not only privacy issues.
+In the United States, "integrated" CGMs (iCGMs) are Class II devices under special controls that specify accuracy performance across glucose ranges and require reliable, secure data transmission to connected devices [[ref-d13-d15-fda-icgm-special-controls]]. The FDA cleared the first over-the-counter CGM in 2024 [[ref-chk-fda-2024-first-otc-cgm]]. Because AID systems deliver a drug with a narrow safety margin, cybersecurity ([device cybersecurity](/regulations/fda-device-cybersecurity)) and [software lifecycle](/regulations/iec-62304) controls are safety issues, not only privacy issues.
 
 ## Limitations and challenges
 

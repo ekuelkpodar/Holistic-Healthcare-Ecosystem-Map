@@ -15,6 +15,8 @@ keyTerms:
   - term: Epoch-by-epoch agreement
     definition: A validation approach that compares a device's sleep classification with the reference classification for each successive fixed-length time window, typically 30 seconds.
 referenceIds:
+  - ref-chk-fda-den230041-sleep-apnea
+  - ref-chk-fda-k240929-sleep-apnea
   - ref-d13-d15-de-zambotti-2019-sleep-wearables
   - ref-d13-d15-aasm-scoring-manual
   - ref-d13-d15-physionet
@@ -52,7 +54,7 @@ Sleep recordings are commonly stored in the European Data Format (EDF). Summary 
 
 ## Regulation, privacy and risk
 
-Diagnostic home sleep tests and therapy devices are regulated medical devices ([FDA medical device oversight](/regulations/fda-medical-device-oversight)). General sleep tracking is typically marketed as a wellness function. As of 2024 the FDA had authorised over-the-counter sleep apnea risk-notification features on some consumer smartwatches; these flag possible moderate-to-severe apnea for follow-up and do not diagnose it. Sleep data reveal routines, shift patterns and bedroom occupancy, so the privacy considerations in [patient data protection](/domains/healthcare-cybersecurity/patient-data-protection) apply.
+Diagnostic home sleep tests and therapy devices are regulated medical devices ([FDA medical device oversight](/regulations/fda-medical-device-oversight)). General sleep tracking is typically marketed as a wellness function. As of 2024 the FDA had authorised over-the-counter sleep apnea risk-notification features on some consumer smartwatches [[ref-chk-fda-den230041-sleep-apnea]] [[ref-chk-fda-k240929-sleep-apnea]]; these flag possible moderate-to-severe apnea for follow-up and do not diagnose it. Sleep data reveal routines, shift patterns and bedroom occupancy, so the privacy considerations in [patient data protection](/domains/healthcare-cybersecurity/patient-data-protection) apply.
 
 ## Limitations and challenges
 
