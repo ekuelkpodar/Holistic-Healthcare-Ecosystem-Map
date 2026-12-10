@@ -1,5 +1,7 @@
 # Healthcare Ecosystem Atlas
 
+> This repository is named `Holistic-Healthcare-Ecosystem-Map`; the application it contains is called the **Healthcare Ecosystem Atlas**. They are the same project.
+
 **Understanding the interconnected systems of human health, medicine, biotechnology, artificial intelligence, economics and healthcare infrastructure.**
 
 An interactive encyclopedia, systems map and learning platform. It runs entirely from the files in this repository: no database, accounts, analytics or AI service is required.
@@ -16,7 +18,7 @@ npm run dev          # http://localhost:3000
 Production:
 
 ```bash
-npm run build        # validates content, then prerenders 615 static pages
+npm run build        # validates content, then prerenders every page statically
 npm start            # http://localhost:3000
 ```
 
@@ -28,7 +30,7 @@ Requires Node.js 20.9+ (developed on Node 22).
 |---|---|---|
 | Ecosystem map | `/ecosystem` | Interactive graph (radial / force / hierarchical / dependency layouts), system-flow view, Sankey, table alternative, path finding, JSON/PNG export |
 | Encyclopedia | `/domains` | 30 domain + 150 subdomain articles with beginner / professional / technical reading modes, key takeaways, diagrams, knowledge checks, references |
-| Knowledge graph | `/knowledge-graph` | 774 nodes, 8,881 typed relationships; JSON and RDF/Turtle export (`/api/graph`, `/api/graph/turtle`) |
+| Knowledge graph | `/knowledge-graph` | Typed, directed relationships between every entity, each with an evidence tier; JSON and RDF/Turtle export (`/api/graph`, `/api/graph/turtle`) |
 | AI & technology | `/technologies` | 40 technologies and an AI-to-healthcare matrix |
 | Standards | `/standards` | 24 standards and a FHIR resource explorer with 10 synthetic resources |
 | Regulation | `/regulations` | 34 instruments (US, EU, international) |
@@ -79,6 +81,9 @@ reports/        generated content and verification reports
 
 `docs/ARCHITECTURE.md` · `docs/TAXONOMY.md` · `docs/ONTOLOGY.md` · `docs/DATA_SOURCES.md` · `docs/SIMULATION_MODELS.md` · `docs/SECURITY.md` · `docs/CONTENT_GUIDELINES.md` · `docs/ROADMAP.md` · `docs/IMPLEMENTATION_STATUS.md`
 
-## Licensing notes
+## Licence
 
-Third-party terminologies and standards (SNOMED CT, CPT, LOINC, ICD, X12, DICOM and others) are described, not reproduced. Organization names and trademarks belong to their owners; listing is not endorsement. No licence has been chosen for this repository's own code and content yet.
+- **Code** (everything outside `/content` and `/data`): MIT, see [`LICENSE`](LICENSE).
+- **Content** (`/content` and `/data`: articles, entity records, glossary, taxonomy, curated graph, synthetic examples): Creative Commons Attribution 4.0 International (CC BY 4.0), see [`LICENSE-CONTENT`](LICENSE-CONTENT). Reuse is welcome with attribution to "Healthcare Ecosystem Atlas"; please keep the notice that the content is AI-drafted and unreviewed.
+
+These licences cover original Atlas material only. Third-party terminologies and standards (SNOMED CT, CPT, LOINC, ICD, X12, DICOM and others) are described, not reproduced, and remain subject to their owners' terms. Organization names and trademarks belong to their owners; listing is not endorsement.

@@ -2,7 +2,8 @@
  * Derived artefacts and reports, all generated from canonical /data and /content.
  *   npx tsx scripts/generate.ts search   -> generated/search-index.json
  *   npx tsx scripts/generate.ts graph    -> generated/graph-nodes.json, graph-edges.json, knowledge-graph.ttl
- *   npx tsx scripts/generate.ts report   -> reports/content-completeness.md, reports/source-verification.md
+ *   npx tsx scripts/generate.ts report   -> reports/content-completeness.md, reports/source-verification.md,
+ *                                           and the generated counts block in docs/IMPLEMENTATION_STATUS.md
  * (The running app derives the same data at build time; these files are for inspection and reuse.)
  */
 import fs from "node:fs";
@@ -11,6 +12,7 @@ import * as D from "../lib/data";
 import { buildGraph, toTurtle } from "../lib/graph";
 import { buildSearchDocs } from "../lib/search/docs";
 import { validate } from "./validate-content";
+import { STATUS_DOC, writeStatusBlock } from "./status-block";
 
 const out = (rel: string, body: string) => { const p = path.join(process.cwd(), rel); fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, body); console.log(`wrote ${rel} (${(body.length / 1024).toFixed(0)} KB)`); };
 const today = new Date().toISOString().slice(0, 10);
@@ -114,6 +116,8 @@ ${perFile.join("\n")}
 - Domains with editor or expert review: **${reviewed} of ${domains.length}**. All other content is \`ai-drafted-unreviewed\`.
 - No article, regulation entry or organization profile has been reviewed by a subject-matter expert.
 `);
+  writeStatusBlock();
+  console.log(`updated generated counts in ${STATUS_DOC}`);
 }
 
 const cmd = process.argv[2];

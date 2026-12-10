@@ -1,6 +1,6 @@
 # Content completeness report
 
-Generated 2026-12-09 by `npm run report`. Do not edit by hand.
+Generated 2026-12-10 by `npm run report`. Do not edit by hand.
 
 ## Validation
 
