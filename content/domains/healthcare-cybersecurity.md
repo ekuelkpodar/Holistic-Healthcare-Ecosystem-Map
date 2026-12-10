@@ -52,6 +52,8 @@ Healthcare's exposure has structural causes: thousands of heterogeneous systems 
 
 A security programme is commonly organized using the six functions of the NIST Cybersecurity Framework 2.0 [[ref-d28-d30-nist-csf]]:
 
+{{diagram:security-programme-functions}}
+
 | Function | Healthcare meaning |
 |---|---|
 | Govern | Board-level accountability, policies, risk appetite, supplier oversight |

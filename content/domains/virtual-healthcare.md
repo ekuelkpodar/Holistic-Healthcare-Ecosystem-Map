@@ -74,6 +74,8 @@ The category depends on *intended use and claims*, not on the code. The same hea
 
 A typical video visit mirrors the in-person [patient care journey](/workflows/patient-care-journey): scheduling and eligibility check, digital intake and consent, a virtual waiting room, the encounter, documentation in the [electronic health record](/domains/electronic-health-records), orders and [electronic prescriptions](/workflows/electronic-prescription-lifecycle), then coding and billing through the [revenue cycle](/domains/revenue-cycle-management). The distinctive steps are identity and location verification (location determines which license and emergency services apply), a technical check, and an escalation path when in-person examination is needed.
 
+{{diagram:video-visit-workflow}}
+
 ## Stakeholders
 
 [Patients and caregivers](/stakeholders/patients-and-caregivers) gain convenience but need connectivity and digital literacy. [Physicians](/stakeholders/physicians) and [nurses](/stakeholders/nurses) deliver the service; [hospitals](/stakeholders/hospitals) and [primary care clinics](/stakeholders/primary-care-clinics) run hybrid models; [digital health companies](/stakeholders/digital-health-companies) supply platforms and, sometimes, their own clinician networks. [Commercial insurers](/stakeholders/commercial-insurers), [employers](/stakeholders/employers) and [government insurance programs](/stakeholders/government-insurance-programs) decide what is paid for; the [FDA](/stakeholders/fda) regulates the device-software portion.

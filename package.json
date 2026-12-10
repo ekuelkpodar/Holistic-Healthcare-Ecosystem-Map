@@ -16,6 +16,8 @@
     "report": "tsx scripts/generate.ts report",
     "check:links": "tsx scripts/check-links.ts",
     "check:claims": "tsx scripts/check-claims.ts",
+    "eval:tutor": "tsx scripts/eval-tutor.ts",
+    "measure:weight": "node scripts/measure-page-weight.mjs",
     "test": "vitest run",
     "test:e2e": "playwright test",
     "prebuild": "tsx scripts/validate-content.ts"

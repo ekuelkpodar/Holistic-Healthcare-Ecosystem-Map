@@ -69,6 +69,8 @@ Rule-based decision support, such as interaction checks, dose-range checks, remi
 
 Large EHRs are typically built around a central transactional database with tightly integrated application modules, surrounded by an integration layer. Events leave through [HL7 v2](/standards/hl7-v2) interfaces via an interface engine; summaries are exchanged as [C-CDA](/standards/c-cda) documents; and third-party applications connect through [HL7 FHIR](/standards/hl7-fhir) APIs secured with [SMART on FHIR](/standards/smart-on-fhir) [[ref-d16-d18-hl7-fhir-spec]]. Deployment models range from on-premises data centers to vendor-hosted and public-cloud environments (see [healthcare cloud platforms](/domains/healthcare-cloud-and-computing/healthcare-cloud-platforms)). A reporting replica isolates analytic queries from the production database.
 
+{{diagram:ehr-architecture}}
+
 ## Hardware and physical infrastructure
 
 Clinical use depends on workstations, mobile carts, handheld devices, barcode scanners, label and wristband printers, badge readers for fast sign-on, and reliable wired and wireless networks. Redundant data centers, backup power and tested restore procedures determine how the system behaves in a failure; the [infrastructure cascade simulation](/simulations/infrastructure-cascade) illustrates these dependencies.

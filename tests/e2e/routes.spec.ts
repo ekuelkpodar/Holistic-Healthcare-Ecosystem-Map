@@ -10,8 +10,12 @@ test.describe("every navigation route renders", () => {
   for (const route of STATIC_ROUTES) {
     test(`route ${route}`, async ({ page }) => {
       const errors: string[] = [];
-      page.on("pageerror", (e) => errors.push(e.message));
-      page.on("console", (m) => { if (m.type() === "error") errors.push(m.text()); });
+      page.on("pageerror", (e) => { if (!/Content-Security-Policy.*blocked a JavaScript eval/.test(e.message)) errors.push(e.message); });
+      // Firefox reports a blocked eval as an error. The schema library (Zod) tests whether eval is allowed with
+      // `Function("")` inside try/catch and uses its non-compiled path when the Content-Security-Policy refuses it.
+      // The policy is doing its job and nothing breaks, so this one message is not treated as a failure.
+      const benign = (t: string) => /Content-Security-Policy.*blocked a JavaScript eval/.test(t);
+      page.on("console", (m) => { if (m.type() === "error" && !benign(m.text())) errors.push(m.text()); });
       const res = await page.goto(route);
       expect(res?.status()).toBe(200);
       await expect(page.locator("main h1").first()).toBeVisible();
@@ -68,6 +72,7 @@ test("graph and search APIs serve JSON; tutor is disabled by default", async ({ 
   expect(core.edges.every((e: { evidenceType: string }) => ["factual", "curated", "structural"].includes(e.evidenceType))).toBe(true);
   const eco = await (await request.get("/api/graph/ecosystem")).json(); expect(eco.nodes.length).toBe(195);
   const s = await (await request.get("/api/search-index")).json(); expect(s.docs.length).toBeGreaterThan(1000);
+  const lite = await (await request.get("/api/search-index/lite")).json(); expect(lite.docs.length).toBe(s.docs.length); expect(lite.docs.every((d: { body: string }) => d.body === "")).toBe(true);
   const t = await request.get("/api/tutor"); expect((await t.json()).enabled).toBe(false);
   const p = await request.post("/api/tutor", { data: { question: "What is FHIR?" } }); expect(p.status()).toBe(503);
 });

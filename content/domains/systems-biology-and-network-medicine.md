@@ -54,6 +54,8 @@ Atlas articles in this domain label network-derived findings as predictions unle
 
 ## How it works
 
+{{diagram:network-medicine-pipeline}}
+
 1. **Assemble a network** from curated databases — for example protein associations from STRING [[ref-d04-d06-string]] and reactions from Reactome [[ref-d04-d06-reactome]] — and filter by evidence type and confidence.
 2. **Seed** the network with entities implicated in a disease: associated genes, differentially expressed transcripts from [multi-omics](/domains/multi-omics-and-computational-biology) experiments, or drug targets.
 3. **Propagate or cluster.** Network propagation spreads seed scores to neighbours, typically by random walk with restart: `p(t+1) = (1 − r)·W·p(t) + r·p(0)`, where `W` is the normalised adjacency matrix and `r` the restart probability. Nodes that accumulate score despite not being seeds become candidates [[ref-d04-d06-cowen-2017-network-propagation]]. Try the interactive [network propagation simulation](/simulations/network-propagation) to see how the restart parameter and hub nodes shape the result.

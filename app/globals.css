@@ -103,6 +103,11 @@ body { background: var(--bg); color: var(--fg); font-family: var(--font-sans); }
   .table-atlas td { @apply border-b border-border px-3 py-2 align-top; }
 }
 
+/* A scroll container must also be the containing block for absolutely positioned descendants (for example
+   visually hidden text inside a wide table). Otherwise they are laid out against the page, escape the clipping
+   and make the whole page scroll sideways on narrow screens (seen in Safari). Zero specificity, so utilities win. */
+:where(.overflow-x-auto, .overflow-auto) { position: relative; }
+
 /* Long-form article typography */
 .prose-atlas { line-height: 1.7; font-size: 1rem; max-width: 74ch; }
 .prose-atlas p { margin: 0.85em 0; }

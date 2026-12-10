@@ -55,6 +55,8 @@ Regulation responds to information asymmetry, safety externalities, privacy harm
 
 ## How it works
 
+{{diagram:regulatory-intelligence-cycle}}
+
 1. **Scope.** Determine what the organization is (provider, payer, manufacturer, software developer, business associate) and what its products are intended to do, since intended use drives classification.
 2. **Monitor.** Track official sources such as the Federal Register, agency guidance pages, standards revisions, enforcement actions and court decisions [[ref-d28-d30-federal-register]].
 3. **Interpret and assess impact.** Identify the affected processes, products and deadlines.

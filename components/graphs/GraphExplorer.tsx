@@ -446,7 +446,7 @@ export default function GraphExplorer({ mode, initialFocus, totals }: { mode: "e
               <fieldset>
                 <legend className="label mb-1">Relationship types</legend>
                 <ul className="max-h-56 space-y-1 overflow-y-auto text-sm">
-                  {allRelTypes.map((t) => (<li key={t}><label className="flex items-center gap-2"><input type="checkbox" checked={!hiddenRels.has(t)} onChange={() => toggle(hiddenRels, setHiddenRels, t)} data-testid={`rel-filter-${t}`} /><span className="font-mono text-xs">{t}</span></label></li>))}
+                  {allRelTypes.map((t) => (<li key={t}><label className="flex min-h-7 items-center gap-2"><input type="checkbox" checked={!hiddenRels.has(t)} onChange={() => toggle(hiddenRels, setHiddenRels, t)} data-testid={`rel-filter-${t}`} /><span className="font-mono text-xs">{t}</span></label></li>))}
                 </ul>
               </fieldset>
               <div>

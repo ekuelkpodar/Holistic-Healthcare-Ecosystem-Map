@@ -77,11 +77,11 @@ export default function WorkflowExplorer({ wf, stakeholders, standards }: { wf: 
             const active = i === idx, done = i < idx;
             const lines = wrap(s.name);
             return (
-              <g key={s.id} role="button" tabIndex={0} aria-pressed={active} aria-label={`Stage ${i + 1}: ${s.name}`} style={{ cursor: "pointer" }} onClick={() => { setPlaying(false); go(i); }}
+              <g key={s.id} role="button" tabIndex={0} aria-pressed={active} style={{ cursor: "pointer" }} onClick={() => { setPlaying(false); go(i); }}
                 onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); setPlaying(false); go(i); } }} data-testid="wf-stage">
                 <rect x={pos[i].x} y={pos[i].y} width={bw} height={bh} rx={10} fill={active ? "var(--accent-soft)" : "var(--surface-2)"} stroke={active ? "var(--accent)" : "var(--border)"} strokeWidth={active ? 3 : 1.5} />
-                <text x={pos[i].x + 12} y={pos[i].y + 17} fontSize={10} fontWeight={700} style={{ fill: active ? "var(--accent)" : "var(--muted)" }}>{done ? "✓ " : ""}{i + 1}</text>
-                {lines.map((l, li) => <text key={li} x={pos[i].x + bw / 2} y={pos[i].y + bh / 2 + 4 + (li - (lines.length - 1) / 2) * 13} textAnchor="middle" fontSize={11.5} fontWeight={active ? 700 : 500}>{l}</text>)}
+                <text x={pos[i].x + 12} y={pos[i].y + 17} fontSize={10} fontWeight={700} style={{ fill: active ? "var(--accent)" : "var(--muted)" }}>{done ? "✓ " : ""}{i + 1}{" "}</text>
+                {lines.map((l, li) => <text key={li} x={pos[i].x + bw / 2} y={pos[i].y + bh / 2 + 4 + (li - (lines.length - 1) / 2) * 13} textAnchor="middle" fontSize={11.5} fontWeight={active ? 700 : 500}>{l}{li < lines.length - 1 ? " " : ""}</text>)}
               </g>
             );
           })}

@@ -26,6 +26,20 @@ test("search: query, acronym expansion, type filter, URL state", async ({ page }
   await expect(page.getByTestId("search-count")).toContainText("0 results");
 });
 
+test("search corpus is lazy: nothing fetched until there is a query, then lite index, then full text", async ({ page }) => {
+  const fetched: string[] = [];
+  page.on("request", (r) => { const u = new URL(r.url()); if (u.pathname.startsWith("/api/search-index")) fetched.push(u.pathname); });
+  await page.goto("/search");
+  await expect(page.getByTestId("search-suggestion").first()).toBeVisible();
+  await page.waitForLoadState("networkidle");
+  expect(fetched).toEqual([]);
+  await expect(page.getByTestId("search")).toHaveAttribute("data-stage", "none");
+  await page.getByTestId("search-input").fill("FHIR");
+  await expect(page.getByTestId("search-result").first()).toBeVisible();
+  await expect(page.getByTestId("search")).toHaveAttribute("data-stage", "full");
+  expect(fetched).toEqual(["/api/search-index/lite", "/api/search-index"]);
+});
+
 test("ecosystem graph: canvas, search-select, expansion, filters, table alternative, reset", async ({ page }) => {
   await page.goto("/ecosystem");
   await expect(page.getByTestId("graph-canvas").locator("canvas").first()).toBeVisible();
@@ -34,11 +48,14 @@ test("ecosystem graph: canvas, search-select, expansion, filters, table alternat
   await page.getByTestId("graph-search").fill("Medical Diagnostics");
   await page.getByTestId("graph-search-results").locator("button").first().click();
   await expect(page.getByTestId("graph-panel")).toContainText(/Diagnostics/i);
-  const before = await status.textContent();
+  // Compare the counts only: the status line also carries transient text ("loading more…", "Collapsed 5 nodes").
+  const counts = async () => ((await status.textContent()) ?? "").match(/Showing \d+ of \d+ nodes and \d+ of \d+ relationships/)?.[0] ?? "";
+  await expect.poll(counts).not.toBe("");
+  const before = await counts();
   await page.getByTestId("graph-expand").click();
-  await expect(status).not.toHaveText(before ?? "");
+  await expect.poll(counts).not.toBe(before);
   await page.getByTestId("graph-collapse").click();
-  await expect(status).toContainText((before ?? "").split(".")[0]);
+  await expect.poll(counts).toBe(before);
   await page.getByTestId("graph-table-toggle").click();
   await expect(page.getByTestId("graph-table").locator("tbody tr").first()).toBeVisible();
   await page.getByTestId("graph-reset").click();
@@ -166,13 +183,35 @@ test("theme toggle switches and persists", async ({ page }) => {
   await expect(html).toHaveAttribute("data-theme", after!);
 });
 
-test("keyboard: skip link, slash focuses search, tab reaches nav", async ({ page }) => {
+test("keyboard: skip link, slash focuses search, tab reaches nav", async ({ page, browserName }) => {
   await page.goto("/domains");
-  await page.keyboard.press("Tab");
+  // Safari moves focus to links with Option+Tab unless "Press Tab to highlight each item" is switched on.
+  await page.keyboard.press(browserName === "webkit" ? "Alt+Tab" : "Tab");
   await expect(page.getByRole("link", { name: "Skip to content" })).toBeFocused();
   await page.keyboard.press("Enter");
   await expect(page).toHaveURL(/#main/);
   await page.locator("body").click({ position: { x: 5, y: 5 } });
   await page.keyboard.press("/");
   await expect(page.getByTestId("global-search")).toBeFocused();
+});
+
+test("trust signals: review badge on articles, review coverage, regulation last-checked date and stale notice", async ({ page }) => {
+  for (const url of ["/domains/medical-diagnostics", "/domains/medical-diagnostics/radiology-ai"]) {
+    await page.goto(url);
+    await expect(page.getByRole("link", { name: /AI-drafted · not yet expert-reviewed/ }).first()).toBeVisible();
+  }
+  await page.goto("/methodology#review-coverage");
+  await expect(page.getByTestId("review-coverage-summary")).toContainText(/0 of 180 articles/);
+  await expect(page.getByTestId("review-coverage").locator("tbody tr")).toHaveCount(8);
+  // An entry that has never been checked warns straight away.
+  await page.goto("/regulations/hitech-act");
+  await expect(page.getByTestId("last-checked")).toHaveText("Never");
+  await expect(page.getByTestId("stale-notice")).toContainText(/Not yet checked/);
+  // An entry with a recent date shows it and stays quiet until the date is more than 90 days old.
+  await page.goto("/regulations/fda-qmsr");
+  await expect(page.getByTestId("last-checked")).toHaveText(/^\d{4}-\d{2}-\d{2}$/);
+  await expect(page.getByTestId("stale-notice")).toHaveCount(0);
+  await page.clock.install({ time: new Date("2028-01-01T00:00:00Z") });
+  await page.goto("/regulations/fda-qmsr");
+  await expect(page.getByTestId("stale-notice")).toContainText(/more than 90 days ago/);
 });

@@ -26,7 +26,7 @@ export default async function SimulationPage({ params }: Props) {
 
   return (
     <>
-      <nav aria-label="Breadcrumb" className="mb-3 text-sm">
+      <nav aria-label="Back to simulations" className="mb-3 text-sm">
         <Link href="/simulations" className="link">← All simulations</Link>
       </nav>
       <PageHeader eyebrow={`Simulation Lab · ${sim.kind}`} title={sim.title} lede={sim.summary} />

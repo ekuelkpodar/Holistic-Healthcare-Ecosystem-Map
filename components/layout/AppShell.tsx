@@ -42,7 +42,7 @@ function SearchBox() {
     return () => window.removeEventListener("keydown", onKey);
   }, []);
   return (
-    <form role="search" className="relative flex-1 max-w-md" onSubmit={(e) => { e.preventDefault(); const q = ref.current?.value.trim(); if (q) router.push(`/search?q=${encodeURIComponent(q)}`); }}>
+    <form role="search" aria-label="Site search" className="relative flex-1 max-w-md" onSubmit={(e) => { e.preventDefault(); const q = ref.current?.value.trim(); if (q) router.push(`/search?q=${encodeURIComponent(q)}`); }}>
       <Icons.Search className="pointer-events-none absolute left-2.5 top-2 h-4 w-4 text-muted" aria-hidden />
       <input ref={ref} name="q" type="search" aria-label="Search the atlas" placeholder="Search the atlas…  ( / )" className="input w-full pl-8" data-testid="global-search" />
     </form>

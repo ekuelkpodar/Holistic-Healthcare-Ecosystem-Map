@@ -82,3 +82,16 @@ describe("review coverage", () => {
     const c = rc.regulationChecks; expect(c.fresh + c.stale + c.never).toBe(c.total);
   });
 });
+
+describe("diagrams", () => {
+  it("every domain article includes at least one registered diagram", async () => {
+    const { DIAGRAM_NAMES } = await import("@/lib/diagram-names");
+    const { DIAGRAMS } = await import("@/components/diagrams/registry");
+    expect(Object.keys(DIAGRAMS).sort()).toEqual([...DIAGRAM_NAMES].sort());
+    for (const d of D.getDomains()) {
+      const used = [...D.getDomainArticle(d)!.body.matchAll(/\{\{diagram:([a-z0-9-]+)\}\}/g)].map((m) => m[1]);
+      expect(used.length, `${d.slug} has no diagram`).toBeGreaterThan(0);
+      for (const u of used) expect(DIAGRAM_NAMES as readonly string[], `${d.slug}: ${u}`).toContain(u);
+    }
+  });
+});

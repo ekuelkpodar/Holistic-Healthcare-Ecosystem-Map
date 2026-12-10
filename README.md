@@ -48,10 +48,13 @@ Requires Node.js 20.9+ (developed on Node 22).
 | `npm run validate` | Schema, referential-integrity and completeness checks (`npm run validate:strict` fails on incomplete items) |
 | `npm run typecheck` / `npm run lint` | TypeScript and ESLint |
 | `npm test` | Unit tests (taxonomy invariants, content integrity, graph, search, simulations, tutor policy) |
-| `npm run test:e2e` | Playwright end-to-end tests against the production build (`npm run build` first; first time: `npx playwright install chromium`) |
-| `npm run report` | Writes `reports/content-completeness.md` and `reports/source-verification.md` |
+| `npm run test:e2e` | Playwright end-to-end tests against the production build (`npm run build` first; first time: `npx playwright install`; runs Chromium, Firefox and WebKit) |
+| `npm run report` | Writes the reports in `reports/` (completeness, source verification, graph evidence, review coverage) and the generated counts in `docs/IMPLEMENTATION_STATUS.md` |
 | `npm run build:search` / `build:graph` | Writes the search corpus and graph (JSON + Turtle) to `generated/` for reuse |
 | `npm run check:links -- --write` | Re-checks unverified/unreachable URLs and records the outcome |
+| `npm run check:claims` | Lists every sentence with a number, date or regulatory statement and no citation in `reports/uncited-claims.md`. Report only |
+| `npm run eval:tutor` | Runs the tutor evaluation set (`evals/tutor-questions.json`) when `ANTHROPIC_API_KEY` is set; skips otherwise |
+| `npm run measure:weight` | Measures first-visit page weight for `/search` and `/ecosystem` against a running production build |
 
 ## Deployment
 

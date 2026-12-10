@@ -61,7 +61,7 @@ export default function Home() {
             <div key={l.id} className={`card layer-${l.color} layer-rule`}>
               <p className="layer-text text-xs font-semibold uppercase tracking-wide">Layer {l.roman}</p>
               <h3 className="h3"><Link className="hover:underline" href={HUBS[l.id] ?? `/domains#${l.slug}`}>{l.name}</Link></h3>
-              <ul className="mt-2 space-y-0.5 text-sm">{ds.map((d) => <li key={d.id}><Link className="link" href={`/domains/${d.slug}`}>{d.name}</Link></li>)}</ul>
+              <ul className="mt-2 text-sm">{ds.map((d) => <li key={d.id}><Link className="link inline-block py-[3px]" href={`/domains/${d.slug}`}>{d.name}</Link></li>)}</ul>
             </div>); })}
         </div>
       </Section>
