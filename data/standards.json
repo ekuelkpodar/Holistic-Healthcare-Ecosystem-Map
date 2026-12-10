@@ -1,0 +1,1342 @@
+[
+  {
+    "id": "std-hl7-fhir",
+    "name": "HL7 FHIR",
+    "fullName": "HL7 Fast Healthcare Interoperability Resources",
+    "category": "Data exchange",
+    "primarySubject": "Granular clinical, administrative and financial health data exchanged through web APIs",
+    "maintainers": [
+      "Health Level Seven International (HL7)",
+      "HL7 FHIR Infrastructure and domain work groups",
+      "National affiliates and accelerators that publish implementation guides (e.g. US Core, Da Vinci, CARIN)"
+    ],
+    "whatItIs": "FHIR (pronounced \"fire\") is a standard for representing and exchanging healthcare information electronically. It defines a set of modular data structures called resources (Patient, Encounter, Observation, Condition, MedicationRequest, Claim and well over a hundred others), each with a defined set of elements, data types and links to other resources. Resources can be serialized as JSON or XML (and RDF Turtle) and are exchanged mainly through a RESTful HTTP API with create, read, update, delete and search interactions, although FHIR also defines messaging, documents, operations, subscriptions and asynchronous bulk export. Because the base specification is deliberately generic, real deployments constrain it with profiles, extensions, value sets and capability statements, packaged as implementation guides (IGs) such as US Core. A profile might say, for instance, that a laboratory Observation must carry a LOINC code and a patient reference. FHIR does not define its own clinical vocabulary; coded elements bind to external terminologies such as SNOMED CT, LOINC, RxNorm and ICD-10-CM through CodeSystem and ValueSet resources. Security is layered on top using general web standards (TLS, OAuth 2.0, OpenID Connect), most commonly through the SMART App Launch framework. FHIR is therefore best understood as a platform specification plus an ecosystem of implementation guides, rather than a single fixed message format.",
+    "whyItExists": "Earlier HL7 standards were either flexible but inconsistent (HL7 v2) or rigorous but hard to implement (HL7 v3 and CDA). FHIR was started in the early 2010s to give developers a web-native, incrementally adoptable standard that uses familiar technologies (HTTP, JSON, OAuth) so that electronic health records, payer systems, apps and analytics platforms can share discrete data rather than whole documents.",
+    "problemsAddressed": [
+      "Proprietary, point-to-point interfaces that make each new integration a custom project",
+      "Inability of patients and third-party apps to retrieve discrete data from electronic health records",
+      "Document-only exchange in which individual data elements are hard to query or reuse",
+      "Lack of a common API pattern for payer-provider exchange such as prior authorization and coverage lookup",
+      "Difficulty of extracting population-level data for analytics and quality measurement (addressed by Bulk Data Access)"
+    ],
+    "whereUsed": [
+      "Patient-access and provider-facing APIs of certified electronic health record systems",
+      "Payer APIs for patient access, provider directories, payer-to-payer exchange and prior authorization (US CMS rules)",
+      "SMART on FHIR applications and clinical decision support services (CDS Hooks)",
+      "Health information exchanges and national networks that are adding FHIR alongside document exchange",
+      "Research and analytics pipelines that ingest FHIR bulk exports and map them to models such as OMOP",
+      "National programmes outside the US that publish their own core profiles (for example in the UK, Australia, Canada and several EU member states)"
+    ],
+    "relatedStandardIds": [
+      "std-smart-on-fhir",
+      "std-uscdi",
+      "std-hl7-v2",
+      "std-c-cda",
+      "std-snomed-ct",
+      "std-loinc",
+      "std-rxnorm",
+      "std-icd-10-cm",
+      "std-dicom",
+      "std-omop-cdm",
+      "std-x12-278",
+      "std-rdf"
+    ],
+    "relationshipNotes": "SMART on FHIR supplies the authorization layer for FHIR APIs. USCDI names the data elements that US Core profiles turn into concrete FHIR constraints. HL7 v2 and C-CDA remain in wide use and are frequently mapped to FHIR (the C-CDA on FHIR and v2-to-FHIR projects). Coded elements bind to SNOMED CT, LOINC, RxNorm and ICD-10-CM. ImagingStudy resources point to DICOM objects, typically via DICOMweb. FHIR-based Da Vinci guides complement or front-end X12 transactions such as the 278, and FHIR has an RDF representation for semantic-web use.",
+    "example": {
+      "title": "Synthetic FHIR R4 Observation (hemoglobin A1c result)",
+      "language": "json",
+      "code": "{\n  \"resourceType\": \"Observation\",\n  \"id\": \"example-observation-snippet\",\n  \"status\": \"final\",\n  \"code\": {\n    \"coding\": [\n      { \"system\": \"http://loinc.org\", \"code\": \"4548-4\", \"display\": \"Hemoglobin A1c/Hemoglobin.total in Blood\" }\n    ]\n  },\n  \"subject\": { \"reference\": \"Patient/example-patient-1\", \"display\": \"Synthetic Patient\" },\n  \"effectiveDateTime\": \"2025-01-01T08:30:00Z\",\n  \"valueQuantity\": { \"value\": 7.2, \"unit\": \"%\", \"system\": \"http://unitsofmeasure.org\", \"code\": \"%\" }\n}",
+      "note": "Entirely synthetic. A client would retrieve it with a request such as GET https://fhir.example.org/Observation?patient=example-patient-1&code=http://loinc.org|4548-4. See the FHIR explorer for ten linked synthetic resources."
+    },
+    "versionConsiderations": "FHIR releases are not fully interchangeable. DSTU2 and STU3 were trial-use releases; R4 (4.0.1, published 2019) was the first release with normative content and is, as of 2025, the version most widely deployed and the one referenced by US regulation. R4B (2022) made limited changes, and R5 was published in 2023 with substantial changes (for example to subscriptions and medication resources) but has seen limited production adoption; R6 was in development as of 2025. Resources carry maturity levels, so parts of any release may still be trial-use. Implementation guides are versioned separately from the base specification (US Core has annual releases aligned with USCDI versions), so an interface is defined by the base version plus specific IG versions.",
+    "jurisdiction": "FHIR itself is a voluntary international standard. In the United States, ONC health IT certification criteria (45 CFR Part 170) require certified products to offer a standardized API based on FHIR R4, US Core, SMART App Launch and Bulk Data Access, and CMS interoperability rules require certain regulated payers to offer FHIR-based APIs; these rules name specific versions and apply only to the entities they cover. Other countries set their own requirements and national profiles, and many have none; no single FHIR version is legally mandated everywhere.",
+    "licensing": "The FHIR specification is published by HL7 under a Creative Commons CC0 public-domain dedication and is free to read and implement. \"FHIR\" and the flame icon are HL7 trademarks with their own usage policy. Terminologies referenced from FHIR (SNOMED CT, CPT and others) keep their own licences, so a free specification does not make all content carried in it free.",
+    "officialUrl": "https://hl7.org/fhir/",
+    "domainIds": [
+      "d17",
+      "d16",
+      "d18",
+      "d07",
+      "d10",
+      "d24",
+      "d19"
+    ],
+    "referenceIds": [
+      "ref-std-hl7-fhir-current",
+      "ref-std-hl7-fhir-r4",
+      "ref-std-hl7-us-core",
+      "ref-std-onc-certification-api"
+    ]
+  },
+  {
+    "id": "std-hl7-v2",
+    "name": "HL7 v2",
+    "fullName": "HL7 Version 2.x Messaging Standard",
+    "category": "Data exchange",
+    "primarySubject": "Event-driven messages between clinical and administrative systems inside and between healthcare organizations",
+    "maintainers": [
+      "Health Level Seven International (HL7)"
+    ],
+    "whatItIs": "HL7 Version 2 (v2) is a family of messaging standards, first published in the late 1980s, that defines how healthcare applications notify one another about events such as a patient admission, a laboratory order or a completed result. A v2 message is a text payload made of segments, one per line, each beginning with a three-letter identifier (MSH for the message header, PID for patient identification, PV1 for the visit, OBR and OBX for observation requests and results). Segments are split into fields by the pipe character, and fields into components by the caret, which is why v2 is often called \"pipe-and-hat\" encoding. Each message has a type and trigger event, for example ADT^A01 (admit), ORM^O01 or OML^O21 (orders), ORU^R01 (unsolicited results), SIU^S12 (scheduling), DFT^P03 (charges) and VXU^V04 (immunizations). Messages are usually sent over a persistent TCP connection using the Minimal Lower Layer Protocol (MLLP), and the receiver returns an acknowledgement (ACK). The standard leaves a great deal optional and allows locally defined \"Z-segments\", so two v2 interfaces are rarely identical; hospitals typically place an interface (integration) engine between systems to route, filter and transform messages. Despite its age, v2 remains the workhorse of intra-hospital integration.",
+    "whyItExists": "Before v2, each pair of hospital systems (registration, laboratory, pharmacy, billing) needed a bespoke interface. v2 gave vendors a shared vocabulary of events, segments and data types so that an admission or result generated in one system could be consumed by many others with far less custom work.",
+    "problemsAddressed": [
+      "Keeping patient demographics and visit status synchronized across departmental systems (ADT feeds)",
+      "Transmitting orders to, and results from, laboratory, radiology and other ancillary systems",
+      "Reporting immunizations, reportable laboratory results and syndromic data to public health agencies",
+      "Passing charges and scheduling events to billing and scheduling systems"
+    ],
+    "whereUsed": [
+      "Hospital interface engines connecting the EHR to laboratory, radiology, pharmacy and billing systems",
+      "Laboratory instrument middleware and reference-laboratory interfaces",
+      "Public health reporting: immunization registries, electronic laboratory reporting and syndromic surveillance",
+      "Admission, discharge and transfer (ADT) event notifications to health information exchanges and care teams",
+      "Radiology workflow alongside DICOM, as profiled by IHE"
+    ],
+    "relatedStandardIds": [
+      "std-hl7-fhir",
+      "std-c-cda",
+      "std-dicom",
+      "std-loinc",
+      "std-snomed-ct",
+      "std-uscdi"
+    ],
+    "relationshipNotes": "FHIR was designed as the long-term successor to v2 but the two coexist: HL7 publishes a v2-to-FHIR mapping guide, and interface engines commonly translate between them. Version 2 result messages carry LOINC codes for tests and may carry SNOMED CT for organisms or specimen types. Radiology orders and status travel as v2 while images travel as DICOM. C-CDA documents may be transported inside v2 MDM messages.",
+    "example": {
+      "title": "Synthetic HL7 v2.5.1 ORU^R01 laboratory result",
+      "language": "text",
+      "code": "MSH|^~\\&|SYNTHLAB|EXAMPLE_LAB|SYNTHEHR|EXAMPLE_CLINIC|20250101120000||ORU^R01^ORU_R01|EXAMPLE-MSG-0001|T|2.5.1\nPID|1||EXAMPLE-MRN-0001^^^EXAMPLE_CLINIC^MR||PATIENT^SYNTHETIC||19700101|F\nOBR|1|EXAMPLE-ORD-0001|EXAMPLE-FILL-0001|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN|||20250101083000\nOBX|1|NM|4548-4^Hemoglobin A1c/Hemoglobin.total in Blood^LN||7.2|%^percent^UCUM|||||F",
+      "note": "Synthetic and abbreviated. MSH-9 gives the message type, MSH-11 'T' marks a training/test message, MSH-12 the version; OBX-2 'NM' says the value is numeric and OBX-11 'F' that the result is final."
+    },
+    "versionConsiderations": "Versions run from 2.1 to 2.9 (2.9 was published in 2019), plus the more recent v2+ web publication. Later versions are designed to be largely backward compatible: new fields and segments are added at the end and receivers are expected to ignore what they do not understand. In practice many production interfaces still use 2.3, 2.3.1, 2.4 or 2.5.1, and the declared version in MSH-12 does not guarantee conformance. Behaviour is pinned down by implementation guides and conformance profiles for a particular use case.",
+    "jurisdiction": "HL7 v2 is a voluntary standard used worldwide. In the United States, ONC certification criteria and CDC implementation guides name specific v2 versions (commonly 2.5.1) for particular purposes such as immunization submission, electronic laboratory reporting and syndromic surveillance; those requirements apply to certified health IT and to participants in programmes that reference them, not to every v2 interface. Other countries maintain their own national v2 profiles or have none.",
+    "licensing": "HL7 International owns the standard. Since 2013 HL7 has licensed its standards at no cost, but users must accept HL7's licence terms (and typically register) to download them; redistribution of the specification text is restricted. Some embedded vocabularies carry their own licences.",
+    "officialUrl": "https://www.hl7.org/implement/standards/product_brief.cfm?product_id=185",
+    "domainIds": [
+      "d17",
+      "d16",
+      "d06",
+      "d26",
+      "d18",
+      "d23"
+    ],
+    "referenceIds": [
+      "ref-std-hl7-v2-product-suite",
+      "ref-std-hl7-v2-to-fhir"
+    ]
+  },
+  {
+    "id": "std-c-cda",
+    "name": "C-CDA",
+    "fullName": "HL7 Consolidated Clinical Document Architecture",
+    "category": "Clinical document",
+    "primarySubject": "Structured, human-readable clinical summary documents exchanged at transitions of care",
+    "maintainers": [
+      "Health Level Seven International (HL7) Structured Documents Work Group",
+      "Originally consolidated with IHE and the US ONC Standards & Interoperability Framework"
+    ],
+    "whatItIs": "Consolidated CDA (C-CDA) is a US-realm implementation guide built on HL7's Clinical Document Architecture Release 2 (CDA R2), an XML document standard derived from the HL7 v3 Reference Information Model. A CDA document is a complete, persistent, signed-off clinical record such as a discharge summary. It has a header (who the patient is, who authored the document, which encounter it concerns) and a body made of sections. Each section contains narrative text that a human can read in any browser with a stylesheet and, optionally, machine-readable coded entries that mirror the narrative. C-CDA defines a library of reusable templates at document level (Continuity of Care Document, Discharge Summary, Referral Note, Consultation Note, Progress Note and others), section level (Problems, Medications, Allergies, Results, Vital Signs, Procedures) and entry level (a single problem observation, a medication activity). Templates are identified by object identifiers (OIDs) carried in templateId elements, and they constrain which codes, elements and cardinalities are allowed. The name \"Consolidated\" reflects its origin: around 2011–2012 several overlapping CDA guides from HL7, IHE and the Health Information Technology Standards Panel were harmonized into one. C-CDA documents remain the dominant payload for document-based exchange between US provider organizations.",
+    "whyItExists": "Clinicians need a portable summary of a patient's record when care moves between organizations. Earlier US efforts produced several competing document specifications (CCR, CCD/C32 and others) with conflicting templates. C-CDA consolidated them into a single template library that certified EHRs could generate and consume consistently.",
+    "problemsAddressed": [
+      "Sending a coherent clinical summary at referral, discharge and other transitions of care",
+      "Conflicting, overlapping document templates across earlier US implementation guides",
+      "Need for documents that remain human-readable even when the receiver cannot process the coded entries",
+      "Medication, problem and allergy reconciliation from outside records"
+    ],
+    "whereUsed": [
+      "Transitions-of-care summaries exchanged between certified EHR systems",
+      "Query-based document exchange over health information exchanges and national networks (often using IHE XDS/XCA profiles)",
+      "Direct secure messaging attachments",
+      "Patient portal 'view, download, transmit' functions",
+      "Ingestion into data warehouses, where C-CDA sections are parsed into discrete data"
+    ],
+    "relatedStandardIds": [
+      "std-hl7-fhir",
+      "std-hl7-v2",
+      "std-uscdi",
+      "std-snomed-ct",
+      "std-loinc",
+      "std-rxnorm",
+      "std-icd-10-cm"
+    ],
+    "relationshipNotes": "C-CDA and FHIR US Core are the two certified ways of exchanging USCDI data in the US: C-CDA as whole documents, FHIR as discrete resources. HL7 publishes C-CDA on FHIR and mapping guidance between them. C-CDA section and document types are identified with LOINC codes, problems are typically coded in SNOMED CT (often with ICD-10-CM translations) and medications in RxNorm.",
+    "example": {
+      "title": "Synthetic fragment of a C-CDA problem section",
+      "language": "xml",
+      "code": "<section>\n  <!-- Problem Section (entries required) template -->\n  <templateId root=\"2.16.840.1.113883.10.20.22.2.5.1\"/>\n  <code code=\"11450-4\" codeSystem=\"2.16.840.1.113883.6.1\" displayName=\"Problem list - Reported\"/>\n  <title>Problems</title>\n  <text>\n    <list>\n      <item>Type 2 diabetes mellitus (synthetic example entry), recorded 2025-01-01</item>\n    </list>\n  </text>\n  <!-- coded <entry> elements mirroring the narrative are omitted for brevity -->\n</section>",
+      "note": "Synthetic and incomplete: a conformant document also needs the ClinicalDocument header, required coded entries and further template identifiers."
+    },
+    "versionConsiderations": "C-CDA Release 1.1 (2012) and Release 2.1 (2015) are the versions most systems implemented; R2.1 was designed so that documents could remain compatible with R1.1 receivers. HL7 Companion Guides add guidance and templates so that R2.1 can carry newer USCDI versions, and HL7 has since published a web-based C-CDA 3.0 edition (as of 2024). Which release and companion guide a system must support depends on the certification edition and trading-partner agreements, so confirm the exact versions rather than assuming the latest.",
+    "jurisdiction": "C-CDA is a US-realm guide. ONC certification criteria require certified health IT to create and receive specific C-CDA document types for transitions of care and patient access; these requirements bind developers of certified products, not every organization. Other countries use their own CDA R2 implementation guides (or FHIR documents) and are not subject to C-CDA.",
+    "licensing": "Owned by HL7 International and available at no cost under HL7's licence terms (registration or acceptance of the licence is required to download). Coded content inside documents (SNOMED CT, CPT and other terminologies) is subject to those terminologies' own licences.",
+    "officialUrl": "https://www.hl7.org/implement/standards/product_brief.cfm?product_id=492",
+    "domainIds": [
+      "d17",
+      "d16",
+      "d08",
+      "d18"
+    ],
+    "referenceIds": [
+      "ref-std-hl7-c-cda-r21",
+      "ref-std-hl7-cda-r2",
+      "ref-std-onc-uscdi"
+    ]
+  },
+  {
+    "id": "std-smart-on-fhir",
+    "name": "SMART on FHIR",
+    "fullName": "SMART App Launch (Substitutable Medical Applications, Reusable Technologies on FHIR)",
+    "category": "Security and app integration",
+    "primarySubject": "Authorization, authentication and launch context for applications that access FHIR APIs",
+    "maintainers": [
+      "Health Level Seven International (HL7)",
+      "SMART Health IT project (Boston Children's Hospital Computational Health Informatics Program and Harvard Medical School Department of Biomedical Informatics)"
+    ],
+    "whatItIs": "SMART on FHIR is a set of open specifications that let a third-party application connect to any conformant electronic health record or other FHIR server in a consistent way. Its core, the SMART App Launch implementation guide, profiles the OAuth 2.0 authorization framework and OpenID Connect for healthcare. It defines how an app discovers a server's authorization endpoints (a /.well-known/smart-configuration document), how it is launched either from inside an EHR session (\"EHR launch\") or on its own (\"standalone launch\"), how it asks for permission using scopes, and how it receives launch context such as the current patient or encounter along with its access token. Scopes express what data the app may touch and on whose behalf: patient/ scopes are limited to a single patient's record, user/ scopes follow the signed-in user's permissions, and system/ scopes are used by back-end services with no user present. The related SMART Backend Services specification uses signed JSON Web Token client assertions for server-to-server access, and underpins FHIR Bulk Data export. The name comes from the earlier SMART (Substitutable Medical Applications, Reusable Technologies) project, whose goal was an app-store-like model in which clinical apps could be swapped between EHR platforms without rewriting them.",
+    "whyItExists": "A standard data format alone does not make apps portable: each EHR vendor once had its own way of registering, launching and authorizing apps. SMART standardizes those steps on mainstream web security protocols so an app written once can run against many FHIR servers, and so patients and clinicians can grant limited, revocable access without sharing passwords.",
+    "problemsAddressed": [
+      "Vendor-specific app integration and authorization mechanisms",
+      "Giving patients a way to authorize consumer apps to retrieve their records",
+      "Passing clinical context (patient, encounter, user) from the EHR to an embedded app",
+      "Least-privilege access through granular, resource-level scopes",
+      "Secure system-to-system access for bulk data export without an interactive user"
+    ],
+    "whereUsed": [
+      "EHR vendor app marketplaces and embedded clinician-facing apps",
+      "Patient-facing apps that aggregate records from multiple providers",
+      "Payer patient-access APIs",
+      "CDS Hooks services, which reuse SMART for follow-on app launches and FHIR access tokens",
+      "Backend analytics and quality-reporting pipelines using FHIR Bulk Data Access"
+    ],
+    "relatedStandardIds": [
+      "std-hl7-fhir",
+      "std-uscdi"
+    ],
+    "relationshipNotes": "SMART is a security and launch layer that sits in front of an HL7 FHIR API; it does not define clinical content. In the US, the data an app can request through a certified API is defined by FHIR US Core profiles that implement USCDI. SMART builds on IETF OAuth 2.0 and OpenID Connect rather than inventing new cryptography.",
+    "example": {
+      "title": "Synthetic SMART standalone-launch authorization request and token response",
+      "language": "http",
+      "code": "GET https://ehr.example.org/auth/authorize\n    ?response_type=code\n    &client_id=example-app\n    &redirect_uri=https%3A%2F%2Fapp.example.org%2Fcallback\n    &scope=launch%2Fpatient%20patient%2FObservation.rs%20openid%20fhirUser\n    &state=example-state-123\n    &aud=https%3A%2F%2Fehr.example.org%2Ffhir\n    &code_challenge=EXAMPLE_CODE_CHALLENGE\n    &code_challenge_method=S256\n\n# After the user approves and the app exchanges the code at the token endpoint:\n{\n  \"access_token\": \"EXAMPLE-NOT-A-REAL-TOKEN\",\n  \"token_type\": \"Bearer\",\n  \"expires_in\": 3600,\n  \"scope\": \"launch/patient patient/Observation.rs openid fhirUser\",\n  \"patient\": \"example-patient-1\"\n}",
+      "note": "Synthetic values on example.org. The scope syntax shown (.rs for read and search) is SMART v2; SMART v1 used .read and .write. The 'patient' field is the launch context telling the app which record it may query."
+    },
+    "versionConsiderations": "SMART App Launch 1.0.0 was the first HL7-published release. Version 2.0.0 introduced finer-grained scopes (create, read, update, delete, search suffixes and query-parameter-restricted scopes), made Proof Key for Code Exchange (PKCE) mandatory and standardized token introspection; later 2.x releases add further capabilities. Servers advertise what they support in their capability list, and a client written for v1 scopes may need changes for v2-only servers. As of 2025 many deployments support both syntaxes during transition.",
+    "jurisdiction": "A voluntary specification internationally. In the United States, ONC certification criteria for the standardized API reference specific SMART App Launch versions and capabilities (version 1.0.0 in the 2020 Cures Act Final Rule, with version 2 adopted by the later HTI-1 rule on a transition timeline); this binds certified health IT developers. Elsewhere, use of SMART depends on national programme or procurement requirements.",
+    "licensing": "Published openly by HL7 as a FHIR implementation guide and free to implement; no licence fee. The underlying OAuth 2.0 and OpenID Connect specifications are open standards from the IETF and the OpenID Foundation. Individual EHR vendors may impose their own app registration terms, which are commercial arrangements rather than part of the standard.",
+    "officialUrl": "https://hl7.org/fhir/smart-app-launch/",
+    "domainIds": [
+      "d17",
+      "d16",
+      "d29",
+      "d07",
+      "d10"
+    ],
+    "referenceIds": [
+      "ref-std-smart-app-launch",
+      "ref-std-smart-health-it-docs",
+      "ref-std-onc-certification-api"
+    ]
+  },
+  {
+    "id": "std-uscdi",
+    "name": "USCDI",
+    "fullName": "United States Core Data for Interoperability",
+    "category": "Data model",
+    "primarySubject": "A defined minimum set of health data classes and elements for nationwide US exchange",
+    "maintainers": [
+      "Assistant Secretary for Technology Policy / Office of the National Coordinator for Health Information Technology (ASTP/ONC), US Department of Health and Human Services"
+    ],
+    "whatItIs": "The United States Core Data for Interoperability (USCDI) is a list, published by the US federal health IT office (ASTP/ONC), of the categories and items of health information that should be exchangeable across the US health system. It is organized into data classes (for example Patient Demographics/Information, Allergies and Intolerances, Medications, Problems, Laboratory, Vital Signs, Clinical Notes, Procedures, Immunizations, Care Team Members and Provenance) and, within each class, data elements (for example a laboratory test's name, value and result date). Where relevant, USCDI names the vocabulary standard that should encode an element, such as LOINC for laboratory tests, SNOMED CT for problems or RxNorm for medications. USCDI is a content definition, not a file format or an API: it says what must be representable, and separate technical standards say how. In practice it is implemented through the HL7 FHIR US Core implementation guide and the C-CDA templates, each of which publishes versions aligned to a USCDI version. USCDI replaced the earlier Common Clinical Data Set used in health IT certification. New versions are developed through a public submission and comment process (the ONC New Data Element and Class system), and a separate USCDI+ initiative defines extension data sets for particular programme needs such as public health, quality measurement and cancer.",
+    "whyItExists": "Interoperability rules need a precise answer to the question \"exchange of what?\". USCDI gives regulators, developers and providers a shared, incrementally expanding baseline of data that certified systems must be able to send and receive, and it anchors the US information-blocking framework's early definition of electronic health information.",
+    "problemsAddressed": [
+      "Ambiguity about which data elements systems must be able to exchange",
+      "Inconsistent vocabulary use for the same kind of data across vendors",
+      "Need for a predictable, public process to expand the nationally exchangeable data set",
+      "Under-representation of data such as social determinants of health, sexual orientation and gender identity in exchanged records"
+    ],
+    "whereUsed": [
+      "ONC Health IT Certification Program criteria for APIs and transitions of care",
+      "HL7 FHIR US Core and C-CDA implementation guides, which are versioned against USCDI",
+      "CMS interoperability rules that point to USCDI for the content of payer APIs",
+      "Exchange purposes under the Trusted Exchange Framework and Common Agreement (TEFCA)"
+    ],
+    "relatedStandardIds": [
+      "std-hl7-fhir",
+      "std-c-cda",
+      "std-smart-on-fhir",
+      "std-snomed-ct",
+      "std-loinc",
+      "std-rxnorm",
+      "std-icd-10-cm"
+    ],
+    "relationshipNotes": "USCDI defines content; HL7 FHIR (through US Core profiles) and C-CDA define the wire formats that carry it, and SMART on FHIR governs app access to it. USCDI's 'applicable vocabulary standards' point to SNOMED CT, LOINC, RxNorm, ICD-10-CM and other code systems for individual data elements.",
+    "example": {
+      "title": "Illustrative excerpt of how USCDI is organized (paraphrased, not the official text)",
+      "language": "text",
+      "code": "Data class: Laboratory\n  Data element: Tests              -> vocabulary: LOINC\n  Data element: Values/Results\nData class: Medications\n  Data element: Medications        -> vocabulary: RxNorm\nData class: Problems\n  Data element: Problems           -> vocabulary: SNOMED CT (ICD-10-CM also named)\nData class: Patient Demographics/Information\n  Data element: First Name, Last Name, Date of Birth, ...",
+      "note": "A paraphrased structural illustration only; element lists and vocabulary bindings differ between USCDI versions. Consult the official USCDI publication for the authoritative content."
+    },
+    "versionConsiderations": "USCDI version 1 was adopted in the 2020 ONC Cures Act Final Rule. ONC has published new versions roughly annually since (v2, v3, v4, v5 and later), each adding classes and elements. Publication of a version does not make it required: only versions adopted through rulemaking are part of certification. The HTI-1 final rule made USCDI v3 the certification baseline from 1 January 2026, and developers may voluntarily certify to some newer versions through the Standards Version Advancement Process. State the version when discussing any specific data element. Compliance and enforcement dates have been adjusted by notices in the past, so confirm current dates with ASTP/ONC.",
+    "jurisdiction": "USCDI is specific to the United States. It is a standard adopted in federal regulation (45 CFR Part 170) and binds developers of certified health IT and, indirectly, entities subject to rules that reference it; it is not a law that every provider must hold every element. Other countries define their own core data sets (for example the International Patient Summary or national core profiles).",
+    "licensing": "A US federal government publication, freely available without a licence or fee. The vocabularies it references are licensed separately: SNOMED CT and RxNorm source content via the NLM UMLS licence, LOINC under Regenstrief's free licence, and CPT under AMA licence where applicable.",
+    "officialUrl": "https://www.healthit.gov/isa/united-states-core-data-interoperability-uscdi",
+    "domainIds": [
+      "d17",
+      "d16",
+      "d30",
+      "d18"
+    ],
+    "referenceIds": [
+      "ref-std-onc-uscdi",
+      "ref-std-hl7-us-core",
+      "ref-std-onc-certification-api"
+    ]
+  },
+  {
+    "id": "std-dicom",
+    "name": "DICOM",
+    "fullName": "Digital Imaging and Communications in Medicine",
+    "category": "Imaging",
+    "primarySubject": "Medical images and related data: file format, network protocols, web services and workflow",
+    "maintainers": [
+      "DICOM Standards Committee",
+      "Medical Imaging & Technology Alliance (MITA), a division of the National Electrical Manufacturers Association (NEMA), as secretariat"
+    ],
+    "whatItIs": "DICOM is the international standard for storing, transmitting and displaying medical images and the information that accompanies them. It is recognized by the International Organization for Standardization as ISO 12052. DICOM specifies both a file format and a set of communication services. A DICOM object bundles pixel data with a header of data elements, each identified by a tag written as a (group,element) pair of hexadecimal numbers, for example (0010,0010) Patient's Name or (0008,0060) Modality. The information model is hierarchical: a patient has studies, a study has series, and a series has instances (individual images or other objects), each identified by a globally unique identifier (UID). Object types are defined as Information Object Definitions for each modality (CT, MR, ultrasound, digital X-ray, mammography, whole-slide microscopy, and non-image objects such as structured reports, segmentations and radiotherapy plans). Network services let devices store objects (C-STORE), query and retrieve them (C-FIND, C-MOVE, C-GET), obtain worklists (Modality Worklist) and confirm safe storage (Storage Commitment). A newer family of RESTful services, DICOMweb (QIDO-RS for query, WADO-RS for retrieval, STOW-RS for storage), exposes the same content over HTTP. Vendors document what their product supports in a DICOM Conformance Statement.",
+    "whyItExists": "When digital imaging modalities appeared in the 1970s and 1980s, each manufacturer used proprietary formats, so images could not be moved between scanners, archives and workstations from different vendors. The American College of Radiology and NEMA began a joint standard in the 1980s, which became DICOM in 1993, to make imaging equipment interoperable.",
+    "problemsAddressed": [
+      "Vendor-proprietary image formats that prevented multi-vendor picture archiving and communication systems (PACS)",
+      "Loss of patient and acquisition context when images are separated from their metadata",
+      "Coordinating imaging workflow between scheduling systems, modalities and archives",
+      "Consistent display and measurement of images across workstations",
+      "Web and cloud access to imaging data (DICOMweb)"
+    ],
+    "whereUsed": [
+      "Radiology, cardiology, radiotherapy, ophthalmology, dentistry and, increasingly, digital pathology",
+      "Imaging modalities, PACS, vendor-neutral archives and diagnostic viewers",
+      "Image exchange networks and patient media (CD/USB import and export)",
+      "AI model training and deployment pipelines, including DICOM Segmentation and Structured Report outputs",
+      "Research archives such as public imaging collections (after de-identification)"
+    ],
+    "relatedStandardIds": [
+      "std-hl7-v2",
+      "std-hl7-fhir",
+      "std-snomed-ct",
+      "std-loinc"
+    ],
+    "relationshipNotes": "Imaging orders and report text usually travel as HL7 v2 messages while the images travel as DICOM, a division of labour profiled by IHE Radiology. FHIR's ImagingStudy resource indexes DICOM studies and links to them through DICOMweb endpoints. DICOM structured reporting and anatomical or procedure coding draw on SNOMED CT and LOINC (including the LOINC/RSNA Radiology Playbook).",
+    "example": {
+      "title": "Synthetic listing of selected DICOM header elements for a CT image",
+      "language": "text",
+      "code": "(0008,0016) SOP Class UID          UI  1.2.840.10008.5.1.4.1.1.2        # CT Image Storage\n(0008,0018) SOP Instance UID       UI  2.25.111111111111111111111111111111\n(0008,0020) Study Date             DA  20250101\n(0008,0060) Modality               CS  CT\n(0010,0010) Patient's Name         PN  PATIENT^SYNTHETIC\n(0010,0020) Patient ID             LO  EXAMPLE-MRN-0001\n(0020,000D) Study Instance UID     UI  2.25.222222222222222222222222222222\n(0020,000E) Series Instance UID    UI  2.25.333333333333333333333333333333\n(0028,0010) Rows                   US  512\n(0028,0011) Columns                US  512\n(7FE0,0010) Pixel Data             OW  [binary pixel data omitted]",
+      "note": "Synthetic values. The two-letter codes are value representations (UI = unique identifier, DA = date, PN = person name). Headers contain identifying information, which is why de-identification must address tags as well as burned-in pixel text."
+    },
+    "versionConsiderations": "DICOM is maintained as a single continuously updated standard rather than numbered major versions: changes are made through Supplements and Change Proposals and the consolidated text is republished several times a year with a year-and-letter label (for example 2024a). The standard is designed to be backward compatible, with features retired rather than removed. What matters for interoperability is therefore which SOP classes, transfer syntaxes and services each product declares in its conformance statement, not a version number.",
+    "jurisdiction": "DICOM is a voluntary international standard, used essentially worldwide for medical imaging. It is not itself mandated by a general US statute; regulators and purchasers reference it in specific contexts (for example, the FDA recognizes it as a consensus standard for device submissions, and procurement specifications commonly require conformance). National requirements vary by country.",
+    "licensing": "The standard is copyrighted by NEMA and published free of charge online; no licence fee is required to implement it. \"DICOM\" is a registered trademark of NEMA. Some compression schemes referenced as transfer syntaxes are defined by other bodies and may carry their own terms.",
+    "officialUrl": "https://www.dicomstandard.org/current",
+    "domainIds": [
+      "d06",
+      "d17",
+      "d09",
+      "d11",
+      "d12",
+      "d29"
+    ],
+    "referenceIds": [
+      "ref-std-dicom-current",
+      "ref-std-dicom-home"
+    ]
+  },
+  {
+    "id": "std-x12-837",
+    "name": "X12 837",
+    "fullName": "ASC X12N 837 Health Care Claim (Professional, Institutional and Dental)",
+    "category": "Administrative transaction",
+    "primarySubject": "Electronic submission of health care claims and encounter data from providers to payers",
+    "maintainers": [
+      "X12 (Accredited Standards Committee X12), Insurance subcommittee (X12N)"
+    ],
+    "whatItIs": "The X12 837 is the electronic data interchange (EDI) transaction that US providers use to bill health plans. It is the electronic counterpart of the paper CMS-1500 professional claim form and the UB-04 institutional claim form. There are three implementation variants: 837P for professional services (physicians, other practitioners, many suppliers), 837I for institutional providers (hospitals, skilled nursing facilities, home health agencies) and 837D for dental services. Like every X12 transaction, an 837 is a stream of segments, each a short line that starts with a segment identifier (NM1 for a name, CLM for claim-level information, HI for diagnosis codes, SV1 or SV2 for service lines) followed by data elements separated by a delimiter, conventionally an asterisk, and ended by a terminator such as a tilde. Segments are grouped into loops arranged in a hierarchy: billing provider, then subscriber, then patient, then claim, then service line. The claim carries codes from external code sets, notably ICD-10-CM diagnoses, CPT/HCPCS procedure codes, ICD-10-PCS for inpatient procedures, revenue codes, place-of-service codes and National Provider Identifiers. One interchange can contain many claims. The same format is used for encounter data that capitated plans report to Medicare and Medicaid programmes, and for coordination-of-benefits claims sent on to secondary payers.",
+    "whyItExists": "Paper claims and payer-specific electronic formats made billing slow, error-prone and costly. The Administrative Simplification provisions of the US Health Insurance Portability and Accountability Act of 1996 (HIPAA) directed HHS to adopt national standards for common administrative transactions, and the 837 was adopted as the standard claim format so that any provider could bill any plan in one structure.",
+    "problemsAddressed": [
+      "Payer-specific claim formats and the manual effort of paper claim preparation",
+      "Keying errors and delays in claim receipt and adjudication",
+      "Inconsistent submission of encounter data from managed-care plans to government programmes",
+      "Coordination of benefits between primary and secondary payers"
+    ],
+    "whereUsed": [
+      "Provider practice-management and hospital billing systems generating claims",
+      "Clearinghouses that validate, translate and route claims to payers",
+      "Payer claim intake and adjudication systems",
+      "Medicare Advantage and Medicaid managed-care encounter data submission",
+      "Claims data warehouses, where 837 content becomes the basis of administrative claims datasets"
+    ],
+    "relatedStandardIds": [
+      "std-x12-835",
+      "std-x12-270-271",
+      "std-x12-276-277",
+      "std-x12-278",
+      "std-icd-10-cm",
+      "std-icd-10-pcs",
+      "std-cpt",
+      "std-hcpcs",
+      "std-hl7-fhir"
+    ],
+    "relationshipNotes": "The 837 is the centre of the X12 revenue-cycle sequence: eligibility is checked with the 270/271, authorization requested with the 278, the claim sent as an 837, its status queried with the 276/277, and payment explained in the 835. Its clinical content is expressed with ICD-10-CM, ICD-10-PCS, CPT and HCPCS codes. FHIR's Claim and ExplanationOfBenefit resources model similar information and are used for payer APIs, but they do not replace the HIPAA-mandated 837 for claim submission.",
+    "example": {
+      "title": "Illustrative fragment of an 837P professional claim (synthetic, not a complete transaction)",
+      "language": "text",
+      "code": "ST*837*0001*005010X222A1~\nBHT*0019*00*EXAMPLE837*20250102*1200*CH~\nNM1*85*2*SYNTHETIC CLINIC*****XX*0000000000~\nNM1*IL*1*PATIENT*SYNTHETIC****MI*EXAMPLE0001~\nCLM*EXAMPLE-CLAIM-1*150***11:B:1*Y*A*Y*Y~\nHI*ABK:E119~\nSV1*HC:99213*150*UN*1***1~\nDTP*472*D8*20250101~",
+      "note": "All identifiers are fake and many required segments and loops are omitted. NM1*85 is the billing provider, NM1*IL the insured, CLM the claim total, HI the ICD-10-CM principal diagnosis (decimal point omitted) and SV1 a service line. A single well-known CPT code appears purely as an illustration; CPT is copyright of the American Medical Association."
+    },
+    "versionConsiderations": "As of 2025, the version adopted under HIPAA for this transaction is X12 version 5010 (005010), which replaced version 4010/4010A1 with a compliance date of 1 January 2012. X12 has published later versions (for example 8010 and 8020) and has recommended newer versions for adoption, but a later version only becomes a HIPAA standard through federal rulemaking; check current CMS Administrative Simplification notices before assuming which version applies. The 5010 implementation guides are identified by codes such as 005010X222A1 (professional), 005010X223A2 (institutional) and 005010X224A2 (dental).",
+    "jurisdiction": "US-specific. Under HIPAA regulations (45 CFR Part 162), covered entities that conduct a claim transaction electronically must use the adopted 837 version and implementation guide; health plans must be able to accept it. Retail pharmacy drug claims use an NCPDP standard instead. The requirement attaches to electronic transactions between covered entities, not to every exchange of billing data, and it has no force outside the United States.",
+    "licensing": "X12 standards and the Technical Report Type 3 (TR3) implementation guides are copyrighted by X12 and are not free: implementers obtain them through a paid X12 licence or subscription. Segment and element definitions, code lists and guide text must not be reproduced without permission; the snippet shown here is a short synthetic structural illustration only. Codes carried in a claim have their own terms (CPT requires an AMA licence).",
+    "officialUrl": "https://x12.org/",
+    "domainIds": [
+      "d23",
+      "d24",
+      "d17",
+      "d18",
+      "d30"
+    ],
+    "referenceIds": [
+      "ref-std-x12-home",
+      "ref-std-cms-hipaa-transactions"
+    ]
+  },
+  {
+    "id": "std-x12-835",
+    "name": "X12 835",
+    "fullName": "ASC X12N 835 Health Care Claim Payment/Advice",
+    "category": "Administrative transaction",
+    "primarySubject": "Electronic remittance advice explaining how a payer adjudicated and paid claims",
+    "maintainers": [
+      "X12 (Accredited Standards Committee X12), Insurance subcommittee (X12N)",
+      "CAQH CORE (operating rules for remittance and EFT)",
+      "X12 and CMS code-maintenance committees for claim adjustment and remittance advice remark codes"
+    ],
+    "whatItIs": "The X12 835 is the electronic remittance advice (ERA): the message a health plan sends a provider to explain what it paid, what it did not pay and why. It is the machine-readable equivalent of the paper explanation of payment. One 835 corresponds to one payment (a cheque or an electronic funds transfer) and can cover many claims. The transaction begins with financial information (the BPR segment gives the payment amount and method, and the TRN segment a trace number used to match the remittance to the bank deposit), identifies payer and payee, and then lists each claim in a CLP segment showing the provider's claim identifier, a claim status code, the billed amount, the paid amount and the patient-responsibility amount. Differences between billed and paid amounts are explained in CAS (claim adjustment) segments at claim or service-line level. Each adjustment has a group code saying who bears it (for example CO for contractual obligation or PR for patient responsibility), a Claim Adjustment Reason Code (CARC) and an amount; Remittance Advice Remark Codes (RARCs) add detail. Service lines appear in SVC segments. The 835 can also carry provider-level adjustments (PLB) unrelated to a particular claim, such as recoupments. Providers load 835 files into billing systems to post payments automatically and to trigger denial follow-up.",
+    "whyItExists": "Posting payments by reading paper explanations of benefits is labour-intensive and error-prone, and each payer used its own layout and reason wording. A standard remittance with shared adjustment codes allows automated payment posting, reconciliation with bank deposits and systematic analysis of denials.",
+    "problemsAddressed": [
+      "Manual keying of payments and adjustments from paper remittances",
+      "Payer-specific explanations of why a claim was reduced or denied",
+      "Matching a bank deposit to the claims it pays (reassociation of payment and remittance)",
+      "Identifying patient responsibility so that statements can be issued accurately"
+    ],
+    "whereUsed": [
+      "Automated payment posting in practice-management and hospital patient-accounting systems",
+      "Denial management and underpayment analytics",
+      "Clearinghouses that deliver remittances from many payers",
+      "Payer finance systems generating remittances alongside electronic funds transfers"
+    ],
+    "relatedStandardIds": [
+      "std-x12-837",
+      "std-x12-276-277",
+      "std-x12-270-271",
+      "std-cpt",
+      "std-hcpcs",
+      "std-hl7-fhir"
+    ],
+    "relationshipNotes": "The 835 answers the 837: it reports the adjudication outcome for submitted claims, echoing the provider's claim identifier and the billed CPT/HCPCS service codes. Before payment, claim progress is checked with the 276/277. FHIR's ExplanationOfBenefit resource presents similar adjudication detail to patients through payer APIs, but the 835 remains the HIPAA standard for provider remittance.",
+    "example": {
+      "title": "Illustrative fragment of an 835 remittance (synthetic, not a complete transaction)",
+      "language": "text",
+      "code": "ST*835*0001~\nBPR*I*100*C*ACH************20250115~\nTRN*1*EXAMPLETRACE001*1999999999~\nN1*PR*SYNTHETIC HEALTH PLAN~\nN1*PE*SYNTHETIC CLINIC*XX*0000000000~\nCLP*EXAMPLE-CLAIM-1*1*150*100*20*12*EXAMPLEPAYERCTRL1~\nCAS*CO*45*30~\nCAS*PR*3*20~\nSVC*HC:99213*150*100~",
+      "note": "Fake identifiers; many required segments are omitted. The claim was billed at 150, paid at 100, with 30 written off as a contractual adjustment (group CO) and 20 owed by the patient (group PR): 150 = 100 + 30 + 20. Reason codes are shown only to illustrate structure; consult the official code lists for meanings."
+    },
+    "versionConsiderations": "As of 2025, the version adopted under HIPAA for this transaction is X12 version 5010 (005010), which replaced version 4010/4010A1 with a compliance date of 1 January 2012. X12 has published later versions (for example 8010 and 8020) and has recommended newer versions for adoption, but a later version only becomes a HIPAA standard through federal rulemaking; check current CMS Administrative Simplification notices before assuming which version applies. The 5010 implementation guide for the 835 is identified as 005010X221A1. Claim adjustment reason codes and remark codes are external code lists updated several times a year, independently of the transaction version.",
+    "jurisdiction": "US-specific. Under HIPAA, a health plan that sends remittance advice electronically to a provider must use the adopted 835 standard, and US federal operating rules (authored by CAQH CORE and adopted by HHS) govern electronic funds transfer and remittance enrolment, reassociation and uniform use of adjustment codes. These obligations apply to HIPAA covered entities and not outside the United States.",
+    "licensing": "X12 standards and the Technical Report Type 3 (TR3) implementation guides are copyrighted by X12 and are not free: implementers obtain them through a paid X12 licence or subscription. Segment and element definitions, code lists and guide text must not be reproduced without permission; the snippet shown here is a short synthetic structural illustration only.",
+    "officialUrl": "https://x12.org/",
+    "domainIds": [
+      "d23",
+      "d24",
+      "d18"
+    ],
+    "referenceIds": [
+      "ref-std-x12-home",
+      "ref-std-cms-hipaa-transactions",
+      "ref-std-caqh-core"
+    ]
+  },
+  {
+    "id": "std-x12-270-271",
+    "name": "X12 270/271",
+    "fullName": "ASC X12N 270/271 Health Care Eligibility Benefit Inquiry and Response",
+    "category": "Administrative transaction",
+    "primarySubject": "Real-time and batch verification of a patient's insurance coverage and benefits",
+    "maintainers": [
+      "X12 (Accredited Standards Committee X12), Insurance subcommittee (X12N)",
+      "CAQH CORE (eligibility operating rules)"
+    ],
+    "whatItIs": "The X12 270 and 271 are a paired request and response used to check health insurance eligibility. A provider (or a clearinghouse acting for it) sends a 270 inquiry to a health plan asking whether a named person is covered and what benefits apply; the plan answers with a 271. The 270 identifies the information source (the payer), the information receiver (the provider), the subscriber and, if different, the dependent, using a hierarchy of HL segments, and states what is being asked in EQ segments that carry service type codes (a generic inquiry uses the code for health benefit plan coverage). The 271 response repeats the hierarchy and returns EB (eligibility or benefit information) segments. Each EB segment says what kind of information it conveys (active coverage, co-payment, co-insurance, deductible, out-of-pocket maximum, limitations), the service type it applies to, the coverage level (individual or family), whether the figure applies in or out of network, and an amount or percentage. Dates of coverage, plan names, primary care provider and other-payer information may also be returned. If the payer cannot find the member or the request is invalid, the 271 carries AAA rejection segments instead. The exchange is most often performed in real time at scheduling or check-in, and in batch the night before appointments.",
+    "whyItExists": "Providers need to know before delivering a service whether the patient is insured, by whom, and what the patient will owe. Telephone calls and payer-specific portals are slow and do not scale. A standard inquiry and response lets practice systems verify coverage automatically and reduces claims denied for eligibility reasons.",
+    "problemsAddressed": [
+      "Claim denials caused by inactive coverage or the wrong payer",
+      "Staff time spent telephoning payers or checking multiple web portals",
+      "Inability to estimate patient financial responsibility at the point of service",
+      "Inconsistent benefit detail returned by different payers (addressed further by operating rules)"
+    ],
+    "whereUsed": [
+      "Patient registration, scheduling and check-in workflows in clinics and hospitals",
+      "Clearinghouse and eligibility-verification services",
+      "Patient cost-estimation tools",
+      "Payer and Medicare/Medicaid eligibility systems responding to inquiries",
+      "Pre-service checks that precede prior authorization requests"
+    ],
+    "relatedStandardIds": [
+      "std-x12-278",
+      "std-x12-837",
+      "std-x12-276-277",
+      "std-x12-835",
+      "std-hl7-fhir"
+    ],
+    "relationshipNotes": "Eligibility verification is the first step in the X12 revenue-cycle sequence, typically preceding a 278 authorization request and the 837 claim. FHIR offers analogous CoverageEligibilityRequest and CoverageEligibilityResponse resources and Coverage data in payer APIs, but for HIPAA covered entities the 270/271 is the adopted standard for electronic eligibility inquiries.",
+    "example": {
+      "title": "Illustrative fragments of a 270 inquiry and a 271 response (synthetic, incomplete)",
+      "language": "text",
+      "code": "--- 270 inquiry ---\nST*270*0001*005010X279A1~\nBHT*0022*13*EXAMPLE270*20250101*1200~\nHL*1**20*1~\nNM1*PR*2*SYNTHETIC HEALTH PLAN*****PI*EXAMPLEPAYER~\nHL*2*1*21*1~\nNM1*1P*2*SYNTHETIC CLINIC*****XX*0000000000~\nHL*3*2*22*0~\nNM1*IL*1*PATIENT*SYNTHETIC****MI*EXAMPLE0001~\nDMG*D8*19700101~\nEQ*30~\n\n--- 271 response (benefit segments only) ---\nEB*1**30**SYNTHETIC PLAN~\nEB*B**98***27*25~",
+      "note": "Fake identifiers; required envelope and other segments omitted. EQ*30 asks about general plan coverage. In the response, EB*1 indicates active coverage and the second EB segment a 25-unit co-payment per office visit. Codes are shown to illustrate structure only."
+    },
+    "versionConsiderations": "As of 2025, the version adopted under HIPAA for this transaction is X12 version 5010 (005010), which replaced version 4010/4010A1 with a compliance date of 1 January 2012. X12 has published later versions (for example 8010 and 8020) and has recommended newer versions for adoption, but a later version only becomes a HIPAA standard through federal rulemaking; check current CMS Administrative Simplification notices before assuming which version applies. The 5010 implementation guide for eligibility is identified as 005010X279A1. CAQH CORE operating rules that supplement it (for example on response time and minimum benefit content) are versioned separately.",
+    "jurisdiction": "US-specific. HIPAA regulations require health plans to support the adopted 270/271 standard and covered entities to use it when they conduct eligibility inquiries electronically; federally adopted operating rules add data-content and connectivity requirements. Providers may still use portals or telephone for individual checks. The transaction has no regulatory status outside the US.",
+    "licensing": "X12 standards and the Technical Report Type 3 (TR3) implementation guides are copyrighted by X12 and are not free: implementers obtain them through a paid X12 licence or subscription. Segment and element definitions, code lists and guide text must not be reproduced without permission; the snippet shown here is a short synthetic structural illustration only.",
+    "officialUrl": "https://x12.org/",
+    "domainIds": [
+      "d24",
+      "d23",
+      "d17"
+    ],
+    "referenceIds": [
+      "ref-std-x12-home",
+      "ref-std-cms-hipaa-transactions",
+      "ref-std-caqh-core"
+    ]
+  },
+  {
+    "id": "std-x12-276-277",
+    "name": "X12 276/277",
+    "fullName": "ASC X12N 276/277 Health Care Claim Status Request and Response",
+    "category": "Administrative transaction",
+    "primarySubject": "Electronic inquiry into the processing status of a previously submitted claim",
+    "maintainers": [
+      "X12 (Accredited Standards Committee X12), Insurance subcommittee (X12N)",
+      "CAQH CORE (claim status operating rules)"
+    ],
+    "whatItIs": "The X12 276 and 277 are a paired request and response for checking where a claim stands in a payer's adjudication process. A provider sends a 276 identifying the payer, itself, the subscriber or patient and the claim in question, typically using the provider's own claim control number, the payer's claim number if known, the total billed amount and the dates of service. The payer replies with a 277 that reports the status of each matching claim, and optionally each service line, in STC (status information) segments. A status is expressed as a combination of a Claim Status Category Code, which gives the broad stage (acknowledged, pending, finalized and paid, finalized and denied, request for additional information and so on), and a more specific Claim Status Code, together with an effective date and, when finalized, the amount paid and payment date. The 277 structure is reused for other purposes with different implementation guides: the 277CA claim acknowledgement that confirms a payer accepted or rejected claims at the front end, and an unsolicited 277 requesting additional information. The claim status exchange lets billing staff and automated work queues find out whether a claim was received, is pending, needs something further or has been paid, without telephoning the payer or waiting for a remittance.",
+    "whyItExists": "After a claim is submitted, providers may wait weeks with no visibility. Unanswered or lost claims age toward filing deadlines. A standard status inquiry allows systems to poll payers automatically and to direct staff attention only to claims that need action.",
+    "problemsAddressed": [
+      "Lack of visibility into claims between submission and remittance",
+      "High volume of telephone and portal status checks by billing staff",
+      "Late discovery of claims that were never received or were rejected",
+      "Prioritizing accounts-receivable follow-up"
+    ],
+    "whereUsed": [
+      "Accounts-receivable follow-up work queues in provider billing systems",
+      "Clearinghouse claim-tracking dashboards",
+      "Payer claim systems responding to inquiries",
+      "Front-end claim acknowledgement reporting (277CA)"
+    ],
+    "relatedStandardIds": [
+      "std-x12-837",
+      "std-x12-835",
+      "std-x12-270-271",
+      "std-x12-278"
+    ],
+    "relationshipNotes": "The 276/277 sits between the 837 claim and the 835 remittance: it asks about a claim already submitted in an 837 and may report that payment is finalized before the 835 arrives. It complements the 270/271 and 278, which occur before the service or claim.",
+    "example": {
+      "title": "Illustrative fragments of a 276 request and a 277 response (synthetic, incomplete)",
+      "language": "text",
+      "code": "--- 276 request ---\nST*276*0001*005010X212~\nBHT*0010*13*EXAMPLE276*20250110*1200~\nNM1*PR*2*SYNTHETIC HEALTH PLAN*****PI*EXAMPLEPAYER~\nNM1*1P*2*SYNTHETIC CLINIC*****XX*0000000000~\nNM1*IL*1*PATIENT*SYNTHETIC****MI*EXAMPLE0001~\nTRN*1*EXAMPLE-CLAIM-1~\nAMT*T3*150~\nDTP*472*D8*20250101~\n\n--- 277 response (status segment only) ---\nSTC*F1:65*20250115**150*100~",
+      "note": "Fake identifiers; hierarchy (HL) and envelope segments omitted. The STC segment pairs a status category code with a status code, the status date, the billed amount and the paid amount; the particular codes are shown only to illustrate structure."
+    },
+    "versionConsiderations": "As of 2025, the version adopted under HIPAA for this transaction is X12 version 5010 (005010), which replaced version 4010/4010A1 with a compliance date of 1 January 2012. X12 has published later versions (for example 8010 and 8020) and has recommended newer versions for adoption, but a later version only becomes a HIPAA standard through federal rulemaking; check current CMS Administrative Simplification notices before assuming which version applies. The 5010 implementation guide for claim status is identified as 005010X212. Claim status and category codes are external code lists that are updated on their own schedule.",
+    "jurisdiction": "US-specific. Under HIPAA, covered entities that conduct claim status inquiries electronically must use the adopted 276/277 standard, and health plans must support it; federally adopted operating rules address connectivity and response times. The 277CA claim acknowledgement is widely used but is not itself one of the HIPAA-mandated transactions as of 2025.",
+    "licensing": "X12 standards and the Technical Report Type 3 (TR3) implementation guides are copyrighted by X12 and are not free: implementers obtain them through a paid X12 licence or subscription. Segment and element definitions, code lists and guide text must not be reproduced without permission; the snippet shown here is a short synthetic structural illustration only.",
+    "officialUrl": "https://x12.org/",
+    "domainIds": [
+      "d23",
+      "d24"
+    ],
+    "referenceIds": [
+      "ref-std-x12-home",
+      "ref-std-cms-hipaa-transactions",
+      "ref-std-caqh-core"
+    ]
+  },
+  {
+    "id": "std-x12-278",
+    "name": "X12 278",
+    "fullName": "ASC X12N 278 Health Care Services Review — Request for Review and Response",
+    "category": "Administrative transaction",
+    "primarySubject": "Electronic requests for prior authorization, referral certification and admission notification",
+    "maintainers": [
+      "X12 (Accredited Standards Committee X12), Insurance subcommittee (X12N)",
+      "CAQH CORE (prior authorization operating rules)"
+    ],
+    "whatItIs": "The X12 278 is the transaction adopted under HIPAA for referral certification and authorization, most familiar as prior authorization: a provider asks a health plan (or a utilization management organization acting for it) to confirm in advance that a planned service, admission, referral or item will be covered. The same transaction set is used for both the request and the response. A request identifies the utilization management organization, the requesting provider, the subscriber and patient, and then a patient event describing what is requested. Within the event, the UM segment states the request category (for example health services review, admission review or specialty referral) and certification type (initial, extension and so on); HI segments carry diagnosis codes; service-level loops carry the procedure codes, quantities and dates requested; and further loops name the servicing provider or facility. The response returns an HCR segment with an action code indicating whether the request was certified in total, modified, not certified or pended for more information, with an authorization number when approved. Clinical documentation needed to support a request is not carried well by the 278 itself and has traditionally travelled by fax, portal upload or the X12 275 attachment transaction. In practice adoption of the 278 has been much lower than that of the claim, eligibility and remittance transactions, with many authorizations still handled through payer portals, fax and telephone.",
+    "whyItExists": "Health plans require advance approval for many services as a utilization-management control, and each plan historically had its own forms and channels. HIPAA Administrative Simplification adopted the 278 so that authorization requests and decisions could be exchanged in a single electronic format between provider and payer systems.",
+    "problemsAddressed": [
+      "Manual, payer-specific prior authorization processes using fax, telephone and portals",
+      "Delays in care while authorization decisions are pending",
+      "Claim denials for missing or mismatched authorization numbers",
+      "Lack of a structured record of what was requested and what was approved"
+    ],
+    "whereUsed": [
+      "Provider prior-authorization and referral-management workflows",
+      "Payer and delegated utilization-management systems",
+      "Clearinghouses and prior-authorization intermediaries",
+      "Hospital admission notification to health plans",
+      "Back-end translation behind FHIR-based prior authorization APIs"
+    ],
+    "relatedStandardIds": [
+      "std-x12-270-271",
+      "std-x12-837",
+      "std-x12-276-277",
+      "std-hl7-fhir",
+      "std-cpt",
+      "std-hcpcs",
+      "std-icd-10-cm",
+      "std-ncpdp-script"
+    ],
+    "relationshipNotes": "The 278 normally follows a 270/271 eligibility check and precedes the 837 claim, which cites the authorization number it returns. The HL7 Da Vinci FHIR implementation guides for prior authorization (coverage requirements discovery, documentation templates and prior authorization support) were designed to work with it, allowing a FHIR request to be translated to and from a 278. Prior authorization for prescription drugs under the pharmacy benefit uses NCPDP standards rather than the 278.",
+    "example": {
+      "title": "Illustrative fragment of a 278 request and response (synthetic, incomplete)",
+      "language": "text",
+      "code": "--- 278 request ---\nST*278*0001*005010X217~\nBHT*0007*13*EXAMPLE278*20250101*1200~\nHL*1**20*1~\nNM1*X3*2*SYNTHETIC HEALTH PLAN*****PI*EXAMPLEPAYER~\nHL*2*1*21*1~\nNM1*1P*2*SYNTHETIC CLINIC*****XX*0000000000~\nHL*3*2*22*1~\nNM1*IL*1*PATIENT*SYNTHETIC****MI*EXAMPLE0001~\nHL*4*3*EV*0~\nUM*HS*I~\nHI*ABK:E119~\n\n--- 278 response (decision segment only) ---\nHCR*A1*EXAMPLEAUTH001~",
+      "note": "Fake identifiers; many required segments and the service-level detail are omitted. UM states the request category and certification type; HCR in the response gives the decision and an authorization number. Codes are shown to illustrate structure only."
+    },
+    "versionConsiderations": "As of 2025, the version adopted under HIPAA for this transaction is X12 version 5010 (005010), which replaced version 4010/4010A1 with a compliance date of 1 January 2012. X12 has published later versions (for example 8010 and 8020) and has recommended newer versions for adoption, but a later version only becomes a HIPAA standard through federal rulemaking; check current CMS Administrative Simplification notices before assuming which version applies. The 5010 implementation guide for the request and response is identified as 005010X217. As of 2024–2025, CMS has finalized a rule (CMS-0057-F) requiring certain regulated payers to offer FHIR-based prior authorization APIs with compliance dates later in the decade, and HHS has described enforcement discretion relating to use of the 278 with such APIs; verify the current position before relying on it.",
+    "jurisdiction": "US-specific. The 278 is the HIPAA-adopted standard when covered entities conduct referral certification and authorization electronically, but HIPAA does not require providers to submit authorizations electronically, which partly explains low adoption. Separate CMS rules on prior authorization apply only to the payer types they name (such as Medicare Advantage organizations, Medicaid and CHIP programmes and plans on the federal exchanges), and state laws add their own requirements.",
+    "licensing": "X12 standards and the Technical Report Type 3 (TR3) implementation guides are copyrighted by X12 and are not free: implementers obtain them through a paid X12 licence or subscription. Segment and element definitions, code lists and guide text must not be reproduced without permission; the snippet shown here is a short synthetic structural illustration only.",
+    "officialUrl": "https://x12.org/",
+    "domainIds": [
+      "d24",
+      "d23",
+      "d17",
+      "d30"
+    ],
+    "referenceIds": [
+      "ref-std-x12-home",
+      "ref-std-cms-hipaa-transactions",
+      "ref-std-cms-0057-f",
+      "ref-std-hl7-da-vinci"
+    ]
+  },
+  {
+    "id": "std-ncpdp-script",
+    "name": "NCPDP SCRIPT",
+    "fullName": "National Council for Prescription Drug Programs SCRIPT Standard",
+    "category": "Data exchange",
+    "primarySubject": "Electronic prescribing messages between prescribers, pharmacies, payers and intermediaries",
+    "maintainers": [
+      "National Council for Prescription Drug Programs (NCPDP)"
+    ],
+    "whatItIs": "NCPDP SCRIPT is the US standard for electronic prescribing (e-prescribing) in the ambulatory setting. It defines a family of messages exchanged between a prescriber's system, a pharmacy's system and intermediaries. The best known is NewRx, which transmits a new prescription. Others include RxRenewalRequest and RxRenewalResponse (a pharmacy asks the prescriber to authorize further fills), RxChangeRequest and RxChangeResponse (the pharmacy proposes a change, such as a therapeutic alternative or a clarification), CancelRx (the prescriber cancels a prescription previously sent), RxFill (the pharmacy reports dispensing status), medication history requests and responses, and, in more recent versions, messages supporting electronic prior authorization for drugs and transfer of prescriptions between pharmacies. A message has a header identifying sender, receiver and message identifiers and a body with structured blocks for the patient, prescriber, pharmacy and the medication prescribed (drug description and coded identifiers, quantity, days supply, directions or 'Sig', refills and substitution instructions). Modern versions are XML-based; early versions used an EDIFACT-style syntax. Messages are typically routed through an e-prescribing network rather than sent directly between each prescriber and pharmacy. SCRIPT is distinct from NCPDP's Telecommunication Standard, which pharmacies use to submit drug claims to pharmacy benefit managers.",
+    "whyItExists": "Handwritten, faxed and telephoned prescriptions are prone to legibility and transcription errors, are easy to lose or forge and give the prescriber no feedback about dispensing. A structured prescription message allows safer, faster transmission, supports decision support at both ends and creates an auditable record.",
+    "problemsAddressed": [
+      "Medication errors from illegible or ambiguous handwritten prescriptions",
+      "Pharmacy call-backs to clarify prescriptions and request renewals",
+      "Lack of a reliable way to cancel a prescription already sent to a pharmacy",
+      "Incomplete medication histories at the point of prescribing",
+      "Fraud and diversion risks of paper prescriptions for controlled substances"
+    ],
+    "whereUsed": [
+      "E-prescribing modules of electronic health record systems",
+      "Retail, mail-order and specialty pharmacy management systems",
+      "E-prescribing network intermediaries that route messages",
+      "Long-term and post-acute care prescribing workflows",
+      "Electronic prior authorization for medications under the pharmacy benefit"
+    ],
+    "relatedStandardIds": [
+      "std-rxnorm",
+      "std-hl7-fhir",
+      "std-x12-278",
+      "std-snomed-ct"
+    ],
+    "relationshipNotes": "SCRIPT messages commonly identify drugs with RxNorm concept identifiers alongside National Drug Codes, and structured directions can use SNOMED CT concepts. FHIR's MedicationRequest resource models the same clinical idea and is used for API access to medication lists, but prescription routing to US pharmacies runs on SCRIPT. Drug prior authorization under the pharmacy benefit uses NCPDP transactions, whereas medical-benefit authorization uses the X12 278.",
+    "example": {
+      "title": "Simplified, schema-inexact sketch of a NewRx message (synthetic)",
+      "language": "xml",
+      "code": "<Message>\n  <Header>\n    <To>EXAMPLE-PHARMACY-ID</To>\n    <From>EXAMPLE-PRESCRIBER-ID</From>\n    <MessageID>example-message-0001</MessageID>\n  </Header>\n  <Body>\n    <NewRx>\n      <Patient><!-- Synthetic Patient, born 1970-01-01 --></Patient>\n      <Prescriber><!-- Synthetic Practitioner --></Prescriber>\n      <MedicationPrescribed>\n        <DrugDescription>Metformin 500 mg oral tablet (synthetic example)</DrugDescription>\n        <Quantity>60</Quantity>\n        <Sig>Take one tablet by mouth twice daily (illustrative text only)</Sig>\n      </MedicationPrescribed>\n    </NewRx>\n  </Body>\n</Message>",
+      "note": "A conceptual sketch of the overall shape only: element names, nesting and required content are simplified and do not conform to any SCRIPT schema version. The actual schema is NCPDP-licensed and is not reproduced here. Not a real prescription or dosing advice."
+    },
+    "versionConsiderations": "SCRIPT versions are named by number or date. Version 10.6 was long the version required for Medicare Part D e-prescribing; it was replaced by version 2017071, required from 1 January 2020. In 2024 CMS and ONC finalized adoption of version 2023011 with a transition period during which 2017071 may still be used (the published end of that transition was 1 January 2028; confirm current dates). Versions are not freely interchangeable, and networks manage translation during transitions.",
+    "jurisdiction": "US-specific in practice. Federal regulations name particular SCRIPT versions for e-prescribing under Medicare Part D and for ONC health IT certification; the US Drug Enforcement Administration separately sets security requirements for electronic prescribing of controlled substances, and many states mandate e-prescribing for some or all prescriptions. Other countries use different national e-prescription standards.",
+    "licensing": "Owned and copyrighted by NCPDP. Access to the standard, schemas and implementation guides generally requires NCPDP membership or a purchased licence, and the content may not be reproduced; for that reason only a schematic, non-conformant sketch is shown here.",
+    "officialUrl": "https://standards.ncpdp.org/",
+    "domainIds": [
+      "d25",
+      "d17",
+      "d16",
+      "d07"
+    ],
+    "referenceIds": [
+      "ref-std-ncpdp-standards",
+      "ref-std-cms-eprescribing"
+    ]
+  },
+  {
+    "id": "std-icd-10-cm",
+    "name": "ICD-10-CM",
+    "fullName": "International Classification of Diseases, Tenth Revision, Clinical Modification",
+    "category": "Terminology and code set",
+    "primarySubject": "Classification of diagnoses and reasons for encounters in US healthcare",
+    "maintainers": [
+      "National Center for Health Statistics (NCHS), US Centers for Disease Control and Prevention",
+      "ICD-10 Coordination and Maintenance Committee (NCHS and CMS)",
+      "World Health Organization (owner of the parent ICD-10 classification)"
+    ],
+    "whatItIs": "ICD-10-CM is the United States' clinical modification of the World Health Organization's International Classification of Diseases, Tenth Revision (ICD-10). It is a statistical classification: every diagnosis, symptom, injury, external cause or other reason for a healthcare encounter is assigned to exactly one category in a fixed hierarchy, so that cases can be counted consistently. Codes are alphanumeric and three to seven characters long. The first three characters name a category (the first is a letter), a decimal point follows, and further characters add detail such as aetiology, anatomical site, laterality or severity. Some chapters, notably injuries and obstetrics, use a seventh character to record the episode of care or other qualifiers, with a placeholder 'X' filling any unused positions. The classification is organized into chapters largely by body system or condition type, and it comes with an alphabetic index, a tabular list and instructional conventions (includes and excludes notes, 'code first' and 'use additional code' instructions). Official Guidelines for Coding and Reporting, approved by the four 'Cooperating Parties' (the American Hospital Association, the American Health Information Management Association, CMS and NCHS), govern how codes are selected and sequenced. ICD-10-CM is considerably more granular than WHO's ICD-10 and is designed for billing and morbidity reporting rather than for recording fine clinical nuance.",
+    "whyItExists": "Health systems need a stable, mutually exclusive set of categories to produce comparable morbidity statistics and to state on claims why a service was provided. The WHO classification was designed chiefly for mortality and international statistics, so the US created a clinical modification with the extra detail required for reimbursement, quality measurement and public health reporting.",
+    "problemsAddressed": [
+      "Stating the diagnosis on claims to support medical necessity and payment",
+      "Producing consistent morbidity statistics and disease surveillance",
+      "Grouping patients for payment (for example diagnosis-related groups) and risk adjustment",
+      "Defining cohorts for quality measures and health services research from administrative data"
+    ],
+    "whereUsed": [
+      "Diagnosis fields on professional and institutional claims (X12 837) in all US care settings",
+      "Hospital inpatient payment grouping and Medicare Advantage risk adjustment models",
+      "Public health surveillance and disease registries",
+      "Quality measure value sets and research phenotype definitions",
+      "EHR problem lists and encounter diagnoses, often via mapping from SNOMED CT or interface terminologies"
+    ],
+    "relatedStandardIds": [
+      "std-icd-10-pcs",
+      "std-snomed-ct",
+      "std-x12-837",
+      "std-cpt",
+      "std-hcpcs",
+      "std-omop-cdm",
+      "std-hl7-fhir",
+      "std-uscdi"
+    ],
+    "relationshipNotes": "ICD-10-CM covers diagnoses; its companion ICD-10-PCS covers hospital inpatient procedures, and CPT/HCPCS cover professional and outpatient services. SNOMED CT is a finer-grained clinical terminology used for documentation, and the NLM publishes a SNOMED CT to ICD-10-CM map. ICD-10-CM codes travel in the HI segment of X12 837 claims and in FHIR Condition and Claim resources; the OMOP vocabularies map them to standard SNOMED CT concepts for research.",
+    "example": {
+      "title": "Anatomy of two well-known ICD-10-CM codes",
+      "language": "text",
+      "code": "E11.9   Type 2 diabetes mellitus without complications\n  E      chapter letter (endocrine, nutritional and metabolic diseases)\n  E11    category: type 2 diabetes mellitus\n  .9     subcategory: without complications\n\nI10     Essential (primary) hypertension\n        a complete three-character code with no further subdivision\n\nIn FHIR the system URI is http://hl7.org/fhir/sid/icd-10-cm, e.g.\n  { \"system\": \"http://hl7.org/fhir/sid/icd-10-cm\", \"code\": \"E11.9\" }",
+      "note": "Two widely cited codes shown to illustrate structure; not coding guidance. On X12 claims the decimal point is omitted (E119)."
+    },
+    "versionConsiderations": "ICD-10-CM replaced ICD-9-CM for US diagnosis coding on 1 October 2015. It is updated every US federal fiscal year, with the main release effective 1 October and, since 2022, the possibility of additional changes effective 1 April. Codes are added, revised and deleted, so a code's validity depends on the date of service. WHO's ICD-11 came into effect internationally in January 2022, but as of 2025 the United States had not set a date for moving to it; ICD-10-CM is also distinct from other national modifications such as ICD-10-CA (Canada), ICD-10-AM (Australia) and ICD-10-GM (Germany).",
+    "jurisdiction": "US-specific. ICD-10-CM is an adopted HIPAA code set (45 CFR Part 162): covered entities must use it for diagnoses in standard electronic transactions. Other countries use WHO ICD-10, their own modifications or ICD-11, and ICD-10-CM codes are not valid there.",
+    "licensing": "The ICD-10-CM files are published by the US government (NCHS and CMS) and can be downloaded and used without a fee. The underlying ICD-10 is copyrighted by the World Health Organization, which authorized the US modification; WHO's own ICD publications have separate licence terms for use outside that arrangement.",
+    "officialUrl": "https://www.cdc.gov/nchs/icd/icd-10-cm/index.html",
+    "domainIds": [
+      "d23",
+      "d19",
+      "d24",
+      "d26",
+      "d16",
+      "d18"
+    ],
+    "referenceIds": [
+      "ref-std-cdc-icd-10-cm",
+      "ref-std-cms-icd-10",
+      "ref-std-who-icd"
+    ]
+  },
+  {
+    "id": "std-icd-10-pcs",
+    "name": "ICD-10-PCS",
+    "fullName": "International Classification of Diseases, Tenth Revision, Procedure Coding System",
+    "category": "Terminology and code set",
+    "primarySubject": "Classification of procedures performed in US hospital inpatient settings",
+    "maintainers": [
+      "Centers for Medicare & Medicaid Services (CMS)",
+      "ICD-10 Coordination and Maintenance Committee (CMS and NCHS)"
+    ],
+    "whatItIs": "ICD-10-PCS is the procedure classification used to report procedures performed on hospital inpatients in the United States. Despite its name it is not part of the World Health Organization's ICD-10; it was developed for CMS (under contract, by 3M Health Information Systems) to replace Volume 3 of ICD-9-CM. Every code has exactly seven alphanumeric characters, and each position is an axis with a defined meaning. In the largest section, Medical and Surgical, the positions are: section, body system, root operation, body part, approach, device and qualifier. Codes are not looked up as whole entries; they are built by choosing one value for each axis from tables. The root operation is the core idea: a set of precisely defined objectives of a procedure such as Excision (cutting out a portion of a body part), Resection (cutting out all of a body part), Replacement, Bypass and Insertion. Because definitions are standardized, eponyms and vague terms are avoided, and the coder must translate the surgeon's description into the system's terms. Other sections cover obstetrics, placement, administration, measurement and monitoring, imaging, nuclear medicine, radiation therapy, rehabilitation, mental health, substance abuse treatment and new technology. The combinatorial design yields a very large number of valid codes and room to add new ones without restructuring.",
+    "whyItExists": "The ICD-9-CM procedure volume had run out of space for new technologies and its categories were imprecise. CMS commissioned a new system with a multi-axial structure, standardized terminology and capacity for expansion, so that inpatient procedures could be described completely and consistently for payment and analysis.",
+    "problemsAddressed": [
+      "Exhausted capacity and inconsistent detail of the ICD-9-CM procedure codes",
+      "Ambiguous or eponymous procedure names that hinder comparison",
+      "Need for procedure detail in inpatient prospective payment grouping (MS-DRGs)",
+      "Tracking uptake and outcomes of new inpatient technologies"
+    ],
+    "whereUsed": [
+      "Hospital inpatient institutional claims (X12 837I and UB-04)",
+      "Assignment of Medicare Severity Diagnosis-Related Groups for inpatient payment",
+      "Hospital quality reporting and patient-safety indicators",
+      "Health services research on inpatient procedures using administrative data"
+    ],
+    "relatedStandardIds": [
+      "std-icd-10-cm",
+      "std-cpt",
+      "std-hcpcs",
+      "std-x12-837",
+      "std-snomed-ct",
+      "std-omop-cdm"
+    ],
+    "relationshipNotes": "ICD-10-PCS is paired with ICD-10-CM on inpatient hospital claims: diagnoses in ICD-10-CM, facility procedures in ICD-10-PCS. Physicians' professional services for the same operation are billed with CPT, and hospital outpatient procedures with CPT/HCPCS, so one surgery may be described in more than one code system. Research data models such as OMOP map ICD-10-PCS to standard procedure concepts, largely in SNOMED CT.",
+    "example": {
+      "title": "Anatomy of one ICD-10-PCS code",
+      "language": "text",
+      "code": "0DTJ4ZZ   Resection of appendix, percutaneous endoscopic approach\n  0   Section:         Medical and Surgical\n  D   Body system:     Gastrointestinal System\n  T   Root operation:  Resection (cutting out or off, without replacement, all of a body part)\n  J   Body part:       Appendix\n  4   Approach:        Percutaneous Endoscopic\n  Z   Device:          No Device\n  Z   Qualifier:       No Qualifier",
+      "note": "A commonly used teaching example (laparoscopic appendectomy) shown to illustrate the seven-axis structure; not coding guidance."
+    },
+    "versionConsiderations": "ICD-10-PCS took effect together with ICD-10-CM on 1 October 2015. It is updated for each US federal fiscal year (effective 1 October), with additional updates possible on 1 April, so the valid code set depends on the discharge date. Section X (New Technology) codes are added and retired relatively frequently. The system has no relationship to the WHO's International Classification of Health Interventions.",
+    "jurisdiction": "US-specific. ICD-10-PCS is the HIPAA-adopted code set for hospital inpatient procedures reported by facilities; it is not used for physician billing or outpatient services, which use CPT/HCPCS. Other countries use their own procedure classifications (for example OPCS-4 in England, CCI in Canada, ACHI in Australia).",
+    "licensing": "Published by CMS, a US federal agency; the code tables, index and guidelines are freely downloadable and usable without a licence fee.",
+    "officialUrl": "https://www.cms.gov/medicare/coding-billing/icd-10-codes",
+    "domainIds": [
+      "d23",
+      "d19",
+      "d24",
+      "d18"
+    ],
+    "referenceIds": [
+      "ref-std-cms-icd-10"
+    ]
+  },
+  {
+    "id": "std-cpt",
+    "name": "CPT",
+    "fullName": "Current Procedural Terminology",
+    "category": "Terminology and code set",
+    "primarySubject": "Codes describing medical, surgical and diagnostic services performed by physicians and other practitioners",
+    "maintainers": [
+      "American Medical Association (AMA)",
+      "CPT Editorial Panel, supported by the CPT Advisory Committee"
+    ],
+    "whatItIs": "Current Procedural Terminology (CPT) is a code set, owned and published by the American Medical Association, that describes the services clinicians perform: office visits, operations, imaging studies, laboratory tests, anaesthesia and many others. It is the principal language in which US physicians and other practitioners tell payers what they did. Most codes are five-digit numbers. Category I codes cover established services and are arranged in sections: Evaluation and Management, Anesthesia, Surgery, Radiology, Pathology and Laboratory, and Medicine. Category II codes (four digits and the letter F) are optional tracking codes for performance measurement. Category III codes (four digits and the letter T) are temporary codes for emerging technologies and services, which allow data collection before a service qualifies for Category I. Proprietary Laboratory Analyses (PLA) codes (four digits and the letter U) identify specific proprietary laboratory tests. Two-character modifiers appended to a code convey circumstances such as a bilateral procedure or a separately identifiable service. Each code has an official descriptor, and the code book adds guidelines and parenthetical notes that govern correct use. CPT says what was done, not what it is worth: payment amounts come from separate mechanisms, such as the Medicare Physician Fee Schedule, which attaches relative value units to CPT codes. Within the US Healthcare Common Procedure Coding System, CPT constitutes Level I.",
+    "whyItExists": "Insurers and physicians needed a uniform way to describe services so that claims could be processed and compared. The AMA first published CPT in 1966 to standardize surgical terminology; it was later extended to all physician services and adopted by Medicare, after which it became the national standard for professional billing.",
+    "problemsAddressed": [
+      "Uniform reporting of professional services on claims across payers",
+      "Providing a basis for fee schedules and relative value systems",
+      "Tracking utilization of services and emerging technologies",
+      "Supporting performance measurement through supplemental tracking codes"
+    ],
+    "whereUsed": [
+      "Professional claims (X12 837P, CMS-1500) for physician and other practitioner services",
+      "Hospital outpatient claims, where CPT/HCPCS codes describe outpatient procedures",
+      "Fee schedules, charge masters and payer coverage and prior authorization policies",
+      "Computer-assisted coding and revenue cycle analytics",
+      "Claims-based health services research"
+    ],
+    "relatedStandardIds": [
+      "std-hcpcs",
+      "std-icd-10-cm",
+      "std-icd-10-pcs",
+      "std-x12-837",
+      "std-x12-835",
+      "std-x12-278",
+      "std-loinc",
+      "std-snomed-ct"
+    ],
+    "relationshipNotes": "CPT is HCPCS Level I; HCPCS Level II, maintained by CMS, covers items and services CPT does not. On a claim, CPT codes say what was done and ICD-10-CM codes say why. Hospitals report inpatient procedures with ICD-10-PCS rather than CPT. CPT codes are carried in X12 837, 835 and 278 transactions. LOINC identifies laboratory tests for results reporting, whereas CPT identifies them for billing; SNOMED CT offers clinically oriented procedure concepts.",
+    "example": null,
+    "versionConsiderations": "The CPT code set is revised annually, with the main update effective 1 January. Category III and PLA codes and some vaccine-related codes are released on a more frequent schedule during the year. Codes are added, revised and deleted, and descriptors and guidelines change (the office-visit Evaluation and Management guidelines were substantially revised in 2021), so correct coding depends on the date of service.",
+    "jurisdiction": "US-specific. CPT (as part of HCPCS) is the HIPAA-adopted code set for physician services and other health care services in standard electronic transactions. It has no regulatory status in most other countries, which use their own procedure classifications or fee schedules.",
+    "licensing": "CPT is copyrighted by the American Medical Association and is a registered AMA trademark. Using CPT codes and descriptors in software, publications or datasets requires an AMA licence, normally with fees, even though US regulations mandate its use on claims. Because descriptors are licensed content, the Atlas shows no CPT example here; elsewhere only a few well-known code numbers are mentioned illustratively, without official descriptors.",
+    "officialUrl": "https://www.ama-assn.org/practice-management/cpt",
+    "domainIds": [
+      "d23",
+      "d24",
+      "d19",
+      "d18"
+    ],
+    "referenceIds": [
+      "ref-std-ama-cpt",
+      "ref-std-cms-hcpcs"
+    ]
+  },
+  {
+    "id": "std-hcpcs",
+    "name": "HCPCS",
+    "fullName": "Healthcare Common Procedure Coding System",
+    "category": "Terminology and code set",
+    "primarySubject": "Codes for services, supplies, equipment and drugs billed to US payers, especially those not covered by CPT",
+    "maintainers": [
+      "Centers for Medicare & Medicaid Services (CMS) for Level II",
+      "American Medical Association for Level I (CPT)"
+    ],
+    "whatItIs": "The Healthcare Common Procedure Coding System (HCPCS, often pronounced \"hick-picks\") is the US code set for reporting health care services, procedures, supplies and products on claims. It has two levels. Level I is the American Medical Association's CPT code set, described separately. Level II, which people usually mean when they say \"HCPCS codes\", is maintained by CMS and identifies things CPT does not: ambulance transport, durable medical equipment, prosthetics, orthotics and supplies, drugs and biologicals administered other than by self-administration, and various services defined by Medicare or other payers. A Level II code is one letter followed by four digits, and the letter indicates a broad grouping: for example A codes include transport and medical and surgical supplies, E codes durable medical equipment, J codes drugs administered other than orally, L codes orthotics and prosthetics, G codes temporary procedures and professional services defined by CMS, and Q codes other temporary codes. Dental 'D' codes are the American Dental Association's separately copyrighted Code on Dental Procedures and Nomenclature. Level II also defines two-character modifiers (for example to indicate the side of the body or that an item is rented). Code descriptors are short and deliberately generic rather than brand-specific. Assignment of a code does not by itself mean that any payer covers the item.",
+    "whyItExists": "CPT describes clinicians' services but not the products, equipment, drugs and non-physician services that payers also reimburse. Medicare and other insurers needed a consistent way to identify those items on claims, and to create codes quickly for new programme-specific services, so CMS established and maintains the Level II code set.",
+    "problemsAddressed": [
+      "Identifying supplies, equipment, drugs and transport on claims in a uniform way",
+      "Allowing payers to define codes for services that have no CPT code",
+      "Supporting pricing and coverage policy for durable medical equipment and physician-administered drugs",
+      "Distinguishing circumstances of supply through standard modifiers"
+    ],
+    "whereUsed": [
+      "Professional, institutional outpatient and supplier claims (X12 837)",
+      "Durable medical equipment and ambulance billing",
+      "Billing for physician-administered ('buy-and-bill') drugs",
+      "Medicare and Medicaid fee schedules and coverage determinations",
+      "Claims analytics on drug and device utilization"
+    ],
+    "relatedStandardIds": [
+      "std-cpt",
+      "std-icd-10-cm",
+      "std-x12-837",
+      "std-x12-835",
+      "std-x12-278",
+      "std-rxnorm"
+    ],
+    "relationshipNotes": "HCPCS is an umbrella: CPT is its Level I and the CMS-maintained codes are Level II, and both appear in the same service-line fields of X12 837 claims alongside ICD-10-CM diagnoses. Level II drug codes identify a billing unit of a drug for medical-benefit claims, which differs from RxNorm's clinical drug concepts and from National Drug Codes used on pharmacy claims; crosswalks between them are needed for analysis.",
+    "example": {
+      "title": "Structure of HCPCS Level II codes (paraphrased descriptions)",
+      "language": "text",
+      "code": "Format: one letter + four digits, optionally followed by a two-character modifier\n\nA0429      ambulance service, basic life support, emergency transport\nG0438      annual wellness visit, initial visit (a Medicare-defined service)\nJnnnn      a physician-administered drug, billed per defined dosage unit\nEnnnn-RR   an item of durable medical equipment, modifier RR = rental",
+      "note": "Descriptions are paraphrased for illustration, and 'nnnn' denotes a placeholder rather than a real code. Check the current CMS HCPCS release for valid codes and official descriptors."
+    },
+    "versionConsiderations": "CMS updates the Level II code set on a quarterly cycle, and the process and timing for coding applications have changed over the years, so the valid set depends on the date of service. Temporary codes (for example G, Q and some others) may be replaced by permanent CPT or Level II codes later. Level I follows the AMA's CPT update schedule.",
+    "jurisdiction": "US-specific. HCPCS (together with CPT) is a HIPAA-adopted code set for health care services, supplies and equipment in standard electronic transactions. Individual payers decide which codes they recognize and cover. The system is not used outside the United States.",
+    "licensing": "Level II codes and descriptors are published by CMS and are free to download and use. Level I (CPT) is AMA copyright and requires a licence, and dental D codes (CDT) are copyrighted by the American Dental Association.",
+    "officialUrl": "https://www.cms.gov/medicare/coding-billing/healthcare-common-procedure-system",
+    "domainIds": [
+      "d23",
+      "d24",
+      "d22",
+      "d25",
+      "d18"
+    ],
+    "referenceIds": [
+      "ref-std-cms-hcpcs",
+      "ref-std-ama-cpt"
+    ]
+  },
+  {
+    "id": "std-snomed-ct",
+    "name": "SNOMED CT",
+    "fullName": "Systematized Nomenclature of Medicine — Clinical Terms",
+    "category": "Terminology and code set",
+    "primarySubject": "Comprehensive clinical terminology for recording findings, disorders, procedures, body structures, organisms and substances",
+    "maintainers": [
+      "SNOMED International (the trading name of the International Health Terminology Standards Development Organisation)",
+      "National Release Centers in member countries (in the US, the National Library of Medicine)"
+    ],
+    "whatItIs": "SNOMED CT is a large, multilingual clinical terminology designed for recording clinical information in electronic health records at the level of detail clinicians actually use. Its building blocks are concepts, descriptions and relationships. A concept is a single clinical meaning with a permanent numeric identifier. Each concept has several descriptions: a unique Fully Specified Name that ends with a semantic tag in brackets, such as '(disorder)' or '(procedure)', a preferred term, and synonyms. Relationships link concepts. The 'is a' relationship arranges concepts into a polyhierarchy, so that a concept can have more than one parent, and attribute relationships such as finding site, causative agent or method define a concept in terms of others. These definitions follow a description-logic model, which lets software classify concepts automatically and answer subsumption queries such as \"find every patient with any kind of diabetes mellitus\". Top-level hierarchies include clinical finding, procedure, body structure, organism, substance, pharmaceutical/biologic product, specimen, situation with explicit context, and others. Where no single concept exists, meanings can be composed (post-coordination) using the SNOMED CT compositional grammar. Reference sets (refsets) define subsets, language preferences and maps to classifications such as ICD-10. Countries publish national extensions that add local concepts to the International Edition. SNOMED CT is a terminology for capturing clinical meaning, in contrast to classifications like ICD that group cases for statistics.",
+    "whyItExists": "Statistical classifications and billing codes are too coarse, and free text too inconsistent, for clinical records that software must interpret. SNOMED CT was formed around 2002 by merging the College of American Pathologists' SNOMED Reference Terminology with the UK National Health Service's Clinical Terms (Read codes) to provide one comprehensive, logically defined clinical vocabulary.",
+    "problemsAddressed": [
+      "Recording problems, findings and procedures consistently enough for computers to interpret",
+      "Retrieving all patients with a condition and its subtypes without enumerating every code",
+      "Driving clinical decision support rules and quality measures from coded clinical data",
+      "Exchanging clinical meaning between systems and across languages",
+      "Bridging detailed clinical documentation to statistical classifications through maps"
+    ],
+    "whereUsed": [
+      "EHR problem lists, procedures, allergies and other coded clinical fields",
+      "Value sets for clinical quality measures and decision support",
+      "Laboratory reporting of organisms and specimen types, and pathology reporting",
+      "Research phenotyping and the OMOP standardized vocabularies, where it is the standard vocabulary for conditions",
+      "National health data programmes in member countries"
+    ],
+    "relatedStandardIds": [
+      "std-icd-10-cm",
+      "std-loinc",
+      "std-rxnorm",
+      "std-hl7-fhir",
+      "std-c-cda",
+      "std-uscdi",
+      "std-omop-cdm",
+      "std-owl",
+      "std-cpt"
+    ],
+    "relationshipNotes": "SNOMED CT, LOINC and RxNorm are complementary: broadly, SNOMED CT for clinical findings and procedures, LOINC for laboratory tests and other observations (the question) and RxNorm for medications; SNOMED International and Regenstrief collaborate on aligning LOINC and SNOMED CT. Maps link SNOMED CT to ICD-10 and ICD-10-CM for statistics and billing. FHIR and C-CDA carry SNOMED CT codes, USCDI names it for several data elements, and its logical definitions are distributed in a form expressible in OWL 2 EL.",
+    "example": {
+      "title": "Minimal illustration of SNOMED CT concepts and an Expression Constraint Language query",
+      "language": "text",
+      "code": "Concept     73211009 |Diabetes mellitus (disorder)|\nConcept     44054006 |Diabetes mellitus type 2 (disorder)|\n            44054006 is a descendant of 73211009 through the \"is a\" hierarchy\n\nECL query   << 73211009 |Diabetes mellitus|\n            (selects the concept and all of its descendants)\n\nFHIR coding { \"system\": \"http://snomed.info/sct\", \"code\": \"44054006\" }",
+      "note": "Two widely published concept identifiers shown only to illustrate structure. SNOMED CT content is licensed; no further content is reproduced."
+    },
+    "versionConsiderations": "The International Edition moved from twice-yearly to monthly releases in 2022. National editions follow their own schedules (the US Edition has been released twice a year, in March and September). Concepts are never deleted but can be inactivated, with historical associations pointing to replacements, so stored codes should be interpreted against a release date and systems need a process for handling inactive concepts. Code system versions are identified by edition and date.",
+    "jurisdiction": "An international standard governed by member countries. In the United States, federal health IT certification rules and USCDI name the US Edition of SNOMED CT for particular data elements such as problems; this binds certified health IT rather than mandating its use everywhere. Other member countries mandate or recommend it to varying degrees, and some countries are not members.",
+    "licensing": "Owned by SNOMED International. Use is free of charge within member countries under the affiliate licence (in the US, obtained through the NLM's UMLS Metathesaurus licence); in non-member territories fees generally apply, with exemptions for some low-income countries and for a free Global Patient Set subset. Redistribution of content requires compliance with the licence.",
+    "officialUrl": "https://www.snomed.org/",
+    "domainIds": [
+      "d19",
+      "d16",
+      "d17",
+      "d07",
+      "d18",
+      "d06"
+    ],
+    "referenceIds": [
+      "ref-std-snomed-international",
+      "ref-std-nlm-snomed-ct"
+    ]
+  },
+  {
+    "id": "std-loinc",
+    "name": "LOINC",
+    "fullName": "Logical Observation Identifiers Names and Codes",
+    "category": "Terminology and code set",
+    "primarySubject": "Universal identifiers for laboratory tests, clinical measurements, survey items and document types",
+    "maintainers": [
+      "Regenstrief Institute",
+      "LOINC Committee (laboratory, clinical and other subcommittees)"
+    ],
+    "whatItIs": "LOINC is a freely available code system that gives a universal identifier to each kind of observation that can be made about a patient: a laboratory test, a vital sign, a questionnaire item, an imaging procedure, a clinical document type. Its central idea is that an observation has two halves, a question and an answer; LOINC codes the question (\"what was measured?\"), while the answer is a number with units or a coded value from another terminology such as SNOMED CT. A LOINC code is a number with a hyphen and a check digit. Each term is defined by a formal six-part name: Component (the analyte or thing measured), Property (the kind of quantity, such as mass concentration or mass fraction), Time aspect (a point in time or an interval such as 24 hours), System (the specimen or body system, such as blood, serum/plasma or urine), Scale (quantitative, ordinal, nominal or narrative) and, where it matters, Method. Two tests receive different codes if they differ in any part, which is why one analyte can have several LOINC codes. LOINC also defines panels (ordered sets of observations such as a metabolic panel or a survey instrument), answer lists, and an ontology of clinical document types. Laboratories map their local test codes to LOINC so that results from different sources can be recognized as the same test, aggregated and trended.",
+    "whyItExists": "Every laboratory historically used its own internal codes for tests, so a result message could be transmitted in HL7 v2 but not understood by the receiver without manual mapping. LOINC was started in 1994 at the Regenstrief Institute to supply the missing universal test identifiers for electronic result exchange.",
+    "problemsAddressed": [
+      "Idiosyncratic local laboratory test codes that block automated result exchange and aggregation",
+      "Combining results for the same test from multiple laboratories for care, research and public health",
+      "Identifying document types and sections consistently in clinical documents",
+      "Representing standardized assessment and survey instruments item by item"
+    ],
+    "whereUsed": [
+      "Laboratory result messages (HL7 v2 OBX segments) and FHIR Observation and DiagnosticReport resources",
+      "Electronic laboratory reporting to public health agencies",
+      "C-CDA document and section codes",
+      "Quality measures, research networks and the OMOP standardized vocabularies for measurements",
+      "Device and vital-sign data mapped for interoperability"
+    ],
+    "relatedStandardIds": [
+      "std-snomed-ct",
+      "std-hl7-v2",
+      "std-hl7-fhir",
+      "std-c-cda",
+      "std-uscdi",
+      "std-omop-cdm",
+      "std-cpt",
+      "std-dicom"
+    ],
+    "relationshipNotes": "LOINC names the observation and is commonly paired with SNOMED CT for coded answers and with UCUM for units. It is carried in HL7 v2, FHIR and C-CDA, and USCDI names it for laboratory tests and several other elements. CPT codes identify laboratory tests for billing, a different purpose with different granularity. For radiology, the LOINC/RSNA Radiology Playbook provides procedure codes used alongside DICOM.",
+    "example": {
+      "title": "The six-part definition of one well-known LOINC term",
+      "language": "text",
+      "code": "LOINC code   4548-4\nLong name    Hemoglobin A1c/Hemoglobin.total in Blood\n\nComponent    Hemoglobin A1c/Hemoglobin.total\nProperty     MFr     (mass fraction)\nTime         Pt      (point in time)\nSystem       Bld     (blood)\nScale        Qn      (quantitative)\nMethod       (none specified)\n\nFHIR coding  { \"system\": \"http://loinc.org\", \"code\": \"4548-4\" }",
+      "note": "A single widely cited term shown to illustrate LOINC's naming model. Use of LOINC content is subject to the LOINC licence, which requires attribution."
+    },
+    "versionConsiderations": "Regenstrief publishes new LOINC releases about twice a year (historically around February and August), each with a version number. Codes are never reused or deleted; terms that should no longer be used are given a deprecated or discouraged status and may point to a replacement. Mappings should therefore be reviewed against new releases, and stored codes remain interpretable.",
+    "jurisdiction": "A voluntary international standard used in many countries. In the United States, health IT certification rules and USCDI name LOINC for laboratory tests and other elements, and public health reporting guides require it; these apply to the programmes that reference them. Some other countries mandate LOINC for laboratory reporting and others use national laboratory code systems.",
+    "licensing": "Copyright Regenstrief Institute. LOINC is available worldwide at no cost under the LOINC licence, which permits commercial and non-commercial use subject to conditions including attribution and not creating a competing code system; a free account is needed to download the full distribution. Some third-party survey instruments included in LOINC carry additional copyright notices.",
+    "officialUrl": "https://loinc.org/",
+    "domainIds": [
+      "d19",
+      "d06",
+      "d17",
+      "d16",
+      "d18",
+      "d26"
+    ],
+    "referenceIds": [
+      "ref-std-loinc-home"
+    ]
+  },
+  {
+    "id": "std-rxnorm",
+    "name": "RxNorm",
+    "fullName": "RxNorm (normalized naming system for clinical drugs)",
+    "category": "Terminology and code set",
+    "primarySubject": "Normalized names and identifiers for medications available in the United States",
+    "maintainers": [
+      "US National Library of Medicine (NLM), National Institutes of Health"
+    ],
+    "whatItIs": "RxNorm is a drug terminology produced by the US National Library of Medicine that gives every clinical drug a normalized name and a unique identifier, the RxNorm concept unique identifier (RxCUI). Commercial drug knowledge bases, pharmacy systems and government sources each have their own names and codes for the same medicine; RxNorm links those source names to a single concept so that systems using different vocabularies can recognize that they mean the same drug. A normalized clinical drug name is built from three things: ingredient, strength and dose form. Concepts are organized by term type and connected by defined relationships. Important term types include Ingredient (IN), Brand Name (BN), Semantic Clinical Drug Component (ingredient plus strength), Semantic Clinical Drug (SCD: ingredient, strength and dose form, the usual level for generic prescribing), Semantic Branded Drug (SBD: the same with a brand name), and generic and branded packs. Navigating relationships lets software move from a branded product to its generic equivalent, from a product to its ingredients, or from an ingredient to every product containing it. RxNorm also records links to National Drug Codes for packaged products. It is distributed as release files and through free web APIs (RxNav and the RxNorm API). RxNorm covers prescription and many over-the-counter drugs marketed in the US; it is a naming system, not a source of dosing, interaction or pricing content.",
+    "whyItExists": "Different systems named the same medication differently, which made it hard to exchange medication lists, to run drug-interaction or allergy checks on data from another system, or to analyse prescribing across sources. NLM created RxNorm in the early 2000s as a common, non-proprietary reference point between drug vocabularies.",
+    "problemsAddressed": [
+      "Incompatible proprietary drug identifiers across EHR, pharmacy and payer systems",
+      "Reconciling medication lists received from other organizations",
+      "Relating brand, generic, ingredient and package-level representations of a drug",
+      "Aggregating medication data for research and pharmacovigilance"
+    ],
+    "whereUsed": [
+      "Medication elements in FHIR resources and C-CDA documents exchanged by US certified health IT",
+      "E-prescribing messages (NCPDP SCRIPT), alongside National Drug Codes",
+      "Clinical decision support and medication reconciliation",
+      "Value sets for quality measures",
+      "The OMOP standardized vocabularies, where RxNorm is the standard vocabulary for drugs"
+    ],
+    "relatedStandardIds": [
+      "std-ncpdp-script",
+      "std-snomed-ct",
+      "std-hl7-fhir",
+      "std-c-cda",
+      "std-uscdi",
+      "std-omop-cdm",
+      "std-hcpcs",
+      "std-loinc"
+    ],
+    "relationshipNotes": "RxNorm is the medication counterpart to SNOMED CT (clinical findings) and LOINC (observations) in US interoperability rules, and USCDI names it for medications. NCPDP SCRIPT prescriptions and FHIR MedicationRequest resources carry RxCUIs. OMOP extends it with 'RxNorm Extension' for non-US drugs. HCPCS Level II drug codes and National Drug Codes serve billing and packaging purposes and must be cross-walked to RxNorm for clinical analysis.",
+    "example": {
+      "title": "How RxNorm term types relate for one ingredient (structure only)",
+      "language": "text",
+      "code": "IN    Ingredient                 metformin                              RxCUI 6809\nSCDC  Clinical drug component    <ingredient> + <strength>\nSCD   Semantic clinical drug     <ingredient> + <strength> + <dose form>\nSBD   Semantic branded drug      <ingredient> + <strength> + <dose form> [Brand Name]\n\nRelationships (examples): SCD --has_ingredient--> IN ; SBD --tradename_of--> SCD\n\nFHIR coding for the ingredient:\n  { \"system\": \"http://www.nlm.nih.gov/research/umls/rxnorm\", \"code\": \"6809\" }",
+      "note": "Only one widely published identifier (the ingredient concept for metformin) is shown; product-level RxCUIs are deliberately left as placeholders. Look up current identifiers in RxNav. Not prescribing guidance."
+    },
+    "versionConsiderations": "NLM issues a full RxNorm release monthly, with weekly updates for newly approved products. RxCUIs are permanent, but concepts can be retired, remapped or marked obsolete as products leave the market, so historical data may reference identifiers that are no longer active; the RxNorm history services help resolve them. Record the release date when building value sets.",
+    "jurisdiction": "RxNorm is oriented to drugs marketed in the United States. US health IT certification rules and USCDI name it as the vocabulary for medications, and Medicare e-prescribing rules reference it within NCPDP SCRIPT. Other countries use their own medicinal product dictionaries (for example dm+d in the UK or AMT in Australia) or the ISO IDMP family.",
+    "licensing": "Produced by the US government. RxNorm's own normalized names and identifiers are free to use, but the full release files also contain content from proprietary source vocabularies, so downloading them requires a (free) UMLS Metathesaurus licence and compliance with each source's restrictions. The public APIs expose the freely usable subset.",
+    "officialUrl": "https://www.nlm.nih.gov/research/umls/rxnorm/index.html",
+    "domainIds": [
+      "d25",
+      "d19",
+      "d16",
+      "d07",
+      "d17",
+      "d18"
+    ],
+    "referenceIds": [
+      "ref-std-nlm-rxnorm"
+    ]
+  },
+  {
+    "id": "std-omop-cdm",
+    "name": "OMOP CDM",
+    "fullName": "Observational Medical Outcomes Partnership Common Data Model",
+    "category": "Data model",
+    "primarySubject": "A standardized relational schema and vocabulary for observational health data analytics",
+    "maintainers": [
+      "Observational Health Data Sciences and Informatics (OHDSI) community, CDM and Vocabulary working groups"
+    ],
+    "whatItIs": "The OMOP Common Data Model is an open, person-centric relational database design into which organizations convert their electronic health record, claims or registry data so that the same analysis code can run unchanged at every site. It has two inseparable parts. The first is a set of standardized tables. Clinical event tables include PERSON, OBSERVATION_PERIOD, VISIT_OCCURRENCE, CONDITION_OCCURRENCE, DRUG_EXPOSURE, PROCEDURE_OCCURRENCE, MEASUREMENT, OBSERVATION, DEVICE_EXPOSURE and DEATH; there are also health-system, health-economics and derived tables such as DRUG_ERA and CONDITION_ERA. The second part is the standardized vocabularies: a large set of tables (CONCEPT, CONCEPT_RELATIONSHIP, CONCEPT_ANCESTOR and others) that bring many source code systems into one structure and designate a 'standard concept' for each clinical idea in each domain, typically SNOMED CT for conditions, RxNorm for drugs and LOINC for measurements. During extract-transform-load (ETL), each source code such as an ICD-10-CM diagnosis is stored in a source-value column and mapped to a standard concept identifier, so analyses can be written once against standard concepts. The ancestor table allows a query to include all descendants of a concept. Around the model, OHDSI maintains open-source tools for data-quality assessment, cohort definition and population-level estimation and patient-level prediction, which enable federated network studies in which sites share aggregate results rather than patient-level data.",
+    "whyItExists": "Observational databases differ in structure and coding, so every multi-database study used to require re-implementing the analysis for each source, with inconsistent results. The Observational Medical Outcomes Partnership, a public-private partnership begun in the late 2000s to study methods for drug safety surveillance, created the model to standardize data so that methods could be evaluated and applied uniformly; the OHDSI community has continued it.",
+    "problemsAddressed": [
+      "Heterogeneous schemas and code systems across observational data sources",
+      "Irreproducible analyses that must be rewritten for each database",
+      "Running multi-site studies without pooling patient-level data",
+      "Systematic data-quality assessment of converted clinical data"
+    ],
+    "whereUsed": [
+      "Academic medical centre and health system research data warehouses",
+      "Pharmaceutical real-world evidence and pharmacoepidemiology groups",
+      "International federated research networks coordinated through OHDSI and regional initiatives such as EHDEN in Europe",
+      "Large research programmes that publish data in OMOP format",
+      "Regulatory-science and drug-safety method research"
+    ],
+    "relatedStandardIds": [
+      "std-snomed-ct",
+      "std-rxnorm",
+      "std-loinc",
+      "std-icd-10-cm",
+      "std-icd-10-pcs",
+      "std-hl7-fhir",
+      "std-cdisc",
+      "std-cpt"
+    ],
+    "relationshipNotes": "OMOP is an analytic model rather than an exchange format. It depends on SNOMED CT, RxNorm and LOINC as standard vocabularies and maps classification codes such as ICD-10-CM, ICD-10-PCS and CPT to them. FHIR is increasingly a source for OMOP ETL, and HL7 and OHDSI collaborate on FHIR-to-OMOP mappings. CDISC standards serve prospective clinical trial data, whereas OMOP serves observational real-world data; mappings between the two exist for some use cases.",
+    "example": {
+      "title": "OMOP CDM v5.x query: count persons with any type 2 diabetes condition record",
+      "language": "sql",
+      "code": "-- Runs against a database of synthetic persons; 201826 is the standard\n-- concept commonly used for \"Type 2 diabetes mellitus\" in OHDSI examples.\nSELECT COUNT(DISTINCT co.person_id) AS persons_with_t2dm\nFROM condition_occurrence AS co\nJOIN concept_ancestor AS ca\n  ON ca.descendant_concept_id = co.condition_concept_id\nWHERE ca.ancestor_concept_id = 201826;",
+      "note": "Illustrative only. Joining to CONCEPT_ANCESTOR includes the concept and all its descendants, which is the usual way to query a clinical idea rather than a single code."
+    },
+    "versionConsiderations": "CDM version 5 has been in use since the mid-2010s, with widely deployed minor versions 5.3 and 5.4. A version 6.0 was published, but as of 2025 OHDSI recommends v5.4 for new implementations because the analytic tools do not fully support v6.0. The vocabularies are versioned and released separately from the schema (distributed through the Athena service), so reproducible studies record both the CDM version and the vocabulary release.",
+    "jurisdiction": "A voluntary, community-governed standard with international use; no jurisdiction mandates it by law. Research funders, networks and some regulators' research programmes encourage or require it for participation in particular projects. Converting data to OMOP does not change the privacy rules that apply to the underlying data.",
+    "licensing": "The CDM specification and OHDSI tools are open source (the tools under the Apache 2.0 licence) and free to use. The standardized vocabularies bundle third-party terminologies with their own terms: most are downloadable from Athena after free registration, but some, notably CPT, require the user to hold a separate licence.",
+    "officialUrl": "https://ohdsi.github.io/CommonDataModel/",
+    "domainIds": [
+      "d18",
+      "d05",
+      "d19",
+      "d26",
+      "d20"
+    ],
+    "referenceIds": [
+      "ref-std-ohdsi-cdm",
+      "ref-std-ohdsi-book"
+    ]
+  },
+  {
+    "id": "std-cdisc",
+    "name": "CDISC",
+    "fullName": "Clinical Data Interchange Standards Consortium standards (CDASH, SDTM, SEND, ADaM, ODM, Define-XML)",
+    "category": "Research data",
+    "primarySubject": "Collection, tabulation, analysis and regulatory submission of clinical and nonclinical study data",
+    "maintainers": [
+      "Clinical Data Interchange Standards Consortium (CDISC)",
+      "US National Cancer Institute Enterprise Vocabulary Services (publication of CDISC Controlled Terminology)"
+    ],
+    "whatItIs": "CDISC is a non-profit standards development organization, and by extension the name for its family of standards that describe clinical research data from protocol to regulatory submission. The foundational standards each cover a stage. CDASH (Clinical Data Acquisition Standards Harmonization) standardizes case report form fields at collection. SDTM (Study Data Tabulation Model) organizes collected data into domains, each a table with a two-letter code and predefined variables: DM for demographics, AE for adverse events, CM for concomitant medications, EX for exposure, LB for laboratory results, VS for vital signs and so on. SDTM classifies domains into general observation classes (interventions, events, findings) plus special-purpose domains. SEND (Standard for Exchange of Nonclinical Data) applies the same model to animal toxicology studies. ADaM (Analysis Data Model) defines analysis-ready datasets, such as the subject-level ADSL, with traceability back to SDTM. Supporting these are data exchange standards: ODM (Operational Data Model, an XML format for study metadata and data), Define-XML (machine-readable metadata describing submitted datasets) and, more recently, Dataset-JSON; plus CDISC Controlled Terminology, the permitted values for many variables. Therapeutic-area user guides show how to apply the models to particular diseases. Regulators receive SDTM, SEND and ADaM datasets with a Define-XML file as part of marketing applications.",
+    "whyItExists": "Each sponsor once structured trial data in its own way, so regulatory reviewers had to learn a new layout for every application and could not reuse tools or pool data across studies. CDISC was formed in the late 1990s to create common structures so that data can be reviewed efficiently, exchanged between sponsors, contract research organizations and regulators, and combined across studies.",
+    "problemsAddressed": [
+      "Sponsor-specific dataset structures that slow regulatory review",
+      "Costly data transformation when studies move between sponsors, vendors and partners",
+      "Difficulty pooling data across trials for integrated safety and efficacy analyses",
+      "Weak traceability from analysis results back to collected data"
+    ],
+    "whereUsed": [
+      "Regulatory submissions of study data to agencies that require or accept CDISC formats",
+      "Electronic data capture systems and clinical data management at sponsors and contract research organizations",
+      "Statistical programming and analysis dataset production",
+      "Nonclinical (toxicology) study reporting using SEND",
+      "Data-sharing platforms and academic trial repositories"
+    ],
+    "relatedStandardIds": [
+      "std-omop-cdm",
+      "std-hl7-fhir",
+      "std-loinc",
+      "std-snomed-ct"
+    ],
+    "relationshipNotes": "CDISC standards structure prospective research data, whereas OMOP structures observational real-world data; mappings between them support combined evidence generation. CDISC and HL7 have published a FHIR-to-CDISC mapping guide to support sourcing trial data from EHRs. SDTM laboratory domains can carry LOINC codes, and adverse events and medical history are usually coded with MedDRA and drugs with WHODrug, which are licensed dictionaries outside CDISC.",
+    "example": {
+      "title": "Synthetic rows from an SDTM Demographics (DM) domain",
+      "language": "text",
+      "code": "STUDYID      DOMAIN  USUBJID              SUBJID  SEX  AGE  AGEU   ARMCD  ARM       COUNTRY\nEXAMPLE-001  DM      EXAMPLE-001-0001     0001    F    55   YEARS  TRT    Treatment USA\nEXAMPLE-001  DM      EXAMPLE-001-0002     0002    M    61   YEARS  PBO    Placebo   USA",
+      "note": "Entirely synthetic subjects and study, showing a subset of DM variables. One row per subject; USUBJID is the unique subject identifier used to join every other domain."
+    },
+    "versionConsiderations": "Each CDISC standard is versioned independently: the SDTM model and its Implementation Guide (SDTMIG) have separate version numbers, as do ADaM, SEND, CDASH and Define-XML, and Controlled Terminology is released quarterly. Regulators publish which versions they currently accept (the FDA through its Data Standards Catalog), with dates on which support for versions begins and ends, so the required versions depend on the agency and on when a study started.",
+    "jurisdiction": "Requirements are agency-specific. In the United States, FDA guidance issued under section 745A(a) of the Federal Food, Drug, and Cosmetic Act requires study data in certain submissions (for studies starting after 17 December 2016 for NDAs, BLAs and ANDAs) to use the standards listed in the FDA Data Standards Catalog. Japan's PMDA has comparable requirements; other regulators, including the EMA, have accepted or piloted CDISC data without, as of 2025, an identical general mandate. Academic trials are not generally obliged to use CDISC unless a funder or regulator requires it.",
+    "licensing": "CDISC owns the standards and makes them freely available to download and implement under its intellectual-property policy; membership fees fund the organization and give access to additional tools and benefits. Controlled Terminology is published free through NCI EVS. Coding dictionaries commonly used with CDISC data (MedDRA, WHODrug) require separate licences.",
+    "officialUrl": "https://www.cdisc.org/standards",
+    "domainIds": [
+      "d05",
+      "d01",
+      "d18",
+      "d30"
+    ],
+    "referenceIds": [
+      "ref-std-cdisc-standards",
+      "ref-std-fda-study-data-standards"
+    ]
+  },
+  {
+    "id": "std-rdf",
+    "name": "RDF",
+    "fullName": "Resource Description Framework",
+    "category": "Semantic web",
+    "primarySubject": "A graph data model for expressing and linking statements about resources on the web",
+    "maintainers": [
+      "World Wide Web Consortium (W3C)"
+    ],
+    "whatItIs": "The Resource Description Framework (RDF) is the W3C's general-purpose data model for representing information as a graph. Its unit is the triple: a statement with a subject, a predicate and an object, such as \"this patient record — has diagnosis — type 2 diabetes\". Subjects and predicates are identified by Internationalized Resource Identifiers (IRIs), which look like web addresses and give each thing and each property a globally unique name; objects are either IRIs or literal values such as strings, numbers and dates with a datatype or language tag. Blank nodes stand for things without a global name. A set of triples forms a directed, labelled graph, and because identifiers are global, graphs from independent sources can be merged simply by taking their union: wherever two sources use the same IRI, their statements connect. Named graphs (RDF datasets) group triples so that provenance or context can be recorded. RDF is abstract and has several concrete syntaxes, including Turtle (compact and human-readable), N-Triples, RDF/XML and JSON-LD. On its own RDF says nothing about what properties mean; RDF Schema (RDFS) adds classes, subclass relations and property domains and ranges, OWL adds richer logic, SHACL validates graph shapes, and SPARQL queries the data. Databases built for RDF are called triple stores. RDF is the foundation of linked data and of many biomedical knowledge graphs.",
+    "whyItExists": "The web linked documents but had no standard way to publish and link data so that programs could combine facts from different sources. RDF was created in the late 1990s as the data layer of the Semantic Web vision: a simple, schema-flexible model with global identifiers, so data could be integrated without first agreeing on one database schema.",
+    "problemsAddressed": [
+      "Integrating data from heterogeneous sources that use different schemas",
+      "Giving entities and relationships stable, globally unique identifiers",
+      "Representing highly connected knowledge that fits poorly into fixed tables",
+      "Publishing machine-readable metadata and linked open data"
+    ],
+    "whereUsed": [
+      "Biomedical ontologies and terminologies distributed in RDF/OWL (for example via the OBO Foundry and BioPortal)",
+      "Knowledge graphs linking genes, proteins, diseases and drugs, including public resources such as UniProt",
+      "The RDF representation of HL7 FHIR resources",
+      "Dataset metadata and FAIR data publishing (DCAT, schema.org, JSON-LD)",
+      "Retrieval-augmented and graph-based AI pipelines that ground language models in curated knowledge"
+    ],
+    "relatedStandardIds": [
+      "std-owl",
+      "std-sparql",
+      "std-hl7-fhir",
+      "std-snomed-ct"
+    ],
+    "relationshipNotes": "RDF is the base layer of the W3C semantic web stack: OWL ontologies are exchanged as RDF graphs and SPARQL is the query language for RDF data. HL7 FHIR defines an RDF (Turtle) serialization so that clinical resources can be combined with ontologies such as SNOMED CT, whose content can be expressed in OWL. Property graph databases are a different, non-W3C graph model, though mappings exist.",
+    "example": {
+      "title": "Synthetic RDF graph in Turtle syntax",
+      "language": "turtle",
+      "code": "@prefix ex:   <https://example.org/atlas/> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .\n\nex:patient-1  a                ex:Patient ;\n              rdfs:label       \"Synthetic Patient\" ;\n              ex:birthDate     \"1970-01-01\"^^xsd:date ;\n              ex:hasCondition  ex:condition-1 .\n\nex:condition-1  a             ex:Condition ;\n                rdfs:label    \"Type 2 diabetes mellitus (synthetic record)\"@en ;\n                ex:recordedBy ex:practitioner-1 .",
+      "note": "Synthetic data using the example.org namespace. Each line ending in ';' or '.' contributes one subject-predicate-object triple; 'a' is shorthand for rdf:type."
+    },
+    "versionConsiderations": "RDF 1.0 became a W3C Recommendation in 2004 and RDF 1.1 in 2014; 1.1 added, among other things, standardized Turtle, JSON-LD and RDF datasets, and remains the baseline most tools implement. As of 2025 a W3C working group was developing RDF 1.2, which adds a way to make statements about statements (triple terms, building on the community 'RDF-star' work); check its current status before relying on those features.",
+    "jurisdiction": "RDF is a voluntary, domain-neutral international web standard. No healthcare regulation mandates it; its use in health is a design choice by terminology publishers, research infrastructures and software developers.",
+    "licensing": "Published by the W3C under the W3C Document License and developed under the W3C royalty-free Patent Policy; free to read and implement. Data published in RDF carries whatever licence its publisher assigns.",
+    "officialUrl": "https://www.w3.org/TR/rdf11-concepts/",
+    "domainIds": [
+      "d19",
+      "d18",
+      "d04",
+      "d03",
+      "d17"
+    ],
+    "referenceIds": [
+      "ref-std-w3c-rdf11-concepts",
+      "ref-std-w3c-turtle",
+      "ref-std-hl7-fhir-rdf"
+    ]
+  },
+  {
+    "id": "std-owl",
+    "name": "OWL",
+    "fullName": "OWL 2 Web Ontology Language",
+    "category": "Semantic web",
+    "primarySubject": "A logic-based language for defining ontologies: classes, properties, individuals and axioms about them",
+    "maintainers": [
+      "World Wide Web Consortium (W3C)"
+    ],
+    "whatItIs": "The Web Ontology Language (OWL) is a W3C standard for writing ontologies: formal, machine-interpretable descriptions of the kinds of things that exist in a domain and how they relate. An OWL ontology declares classes (such as Disease or Heart), object properties that relate individuals to individuals (hasFindingSite), data properties that relate individuals to values, and individuals themselves, and then states axioms about them. Axioms can say that one class is a subclass of another, that two classes are equivalent or disjoint, that a property is transitive or has an inverse, or that a class is defined by a restriction, for example \"a disorder that has some finding site that is part of the heart\". OWL 2 is based on description logic, a decidable fragment of first-order logic, which means software called a reasoner can compute consequences: it can check that an ontology is consistent, find classes that can have no members, and infer subclass relationships that were never stated explicitly. OWL makes the open-world assumption: a fact not stated is unknown rather than false, which differs from typical databases. Because full OWL 2 reasoning can be computationally expensive, the standard defines three profiles with restricted expressivity and better performance: EL (suited to very large terminologies), QL (suited to query answering over databases) and RL (suited to rule engines). Ontologies are usually exchanged as RDF and edited with tools such as Protégé.",
+    "whyItExists": "RDF and RDF Schema can state facts and simple hierarchies but cannot express definitions, constraints or logical relationships between classes. OWL was created so that domain knowledge could be defined precisely enough for automated reasoning, enabling consistency checking, automatic classification and reliable integration of large shared vocabularies.",
+    "problemsAddressed": [
+      "Maintaining very large terminologies by hand without logical errors or missed parent-child relationships",
+      "Defining terms formally so that different groups interpret them the same way",
+      "Inferring implicit knowledge from explicit definitions",
+      "Aligning and integrating vocabularies across biomedical subdomains"
+    ],
+    "whereUsed": [
+      "Biomedical ontologies such as the Gene Ontology, Human Phenotype Ontology, Mondo and others in the OBO Foundry",
+      "Authoring and classification of SNOMED CT, which uses a description logic corresponding to the OWL 2 EL profile",
+      "The NCI Thesaurus and other reference terminologies distributed in OWL",
+      "Schema layers of biomedical knowledge graphs and semantic search systems",
+      "Variant and phenotype interpretation pipelines that reason over ontology hierarchies"
+    ],
+    "relatedStandardIds": [
+      "std-rdf",
+      "std-sparql",
+      "std-snomed-ct"
+    ],
+    "relationshipNotes": "OWL ontologies are serialized as RDF graphs and can be queried with SPARQL, optionally under an entailment regime that takes OWL inferences into account. SNOMED CT's concept definitions are published in a form that maps to OWL 2 EL and are classified with EL reasoners. OWL complements rather than replaces terminology standards: it is the language in which many of them are defined.",
+    "example": {
+      "title": "Synthetic OWL 2 class definitions in Turtle syntax",
+      "language": "turtle",
+      "code": "@prefix ex:   <https://example.org/onto/> .\n@prefix owl:  <http://www.w3.org/2002/07/owl#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n\nex:hasFindingSite a owl:ObjectProperty .\n\nex:Disorder       a owl:Class .\nex:HeartStructure a owl:Class .\n\n# \"A heart disorder is any disorder with some finding site in a heart structure.\"\nex:HeartDisorder a owl:Class ;\n    owl:equivalentClass [\n        owl:intersectionOf (\n            ex:Disorder\n            [ a owl:Restriction ;\n              owl:onProperty ex:hasFindingSite ;\n              owl:someValuesFrom ex:HeartStructure ]\n        )\n    ] .\n\nex:Myocarditis a owl:Class ;\n    rdfs:subClassOf ex:Disorder ,\n        [ a owl:Restriction ;\n          owl:onProperty ex:hasFindingSite ;\n          owl:someValuesFrom ex:HeartStructure ] .",
+      "note": "A toy ontology on example.org, not an extract of any published ontology. A reasoner would infer that ex:Myocarditis is a subclass of ex:HeartDisorder even though that is never stated."
+    },
+    "versionConsiderations": "The original OWL became a W3C Recommendation in 2004 with three sublanguages (Lite, DL and Full). OWL 2 followed in 2009, with a second edition in 2012, adding features such as property chains and qualified cardinality and replacing the old sublanguages with the EL, QL and RL profiles. OWL 2 is backward compatible with OWL 1 and has been stable since; tool and reasoner support varies by profile, so the choice of profile matters more in practice than the version.",
+    "jurisdiction": "A voluntary, domain-neutral international web standard with no healthcare-specific legal mandate. Its use is determined by ontology publishers and by projects that choose to adopt those ontologies.",
+    "licensing": "Published by the W3C under the W3C Document License and royalty-free Patent Policy; free to use. Ontologies written in OWL have their own licences, which range from fully open (many OBO Foundry ontologies) to restricted (SNOMED CT).",
+    "officialUrl": "https://www.w3.org/TR/owl2-overview/",
+    "domainIds": [
+      "d19",
+      "d02",
+      "d04",
+      "d03"
+    ],
+    "referenceIds": [
+      "ref-std-w3c-owl2-overview",
+      "ref-std-w3c-owl2-profiles"
+    ]
+  },
+  {
+    "id": "std-sparql",
+    "name": "SPARQL",
+    "fullName": "SPARQL Protocol and RDF Query Language",
+    "category": "Semantic web",
+    "primarySubject": "Query and update language, and HTTP protocol, for RDF graph data",
+    "maintainers": [
+      "World Wide Web Consortium (W3C)"
+    ],
+    "whatItIs": "SPARQL (pronounced \"sparkle\") is the W3C's standard language for querying and manipulating data stored as RDF. Where SQL matches rows in tables, SPARQL matches patterns in a graph. A query consists mainly of triple patterns: triples in which some positions are replaced by variables written with a leading question mark. The query engine finds every way of binding the variables so that the patterns match triples in the data. Patterns can be combined, made optional (OPTIONAL), alternated (UNION), filtered by conditions (FILTER) and negated (MINUS, FILTER NOT EXISTS). SPARQL 1.1 added aggregation (COUNT, GROUP BY), subqueries, value assignment and property paths, which follow chains of relationships of arbitrary length; a path such as rdfs:subClassOf* retrieves a class and all of its ancestors or descendants and is heavily used with ontologies. There are four query forms: SELECT returns a table of bindings, ASK returns true or false, CONSTRUCT returns a new RDF graph, and DESCRIBE returns a description of a resource. SPARQL Update inserts and deletes triples. The specification also defines a protocol for sending queries to a remote service over HTTP, known as a SPARQL endpoint, standard result formats in JSON, XML and CSV, and federated queries, in which the SERVICE keyword sends part of a query to another endpoint so that results from independent databases can be joined.",
+    "whyItExists": "RDF needed a standard query language so that applications would not depend on each triple store's proprietary interface, and so that data published on the web could be queried remotely and combined across sources. SPARQL fills for RDF the role that SQL fills for relational databases.",
+    "problemsAddressed": [
+      "Vendor-specific query interfaces for graph and RDF databases",
+      "Traversing hierarchies and multi-step relationships that are awkward in tabular query languages",
+      "Querying remote public knowledge bases over the web",
+      "Joining data across independently maintained sources through federation"
+    ],
+    "whereUsed": [
+      "Public biomedical SPARQL endpoints such as those offered by UniProt and other life-science databases",
+      "General knowledge bases such as Wikidata, which hold substantial biomedical content",
+      "Ontology browsing, quality control and term-expansion pipelines",
+      "Enterprise and research knowledge graphs for drug discovery and translational science",
+      "Graph retrieval steps in knowledge-grounded AI applications"
+    ],
+    "relatedStandardIds": [
+      "std-rdf",
+      "std-owl"
+    ],
+    "relationshipNotes": "SPARQL operates on RDF data and is frequently used over OWL ontologies, either on the stated triples or with reasoning applied first. It is unrelated to SQL-based models such as OMOP, and to the query languages of property-graph databases (such as Cypher and the ISO GQL standard), although the use cases overlap.",
+    "example": {
+      "title": "Synthetic SPARQL query over an example.org graph",
+      "language": "sparql",
+      "code": "PREFIX ex:   <https://example.org/onto/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\n\n# Find synthetic patients with any condition classified under ex:Diabetes\nSELECT ?patient ?conditionLabel\nWHERE {\n  ?patient    a                ex:Patient ;\n              ex:hasCondition  ?condition .\n  ?condition  a                ?type ;\n              rdfs:label       ?conditionLabel .\n  ?type       rdfs:subClassOf* ex:Diabetes .\n}\nORDER BY ?patient\nLIMIT 10",
+      "note": "Uses an invented example.org vocabulary. The property path rdfs:subClassOf* walks zero or more subclass links, so the query matches conditions typed with ex:Diabetes or any of its subclasses."
+    },
+    "versionConsiderations": "SPARQL 1.0 became a W3C Recommendation in 2008 and SPARQL 1.1 in 2013; 1.1 added update, aggregates, subqueries, property paths, negation and federation and is what current systems implement. As of 2025 SPARQL 1.2 was under development alongside RDF 1.2. Triple stores differ in optional features, extensions (such as full-text or geospatial search) and performance, so portable queries stick to the core specification.",
+    "jurisdiction": "A voluntary, domain-neutral international web standard; nothing in healthcare regulation requires it. Queries against endpoints holding personal health data are subject to the same privacy and security rules as any other access to that data.",
+    "licensing": "Published by the W3C under the W3C Document License and royalty-free Patent Policy; free to implement. Open-source and commercial implementations exist, and each public endpoint sets its own usage terms and data licence.",
+    "officialUrl": "https://www.w3.org/TR/sparql11-query/",
+    "domainIds": [
+      "d19",
+      "d18",
+      "d04",
+      "d01"
+    ],
+    "referenceIds": [
+      "ref-std-w3c-sparql11-query",
+      "ref-std-w3c-sparql11-overview"
+    ]
+  }
+]

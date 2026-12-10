@@ -1,0 +1,135 @@
+{
+  "id": "d06",
+  "summary": "Medical diagnostics covers how imaging, pathology, laboratory tests and physiological measurements generate information about disease, how that information is interpreted under uncertainty using sensitivity, specificity and predictive values, and how it is used in clinical decisions.",
+  "relatedDomainIds": ["d02", "d05", "d07", "d09", "d11", "d13", "d14", "d16", "d17", "d27"],
+  "technologyIds": [
+    "tech-computer-vision",
+    "tech-deep-learning",
+    "tech-medical-signal-processing",
+    "tech-multimodal-ai",
+    "tech-biomedical-foundation-models",
+    "tech-bayesian-modeling",
+    "tech-uncertainty-quantification",
+    "tech-federated-learning",
+    "tech-anomaly-detection"
+  ],
+  "stakeholderIds": [
+    "stk-physicians",
+    "stk-diagnostic-laboratories",
+    "stk-imaging-centers",
+    "stk-hospitals",
+    "stk-medical-device-manufacturers",
+    "stk-healthcare-ai-startups",
+    "stk-fda",
+    "stk-cms",
+    "stk-patients-and-caregivers"
+  ],
+  "companyIds": [
+    "co-ge-healthcare",
+    "co-siemens-healthineers",
+    "co-philips",
+    "co-roche",
+    "co-abbott",
+    "co-danaher",
+    "co-labcorp",
+    "co-quest-diagnostics",
+    "co-aidoc",
+    "co-lunit",
+    "co-paige",
+    "co-pathai",
+    "co-alivecor",
+    "co-irhythm-technologies"
+  ],
+  "standardIds": ["std-dicom", "std-hl7-v2", "std-hl7-fhir", "std-loinc", "std-snomed-ct", "std-cpt"],
+  "datasetIds": ["ds-tcia", "ds-physionet", "ds-mimic-iv", "ds-fda-ai-device-list", "ds-fda-device-databases", "ds-gdc-tcga"],
+  "regulationIds": [
+    "reg-fda-medical-device-oversight",
+    "reg-samd",
+    "reg-fda-pccp",
+    "reg-eu-mdr",
+    "reg-eu-ivdr",
+    "reg-hipaa-privacy-rule",
+    "reg-iec-62304"
+  ],
+  "workflowIds": ["wf-medical-imaging-lifecycle", "wf-laboratory-testing-lifecycle", "wf-patient-care-journey"],
+  "keyTakeaways": [
+    "Each diagnostic modality converts a specific physical, chemical or electrical signal into information, and its strengths and blind spots follow from that underlying principle.",
+    "Sensitivity and specificity describe how a test performs in people with and without disease; predictive values describe what a result means and depend strongly on how common the disease is.",
+    "When prevalence is low, most positive results from even an accurate test are false positives, which is why screening programmes use confirmatory testing.",
+    "Choosing a decision threshold trades false negatives against false positives, and the right balance depends on the clinical consequences of each error.",
+    "Diagnosis is an iterative process of updating probability with new information, and errors arise in test selection, performance, interpretation and follow-up, not only in the test itself.",
+    "Reported AI performance on retrospective datasets is not the same as demonstrated benefit in clinical use, and regulatory authorisation applies to a specific intended use."
+  ],
+  "keyTerms": [
+    {
+      "term": "Sensitivity",
+      "definition": "The proportion of people who truly have a condition that a test correctly identifies as positive; a highly sensitive test produces few false negatives."
+    },
+    {
+      "term": "Specificity",
+      "definition": "The proportion of people who truly do not have a condition that a test correctly identifies as negative; a highly specific test produces few false positives."
+    },
+    {
+      "term": "Positive predictive value",
+      "definition": "The probability that a person with a positive test result actually has the condition, which rises with disease prevalence in the tested population."
+    },
+    {
+      "term": "Negative predictive value",
+      "definition": "The probability that a person with a negative test result truly does not have the condition, which falls as disease prevalence in the tested population rises."
+    },
+    {
+      "term": "Base-rate effect",
+      "definition": "The dependence of a test result's meaning on the prior probability of disease, so that the same test yields mostly false positives when the condition is rare."
+    },
+    {
+      "term": "Likelihood ratio",
+      "definition": "The ratio of the probability of a given test result in people with the disease to its probability in people without it, used to convert pre-test odds into post-test odds."
+    },
+    {
+      "term": "Receiver operating characteristic curve",
+      "definition": "A plot of sensitivity against one minus specificity across all possible decision thresholds of a test, whose area summarises the test's ability to discriminate."
+    },
+    {
+      "term": "Reference standard",
+      "definition": "The best available method for establishing whether the target condition is truly present, against which a new diagnostic test is compared in an accuracy study."
+    }
+  ],
+  "knowledgeChecks": [
+    {
+      "question": "A test has 90% sensitivity and 95% specificity. In a population where 1% have the disease, roughly what fraction of positive results are true positives?",
+      "options": ["About 90%", "About 50%", "About 15%", "About 1%"],
+      "answerIndex": 2,
+      "explanation": "Per 10,000 people there are 90 true positives and 495 false positives, so the positive predictive value is 90 / 585, about 15%; low prevalence means false positives outnumber true ones."
+    },
+    {
+      "question": "Which statement about sensitivity is correct?",
+      "options": [
+        "It is the probability of disease given a positive test",
+        "It is the proportion of people with the disease who test positive",
+        "It increases when disease prevalence increases",
+        "It is the proportion of healthy people who test negative"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sensitivity is calculated only among people who have the disease (TP / (TP + FN)); the probability of disease given a positive test is the positive predictive value."
+    },
+    {
+      "question": "Lowering the decision threshold of a continuous test so that more people are called positive will generally:",
+      "options": [
+        "Increase sensitivity and decrease specificity",
+        "Increase both sensitivity and specificity",
+        "Decrease sensitivity and increase specificity",
+        "Leave both unchanged"
+      ],
+      "answerIndex": 0,
+      "explanation": "Calling more results positive catches more true cases but also labels more healthy people positive, moving along the ROC curve toward higher sensitivity and lower specificity."
+    },
+    {
+      "question": "Which imaging modality does not use ionising radiation?",
+      "options": ["Radiography", "Computed tomography", "Magnetic resonance imaging", "Fluoroscopy"],
+      "answerIndex": 2,
+      "explanation": "MRI uses a strong magnetic field and radio-frequency pulses; radiography, CT and fluoroscopy all use X-rays, which are ionising."
+    }
+  ],
+  "reviewStatus": "ai-drafted-unreviewed",
+  "lastReviewedAt": null
+}

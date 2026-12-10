@@ -1,0 +1,2707 @@
+[
+  {
+    "id": "term-inpatient-care",
+    "term": "Inpatient care",
+    "abbreviation": null,
+    "definition": "Care provided to a patient who has been formally admitted to a hospital or similar facility, usually involving at least one overnight stay, continuous nursing and access to diagnostic and treatment services that cannot safely be delivered in a clinic or at home.",
+    "category": "Care delivery",
+    "domainIds": [
+      "d21",
+      "d16"
+    ],
+    "relatedTermIds": [
+      "term-outpatient-care",
+      "term-length-of-stay",
+      "term-acuity"
+    ]
+  },
+  {
+    "id": "term-outpatient-care",
+    "term": "Outpatient care",
+    "abbreviation": null,
+    "definition": "Care delivered without formal admission to a hospital, also called ambulatory care. It includes clinic visits, same-day procedures, imaging, laboratory tests and many virtual visits, and accounts for most contacts between patients and the health system.",
+    "category": "Care delivery",
+    "domainIds": [
+      "d10",
+      "d21"
+    ],
+    "relatedTermIds": [
+      "term-inpatient-care",
+      "term-primary-care",
+      "term-encounter"
+    ]
+  },
+  {
+    "id": "term-acuity",
+    "term": "Acuity",
+    "abbreviation": null,
+    "definition": "A measure of how severe and urgent a patient's condition is and how intensive the nursing and medical resources needed to care for them are. Acuity scores are used to prioritize patients, assign them to appropriate units and plan staffing.",
+    "category": "Care delivery",
+    "domainIds": [
+      "d14",
+      "d21"
+    ],
+    "relatedTermIds": [
+      "term-triage",
+      "term-intensive-care-unit",
+      "term-inpatient-care"
+    ]
+  },
+  {
+    "id": "term-triage",
+    "term": "Triage",
+    "abbreviation": null,
+    "definition": "The process of sorting patients by the urgency of their condition so that those in greatest need are treated first when resources are limited. Emergency departments use structured scales, applied by trained clinicians, to assign each arriving patient a priority level.",
+    "category": "Care delivery",
+    "domainIds": [
+      "d14",
+      "d10"
+    ],
+    "relatedTermIds": [
+      "term-acuity",
+      "term-emergency-department"
+    ]
+  },
+  {
+    "id": "term-care-coordination",
+    "term": "Care coordination",
+    "abbreviation": null,
+    "definition": "The deliberate organization of patient care activities and sharing of information among all participants concerned with a patient's care, including the patient, so that services are delivered in the right order, duplication is avoided and nothing important is missed.",
+    "category": "Care delivery",
+    "domainIds": [
+      "d28",
+      "d16"
+    ],
+    "relatedTermIds": [
+      "term-transition-of-care",
+      "term-referral"
+    ]
+  },
+  {
+    "id": "term-discharge-summary",
+    "term": "Discharge summary",
+    "abbreviation": null,
+    "definition": "A clinical document written when a patient leaves hospital that records the reason for admission, significant findings, procedures and treatment, condition at discharge, medications and follow-up instructions. It is the main vehicle for communicating with the clinicians who continue the patient's care.",
+    "category": "Care delivery",
+    "domainIds": [
+      "d08",
+      "d16"
+    ],
+    "relatedTermIds": [
+      "term-transition-of-care",
+      "term-medication-reconciliation",
+      "term-readmission"
+    ]
+  },
+  {
+    "id": "term-primary-care",
+    "term": "Primary care",
+    "abbreviation": null,
+    "definition": "First-contact, continuing and comprehensive care provided by generalist clinicians such as family physicians, general practitioners, internists, paediatricians and nurse practitioners. It covers prevention, common acute problems and long-term conditions, and coordinates access to specialists when needed.",
+    "category": "Care delivery",
+    "domainIds": [
+      "d27",
+      "d10"
+    ],
+    "relatedTermIds": [
+      "term-outpatient-care",
+      "term-referral",
+      "term-care-coordination"
+    ]
+  },
+  {
+    "id": "term-emergency-department",
+    "term": "Emergency department",
+    "abbreviation": "ED",
+    "definition": "The hospital unit that provides immediate assessment and treatment for acute illness and injury without prior appointment, at all hours. Patients are triaged on arrival and are then treated and discharged, admitted to the hospital or transferred elsewhere.",
+    "category": "Care delivery",
+    "domainIds": [
+      "d14",
+      "d21"
+    ],
+    "relatedTermIds": [
+      "term-triage",
+      "term-acuity",
+      "term-inpatient-care"
+    ]
+  },
+  {
+    "id": "term-intensive-care-unit",
+    "term": "Intensive care unit",
+    "abbreviation": "ICU",
+    "definition": "A hospital unit for patients with life-threatening conditions who need continuous monitoring and organ support such as mechanical ventilation. It has a high ratio of specially trained staff to patients and a dense concentration of monitoring and life-support devices.",
+    "category": "Care delivery",
+    "domainIds": [
+      "d14"
+    ],
+    "relatedTermIds": [
+      "term-acuity",
+      "term-inpatient-care"
+    ]
+  },
+  {
+    "id": "term-length-of-stay",
+    "term": "Length of stay",
+    "abbreviation": "LOS",
+    "definition": "The duration of a single inpatient episode, usually counted in days from admission to discharge. It is a core measure of hospital efficiency and capacity use, and it affects cost under payment systems that pay a fixed amount per stay.",
+    "category": "Care delivery",
+    "domainIds": [
+      "d21",
+      "d23"
+    ],
+    "relatedTermIds": [
+      "term-inpatient-care",
+      "term-readmission",
+      "term-diagnosis-related-group"
+    ]
+  },
+  {
+    "id": "term-readmission",
+    "term": "Readmission",
+    "abbreviation": null,
+    "definition": "An admission to hospital occurring within a defined period, commonly thirty days, after discharge from an earlier stay. Unplanned readmission rates are used as a quality indicator and, in some payment programmes, affect how hospitals are paid.",
+    "category": "Care delivery",
+    "domainIds": [
+      "d21",
+      "d07"
+    ],
+    "relatedTermIds": [
+      "term-discharge-summary",
+      "term-transition-of-care",
+      "term-length-of-stay"
+    ]
+  },
+  {
+    "id": "term-transition-of-care",
+    "term": "Transition of care",
+    "abbreviation": null,
+    "definition": "The movement of a patient between care settings, levels of care or clinicians, such as from hospital to home or from emergency department to ward. Transitions are recognized points of risk because information and responsibility must be handed over accurately.",
+    "category": "Care delivery",
+    "domainIds": [
+      "d16",
+      "d28"
+    ],
+    "relatedTermIds": [
+      "term-discharge-summary",
+      "term-care-coordination",
+      "term-medication-reconciliation"
+    ]
+  },
+  {
+    "id": "term-referral",
+    "term": "Referral",
+    "abbreviation": null,
+    "definition": "A request from one clinician to another, typically from primary care to a specialist or service, to assess or treat a patient. A referral transfers or shares responsibility for part of the patient's care and should carry the relevant clinical information.",
+    "category": "Care delivery",
+    "domainIds": [
+      "d10",
+      "d16"
+    ],
+    "relatedTermIds": [
+      "term-primary-care",
+      "term-care-coordination",
+      "term-prior-authorization"
+    ]
+  },
+  {
+    "id": "term-clinical-practice-guideline",
+    "term": "Clinical practice guideline",
+    "abbreviation": null,
+    "definition": "A set of systematically developed recommendations, based on a review of evidence and an assessment of benefits and harms, intended to help clinicians and patients make decisions about appropriate care for specific clinical circumstances. Guidelines inform but do not replace clinical judgement.",
+    "category": "Care delivery",
+    "domainIds": [
+      "d07"
+    ],
+    "relatedTermIds": [
+      "term-clinical-decision-support"
+    ]
+  },
+  {
+    "id": "term-medication-reconciliation",
+    "term": "Medication reconciliation",
+    "abbreviation": null,
+    "definition": "The process of creating the most accurate possible list of all medications a patient is taking and comparing it with new orders at admission, transfer and discharge, in order to identify and resolve omissions, duplications, dosing errors and interactions.",
+    "category": "Care delivery",
+    "domainIds": [
+      "d25",
+      "d07"
+    ],
+    "relatedTermIds": [
+      "term-transition-of-care",
+      "term-discharge-summary",
+      "term-adverse-event"
+    ]
+  },
+  {
+    "id": "term-adverse-event",
+    "term": "Adverse event",
+    "abbreviation": "AE",
+    "definition": "An unintended, harmful occurrence in a patient that is associated with healthcare or with use of a medical product, whether or not it was caused by that care or product. In clinical trials, adverse events are recorded regardless of suspected causality.",
+    "category": "Care delivery",
+    "domainIds": [
+      "d30",
+      "d25"
+    ],
+    "relatedTermIds": [
+      "term-pharmacovigilance",
+      "term-post-market-surveillance",
+      "term-medication-reconciliation"
+    ]
+  },
+  {
+    "id": "term-telehealth",
+    "term": "Telehealth",
+    "abbreviation": null,
+    "definition": "The delivery of health services at a distance using telecommunications, including live video or telephone visits, asynchronous messaging and remote monitoring. Telemedicine is often used for the clinical subset; rules on licensing and payment for telehealth vary by jurisdiction.",
+    "category": "Care delivery",
+    "domainIds": [
+      "d10"
+    ],
+    "relatedTermIds": [
+      "term-outpatient-care",
+      "term-remote-patient-monitoring",
+      "term-encounter"
+    ]
+  },
+  {
+    "id": "term-remote-patient-monitoring",
+    "term": "Remote patient monitoring",
+    "abbreviation": "RPM",
+    "definition": "The collection of physiological data, such as blood pressure, glucose, weight or heart rhythm, from patients outside conventional care settings using connected devices, with transmission to clinicians who review the data and adjust care.",
+    "category": "Care delivery",
+    "domainIds": [
+      "d13",
+      "d10"
+    ],
+    "relatedTermIds": [
+      "term-telehealth",
+      "term-biomarker"
+    ]
+  },
+  {
+    "id": "term-encounter",
+    "term": "Encounter",
+    "abbreviation": null,
+    "definition": "An interaction between a patient and a healthcare provider for the purpose of delivering services or assessing health status. In health information systems, the encounter is a central record that links the orders, observations, documents and charges generated during that interaction.",
+    "category": "Care delivery",
+    "domainIds": [
+      "d16",
+      "d23"
+    ],
+    "relatedTermIds": [
+      "term-outpatient-care",
+      "term-inpatient-care",
+      "term-claim"
+    ]
+  },
+  {
+    "id": "term-comorbidity",
+    "term": "Comorbidity",
+    "abbreviation": null,
+    "definition": "A disease or condition that exists alongside the primary condition for which a patient is being treated. Comorbidities affect prognosis, treatment choice and resource use, and are a principal input to risk adjustment and case-mix classification.",
+    "category": "Care delivery",
+    "domainIds": [
+      "d07",
+      "d24"
+    ],
+    "relatedTermIds": [
+      "term-risk-adjustment",
+      "term-acuity"
+    ]
+  },
+  {
+    "id": "term-payer",
+    "term": "Payer",
+    "abbreviation": null,
+    "definition": "An organization that finances healthcare by paying providers for services delivered to covered people. Payers include commercial insurers, government programmes and self-funded employers; the term is also spelled payor, and patients are not usually described as payers.",
+    "category": "Insurance and finance",
+    "domainIds": [
+      "d24",
+      "d23"
+    ],
+    "relatedTermIds": [
+      "term-premium",
+      "term-claim",
+      "term-provider-network"
+    ]
+  },
+  {
+    "id": "term-premium",
+    "term": "Premium",
+    "abbreviation": null,
+    "definition": "The amount paid, usually monthly, to an insurer or health plan to maintain coverage, whether or not any services are used. Premiums may be paid by individuals, employers, governments or a combination.",
+    "category": "Insurance and finance",
+    "domainIds": [
+      "d24"
+    ],
+    "relatedTermIds": [
+      "term-deductible",
+      "term-payer",
+      "term-medical-loss-ratio"
+    ]
+  },
+  {
+    "id": "term-deductible",
+    "term": "Deductible",
+    "abbreviation": null,
+    "definition": "The amount a covered person must pay for covered healthcare services in a plan period before the health plan begins to pay. Some services, such as specified preventive care, may be covered before the deductible is met, depending on the plan.",
+    "category": "Insurance and finance",
+    "domainIds": [
+      "d24"
+    ],
+    "relatedTermIds": [
+      "term-copayment",
+      "term-coinsurance",
+      "term-out-of-pocket-maximum"
+    ]
+  },
+  {
+    "id": "term-copayment",
+    "term": "Copayment",
+    "abbreviation": null,
+    "definition": "A fixed amount that a covered person pays for a specific covered service or prescription at the time of service, for example a set fee for a clinic visit, with the health plan paying the remainder of the allowed amount.",
+    "category": "Insurance and finance",
+    "domainIds": [
+      "d24"
+    ],
+    "relatedTermIds": [
+      "term-coinsurance",
+      "term-deductible",
+      "term-out-of-pocket-maximum"
+    ]
+  },
+  {
+    "id": "term-coinsurance",
+    "term": "Coinsurance",
+    "abbreviation": null,
+    "definition": "The percentage of the allowed cost of a covered service that the covered person pays after any deductible has been met, with the plan paying the rest. Unlike a copayment, the amount varies with the price of the service.",
+    "category": "Insurance and finance",
+    "domainIds": [
+      "d24"
+    ],
+    "relatedTermIds": [
+      "term-copayment",
+      "term-deductible",
+      "term-out-of-pocket-maximum"
+    ]
+  },
+  {
+    "id": "term-out-of-pocket-maximum",
+    "term": "Out-of-pocket maximum",
+    "abbreviation": null,
+    "definition": "The most a covered person has to pay for covered services in a plan period through deductibles, copayments and coinsurance. After this limit is reached the plan pays the full allowed amount for covered services; premiums do not count toward it.",
+    "category": "Insurance and finance",
+    "domainIds": [
+      "d24"
+    ],
+    "relatedTermIds": [
+      "term-deductible",
+      "term-copayment",
+      "term-coinsurance"
+    ]
+  },
+  {
+    "id": "term-capitation",
+    "term": "Capitation",
+    "abbreviation": null,
+    "definition": "A payment method in which a provider organization receives a fixed amount per enrolled person per period, regardless of how many services that person uses. It transfers the financial risk of utilization from the payer to the provider.",
+    "category": "Insurance and finance",
+    "domainIds": [
+      "d24",
+      "d23"
+    ],
+    "relatedTermIds": [
+      "term-fee-for-service",
+      "term-value-based-care",
+      "term-risk-adjustment"
+    ]
+  },
+  {
+    "id": "term-fee-for-service",
+    "term": "Fee-for-service",
+    "abbreviation": "FFS",
+    "definition": "A payment method in which providers are paid separately for each service, test or procedure they deliver. It is administratively simple and rewards activity, and is often criticized for encouraging volume rather than outcomes.",
+    "category": "Insurance and finance",
+    "domainIds": [
+      "d23",
+      "d24"
+    ],
+    "relatedTermIds": [
+      "term-capitation",
+      "term-value-based-care",
+      "term-claim"
+    ]
+  },
+  {
+    "id": "term-diagnosis-related-group",
+    "term": "Diagnosis-related group",
+    "abbreviation": "DRG",
+    "definition": "A classification that groups hospital inpatient stays expected to consume similar resources, based on diagnoses, procedures and other factors. In case-based payment systems, including US Medicare inpatient payment, the hospital receives a largely fixed amount per stay determined by the assigned group.",
+    "category": "Insurance and finance",
+    "domainIds": [
+      "d23",
+      "d24"
+    ],
+    "relatedTermIds": [
+      "term-length-of-stay",
+      "term-bundled-payment",
+      "term-medical-coding"
+    ]
+  },
+  {
+    "id": "term-bundled-payment",
+    "term": "Bundled payment",
+    "abbreviation": null,
+    "definition": "A single payment covering all services related to a defined episode of care, such as a joint replacement and its follow-up, sometimes shared among several providers. It gives providers an incentive to coordinate and to control the total cost of the episode.",
+    "category": "Insurance and finance",
+    "domainIds": [
+      "d24",
+      "d23"
+    ],
+    "relatedTermIds": [
+      "term-diagnosis-related-group",
+      "term-value-based-care",
+      "term-fee-for-service"
+    ]
+  },
+  {
+    "id": "term-value-based-care",
+    "term": "Value-based care",
+    "abbreviation": "VBC",
+    "definition": "An approach to organizing and paying for healthcare in which provider payment is linked to measured quality, patient outcomes and total cost rather than solely to the volume of services delivered. It covers a range of models from bonuses to full financial risk.",
+    "category": "Insurance and finance",
+    "domainIds": [
+      "d24",
+      "d21"
+    ],
+    "relatedTermIds": [
+      "term-fee-for-service",
+      "term-capitation",
+      "term-accountable-care-organization"
+    ]
+  },
+  {
+    "id": "term-accountable-care-organization",
+    "term": "Accountable care organization",
+    "abbreviation": "ACO",
+    "definition": "In the United States, a group of physicians, hospitals and other providers that takes collective responsibility for the quality and total cost of care for a defined population and may share in savings or losses relative to a benchmark.",
+    "category": "Insurance and finance",
+    "domainIds": [
+      "d24",
+      "d21"
+    ],
+    "relatedTermIds": [
+      "term-value-based-care",
+      "term-capitation",
+      "term-care-coordination"
+    ]
+  },
+  {
+    "id": "term-prior-authorization",
+    "term": "Prior authorization",
+    "abbreviation": "PA",
+    "definition": "A requirement that a provider obtain approval from a health plan before delivering a specified service, drug or device in order for it to be covered. It is a utilization-management tool and a frequent source of administrative work and delay.",
+    "category": "Insurance and finance",
+    "domainIds": [
+      "d24",
+      "d23"
+    ],
+    "relatedTermIds": [
+      "term-utilization-management",
+      "term-claim-denial",
+      "term-formulary"
+    ]
+  },
+  {
+    "id": "term-utilization-management",
+    "term": "Utilization management",
+    "abbreviation": "UM",
+    "definition": "The set of techniques health plans use to evaluate whether services are medically necessary and appropriate, before, during or after they are delivered. It includes prior authorization, concurrent review of hospital stays and retrospective review.",
+    "category": "Insurance and finance",
+    "domainIds": [
+      "d24"
+    ],
+    "relatedTermIds": [
+      "term-prior-authorization",
+      "term-claim-denial",
+      "term-payer"
+    ]
+  },
+  {
+    "id": "term-claim",
+    "term": "Claim",
+    "abbreviation": null,
+    "definition": "A formal request for payment submitted by a provider, or sometimes a patient, to a payer for services delivered. It identifies the patient, provider, diagnoses, services and charges in a standardized form, which in the United States is usually an electronic X12 837 transaction.",
+    "category": "Insurance and finance",
+    "domainIds": [
+      "d23",
+      "d24"
+    ],
+    "relatedTermIds": [
+      "term-claim-adjudication",
+      "term-remittance-advice",
+      "term-medical-coding"
+    ]
+  },
+  {
+    "id": "term-claim-adjudication",
+    "term": "Claim adjudication",
+    "abbreviation": null,
+    "definition": "The process by which a payer evaluates a submitted claim against the member's eligibility and benefits, coverage policies, coding rules and contract terms, and decides whether to pay it in full, pay it in part, request more information or deny it.",
+    "category": "Insurance and finance",
+    "domainIds": [
+      "d24",
+      "d23"
+    ],
+    "relatedTermIds": [
+      "term-claim",
+      "term-claim-denial",
+      "term-explanation-of-benefits"
+    ]
+  },
+  {
+    "id": "term-claim-denial",
+    "term": "Claim denial",
+    "abbreviation": null,
+    "definition": "A payer's decision not to pay all or part of a claim, communicated with reason codes. Common causes include eligibility problems, missing authorization, coding errors and lack of medical necessity; providers may correct and resubmit or appeal.",
+    "category": "Insurance and finance",
+    "domainIds": [
+      "d23",
+      "d24"
+    ],
+    "relatedTermIds": [
+      "term-claim-adjudication",
+      "term-prior-authorization",
+      "term-remittance-advice"
+    ]
+  },
+  {
+    "id": "term-explanation-of-benefits",
+    "term": "Explanation of benefits",
+    "abbreviation": "EOB",
+    "definition": "A statement a health plan sends to a covered person after a claim is processed, showing what the provider charged, the allowed amount, what the plan paid and what the person may owe. It is not a bill.",
+    "category": "Insurance and finance",
+    "domainIds": [
+      "d24",
+      "d23"
+    ],
+    "relatedTermIds": [
+      "term-remittance-advice",
+      "term-claim-adjudication",
+      "term-deductible"
+    ]
+  },
+  {
+    "id": "term-remittance-advice",
+    "term": "Remittance advice",
+    "abbreviation": "RA",
+    "definition": "The notice a payer sends to a provider explaining how each claim in a payment was adjudicated, including amounts paid, adjustments and reason codes. In the United States the electronic form is the X12 835 transaction.",
+    "category": "Insurance and finance",
+    "domainIds": [
+      "d23"
+    ],
+    "relatedTermIds": [
+      "term-explanation-of-benefits",
+      "term-claim-adjudication",
+      "term-clearinghouse"
+    ]
+  },
+  {
+    "id": "term-clearinghouse",
+    "term": "Clearinghouse",
+    "abbreviation": null,
+    "definition": "An intermediary that receives administrative transactions such as claims from providers, checks and reformats them to each payer's requirements and routes them onward, returning responses. Under US HIPAA, healthcare clearinghouses are a category of covered entity.",
+    "category": "Insurance and finance",
+    "domainIds": [
+      "d23",
+      "d17"
+    ],
+    "relatedTermIds": [
+      "term-claim",
+      "term-remittance-advice",
+      "term-payer"
+    ]
+  },
+  {
+    "id": "term-risk-adjustment",
+    "term": "Risk adjustment",
+    "abbreviation": null,
+    "definition": "A statistical method that modifies payments to health plans or providers according to the expected healthcare costs of the people they cover, using factors such as age and diagnoses, so that those who enrol sicker populations are not financially penalized.",
+    "category": "Insurance and finance",
+    "domainIds": [
+      "d24"
+    ],
+    "relatedTermIds": [
+      "term-comorbidity",
+      "term-capitation",
+      "term-medical-coding"
+    ]
+  },
+  {
+    "id": "term-provider-network",
+    "term": "Provider network",
+    "abbreviation": null,
+    "definition": "The set of physicians, hospitals and other providers that have contracted with a health plan to deliver services to its members at negotiated rates. Members usually pay less for in-network care, and some plans do not cover out-of-network care except in emergencies.",
+    "category": "Insurance and finance",
+    "domainIds": [
+      "d24"
+    ],
+    "relatedTermIds": [
+      "term-payer",
+      "term-out-of-pocket-maximum",
+      "term-claim"
+    ]
+  },
+  {
+    "id": "term-medical-loss-ratio",
+    "term": "Medical loss ratio",
+    "abbreviation": "MLR",
+    "definition": "The proportion of premium revenue that a health insurer spends on medical claims and activities that improve healthcare quality, as opposed to administration and profit. US law sets minimum ratios for many insurance markets and requires rebates when they are not met.",
+    "category": "Insurance and finance",
+    "domainIds": [
+      "d24"
+    ],
+    "relatedTermIds": [
+      "term-premium",
+      "term-payer"
+    ]
+  },
+  {
+    "id": "term-formulary",
+    "term": "Formulary",
+    "abbreviation": null,
+    "definition": "A list of prescription drugs that a health plan or institution covers or stocks, often divided into tiers with different levels of patient cost sharing. Formulary decisions consider clinical evidence and cost and may impose conditions such as prior authorization.",
+    "category": "Insurance and finance",
+    "domainIds": [
+      "d25",
+      "d24"
+    ],
+    "relatedTermIds": [
+      "term-pharmacy-benefit-manager",
+      "term-prior-authorization",
+      "term-generic-drug"
+    ]
+  },
+  {
+    "id": "term-pharmacy-benefit-manager",
+    "term": "Pharmacy benefit manager",
+    "abbreviation": "PBM",
+    "definition": "A company that administers prescription drug benefits on behalf of health plans and employers, chiefly in the United States. PBMs design formularies, negotiate rebates with manufacturers, contract with pharmacies and process prescription claims.",
+    "category": "Insurance and finance",
+    "domainIds": [
+      "d25",
+      "d24"
+    ],
+    "relatedTermIds": [
+      "term-formulary",
+      "term-payer",
+      "term-generic-drug"
+    ]
+  },
+  {
+    "id": "term-revenue-cycle",
+    "term": "Revenue cycle",
+    "abbreviation": null,
+    "definition": "The sequence of administrative and clinical functions through which a provider organization captures, bills and collects payment for services, from scheduling and eligibility checking through coding, claim submission, payment posting and follow-up of denials and patient balances.",
+    "category": "Insurance and finance",
+    "domainIds": [
+      "d23"
+    ],
+    "relatedTermIds": [
+      "term-claim",
+      "term-medical-coding",
+      "term-claim-denial"
+    ]
+  },
+  {
+    "id": "term-medical-coding",
+    "term": "Medical coding",
+    "abbreviation": null,
+    "definition": "The translation of clinical documentation into standardized codes for diagnoses, procedures, services and supplies. Coded data drives billing and is reused for statistics, quality measurement and research; in the United States the main code sets are ICD-10-CM, ICD-10-PCS, CPT and HCPCS.",
+    "category": "Insurance and finance",
+    "domainIds": [
+      "d23"
+    ],
+    "relatedTermIds": [
+      "term-claim",
+      "term-diagnosis-related-group",
+      "term-revenue-cycle"
+    ]
+  },
+  {
+    "id": "term-medicare",
+    "term": "Medicare",
+    "abbreviation": null,
+    "definition": "The US federal health insurance programme primarily for people aged 65 and over, and for certain younger people with disabilities or end-stage kidney disease. It is administered by the Centers for Medicare & Medicaid Services and has separate parts covering hospital, medical and drug benefits.",
+    "category": "Insurance and finance",
+    "domainIds": [
+      "d24"
+    ],
+    "relatedTermIds": [
+      "term-medicaid",
+      "term-payer",
+      "term-diagnosis-related-group"
+    ]
+  },
+  {
+    "id": "term-medicaid",
+    "term": "Medicaid",
+    "abbreviation": null,
+    "definition": "A US public health coverage programme for eligible people with low incomes, including many children, pregnant women, older adults and people with disabilities. It is financed jointly by the federal government and the states and administered by states within federal rules.",
+    "category": "Insurance and finance",
+    "domainIds": [
+      "d24"
+    ],
+    "relatedTermIds": [
+      "term-medicare",
+      "term-payer"
+    ]
+  },
+  {
+    "id": "term-electronic-health-record",
+    "term": "Electronic health record",
+    "abbreviation": "EHR",
+    "definition": "A longitudinal digital record of a patient's health information, generated across encounters and designed to be shared among authorized clinicians and organizations. EHR systems also provide functions such as order entry, results review, documentation and decision support.",
+    "category": "Health IT and interoperability",
+    "domainIds": [
+      "d16"
+    ],
+    "relatedTermIds": [
+      "term-electronic-medical-record",
+      "term-computerized-provider-order-entry",
+      "term-patient-portal"
+    ]
+  },
+  {
+    "id": "term-electronic-medical-record",
+    "term": "Electronic medical record",
+    "abbreviation": "EMR",
+    "definition": "A digital version of the clinical chart maintained within a single practice or organization. The term is often used interchangeably with electronic health record, although the latter emphasizes a record designed to follow the patient across organizations.",
+    "category": "Health IT and interoperability",
+    "domainIds": [
+      "d16"
+    ],
+    "relatedTermIds": [
+      "term-electronic-health-record",
+      "term-encounter"
+    ]
+  },
+  {
+    "id": "term-computerized-provider-order-entry",
+    "term": "Computerized provider order entry",
+    "abbreviation": "CPOE",
+    "definition": "The electronic entry of orders for medications, laboratory tests, imaging and other services by clinicians, usually within an EHR. Structured orders can be checked automatically for errors such as allergies or interactions and routed directly to the fulfilling department.",
+    "category": "Health IT and interoperability",
+    "domainIds": [
+      "d16",
+      "d07"
+    ],
+    "relatedTermIds": [
+      "term-electronic-health-record",
+      "term-clinical-decision-support",
+      "term-electronic-prescribing"
+    ]
+  },
+  {
+    "id": "term-clinical-decision-support",
+    "term": "Clinical decision support",
+    "abbreviation": "CDS",
+    "definition": "Tools that give clinicians, staff or patients knowledge and person-specific information, filtered or presented at appropriate times, to improve decisions. Examples include drug-interaction alerts, order sets, reminders and risk scores embedded in the EHR workflow.",
+    "category": "Health IT and interoperability",
+    "domainIds": [
+      "d07",
+      "d16"
+    ],
+    "relatedTermIds": [
+      "term-computerized-provider-order-entry",
+      "term-clinical-practice-guideline",
+      "term-electronic-health-record"
+    ]
+  },
+  {
+    "id": "term-patient-portal",
+    "term": "Patient portal",
+    "abbreviation": null,
+    "definition": "A secure online service through which patients can view parts of their health record, such as results, medications and visit summaries, and often send messages, request prescription renewals, schedule appointments and pay bills.",
+    "category": "Health IT and interoperability",
+    "domainIds": [
+      "d16"
+    ],
+    "relatedTermIds": [
+      "term-electronic-health-record",
+      "term-application-programming-interface"
+    ]
+  },
+  {
+    "id": "term-health-information-exchange",
+    "term": "Health information exchange",
+    "abbreviation": "HIE",
+    "definition": "Both the act of sharing health information electronically among organizations and an organization or network that provides the technology and governance for doing so. Exchanges typically offer record location, document query and delivery of event notifications.",
+    "category": "Health IT and interoperability",
+    "domainIds": [
+      "d17"
+    ],
+    "relatedTermIds": [
+      "term-interoperability",
+      "term-master-patient-index",
+      "term-trusted-exchange-framework-and-common-agreement"
+    ]
+  },
+  {
+    "id": "term-master-patient-index",
+    "term": "Master patient index",
+    "abbreviation": "MPI",
+    "definition": "A database and matching service that maintains a unique identifier for each patient and links the records that refer to the same person across registration systems or organizations, typically using demographic attributes and deterministic or probabilistic matching.",
+    "category": "Health IT and interoperability",
+    "domainIds": [
+      "d18",
+      "d16"
+    ],
+    "relatedTermIds": [
+      "term-patient-matching",
+      "term-health-information-exchange",
+      "term-electronic-health-record"
+    ]
+  },
+  {
+    "id": "term-patient-matching",
+    "term": "Patient matching",
+    "abbreviation": null,
+    "definition": "The process of determining whether records held in different systems refer to the same individual, usually by comparing demographic data such as name, date of birth and address. Errors take two forms: records wrongly combined and records wrongly left separate.",
+    "category": "Health IT and interoperability",
+    "domainIds": [
+      "d18",
+      "d17"
+    ],
+    "relatedTermIds": [
+      "term-master-patient-index",
+      "term-interoperability"
+    ]
+  },
+  {
+    "id": "term-interoperability",
+    "term": "Interoperability",
+    "abbreviation": null,
+    "definition": "The ability of different information systems, devices and applications to access, exchange, integrate and cooperatively use data in a coordinated manner, within and across organizational boundaries, so that the information can be used without special effort by the user.",
+    "category": "Health IT and interoperability",
+    "domainIds": [
+      "d17"
+    ],
+    "relatedTermIds": [
+      "term-health-information-exchange",
+      "term-fhir-resource",
+      "term-semantic-interoperability"
+    ]
+  },
+  {
+    "id": "term-semantic-interoperability",
+    "term": "Semantic interoperability",
+    "abbreviation": null,
+    "definition": "The ability of systems to exchange information such that the receiving system can interpret its meaning unambiguously and use it automatically. It depends on shared data models and standardized terminologies in addition to a common message format.",
+    "category": "Health IT and interoperability",
+    "domainIds": [
+      "d17",
+      "d19"
+    ],
+    "relatedTermIds": [
+      "term-interoperability",
+      "term-controlled-terminology",
+      "term-value-set"
+    ]
+  },
+  {
+    "id": "term-interface-engine",
+    "term": "Interface engine",
+    "abbreviation": null,
+    "definition": "Middleware that receives messages from source systems, then filters, transforms and routes them to destination systems, with queuing and monitoring. Hospitals use interface engines to connect many applications without building a separate point-to-point link for each pair.",
+    "category": "Health IT and interoperability",
+    "domainIds": [
+      "d17"
+    ],
+    "relatedTermIds": [
+      "term-hl7-v2-message",
+      "term-interoperability",
+      "term-application-programming-interface"
+    ]
+  },
+  {
+    "id": "term-hl7-v2-message",
+    "term": "HL7 v2 message",
+    "abbreviation": null,
+    "definition": "A unit of exchange in the HL7 Version 2 standard, composed of delimited text segments that describe a triggering event such as an admission, an order or a result. Version 2 messaging remains widely used for communication between systems within healthcare organizations.",
+    "category": "Health IT and interoperability",
+    "domainIds": [
+      "d17"
+    ],
+    "relatedTermIds": [
+      "term-interface-engine",
+      "term-fhir-resource",
+      "term-laboratory-information-system"
+    ]
+  },
+  {
+    "id": "term-fhir-resource",
+    "term": "FHIR resource",
+    "abbreviation": null,
+    "definition": "A modular unit of health data defined by the HL7 FHIR standard, such as Patient, Observation or MedicationRequest. Each resource type has a defined set of elements, can reference other resources and is exchanged in JSON or XML, commonly through a RESTful interface.",
+    "category": "Health IT and interoperability",
+    "domainIds": [
+      "d17"
+    ],
+    "relatedTermIds": [
+      "term-application-programming-interface",
+      "term-implementation-guide",
+      "term-hl7-v2-message"
+    ]
+  },
+  {
+    "id": "term-implementation-guide",
+    "term": "Implementation guide",
+    "abbreviation": "IG",
+    "definition": "A published set of rules describing how a standard is to be used for a particular purpose or jurisdiction. For FHIR, an implementation guide packages profiles, extensions, value sets and examples that constrain the base resources.",
+    "category": "Health IT and interoperability",
+    "domainIds": [
+      "d17"
+    ],
+    "relatedTermIds": [
+      "term-fhir-resource",
+      "term-value-set",
+      "term-united-states-core-data-for-interoperability"
+    ]
+  },
+  {
+    "id": "term-application-programming-interface",
+    "term": "Application programming interface",
+    "abbreviation": "API",
+    "definition": "A defined set of rules by which one software component requests data or services from another. In healthcare, standardized web APIs, particularly those based on FHIR, allow applications to read and write health data held in systems such as EHRs.",
+    "category": "Health IT and interoperability",
+    "domainIds": [
+      "d17",
+      "d20"
+    ],
+    "relatedTermIds": [
+      "term-fhir-resource",
+      "term-smart-on-fhir",
+      "term-interoperability"
+    ]
+  },
+  {
+    "id": "term-smart-on-fhir",
+    "term": "SMART on FHIR",
+    "abbreviation": null,
+    "definition": "A set of open specifications that define how applications are launched and authorized to access FHIR data, building on OAuth 2.0 and OpenID Connect. It allows an application written once to connect to any conforming health record system.",
+    "category": "Health IT and interoperability",
+    "domainIds": [
+      "d17"
+    ],
+    "relatedTermIds": [
+      "term-application-programming-interface",
+      "term-fhir-resource",
+      "term-patient-portal"
+    ]
+  },
+  {
+    "id": "term-picture-archiving-and-communication-system",
+    "term": "Picture archiving and communication system",
+    "abbreviation": "PACS",
+    "definition": "A system for the storage, retrieval, distribution and display of medical images such as radiographs, computed tomography and magnetic resonance studies. It communicates with imaging equipment and viewers using the DICOM standard.",
+    "category": "Health IT and interoperability",
+    "domainIds": [
+      "d06",
+      "d17"
+    ],
+    "relatedTermIds": [
+      "term-radiology-information-system",
+      "term-electronic-health-record"
+    ]
+  },
+  {
+    "id": "term-radiology-information-system",
+    "term": "Radiology information system",
+    "abbreviation": "RIS",
+    "definition": "Software that manages the operational workflow of an imaging department, including order receipt, scheduling, patient tracking, radiologist reporting and distribution of results. It works alongside the system that stores the images themselves.",
+    "category": "Health IT and interoperability",
+    "domainIds": [
+      "d06",
+      "d16"
+    ],
+    "relatedTermIds": [
+      "term-picture-archiving-and-communication-system",
+      "term-laboratory-information-system"
+    ]
+  },
+  {
+    "id": "term-laboratory-information-system",
+    "term": "Laboratory information system",
+    "abbreviation": "LIS",
+    "definition": "Software that manages clinical laboratory operations, including receipt of test orders, specimen tracking, interfaces to analysers, quality control, result validation and transmission of validated results back to the ordering system or record.",
+    "category": "Health IT and interoperability",
+    "domainIds": [
+      "d06",
+      "d16"
+    ],
+    "relatedTermIds": [
+      "term-hl7-v2-message",
+      "term-radiology-information-system",
+      "term-electronic-health-record"
+    ]
+  },
+  {
+    "id": "term-controlled-terminology",
+    "term": "Controlled terminology",
+    "abbreviation": null,
+    "definition": "A managed, standardized set of terms and codes used to represent concepts consistently. Healthcare examples include SNOMED CT for clinical concepts, LOINC for observations, RxNorm for US clinical drugs and the ICD family for classifying diseases.",
+    "category": "Health IT and interoperability",
+    "domainIds": [
+      "d19",
+      "d17"
+    ],
+    "relatedTermIds": [
+      "term-terminology-server",
+      "term-value-set",
+      "term-semantic-interoperability"
+    ]
+  },
+  {
+    "id": "term-terminology-server",
+    "term": "Terminology server",
+    "abbreviation": null,
+    "definition": "A service that hosts code systems, value sets and mappings and answers queries about them, such as looking up a code, validating that a code belongs to a value set, expanding a value set or translating between code systems.",
+    "category": "Health IT and interoperability",
+    "domainIds": [
+      "d19",
+      "d17"
+    ],
+    "relatedTermIds": [
+      "term-controlled-terminology",
+      "term-value-set",
+      "term-fhir-resource"
+    ]
+  },
+  {
+    "id": "term-value-set",
+    "term": "Value set",
+    "abbreviation": null,
+    "definition": "A defined collection of codes, drawn from one or more code systems, that are permitted for a particular data element or purpose, for example the set of codes that count as a diagnosis of diabetes in a quality measure.",
+    "category": "Health IT and interoperability",
+    "domainIds": [
+      "d19",
+      "d17"
+    ],
+    "relatedTermIds": [
+      "term-controlled-terminology",
+      "term-terminology-server",
+      "term-implementation-guide"
+    ]
+  },
+  {
+    "id": "term-united-states-core-data-for-interoperability",
+    "term": "United States Core Data for Interoperability",
+    "abbreviation": "USCDI",
+    "definition": "A standardized set of health data classes and data elements, published by the US Office of the National Coordinator for Health IT, that defines a baseline of information for nationwide exchange and is referenced in US health IT certification rules.",
+    "category": "Health IT and interoperability",
+    "domainIds": [
+      "d17",
+      "d30"
+    ],
+    "relatedTermIds": [
+      "term-implementation-guide",
+      "term-interoperability",
+      "term-trusted-exchange-framework-and-common-agreement"
+    ]
+  },
+  {
+    "id": "term-trusted-exchange-framework-and-common-agreement",
+    "term": "Trusted Exchange Framework and Common Agreement",
+    "abbreviation": "TEFCA",
+    "definition": "A US framework, called for by the 21st Century Cures Act, that sets common principles and a legal agreement under which participating health information networks exchange data with one another nationwide. Participation is voluntary.",
+    "category": "Health IT and interoperability",
+    "domainIds": [
+      "d17",
+      "d30"
+    ],
+    "relatedTermIds": [
+      "term-health-information-exchange",
+      "term-interoperability",
+      "term-united-states-core-data-for-interoperability"
+    ]
+  },
+  {
+    "id": "term-information-blocking",
+    "term": "Information blocking",
+    "abbreviation": null,
+    "definition": "Under the US 21st Century Cures Act, a practice by a healthcare provider, health IT developer of certified health IT, or health information network or exchange that is likely to interfere with access, exchange or use of electronic health information, unless required by law or covered by a regulatory exception.",
+    "category": "Health IT and interoperability",
+    "domainIds": [
+      "d30",
+      "d17"
+    ],
+    "relatedTermIds": [
+      "term-interoperability",
+      "term-application-programming-interface",
+      "term-patient-portal"
+    ]
+  },
+  {
+    "id": "term-electronic-prescribing",
+    "term": "Electronic prescribing",
+    "abbreviation": "e-prescribing",
+    "definition": "The electronic creation and transmission of a prescription from the prescriber's system directly to a pharmacy. In the United States these messages generally use the NCPDP SCRIPT standard and travel over a national routing network.",
+    "category": "Health IT and interoperability",
+    "domainIds": [
+      "d25",
+      "d16"
+    ],
+    "relatedTermIds": [
+      "term-computerized-provider-order-entry",
+      "term-formulary",
+      "term-medication-reconciliation"
+    ]
+  },
+  {
+    "id": "term-clinical-data-warehouse",
+    "term": "Clinical data warehouse",
+    "abbreviation": "CDW",
+    "definition": "A database that consolidates data copied from an organization's clinical and administrative systems and reorganizes it for reporting, quality measurement and research, separate from the operational systems used for delivering care.",
+    "category": "Health IT and interoperability",
+    "domainIds": [
+      "d18"
+    ],
+    "relatedTermIds": [
+      "term-common-data-model",
+      "term-real-world-data",
+      "term-electronic-health-record"
+    ]
+  },
+  {
+    "id": "term-common-data-model",
+    "term": "Common data model",
+    "abbreviation": "CDM",
+    "definition": "A shared specification for the structure and vocabulary of data so that datasets from different sources can be analysed with the same methods. The OMOP Common Data Model maintained by the OHDSI community is a widely used example for observational health data.",
+    "category": "Health IT and interoperability",
+    "domainIds": [
+      "d18",
+      "d05"
+    ],
+    "relatedTermIds": [
+      "term-clinical-data-warehouse",
+      "term-controlled-terminology",
+      "term-real-world-data"
+    ]
+  },
+  {
+    "id": "term-protected-health-information",
+    "term": "Protected health information",
+    "abbreviation": "PHI",
+    "definition": "Under US HIPAA, individually identifiable health information that is held or transmitted by a covered entity or its business associate in any form. It relates to a person's health, care or payment for care and identifies, or could reasonably identify, the individual.",
+    "category": "Data and AI",
+    "domainIds": [
+      "d30",
+      "d29"
+    ],
+    "relatedTermIds": [
+      "term-de-identification",
+      "term-covered-entity",
+      "term-business-associate"
+    ]
+  },
+  {
+    "id": "term-de-identification",
+    "term": "De-identification",
+    "abbreviation": null,
+    "definition": "The process of removing or altering information so that data can no longer reasonably be linked to an individual. The US HIPAA Privacy Rule recognizes two methods: removal of eighteen specified identifier types (Safe Harbor) and a formal determination by a qualified expert.",
+    "category": "Data and AI",
+    "domainIds": [
+      "d30",
+      "d18"
+    ],
+    "relatedTermIds": [
+      "term-protected-health-information",
+      "term-synthetic-data",
+      "term-federated-learning"
+    ]
+  },
+  {
+    "id": "term-sensitivity",
+    "term": "Sensitivity",
+    "abbreviation": null,
+    "definition": "The proportion of people who truly have a condition that a test or model correctly identifies as positive, also called the true positive rate or recall. A highly sensitive test misses few cases, so a negative result helps rule the condition out.",
+    "category": "Data and AI",
+    "domainIds": [
+      "d06",
+      "d07"
+    ],
+    "relatedTermIds": [
+      "term-specificity",
+      "term-negative-predictive-value"
+    ]
+  },
+  {
+    "id": "term-specificity",
+    "term": "Specificity",
+    "abbreviation": null,
+    "definition": "The proportion of people who truly do not have a condition that a test or model correctly identifies as negative, also called the true negative rate. A highly specific test produces few false positives, so a positive result helps rule the condition in.",
+    "category": "Data and AI",
+    "domainIds": [
+      "d06",
+      "d07"
+    ],
+    "relatedTermIds": [
+      "term-sensitivity",
+      "term-positive-predictive-value"
+    ]
+  },
+  {
+    "id": "term-positive-predictive-value",
+    "term": "Positive predictive value",
+    "abbreviation": "PPV",
+    "definition": "The proportion of positive test or model results that are true positives, also called precision. Unlike sensitivity and specificity, it depends on how common the condition is in the tested population and falls as prevalence falls.",
+    "category": "Data and AI",
+    "domainIds": [
+      "d06",
+      "d07"
+    ],
+    "relatedTermIds": [
+      "term-negative-predictive-value",
+      "term-specificity",
+      "term-prevalence"
+    ]
+  },
+  {
+    "id": "term-negative-predictive-value",
+    "term": "Negative predictive value",
+    "abbreviation": "NPV",
+    "definition": "The proportion of negative test or model results that are true negatives. It depends on the prevalence of the condition in the tested population and rises as the condition becomes less common.",
+    "category": "Data and AI",
+    "domainIds": [
+      "d06",
+      "d07"
+    ],
+    "relatedTermIds": [
+      "term-positive-predictive-value",
+      "term-sensitivity",
+      "term-prevalence"
+    ]
+  },
+  {
+    "id": "term-area-under-the-receiver-operating-characteristic-curve",
+    "term": "Area under the receiver operating characteristic curve",
+    "abbreviation": "AUROC",
+    "definition": "A summary of a model's ability to discriminate between two classes across all decision thresholds. It equals the probability that a randomly chosen positive case receives a higher score than a randomly chosen negative case; 0.5 is chance and 1.0 is perfect.",
+    "category": "Data and AI",
+    "domainIds": [
+      "d07",
+      "d06"
+    ],
+    "relatedTermIds": [
+      "term-sensitivity",
+      "term-specificity",
+      "term-calibration"
+    ]
+  },
+  {
+    "id": "term-calibration",
+    "term": "Calibration",
+    "abbreviation": null,
+    "definition": "The agreement between the probabilities a model predicts and the frequencies actually observed. In a well-calibrated model, about 20 percent of patients given a predicted risk of 20 percent experience the outcome. Good discrimination does not guarantee good calibration.",
+    "category": "Data and AI",
+    "domainIds": [
+      "d07"
+    ],
+    "relatedTermIds": [
+      "term-area-under-the-receiver-operating-characteristic-curve",
+      "term-external-validation",
+      "term-dataset-shift"
+    ]
+  },
+  {
+    "id": "term-external-validation",
+    "term": "External validation",
+    "abbreviation": null,
+    "definition": "Evaluation of a predictive model on data that is independent of the development data, for example from different institutions, regions or time periods. It tests whether performance generalizes beyond the setting in which the model was built.",
+    "category": "Data and AI",
+    "domainIds": [
+      "d07",
+      "d30"
+    ],
+    "relatedTermIds": [
+      "term-dataset-shift",
+      "term-calibration"
+    ]
+  },
+  {
+    "id": "term-overfitting",
+    "term": "Overfitting",
+    "abbreviation": null,
+    "definition": "The condition in which a model has learned patterns specific to its training data, including noise, and therefore performs well on that data but poorly on new data. The risk increases with model complexity relative to the amount of data.",
+    "category": "Data and AI",
+    "domainIds": [
+      "d07"
+    ],
+    "relatedTermIds": [
+      "term-external-validation"
+    ]
+  },
+  {
+    "id": "term-dataset-shift",
+    "term": "Dataset shift",
+    "abbreviation": null,
+    "definition": "A difference between the data distribution a model was developed on and the distribution it meets in use. In healthcare it arises from changes in patient populations, clinical practice, coding, equipment or data pipelines, and can degrade performance without warning.",
+    "category": "Data and AI",
+    "domainIds": [
+      "d07",
+      "d30"
+    ],
+    "relatedTermIds": [
+      "term-external-validation",
+      "term-calibration",
+      "term-post-deployment-monitoring"
+    ]
+  },
+  {
+    "id": "term-post-deployment-monitoring",
+    "term": "Post-deployment monitoring",
+    "abbreviation": null,
+    "definition": "Ongoing measurement of a deployed model's inputs, outputs and, where possible, outcomes, in order to detect performance degradation, unintended effects or changes in use, and to trigger recalibration, retraining or withdrawal.",
+    "category": "Data and AI",
+    "domainIds": [
+      "d30",
+      "d07"
+    ],
+    "relatedTermIds": [
+      "term-dataset-shift",
+      "term-calibration",
+      "term-post-market-surveillance"
+    ]
+  },
+  {
+    "id": "term-reference-standard",
+    "term": "Reference standard",
+    "abbreviation": null,
+    "definition": "The best available method for establishing whether a target condition is present, against which a diagnostic test or model is compared. It may be a definitive test, expert consensus or clinical follow-up; the informal term ground truth is used similarly.",
+    "category": "Data and AI",
+    "domainIds": [
+      "d06"
+    ],
+    "relatedTermIds": [
+      "term-sensitivity",
+      "term-specificity",
+      "term-label-leakage"
+    ]
+  },
+  {
+    "id": "term-label-leakage",
+    "term": "Label leakage",
+    "abbreviation": null,
+    "definition": "A flaw in model development in which the input features contain information that would not be available at prediction time, often because it is a consequence of the outcome. It produces performance estimates that are unrealistically high.",
+    "category": "Data and AI",
+    "domainIds": [
+      "d07",
+      "d18"
+    ],
+    "relatedTermIds": [
+      "term-overfitting",
+      "term-reference-standard"
+    ]
+  },
+  {
+    "id": "term-algorithmic-bias",
+    "term": "Algorithmic bias",
+    "abbreviation": null,
+    "definition": "Systematic differences in a model's performance or outputs across groups of people that lead to unfair or harmful outcomes. Sources include unrepresentative training data, labels that encode existing disparities and design choices such as the prediction target.",
+    "category": "Data and AI",
+    "domainIds": [
+      "d30",
+      "d07"
+    ],
+    "relatedTermIds": [
+      "term-external-validation",
+      "term-health-equity",
+      "term-dataset-shift"
+    ]
+  },
+  {
+    "id": "term-confounding",
+    "term": "Confounding",
+    "abbreviation": null,
+    "definition": "A distortion of the apparent relationship between an exposure and an outcome caused by a third factor that is associated with both. It is a central threat to causal conclusions drawn from observational data and is the main reason randomization is used.",
+    "category": "Data and AI",
+    "domainIds": [
+      "d05",
+      "d26"
+    ],
+    "relatedTermIds": [
+      "term-randomization",
+      "term-real-world-evidence"
+    ]
+  },
+  {
+    "id": "term-natural-language-processing",
+    "term": "Natural language processing",
+    "abbreviation": "NLP",
+    "definition": "A field of computing concerned with analysing and generating human language. In healthcare it is used to extract structured information from clinical notes and literature, classify documents, transcribe speech and support search.",
+    "category": "Data and AI",
+    "domainIds": [
+      "d08",
+      "d19"
+    ],
+    "relatedTermIds": [
+      "term-large-language-model",
+      "term-electronic-health-record"
+    ]
+  },
+  {
+    "id": "term-large-language-model",
+    "term": "Large language model",
+    "abbreviation": "LLM",
+    "definition": "A neural network, typically based on the transformer architecture, trained on very large text collections to predict subsequent tokens. Such models can generate and transform text for many tasks; their outputs are probabilistic and can be fluent yet incorrect.",
+    "category": "Data and AI",
+    "domainIds": [
+      "d08",
+      "d07"
+    ],
+    "relatedTermIds": [
+      "term-foundation-model",
+      "term-hallucination",
+      "term-retrieval-augmented-generation"
+    ]
+  },
+  {
+    "id": "term-foundation-model",
+    "term": "Foundation model",
+    "abbreviation": null,
+    "definition": "A model trained on broad data, usually with self-supervised learning at large scale, that can be adapted to a wide range of downstream tasks. Biomedical examples exist for text, images, protein sequences, molecules and other data types.",
+    "category": "Data and AI",
+    "domainIds": [
+      "d01",
+      "d06"
+    ],
+    "relatedTermIds": [
+      "term-large-language-model",
+      "term-natural-language-processing"
+    ]
+  },
+  {
+    "id": "term-hallucination",
+    "term": "Hallucination",
+    "abbreviation": null,
+    "definition": "Output from a generative model that is presented fluently but is not supported by the input, the source documents or established fact. In clinical uses it may take the form of invented findings, citations or details; the term confabulation is also used.",
+    "category": "Data and AI",
+    "domainIds": [
+      "d08",
+      "d30"
+    ],
+    "relatedTermIds": [
+      "term-large-language-model",
+      "term-retrieval-augmented-generation"
+    ]
+  },
+  {
+    "id": "term-retrieval-augmented-generation",
+    "term": "Retrieval-augmented generation",
+    "abbreviation": "RAG",
+    "definition": "A technique in which relevant documents are retrieved from an external collection at query time and supplied to a generative model as context. It allows answers to draw on current, specific sources and to cite them, though faithful use is not guaranteed.",
+    "category": "Data and AI",
+    "domainIds": [
+      "d19",
+      "d08"
+    ],
+    "relatedTermIds": [
+      "term-large-language-model",
+      "term-hallucination",
+      "term-knowledge-graph"
+    ]
+  },
+  {
+    "id": "term-knowledge-graph",
+    "term": "Knowledge graph",
+    "abbreviation": null,
+    "definition": "A representation of knowledge as entities connected by typed relationships, such as a drug that targets a protein associated with a disease. Biomedical knowledge graphs integrate heterogeneous sources and support search, reasoning and prediction of new links.",
+    "category": "Data and AI",
+    "domainIds": [
+      "d19"
+    ],
+    "relatedTermIds": [
+      "term-controlled-terminology",
+      "term-retrieval-augmented-generation"
+    ]
+  },
+  {
+    "id": "term-federated-learning",
+    "term": "Federated learning",
+    "abbreviation": null,
+    "definition": "An approach to training models across multiple organizations or devices in which the data stays where it is and only model updates are shared and aggregated. It reduces the need to centralize data but does not by itself guarantee privacy.",
+    "category": "Data and AI",
+    "domainIds": [
+      "d20",
+      "d18"
+    ],
+    "relatedTermIds": [
+      "term-de-identification",
+      "term-foundation-model"
+    ]
+  },
+  {
+    "id": "term-synthetic-data",
+    "term": "Synthetic data",
+    "abbreviation": null,
+    "definition": "Artificially generated data that imitates the structure and some statistical properties of real data without corresponding to actual individuals. It is used for software testing, education and method development; its fidelity and privacy properties depend on how it was generated.",
+    "category": "Data and AI",
+    "domainIds": [
+      "d18"
+    ],
+    "relatedTermIds": [
+      "term-de-identification",
+      "term-real-world-data"
+    ]
+  },
+  {
+    "id": "term-real-world-data",
+    "term": "Real-world data",
+    "abbreviation": "RWD",
+    "definition": "Data relating to patient health status or the delivery of care that is collected routinely outside conventional clinical trials, from sources such as electronic health records, claims, registries and patient-generated data from devices.",
+    "category": "Data and AI",
+    "domainIds": [
+      "d05",
+      "d18"
+    ],
+    "relatedTermIds": [
+      "term-real-world-evidence",
+      "term-clinical-data-warehouse",
+      "term-common-data-model"
+    ]
+  },
+  {
+    "id": "term-real-world-evidence",
+    "term": "Real-world evidence",
+    "abbreviation": "RWE",
+    "definition": "Clinical evidence about the use, benefits or risks of a medical product derived from analysis of real-world data. It complements randomized trials, and its credibility depends on data quality and on study designs that address confounding and other biases.",
+    "category": "Data and AI",
+    "domainIds": [
+      "d05"
+    ],
+    "relatedTermIds": [
+      "term-real-world-data",
+      "term-confounding",
+      "term-randomization"
+    ]
+  },
+  {
+    "id": "term-genome",
+    "term": "Genome",
+    "abbreviation": null,
+    "definition": "The complete set of genetic material of an organism. The human genome comprises about three billion base pairs of DNA per haploid set, organized into chromosomes, plus a small mitochondrial genome.",
+    "category": "Life sciences",
+    "domainIds": [
+      "d02"
+    ],
+    "relatedTermIds": [
+      "term-gene",
+      "term-variant"
+    ]
+  },
+  {
+    "id": "term-gene",
+    "term": "Gene",
+    "abbreviation": null,
+    "definition": "A segment of DNA that carries the information needed to produce a functional product, usually a protein or a functional RNA molecule. The human genome contains roughly twenty thousand protein-coding genes.",
+    "category": "Life sciences",
+    "domainIds": [
+      "d02",
+      "d03"
+    ],
+    "relatedTermIds": [
+      "term-genome",
+      "term-variant"
+    ]
+  },
+  {
+    "id": "term-variant",
+    "term": "Variant",
+    "abbreviation": null,
+    "definition": "A difference in DNA sequence at a particular position compared with a reference genome. Variants range from single-nucleotide changes to large structural rearrangements and may be harmless, disease-causing or of uncertain significance.",
+    "category": "Life sciences",
+    "domainIds": [
+      "d02"
+    ],
+    "relatedTermIds": [
+      "term-genome",
+      "term-gene",
+      "term-biomarker"
+    ]
+  },
+  {
+    "id": "term-biomarker",
+    "term": "Biomarker",
+    "abbreviation": null,
+    "definition": "A characteristic that is objectively measured as an indicator of normal biological processes, disease processes or responses to an exposure or intervention. Biomarkers are used for diagnosis, prognosis, selecting patients for therapy and monitoring response.",
+    "category": "Life sciences",
+    "domainIds": [
+      "d02",
+      "d05"
+    ],
+    "relatedTermIds": [
+      "term-surrogate-endpoint",
+      "term-variant",
+      "term-endpoint"
+    ]
+  },
+  {
+    "id": "term-biologic",
+    "term": "Biologic",
+    "abbreviation": null,
+    "definition": "A medicinal product derived from living organisms or their cells, such as monoclonal antibodies, vaccines, gene therapies and cell therapies. Biologics are generally larger and more complex than chemically synthesized drugs and are sensitive to manufacturing conditions.",
+    "category": "Life sciences",
+    "domainIds": [
+      "d01",
+      "d25"
+    ],
+    "relatedTermIds": [
+      "term-biosimilar",
+      "term-biologics-license-application"
+    ]
+  },
+  {
+    "id": "term-biosimilar",
+    "term": "Biosimilar",
+    "abbreviation": null,
+    "definition": "A biological product shown to be highly similar to an already approved reference biologic, with no clinically meaningful differences in safety, purity and potency. Because biologics are made in living systems, a biosimilar is not an exact copy.",
+    "category": "Life sciences",
+    "domainIds": [
+      "d25",
+      "d01"
+    ],
+    "relatedTermIds": [
+      "term-biologic",
+      "term-generic-drug",
+      "term-biologics-license-application"
+    ]
+  },
+  {
+    "id": "term-generic-drug",
+    "term": "Generic drug",
+    "abbreviation": null,
+    "definition": "A medicine with the same active ingredient, strength, dosage form and route of administration as an approved brand-name small-molecule drug, shown to be bioequivalent to it. Generics may be marketed once applicable patents and exclusivities have ended.",
+    "category": "Life sciences",
+    "domainIds": [
+      "d25"
+    ],
+    "relatedTermIds": [
+      "term-biosimilar",
+      "term-new-drug-application"
+    ]
+  },
+  {
+    "id": "term-pharmacokinetics",
+    "term": "Pharmacokinetics",
+    "abbreviation": "PK",
+    "definition": "The study of how the body affects a drug over time, covering its absorption, distribution, metabolism and excretion. It determines the concentration of drug reaching its site of action and informs dose and dosing interval.",
+    "category": "Life sciences",
+    "domainIds": [
+      "d01",
+      "d25"
+    ],
+    "relatedTermIds": [
+      "term-pharmacodynamics",
+      "term-admet"
+    ]
+  },
+  {
+    "id": "term-pharmacodynamics",
+    "term": "Pharmacodynamics",
+    "abbreviation": "PD",
+    "definition": "The study of the biochemical and physiological effects of a drug on the body and the relationship between drug concentration and effect, including its mechanism of action, potency and maximal efficacy.",
+    "category": "Life sciences",
+    "domainIds": [
+      "d01",
+      "d25"
+    ],
+    "relatedTermIds": [
+      "term-pharmacokinetics"
+    ]
+  },
+  {
+    "id": "term-admet",
+    "term": "ADMET",
+    "abbreviation": "ADMET",
+    "definition": "Absorption, distribution, metabolism, excretion and toxicity: the group of properties that determine how a compound behaves in the body and whether it is likely to be safe. Poor ADMET properties are a common reason drug candidates fail.",
+    "category": "Life sciences",
+    "domainIds": [
+      "d01"
+    ],
+    "relatedTermIds": [
+      "term-pharmacokinetics",
+      "term-quantitative-structure-activity-relationship"
+    ]
+  },
+  {
+    "id": "term-quantitative-structure-activity-relationship",
+    "term": "Quantitative structure–activity relationship",
+    "abbreviation": "QSAR",
+    "definition": "A statistical or machine-learning model that relates numerical descriptions of chemical structure to a biological activity or physicochemical property, used to predict the behaviour of compounds that have not yet been tested.",
+    "category": "Life sciences",
+    "domainIds": [
+      "d01"
+    ],
+    "relatedTermIds": [
+      "term-admet"
+    ]
+  },
+  {
+    "id": "term-clinical-trial-protocol",
+    "term": "Clinical trial protocol",
+    "abbreviation": null,
+    "definition": "The document that describes the objectives, design, methodology, statistical considerations and organization of a clinical trial, including who may participate, what interventions are given and which outcomes are measured. It is reviewed by ethics committees and regulators.",
+    "category": "Life sciences",
+    "domainIds": [
+      "d05"
+    ],
+    "relatedTermIds": [
+      "term-endpoint",
+      "term-randomization",
+      "term-institutional-review-board"
+    ]
+  },
+  {
+    "id": "term-informed-consent",
+    "term": "Informed consent",
+    "abbreviation": null,
+    "definition": "The process by which a person voluntarily agrees to take part in research or to receive a treatment after being given, and understanding, information about its purpose, procedures, risks, benefits and alternatives. It is an ongoing process, not only a signature.",
+    "category": "Life sciences",
+    "domainIds": [
+      "d05",
+      "d30"
+    ],
+    "relatedTermIds": [
+      "term-institutional-review-board",
+      "term-clinical-trial-protocol"
+    ]
+  },
+  {
+    "id": "term-institutional-review-board",
+    "term": "Institutional review board",
+    "abbreviation": "IRB",
+    "definition": "A committee that reviews and monitors research involving human participants to protect their rights and welfare. Institutional review board is the US term; equivalent bodies elsewhere are called research ethics committees or independent ethics committees.",
+    "category": "Life sciences",
+    "domainIds": [
+      "d05",
+      "d30"
+    ],
+    "relatedTermIds": [
+      "term-informed-consent",
+      "term-clinical-trial-protocol"
+    ]
+  },
+  {
+    "id": "term-randomization",
+    "term": "Randomization",
+    "abbreviation": null,
+    "definition": "Assignment of trial participants to intervention groups by a chance process. It tends to balance both known and unknown prognostic factors between groups, so that differences in outcomes can be attributed to the intervention.",
+    "category": "Life sciences",
+    "domainIds": [
+      "d05"
+    ],
+    "relatedTermIds": [
+      "term-blinding",
+      "term-confounding",
+      "term-phase-3-trial"
+    ]
+  },
+  {
+    "id": "term-blinding",
+    "term": "Blinding",
+    "abbreviation": null,
+    "definition": "Keeping participants, clinicians, outcome assessors or analysts unaware of which intervention each participant received, in order to prevent expectations from influencing behaviour or measurement. It is also called masking, and may be single or double.",
+    "category": "Life sciences",
+    "domainIds": [
+      "d05"
+    ],
+    "relatedTermIds": [
+      "term-randomization"
+    ]
+  },
+  {
+    "id": "term-endpoint",
+    "term": "Endpoint",
+    "abbreviation": null,
+    "definition": "A precisely defined outcome measured in a clinical trial to assess the effect of an intervention, such as survival, occurrence of a clinical event or change in a symptom score. The primary endpoint is specified in advance and determines the main analysis.",
+    "category": "Life sciences",
+    "domainIds": [
+      "d05"
+    ],
+    "relatedTermIds": [
+      "term-surrogate-endpoint",
+      "term-clinical-trial-protocol",
+      "term-biomarker"
+    ]
+  },
+  {
+    "id": "term-surrogate-endpoint",
+    "term": "Surrogate endpoint",
+    "abbreviation": null,
+    "definition": "A laboratory measure, image finding or physical sign used in a trial in place of a direct measure of how a patient feels, functions or survives, on the expectation that it predicts clinical benefit. Its reliability must be established for each context.",
+    "category": "Life sciences",
+    "domainIds": [
+      "d05"
+    ],
+    "relatedTermIds": [
+      "term-endpoint",
+      "term-biomarker"
+    ]
+  },
+  {
+    "id": "term-phase-1-trial",
+    "term": "Phase 1 trial",
+    "abbreviation": null,
+    "definition": "The first stage of testing an investigational medicine in humans, usually in a small number of healthy volunteers or patients, to assess safety, tolerability, pharmacokinetics and an appropriate dose range.",
+    "category": "Life sciences",
+    "domainIds": [
+      "d05",
+      "d01"
+    ],
+    "relatedTermIds": [
+      "term-phase-2-trial",
+      "term-investigational-new-drug-application",
+      "term-pharmacokinetics"
+    ]
+  },
+  {
+    "id": "term-phase-2-trial",
+    "term": "Phase 2 trial",
+    "abbreviation": null,
+    "definition": "A clinical trial conducted in patients with the target condition, typically up to a few hundred, to obtain preliminary evidence of efficacy, continue to assess safety and select the dose and regimen for larger confirmatory studies.",
+    "category": "Life sciences",
+    "domainIds": [
+      "d05"
+    ],
+    "relatedTermIds": [
+      "term-phase-1-trial",
+      "term-phase-3-trial",
+      "term-endpoint"
+    ]
+  },
+  {
+    "id": "term-phase-3-trial",
+    "term": "Phase 3 trial",
+    "abbreviation": null,
+    "definition": "A large, usually randomized and controlled clinical trial, typically enrolling hundreds to thousands of patients, intended to confirm efficacy, monitor adverse effects and provide the main evidence for a marketing application.",
+    "category": "Life sciences",
+    "domainIds": [
+      "d05"
+    ],
+    "relatedTermIds": [
+      "term-phase-2-trial",
+      "term-randomization",
+      "term-new-drug-application"
+    ]
+  },
+  {
+    "id": "term-investigational-new-drug-application",
+    "term": "Investigational new drug application",
+    "abbreviation": "IND",
+    "definition": "A submission to the US Food and Drug Administration that must be in effect before an unapproved drug or biologic is administered to humans in a clinical investigation. It contains preclinical data, manufacturing information and clinical protocols.",
+    "category": "Life sciences",
+    "domainIds": [
+      "d05",
+      "d30"
+    ],
+    "relatedTermIds": [
+      "term-phase-1-trial",
+      "term-new-drug-application"
+    ]
+  },
+  {
+    "id": "term-new-drug-application",
+    "term": "New drug application",
+    "abbreviation": "NDA",
+    "definition": "The submission through which a sponsor asks the US Food and Drug Administration to approve a new drug for marketing. It presents the evidence on safety and effectiveness, proposed labelling and manufacturing information.",
+    "category": "Life sciences",
+    "domainIds": [
+      "d30",
+      "d05"
+    ],
+    "relatedTermIds": [
+      "term-investigational-new-drug-application",
+      "term-biologics-license-application",
+      "term-generic-drug"
+    ]
+  },
+  {
+    "id": "term-biologics-license-application",
+    "term": "Biologics license application",
+    "abbreviation": "BLA",
+    "definition": "The submission through which a sponsor asks the US Food and Drug Administration for permission to market a biological product, demonstrating that the product is safe, pure and potent and that its manufacturing facilities meet required standards.",
+    "category": "Life sciences",
+    "domainIds": [
+      "d30",
+      "d05"
+    ],
+    "relatedTermIds": [
+      "term-new-drug-application",
+      "term-biologic",
+      "term-biosimilar"
+    ]
+  },
+  {
+    "id": "term-contract-research-organization",
+    "term": "Contract research organization",
+    "abbreviation": "CRO",
+    "definition": "A company that provides outsourced research services to pharmaceutical, biotechnology and device sponsors, such as trial design, site management, monitoring, data management, statistical analysis and preparation of regulatory submissions on the sponsor's behalf.",
+    "category": "Life sciences",
+    "domainIds": [
+      "d05"
+    ],
+    "relatedTermIds": [
+      "term-clinical-trial-protocol"
+    ]
+  },
+  {
+    "id": "term-pharmacovigilance",
+    "term": "Pharmacovigilance",
+    "abbreviation": "PV",
+    "definition": "The science and activities concerned with detecting, assessing, understanding and preventing adverse effects and other medicine-related problems, particularly after a product has been marketed and is used in broader populations than those studied in trials.",
+    "category": "Life sciences",
+    "domainIds": [
+      "d25",
+      "d30"
+    ],
+    "relatedTermIds": [
+      "term-adverse-event",
+      "term-post-market-surveillance"
+    ]
+  },
+  {
+    "id": "term-medical-device",
+    "term": "Medical device",
+    "abbreviation": null,
+    "definition": "An instrument, apparatus, machine, implant, software or similar article intended by its manufacturer for a medical purpose such as diagnosis, prevention, monitoring or treatment of disease, which does not achieve its primary intended action by pharmacological, immunological or metabolic means.",
+    "category": "Devices and regulation",
+    "domainIds": [
+      "d11",
+      "d30"
+    ],
+    "relatedTermIds": [
+      "term-device-classification",
+      "term-intended-use",
+      "term-software-as-a-medical-device"
+    ]
+  },
+  {
+    "id": "term-intended-use",
+    "term": "Intended use",
+    "abbreviation": null,
+    "definition": "The purpose for which a manufacturer states a product is to be used, as reflected in its labelling, instructions and promotional claims. Intended use largely determines whether a product is regulated as a medical device and into which risk class it falls.",
+    "category": "Devices and regulation",
+    "domainIds": [
+      "d11",
+      "d30"
+    ],
+    "relatedTermIds": [
+      "term-medical-device",
+      "term-device-classification",
+      "term-software-as-a-medical-device"
+    ]
+  },
+  {
+    "id": "term-device-classification",
+    "term": "Device classification",
+    "abbreviation": null,
+    "definition": "The assignment of a medical device to a regulatory category according to the risk it poses. The United States uses Classes I, II and III; the European Union uses Classes I, IIa, IIb and III. Higher classes face stricter requirements.",
+    "category": "Devices and regulation",
+    "domainIds": [
+      "d11",
+      "d30"
+    ],
+    "relatedTermIds": [
+      "term-510-k-premarket-notification",
+      "term-premarket-approval",
+      "term-intended-use"
+    ]
+  },
+  {
+    "id": "term-510-k-premarket-notification",
+    "term": "510(k) premarket notification",
+    "abbreviation": "510(k)",
+    "definition": "A submission to the US Food and Drug Administration demonstrating that a device is substantially equivalent to a legally marketed predicate device. A successful 510(k) results in clearance and is the usual route for many moderate-risk devices.",
+    "category": "Devices and regulation",
+    "domainIds": [
+      "d11",
+      "d30"
+    ],
+    "relatedTermIds": [
+      "term-de-novo-classification",
+      "term-premarket-approval"
+    ]
+  },
+  {
+    "id": "term-de-novo-classification",
+    "term": "De Novo classification",
+    "abbreviation": "De Novo",
+    "definition": "A US Food and Drug Administration pathway for novel devices of low to moderate risk for which no predicate exists. A granted De Novo request creates a new device type that later devices can cite as a predicate.",
+    "category": "Devices and regulation",
+    "domainIds": [
+      "d11",
+      "d30"
+    ],
+    "relatedTermIds": [
+      "term-510-k-premarket-notification",
+      "term-premarket-approval"
+    ]
+  },
+  {
+    "id": "term-premarket-approval",
+    "term": "Premarket approval",
+    "abbreviation": "PMA",
+    "definition": "The most stringent US Food and Drug Administration marketing pathway for medical devices, generally required for Class III devices. The applicant must provide valid scientific evidence, usually including clinical data, giving reasonable assurance of safety and effectiveness.",
+    "category": "Devices and regulation",
+    "domainIds": [
+      "d11",
+      "d30"
+    ],
+    "relatedTermIds": [
+      "term-device-classification",
+      "term-510-k-premarket-notification",
+      "term-de-novo-classification"
+    ]
+  },
+  {
+    "id": "term-software-as-a-medical-device",
+    "term": "Software as a Medical Device",
+    "abbreviation": "SaMD",
+    "definition": "Software intended to be used for one or more medical purposes that performs those purposes without being part of a hardware medical device, as defined by the International Medical Device Regulators Forum.",
+    "category": "Devices and regulation",
+    "domainIds": [
+      "d11",
+      "d30"
+    ],
+    "relatedTermIds": [
+      "term-medical-device",
+      "term-intended-use",
+      "term-predetermined-change-control-plan"
+    ]
+  },
+  {
+    "id": "term-predetermined-change-control-plan",
+    "term": "Predetermined change control plan",
+    "abbreviation": "PCCP",
+    "definition": "Documentation, submitted for US Food and Drug Administration review with a marketing submission, that describes planned future modifications to a device, such as updates to a machine-learning model, and the methods for developing, validating and implementing them.",
+    "category": "Devices and regulation",
+    "domainIds": [
+      "d30",
+      "d11"
+    ],
+    "relatedTermIds": [
+      "term-software-as-a-medical-device",
+      "term-post-deployment-monitoring"
+    ]
+  },
+  {
+    "id": "term-quality-management-system",
+    "term": "Quality management system",
+    "abbreviation": "QMS",
+    "definition": "The organizational structure, responsibilities, procedures, processes and resources a manufacturer uses to ensure that products consistently meet customer and regulatory requirements. ISO 13485 is the international standard for medical device quality management systems.",
+    "category": "Devices and regulation",
+    "domainIds": [
+      "d11",
+      "d30"
+    ],
+    "relatedTermIds": [
+      "term-design-controls",
+      "term-risk-management",
+      "term-verification-and-validation"
+    ]
+  },
+  {
+    "id": "term-design-controls",
+    "term": "Design controls",
+    "abbreviation": null,
+    "definition": "A set of practices and procedures within a medical device quality system that govern the design process, including planning, design inputs and outputs, review, verification, validation, transfer to production and control of changes.",
+    "category": "Devices and regulation",
+    "domainIds": [
+      "d11",
+      "d30"
+    ],
+    "relatedTermIds": [
+      "term-quality-management-system",
+      "term-verification-and-validation",
+      "term-risk-management"
+    ]
+  },
+  {
+    "id": "term-verification-and-validation",
+    "term": "Verification and validation",
+    "abbreviation": "V&V",
+    "definition": "Two complementary activities in product development. Verification confirms that design outputs meet the specified design inputs; validation confirms that the finished product meets user needs and intended uses under actual or simulated conditions of use.",
+    "category": "Devices and regulation",
+    "domainIds": [
+      "d11",
+      "d30"
+    ],
+    "relatedTermIds": [
+      "term-design-controls",
+      "term-quality-management-system"
+    ]
+  },
+  {
+    "id": "term-risk-management",
+    "term": "Risk management",
+    "abbreviation": null,
+    "definition": "For medical devices, the systematic application of policies and procedures to analysing, evaluating, controlling and monitoring risks throughout a product's life cycle. ISO 14971 is the international standard that describes this process.",
+    "category": "Devices and regulation",
+    "domainIds": [
+      "d11",
+      "d30"
+    ],
+    "relatedTermIds": [
+      "term-quality-management-system",
+      "term-design-controls",
+      "term-human-factors-engineering"
+    ]
+  },
+  {
+    "id": "term-human-factors-engineering",
+    "term": "Human factors engineering",
+    "abbreviation": "HFE",
+    "definition": "The application of knowledge about human capabilities and limitations to the design of devices, software and systems so that they can be used safely and effectively. For medical devices it is also called usability engineering and is addressed by IEC 62366-1.",
+    "category": "Devices and regulation",
+    "domainIds": [
+      "d11"
+    ],
+    "relatedTermIds": [
+      "term-risk-management",
+      "term-design-controls",
+      "term-verification-and-validation"
+    ]
+  },
+  {
+    "id": "term-post-market-surveillance",
+    "term": "Post-market surveillance",
+    "abbreviation": "PMS",
+    "definition": "The systematic collection and analysis of information about the safety and performance of a medical product after it has been placed on the market, through sources such as adverse-event reports, complaints, registries and studies.",
+    "category": "Devices and regulation",
+    "domainIds": [
+      "d30",
+      "d11"
+    ],
+    "relatedTermIds": [
+      "term-adverse-event",
+      "term-pharmacovigilance",
+      "term-medical-device-recall"
+    ]
+  },
+  {
+    "id": "term-medical-device-recall",
+    "term": "Medical device recall",
+    "abbreviation": null,
+    "definition": "An action taken to correct or remove a marketed medical device that violates regulatory requirements or presents a risk to health. A recall may involve repair, relabelling, a software update or notification of users rather than physical return.",
+    "category": "Devices and regulation",
+    "domainIds": [
+      "d30",
+      "d11"
+    ],
+    "relatedTermIds": [
+      "term-post-market-surveillance",
+      "term-unique-device-identifier",
+      "term-adverse-event"
+    ]
+  },
+  {
+    "id": "term-unique-device-identifier",
+    "term": "Unique device identifier",
+    "abbreviation": "UDI",
+    "definition": "A code placed on a medical device's label and packaging, and sometimes on the device itself, comprising a device identifier for the specific model and a production identifier such as lot or serial number, to support traceability.",
+    "category": "Devices and regulation",
+    "domainIds": [
+      "d11",
+      "d22"
+    ],
+    "relatedTermIds": [
+      "term-medical-device-recall",
+      "term-post-market-surveillance"
+    ]
+  },
+  {
+    "id": "term-in-vitro-diagnostic",
+    "term": "In vitro diagnostic",
+    "abbreviation": "IVD",
+    "definition": "A test performed on samples taken from the human body, such as blood, urine or tissue, to provide information for diagnosis, monitoring or screening, together with its reagents, instruments and software. IVDs are regulated as a category of medical device.",
+    "category": "Devices and regulation",
+    "domainIds": [
+      "d06",
+      "d11"
+    ],
+    "relatedTermIds": [
+      "term-medical-device",
+      "term-device-classification",
+      "term-biomarker"
+    ]
+  },
+  {
+    "id": "term-covered-entity",
+    "term": "Covered entity",
+    "abbreviation": null,
+    "definition": "Under US HIPAA, a health plan, a healthcare clearinghouse or a healthcare provider that conducts certain standard transactions electronically. Covered entities must comply with the HIPAA Privacy, Security and Breach Notification Rules.",
+    "category": "Devices and regulation",
+    "domainIds": [
+      "d30"
+    ],
+    "relatedTermIds": [
+      "term-business-associate",
+      "term-protected-health-information",
+      "term-clearinghouse"
+    ]
+  },
+  {
+    "id": "term-business-associate",
+    "term": "Business associate",
+    "abbreviation": "BA",
+    "definition": "Under US HIPAA, a person or organization that creates, receives, maintains or transmits protected health information on behalf of a covered entity, such as a billing company or cloud service provider. A written agreement is required and the business associate is directly liable for certain obligations.",
+    "category": "Devices and regulation",
+    "domainIds": [
+      "d30",
+      "d29"
+    ],
+    "relatedTermIds": [
+      "term-covered-entity",
+      "term-protected-health-information"
+    ]
+  },
+  {
+    "id": "term-incidence",
+    "term": "Incidence",
+    "abbreviation": null,
+    "definition": "The number of new cases of a disease or event occurring in a defined population during a specified period, often expressed as a rate relative to the population at risk. It measures the risk of developing the condition.",
+    "category": "Public health",
+    "domainIds": [
+      "d26"
+    ],
+    "relatedTermIds": [
+      "term-prevalence",
+      "term-public-health-surveillance"
+    ]
+  },
+  {
+    "id": "term-prevalence",
+    "term": "Prevalence",
+    "abbreviation": null,
+    "definition": "The proportion of a defined population that has a particular condition at a specified point in time or during a specified period. It reflects both how often the condition arises and how long it lasts.",
+    "category": "Public health",
+    "domainIds": [
+      "d26"
+    ],
+    "relatedTermIds": [
+      "term-incidence",
+      "term-positive-predictive-value"
+    ]
+  },
+  {
+    "id": "term-basic-reproduction-number",
+    "term": "Basic reproduction number",
+    "abbreviation": "R0",
+    "definition": "The average number of secondary infections produced by one infectious individual in a population in which everyone is susceptible. It depends on the pathogen, contact patterns and the duration of infectiousness, so it is not a fixed property of a disease.",
+    "category": "Public health",
+    "domainIds": [
+      "d26"
+    ],
+    "relatedTermIds": [
+      "term-herd-immunity",
+      "term-epidemic",
+      "term-incidence"
+    ]
+  },
+  {
+    "id": "term-herd-immunity",
+    "term": "Herd immunity",
+    "abbreviation": null,
+    "definition": "Indirect protection from an infectious disease that arises when a sufficient proportion of a population is immune, through vaccination or prior infection, so that sustained transmission is unlikely and people who are not immune are less likely to be exposed.",
+    "category": "Public health",
+    "domainIds": [
+      "d26"
+    ],
+    "relatedTermIds": [
+      "term-basic-reproduction-number",
+      "term-epidemic"
+    ]
+  },
+  {
+    "id": "term-epidemic",
+    "term": "Epidemic",
+    "abbreviation": null,
+    "definition": "The occurrence of cases of a disease in a community or region clearly in excess of what would normally be expected. An outbreak is a more localized epidemic, and a pandemic is an epidemic that has spread across many countries or continents.",
+    "category": "Public health",
+    "domainIds": [
+      "d26"
+    ],
+    "relatedTermIds": [
+      "term-basic-reproduction-number",
+      "term-public-health-surveillance",
+      "term-incidence"
+    ]
+  },
+  {
+    "id": "term-public-health-surveillance",
+    "term": "Public health surveillance",
+    "abbreviation": null,
+    "definition": "The ongoing, systematic collection, analysis and interpretation of health-related data, and its timely dissemination to those responsible for preventing and controlling disease. Sources include case reports, laboratory results, emergency department data and death records.",
+    "category": "Public health",
+    "domainIds": [
+      "d26"
+    ],
+    "relatedTermIds": [
+      "term-incidence",
+      "term-epidemic"
+    ]
+  },
+  {
+    "id": "term-screening",
+    "term": "Screening",
+    "abbreviation": null,
+    "definition": "The systematic testing of people without symptoms to identify those at increased likelihood of having a disease, so that further diagnostic testing or early treatment can be offered. Its value depends on test accuracy, prevalence and the benefit of early detection.",
+    "category": "Public health",
+    "domainIds": [
+      "d27",
+      "d26"
+    ],
+    "relatedTermIds": [
+      "term-sensitivity",
+      "term-positive-predictive-value",
+      "term-prevalence"
+    ]
+  },
+  {
+    "id": "term-social-determinants-of-health",
+    "term": "Social determinants of health",
+    "abbreviation": "SDOH",
+    "definition": "The non-medical conditions in which people are born, grow, live, work and age that influence health outcomes, such as income, education, housing, food security, transport and social support. The definition follows usage by the World Health Organization.",
+    "category": "Public health",
+    "domainIds": [
+      "d26",
+      "d27"
+    ],
+    "relatedTermIds": [
+      "term-health-equity",
+      "term-population-health"
+    ]
+  },
+  {
+    "id": "term-health-equity",
+    "term": "Health equity",
+    "abbreviation": null,
+    "definition": "The state in which everyone has a fair opportunity to attain their full health potential and no one is disadvantaged in doing so by social position or other socially determined circumstances. Health disparities are measured differences that fall short of this.",
+    "category": "Public health",
+    "domainIds": [
+      "d26",
+      "d30"
+    ],
+    "relatedTermIds": [
+      "term-social-determinants-of-health",
+      "term-algorithmic-bias",
+      "term-population-health"
+    ]
+  },
+  {
+    "id": "term-population-health",
+    "term": "Population health",
+    "abbreviation": null,
+    "definition": "The health outcomes of a group of individuals and the distribution of those outcomes within the group. In healthcare organizations the term also describes programmes that manage the health of a defined population, such as the members of a plan.",
+    "category": "Public health",
+    "domainIds": [
+      "d26",
+      "d24"
+    ],
+    "relatedTermIds": [
+      "term-social-determinants-of-health",
+      "term-value-based-care",
+      "term-health-equity"
+    ]
+  },
+  {
+    "id": "term-ransomware",
+    "term": "Ransomware",
+    "abbreviation": null,
+    "definition": "Malicious software that encrypts or blocks access to an organization's data or systems, with the attacker demanding payment for restoration and often also threatening to publish stolen data. In healthcare it can force a return to manual processes and disrupt patient care.",
+    "category": "Cybersecurity",
+    "domainIds": [
+      "d29"
+    ],
+    "relatedTermIds": [
+      "term-incident-response",
+      "term-business-continuity",
+      "term-phishing"
+    ]
+  },
+  {
+    "id": "term-phishing",
+    "term": "Phishing",
+    "abbreviation": null,
+    "definition": "A form of social engineering in which deceptive messages, most often email, are used to trick recipients into revealing credentials, opening malicious attachments or taking other actions that benefit an attacker.",
+    "category": "Cybersecurity",
+    "domainIds": [
+      "d29"
+    ],
+    "relatedTermIds": [
+      "term-ransomware",
+      "term-multi-factor-authentication"
+    ]
+  },
+  {
+    "id": "term-network-segmentation",
+    "term": "Network segmentation",
+    "abbreviation": null,
+    "definition": "The division of a network into separate zones with controlled communication between them, so that a compromise in one zone cannot spread freely. In hospitals it is used in particular to isolate medical devices and critical clinical systems.",
+    "category": "Cybersecurity",
+    "domainIds": [
+      "d29",
+      "d11"
+    ],
+    "relatedTermIds": [
+      "term-zero-trust",
+      "term-least-privilege",
+      "term-ransomware"
+    ]
+  },
+  {
+    "id": "term-zero-trust",
+    "term": "Zero trust",
+    "abbreviation": null,
+    "definition": "A security model in which no user, device or network location is trusted by default. Each request for access is evaluated on identity, device condition and context, and only the minimum access needed is granted.",
+    "category": "Cybersecurity",
+    "domainIds": [
+      "d29",
+      "d20"
+    ],
+    "relatedTermIds": [
+      "term-network-segmentation",
+      "term-least-privilege",
+      "term-multi-factor-authentication"
+    ]
+  },
+  {
+    "id": "term-least-privilege",
+    "term": "Least privilege",
+    "abbreviation": null,
+    "definition": "The security principle that each user, application and system should be given only the access rights necessary to perform its legitimate function, for only as long as needed, limiting the damage possible from error or compromise.",
+    "category": "Cybersecurity",
+    "domainIds": [
+      "d29"
+    ],
+    "relatedTermIds": [
+      "term-role-based-access-control",
+      "term-zero-trust",
+      "term-network-segmentation"
+    ]
+  },
+  {
+    "id": "term-role-based-access-control",
+    "term": "Role-based access control",
+    "abbreviation": "RBAC",
+    "definition": "A method of restricting system access in which permissions are assigned to roles that correspond to job functions, and users acquire permissions through the roles they hold. It simplifies administration and review of access in large organizations.",
+    "category": "Cybersecurity",
+    "domainIds": [
+      "d29",
+      "d16"
+    ],
+    "relatedTermIds": [
+      "term-least-privilege",
+      "term-audit-log"
+    ]
+  },
+  {
+    "id": "term-multi-factor-authentication",
+    "term": "Multi-factor authentication",
+    "abbreviation": "MFA",
+    "definition": "Verification of a user's identity using two or more independent types of evidence, typically something the user knows, something the user has and something the user is. It reduces the risk posed by stolen passwords.",
+    "category": "Cybersecurity",
+    "domainIds": [
+      "d29"
+    ],
+    "relatedTermIds": [
+      "term-phishing",
+      "term-zero-trust",
+      "term-role-based-access-control"
+    ]
+  },
+  {
+    "id": "term-encryption",
+    "term": "Encryption",
+    "abbreviation": null,
+    "definition": "The transformation of data into an unreadable form using a cryptographic algorithm and key, so that only parties holding the appropriate key can recover it. It is applied to data in transit across networks and to data at rest in storage.",
+    "category": "Cybersecurity",
+    "domainIds": [
+      "d29",
+      "d20"
+    ],
+    "relatedTermIds": [
+      "term-protected-health-information",
+      "term-data-breach"
+    ]
+  },
+  {
+    "id": "term-audit-log",
+    "term": "Audit log",
+    "abbreviation": null,
+    "definition": "A chronological record of system activity, such as who accessed, created, changed or deleted which information and when. In healthcare, audit logs are used to detect inappropriate access to patient records and to investigate incidents.",
+    "category": "Cybersecurity",
+    "domainIds": [
+      "d29",
+      "d30"
+    ],
+    "relatedTermIds": [
+      "term-role-based-access-control",
+      "term-data-breach"
+    ]
+  },
+  {
+    "id": "term-vulnerability",
+    "term": "Vulnerability",
+    "abbreviation": null,
+    "definition": "A weakness in software, hardware, configuration or process that could be exploited to compromise the confidentiality, integrity or availability of a system. Publicly disclosed software vulnerabilities are catalogued with standard identifiers.",
+    "category": "Cybersecurity",
+    "domainIds": [
+      "d29"
+    ],
+    "relatedTermIds": [
+      "term-patch-management",
+      "term-software-bill-of-materials"
+    ]
+  },
+  {
+    "id": "term-patch-management",
+    "term": "Patch management",
+    "abbreviation": null,
+    "definition": "The process of identifying, acquiring, testing and installing software updates that fix security vulnerabilities and defects. For medical devices, patches generally have to be validated and released by the manufacturer, which can delay their application.",
+    "category": "Cybersecurity",
+    "domainIds": [
+      "d29",
+      "d11"
+    ],
+    "relatedTermIds": [
+      "term-vulnerability",
+      "term-software-bill-of-materials"
+    ]
+  },
+  {
+    "id": "term-software-bill-of-materials",
+    "term": "Software bill of materials",
+    "abbreviation": "SBOM",
+    "definition": "A formal, machine-readable inventory of the software components and dependencies contained in a product, including third-party and open-source elements. It lets manufacturers and operators determine whether a product is affected by a newly disclosed vulnerability.",
+    "category": "Cybersecurity",
+    "domainIds": [
+      "d29",
+      "d11"
+    ],
+    "relatedTermIds": [
+      "term-vulnerability",
+      "term-patch-management"
+    ]
+  },
+  {
+    "id": "term-data-breach",
+    "term": "Data breach",
+    "abbreviation": null,
+    "definition": "An incident in which protected or confidential information is accessed, acquired, used or disclosed without authorization. Many jurisdictions require organizations to notify affected individuals and regulators; in the United States the HIPAA Breach Notification Rule applies to protected health information.",
+    "category": "Cybersecurity",
+    "domainIds": [
+      "d29",
+      "d30"
+    ],
+    "relatedTermIds": [
+      "term-protected-health-information",
+      "term-incident-response",
+      "term-encryption"
+    ]
+  },
+  {
+    "id": "term-incident-response",
+    "term": "Incident response",
+    "abbreviation": "IR",
+    "definition": "The organized approach to preparing for, detecting, containing, eradicating and recovering from a cybersecurity incident, and to learning from it afterwards. In hospitals, response decisions must be coordinated with clinical leadership because containment can affect patient care.",
+    "category": "Cybersecurity",
+    "domainIds": [
+      "d29"
+    ],
+    "relatedTermIds": [
+      "term-ransomware",
+      "term-data-breach",
+      "term-business-continuity"
+    ]
+  },
+  {
+    "id": "term-business-continuity",
+    "term": "Business continuity",
+    "abbreviation": null,
+    "definition": "An organization's capability to continue delivering essential services at an acceptable level during and after a disruption. In healthcare, business continuity planning identifies critical clinical services and the manual or alternative means of sustaining them.",
+    "category": "Cybersecurity",
+    "domainIds": [
+      "d29",
+      "d21"
+    ],
+    "relatedTermIds": [
+      "term-disaster-recovery",
+      "term-downtime-procedures",
+      "term-incident-response"
+    ]
+  },
+  {
+    "id": "term-disaster-recovery",
+    "term": "Disaster recovery",
+    "abbreviation": "DR",
+    "definition": "The policies, tools and procedures for restoring information technology systems and data after a disruptive event. It is the technology-focused part of continuity planning and is governed by targets for how quickly and how completely systems must be restored.",
+    "category": "Cybersecurity",
+    "domainIds": [
+      "d29",
+      "d20"
+    ],
+    "relatedTermIds": [
+      "term-business-continuity",
+      "term-recovery-time-objective",
+      "term-recovery-point-objective"
+    ]
+  },
+  {
+    "id": "term-recovery-time-objective",
+    "term": "Recovery time objective",
+    "abbreviation": "RTO",
+    "definition": "The target maximum time within which a system or service must be restored after a disruption in order to avoid unacceptable consequences. It guides the design of failover arrangements and restoration procedures.",
+    "category": "Cybersecurity",
+    "domainIds": [
+      "d29",
+      "d20"
+    ],
+    "relatedTermIds": [
+      "term-recovery-point-objective",
+      "term-disaster-recovery"
+    ]
+  },
+  {
+    "id": "term-recovery-point-objective",
+    "term": "Recovery point objective",
+    "abbreviation": "RPO",
+    "definition": "The maximum acceptable amount of data loss after a disruption, expressed as a period of time before the event. It determines how frequently data must be backed up or replicated.",
+    "category": "Cybersecurity",
+    "domainIds": [
+      "d29",
+      "d20"
+    ],
+    "relatedTermIds": [
+      "term-recovery-time-objective",
+      "term-disaster-recovery"
+    ]
+  },
+  {
+    "id": "term-downtime-procedures",
+    "term": "Downtime procedures",
+    "abbreviation": null,
+    "definition": "Documented manual or alternative processes that allow clinical and administrative work to continue when information systems are unavailable, such as paper order forms and read-only copies of key patient data, together with steps for reconciling records afterwards.",
+    "category": "Cybersecurity",
+    "domainIds": [
+      "d29",
+      "d16"
+    ],
+    "relatedTermIds": [
+      "term-business-continuity",
+      "term-electronic-health-record",
+      "term-incident-response"
+    ]
+  }
+]

@@ -1,0 +1,429 @@
+{
+  "levels": [
+    {
+      "id": "scale-1-molecular",
+      "level": 1,
+      "name": "Molecular",
+      "characteristicScale": "Size: roughly 0.1–100 nanometres (atoms to macromolecular complexes). Time: femtoseconds (bond vibrations) to seconds or minutes (protein folding, enzymatic turnover, gene transcription).",
+      "entities": [
+        "DNA, RNA and genes",
+        "Proteins, enzymes and receptors",
+        "Metabolites, lipids and ions",
+        "Small-molecule drugs and biologics",
+        "Genetic variants and epigenetic marks",
+        "Pathogen genomes and antigens"
+      ],
+      "explanation": "The molecular level is where health and disease are written in chemistry. Genes encoded in DNA are transcribed into RNA and translated into proteins; proteins fold into three-dimensional shapes that let them catalyse reactions, bind one another, carry signals and form the structural machinery of cells. Almost every medicine acts here: a small molecule occupies a binding pocket on an enzyme or receptor, an antibody binds a specific protein on a cell surface, and a nucleic-acid therapy changes how much of a protein is produced. A single inherited or acquired change in a DNA sequence can alter a protein's activity, and that altered activity can, through many intermediate steps, become a disease that a clinician eventually recognises in a person.\n\nThe defining feature of this level is that behaviour is governed by physical chemistry: binding affinity, reaction kinetics, diffusion and thermodynamic stability. These quantities are measurable and, increasingly, computable, which is why molecular-scale work is the home of structural biology, cheminformatics, molecular simulation and much of modern AI-assisted drug discovery. The data produced at this scale are sequences, structures, binding measurements and molecular profiles ('omics') that count thousands of molecular species at once.\n\nMolecular facts are necessary but not sufficient explanations of disease. The same variant can have different consequences in different people because its effect depends on other genes, on cellular context and on environment. Statistical association between a variant and a disease does not by itself establish mechanism, and a molecule that binds its target in a test tube may fail in a patient because higher levels of organisation — cells, organs, whole-body pharmacology and human behaviour — reshape its effect. For that reason the Atlas treats the molecular scale as the base of a hierarchy rather than as the place where all causes live. Knowledge at this level is organised in public resources such as gene, protein, pathway and compound databases, which the Atlas knowledge graph links upward to diseases, drugs and clinical practice.",
+      "dynamics": [
+        "Molecular recognition and binding: affinity and selectivity determine which targets a drug or ligand engages",
+        "Enzyme kinetics and saturation: reaction rates respond nonlinearly to substrate and inhibitor concentration",
+        "Mutation and selection: random sequence changes are filtered by selective pressure, including drug exposure",
+        "Gene regulation: transcription factors and epigenetic marks switch expression programmes on and off",
+        "Stochasticity: small molecule counts make some molecular events inherently probabilistic"
+      ],
+      "upwardLinks": "Molecular interactions assemble into pathways and regulatory networks whose collective state determines what a cell does. A variant that changes one protein can shift signalling, metabolism or survival of the whole cell, and a drug's molecular binding is the starting point of every cellular, organ-level and clinical effect it has.",
+      "downwardLinks": "The molecular level has no biological level beneath it in the Atlas, but it is constrained from above: cellular context determines which genes are expressed, organ physiology determines which drug concentrations molecules are exposed to, and societal decisions (research funding, regulation, prescribing behaviour) determine which molecules are studied, manufactured and administered.",
+      "domainIds": ["d01", "d02", "d03", "d04", "d19"],
+      "disciplineIds": ["disc-molecular-biology", "disc-biochemistry", "disc-genetics", "disc-pharmacology", "disc-cheminformatics", "disc-bioinformatics"]
+    },
+    {
+      "id": "scale-2-cellular",
+      "level": 2,
+      "name": "Cellular",
+      "characteristicScale": "Size: roughly 1–100 micrometres (a single cell and its immediate neighbourhood). Time: seconds (signalling) to hours and days (cell division, differentiation, immune activation).",
+      "entities": [
+        "Cells of distinct types (for example neurons, cardiomyocytes, hepatocytes, lymphocytes)",
+        "Organelles such as the nucleus and mitochondria",
+        "Signalling pathways and gene regulatory networks",
+        "Cell populations and clones, including tumour clones",
+        "Microorganisms such as bacteria, and virus-infected host cells"
+      ],
+      "explanation": "The cell is the smallest unit that is alive, and the first level at which molecular parts become a system with behaviour of its own. A cell senses its surroundings through receptors, integrates those signals through pathways made of interacting proteins, and responds by changing gene expression, metabolism, movement, division or death. None of these behaviours belongs to any single molecule; they are properties of the network. This is why cell biology uses the language of circuits and control: pathways contain feedback loops that stabilise a response, switches that convert a graded input into an all-or-nothing decision, and redundancy that lets a cell tolerate the loss of one component.\n\nMany diseases are best understood at this level. Cancer is a disease of cells that have escaped the normal controls on division and survival, and it evolves as a population of competing clones. Infection is a contest between pathogen replication and immune cells. Type 1 diabetes follows the loss of insulin-producing beta cells, and sickle cell disease shows how a single molecular change in haemoglobin alters the shape and lifespan of red blood cells. Diagnostic medicine frequently observes this level directly: a pathologist examines cell morphology on a slide, a blood count enumerates cell populations, and a culture grows microorganisms from a sample.\n\nMeasurement technology has transformed this scale. Single-cell and spatial methods measure molecular profiles cell by cell rather than as an average of a tissue, revealing that tissues are mixtures of cell states that respond differently to the same drug. That heterogeneity is a practical clinical problem: a therapy can eliminate most tumour cells yet leave a resistant subpopulation that later regrows. Cell-level reasoning therefore combines mechanism with population thinking — the cell as a machine, and the cell population as an evolving ecosystem. It is also the level at which newer therapies operate directly, since cell and gene therapies modify or replace cells rather than merely modulating one of their proteins.",
+      "dynamics": [
+        "Signal transduction with feedback: negative feedback stabilises responses, positive feedback creates switch-like decisions",
+        "Proliferation, differentiation and programmed cell death maintain or disturb tissue balance",
+        "Clonal evolution: cell populations diversify and are selected, for example under drug pressure",
+        "Immune recognition and activation, including amplification through signalling molecules",
+        "Cell-to-cell heterogeneity: genetically similar cells occupy different states and respond differently"
+      ],
+      "upwardLinks": "Cells of many types organise into tissues and organs; organ function is the coordinated behaviour of very large cell populations. Loss, overgrowth or dysfunction of a cell population becomes organ dysfunction, for example loss of beta cells becoming failure of glucose regulation.",
+      "downwardLinks": "Cell state determines which genes are transcribed, which proteins are made and how they are modified, so the cell sets the context in which every molecular interaction occurs. A drug target may be present in one cell type and absent in another.",
+      "domainIds": ["d03", "d04", "d06", "d02", "d01"],
+      "disciplineIds": ["disc-molecular-biology", "disc-immunology", "disc-microbiology", "disc-pathology", "disc-systems-biology", "disc-computational-biology"]
+    },
+    {
+      "id": "scale-3-organ",
+      "level": 3,
+      "name": "Tissue, organ and organ system",
+      "characteristicScale": "Size: millimetres to roughly a metre (tissues, organs, organ systems). Time: milliseconds (a nerve impulse, one phase of a heartbeat) to years (remodelling, fibrosis, chronic organ decline).",
+      "entities": [
+        "Tissues such as myocardium, epithelium and bone marrow",
+        "Organs such as the heart, lungs, kidneys, liver, pancreas and brain",
+        "Organ systems (cardiovascular, respiratory, endocrine, nervous, renal, immune)",
+        "Physiological signals such as the electrocardiogram, blood pressure and oxygen saturation",
+        "Lesions and structural abnormalities visible on imaging"
+      ],
+      "explanation": "At the organ level, populations of cells arranged in specific architectures perform functions that no cell performs alone: the heart pumps, the lungs exchange gases, the kidneys filter blood and regulate fluid and electrolytes, and the pancreas regulates blood glucose. Physiology describes how these functions are held within workable ranges by control loops. Blood pressure, blood glucose, body temperature and blood oxygen are each regulated by sensors, signalling routes and effectors spread across several organs; the classical name for this regulated stability is homeostasis.\n\nOrgan function is usually described with engineering-style quantities — flow, pressure, volume, electrical activity, filtration rate — and this is the level that most medical devices observe or support. An electrocardiograph records the heart's electrical activity, a pulse oximeter estimates arterial oxygen saturation, imaging systems show structure and sometimes function, a ventilator supports gas exchange and a dialysis machine substitutes for part of what the kidneys do. Clinical measurements such as an estimated glomerular filtration rate or an ejection fraction are summaries of organ performance.\n\nTwo systems ideas are especially important here. First, organs have reserve: a kidney or liver can lose a substantial share of its functional tissue before routine measurements become abnormal, so decline may be silent for a long time and then appear abrupt. Second, organs are coupled. The heart and kidneys influence each other through blood flow, pressure and hormonal signalling; severe infection can disturb circulation and impair several organs in sequence. Chronic disease is therefore rarely confined to one organ, and treatment that helps one organ may stress another. Mechanistic models of organs — computational models of cardiac electrophysiology, of blood flow or of glucose–insulin regulation — are the basis of organ-level simulation and of proposals for patient-specific 'digital twins', most of which remain research tools rather than routine clinical instruments.",
+      "dynamics": [
+        "Homeostatic negative feedback keeps variables such as blood pressure, glucose and temperature within range",
+        "Functional reserve and thresholds: organs compensate until reserve is exhausted, then deteriorate quickly",
+        "Inter-organ coupling through circulation, hormones and nerves (for example heart–kidney interaction)",
+        "Structural remodelling over months to years in response to sustained load or injury",
+        "Oscillation and rhythm, such as cardiac and respiratory cycles and circadian variation"
+      ],
+      "upwardLinks": "The combined state of all organ systems is the health of the individual. Organ dysfunction is experienced as symptoms, measured as signs and test results, and recorded as diagnoses that drive clinical decisions.",
+      "downwardLinks": "Organs set the environment of their cells: blood flow determines oxygen, nutrient and drug delivery; mechanical load and hormone levels change cellular gene expression; and failure of one organ changes the chemical environment of cells throughout the body.",
+      "domainIds": ["d06", "d09", "d11", "d13", "d14", "d15"],
+      "disciplineIds": ["disc-anatomy", "disc-physiology", "disc-pathology", "disc-biomedical-engineering", "disc-medical-physics", "disc-control-theory"]
+    },
+    {
+      "id": "scale-4-individual",
+      "level": 4,
+      "name": "Individual person",
+      "characteristicScale": "Size: one human being in a daily environment. Time: minutes (an acute event, a consultation) to a lifespan of decades (development, chronic disease, ageing).",
+      "entities": [
+        "The patient as a whole organism with a personal history",
+        "Symptoms, signs, diagnoses and comorbidities",
+        "Behaviours such as diet, activity, sleep and medication-taking",
+        "Preferences, goals and values that shape care decisions",
+        "Clinical encounters, treatment plans and the longitudinal health record",
+        "Family and informal caregivers"
+      ],
+      "explanation": "The individual is the level at which medicine is practised and at which health is actually experienced. A person is more than the sum of organ systems: he or she has a history, a set of coexisting conditions, a living situation, beliefs, preferences and responsibilities, all of which shape both illness and the response to care. Diagnosis is an inference made at this level, in which a clinician combines what the person reports, what examination and tests show and what is known about how diseases present, and reaches a working explanation under uncertainty. Treatment is likewise a decision for one person, balancing expected benefit, risk, burden and what that person wants.\n\nThis is also the level where biological and social causes meet. Whether a prescribed medicine works depends on pharmacology and on whether it can be obtained, afforded and taken as intended. Behaviour feeds back on biology over years, and conditions such as type 2 diabetes or hypertension develop through long interaction of inherited susceptibility, physiology and environment. People frequently live with several chronic conditions at once, so that guidance written for a single disease may conflict when applied together, and care must be prioritised rather than simply added up.\n\nThe individual is the principal unit of health data. The electronic health record, claims history, device readings and patient-reported information are all indexed to a person, which makes accurate identification and privacy protection foundational. Precision medicine aims to use individual characteristics, including genomic ones, to choose treatments more accurately; remote monitoring and virtual care extend observation from the clinic into daily life. Variability is the central fact of this scale. Evidence from trials describes average effects in groups, while each person may respond differently, so applying evidence always involves judgement. Individuals are also adaptive agents: they learn, change behaviour in response to information and incentives, and decide when and where to seek care, which is why their aggregate behaviour drives the demand that organisations must meet.",
+      "dynamics": [
+        "Disease trajectories: onset, progression, exacerbation and recovery unfolding over a life course",
+        "Multimorbidity and treatment interaction between coexisting conditions and medicines",
+        "Behavioural feedback: symptoms and information change behaviour, which changes physiology",
+        "Care-seeking and adherence decisions shaped by cost, access, trust and understanding",
+        "Individual variability in treatment response and susceptibility"
+      ],
+      "upwardLinks": "Individual needs and choices add up to the demand that clinics, hospitals and pharmacies experience, and individual records add up to the populations studied in research, quality measurement and public health. Each encounter also generates the documentation and claims on which organisations are paid.",
+      "downwardLinks": "A person's behaviour, exposures and treatments alter organ function, cellular state and molecular biology: taking a drug changes target activity, sustained exercise remodels heart and muscle, and exposure to tobacco smoke damages DNA in lung cells.",
+      "domainIds": ["d07", "d08", "d10", "d13", "d16", "d27", "d28"],
+      "disciplineIds": ["disc-physiology", "disc-pharmacology", "disc-behavioral-science", "disc-health-informatics", "disc-human-factors-engineering", "disc-biostatistics"]
+    },
+    {
+      "id": "scale-5-organizational",
+      "level": 5,
+      "name": "Organizational",
+      "characteristicScale": "Size: teams of a few people up to hospitals and health systems with thousands of staff and many sites. Time: minutes (a handoff, a triage decision) to shifts, budget years and multi-year capital and IT programmes.",
+      "entities": [
+        "Hospitals, clinics, laboratories, pharmacies and long-term care facilities",
+        "Clinical teams, units and departments",
+        "Beds, operating rooms, equipment and inventories",
+        "Clinical and administrative workflows",
+        "Information systems such as the electronic health record, laboratory and imaging systems",
+        "Policies, schedules, staffing plans and budgets"
+      ],
+      "explanation": "Care is delivered by organisations, and the organisational level is where clinical intent meets finite resources. A hospital is a network of interdependent units — emergency department, operating rooms, intensive care, wards, laboratory, imaging, pharmacy — connected by flows of patients, staff, materials and information. Each unit has limited capacity, and the units are coupled: a ward with no free beds holds patients in the emergency department, which lengthens waits for new arrivals and may delay ambulances. Operations research describes these flows with queueing and scheduling models, and one of its central lessons is nonlinear: as utilisation of a resource approaches its capacity, waiting times rise steeply rather than proportionally.\n\nOrganisations are socio-technical systems. Outcomes depend on how people, tasks, tools and the physical environment fit together, which is the subject of human-factors engineering and patient-safety science. Serious harm usually follows a combination of small latent weaknesses lining up, rather than one person's error, so safe organisations build layered defences such as independent checks, standard work, alarms and decision support, and treat reported problems as information. Information systems are now part of the clinical fabric: the electronic health record, order entry, laboratory and imaging systems and the interfaces between them carry the orders, results and documentation on which care depends, and when they are unavailable the organisation falls back to slower downtime procedures.\n\nOrganisations also adapt. They respond to payment rules, regulation, workforce supply and competition by changing services, staffing and technology, and staff develop local workarounds when formal processes do not fit the work. Some adaptations improve care; others shift risk somewhere less visible. An organisation's behaviour is therefore not fully specified by its policies; it emerges from many local decisions made under time pressure. Capacity planning, patient-flow management, supply management, revenue-cycle operations and cybersecurity are all organisational-level functions, and each sits between the needs of individual patients below and the rules, markets and infrastructure of the industry above.",
+      "dynamics": [
+        "Queueing and congestion: delays grow nonlinearly as utilisation approaches capacity",
+        "Coupled patient flow between units, so a bottleneck in one place appears as crowding in another",
+        "Handoffs and coordination, where information can be lost between people, shifts and systems",
+        "Layered defences and latent failures in patient safety",
+        "Local adaptation and workarounds in response to incentives, rules and resource limits"
+      ],
+      "upwardLinks": "Organisations buy from suppliers, bill payers, report to regulators and exchange data with each other; their combined purchasing, hiring, referral and investment decisions form markets and the industry's structure, and their reported data feed public health and policy.",
+      "downwardLinks": "Staffing levels, protocols, available equipment, formularies and information systems determine what care an individual actually receives and how quickly, and so shape clinical outcomes for each patient.",
+      "domainIds": ["d16", "d17", "d21", "d22", "d23", "d29", "d14"],
+      "disciplineIds": ["disc-operations-research", "disc-systems-engineering", "disc-human-factors-engineering", "disc-health-informatics", "disc-cybernetics", "disc-computer-science"]
+    },
+    {
+      "id": "scale-6-industry",
+      "level": 6,
+      "name": "Industry and market",
+      "characteristicScale": "Size: national and global networks of organisations (payers, manufacturers, distributors, technology vendors, provider networks). Time: quarters (contracting, pricing) to a decade or more (drug development, platform adoption, standards migration).",
+      "entities": [
+        "Health insurers and government insurance programmes",
+        "Pharmaceutical, biotechnology and medical device manufacturers",
+        "Wholesalers, distributors and group purchasing organisations",
+        "Health IT vendors, cloud providers and data intermediaries",
+        "Supply chains, contracts and payment models",
+        "Interoperability and transaction standards"
+      ],
+      "explanation": "No healthcare organisation is self-sufficient. Hospitals and clinics depend on manufacturers for medicines and devices, on distributors to deliver them, on software vendors for clinical and financial systems, and on insurers or public programmes for most of their revenue. The industry level describes this web of organisations and the contracts, prices, standards and data exchanges that connect them. Its structure differs sharply between countries; much of what the Atlas describes about commercial insurers, pharmacy benefit managers, claims clearinghouses and code sets such as CPT is specific to the United States.\n\nMoney and information flow in loops at this scale. A provider delivers a service, encodes it using standard code sets, and submits a claim; a payer adjudicates the claim against the patient's benefits and its contract with the provider, then pays and explains the payment. How payment is defined — per service, per episode, per person per month — creates incentives that organisations respond to, so payment design is one of the strongest forces acting on care delivery. Product markets have their own long cycles: bringing a new medicine from discovery through clinical trials to regulatory approval commonly takes many years, with most candidates failing along the way, and manufacturing capacity for some essential products is concentrated in a small number of facilities.\n\nThe industry is a network, and network structure determines both efficiency and fragility. Shared intermediaries, common software platforms and concentrated suppliers reduce cost and make exchange possible, but they also become points on which very many organisations depend at once. Lean inventories lower holding costs and reduce buffers against disruption. Standards for clinical data exchange, imaging and administrative transactions are what allow independently built systems to interoperate, and their adoption is itself a slow collective process shaped by vendors, regulators and buyers. Understanding this level means following dependencies: who supplies whom, who pays whom, which data move between which parties, and where a single failure could propagate widely.",
+      "dynamics": [
+        "Incentive response: organisations adapt services and behaviour to how they are paid",
+        "Supply-chain propagation: disruptions upstream spread to many downstream organisations, sometimes with amplification",
+        "Concentration and shared dependence on a few suppliers, platforms or intermediaries",
+        "Long research, development and regulatory cycles with high attrition",
+        "Standards adoption and network effects, where value grows as more participants conform"
+      ],
+      "upwardLinks": "Industry capacity, prices and innovation determine what a society can provide and at what cost; aggregate spending, access and outcomes become political and economic questions, and industry data feed regulation and public health surveillance.",
+      "downwardLinks": "Contracts, payment models, product availability and vendor technology set the constraints under which each organisation operates: which services are financially viable, which medicines and devices are in stock, and which data can be exchanged.",
+      "domainIds": ["d01", "d05", "d22", "d23", "d24", "d25", "d17", "d20"],
+      "disciplineIds": ["disc-health-economics", "disc-network-science", "disc-operations-research", "disc-systems-engineering", "disc-complex-systems-science"]
+    },
+    {
+      "id": "scale-7-societal",
+      "level": 7,
+      "name": "Societal and population",
+      "characteristicScale": "Size: communities, nations and the global population. Time: days to weeks (epidemic growth) through years (policy cycles) to generations (demographic and epidemiological transition).",
+      "entities": [
+        "Populations and subpopulations defined by age, place and circumstance",
+        "Governments, legislatures, regulators and public health agencies",
+        "Laws, regulations and health policy",
+        "Social, economic and environmental determinants of health",
+        "Critical infrastructure such as electricity, water, communications and transport",
+        "Epidemics, demographic trends and the overall burden of disease"
+      ],
+      "explanation": "The societal level concerns the health of populations and the collective arrangements a society makes to protect it. Epidemiology describes how disease is distributed across groups and over time, and public health acts on that knowledge through surveillance, vaccination, sanitation, regulation and communication. Many of the strongest influences on health operate here and outside clinical care altogether: income, education, housing, food, air and water quality, and working conditions shape who becomes ill long before anyone meets a clinician.\n\nSociety also sets the rules of the whole system. Legislatures and regulators decide how medicines, devices and software are authorised, how personal health information may be used, how care is financed and who is eligible for public coverage. These instruments differ by jurisdiction and by legal force — a statute, a regulation, agency guidance and a voluntary standard are not equivalent — and their effects travel down through industry and organisations to individual encounters. Healthcare in turn rests on general critical infrastructure. Electricity, water, telecommunications, transport and financial systems are not health services, yet no hospital functions without them, so societal resilience and health-system resilience are inseparable.\n\nPopulation-scale dynamics are often slow but powerful. Demographic ageing gradually changes the mix of conditions a system must treat and the size of the workforce available to treat them. Antimicrobial resistance accumulates through countless individual prescribing and agricultural decisions. Other dynamics are fast: an infectious outbreak can grow exponentially in its early phase, so that a brief delay in response changes its eventual size. In both cases the system-level pattern arises from many local interactions and cannot be read off any single one, which is why this scale relies on statistics, modelling and surveillance data rather than on individual observation. Collective behaviour matters as well: trust in institutions, shared norms and the spread of accurate or inaccurate information influence whether protective measures are adopted, making communication a public health function in its own right.",
+      "dynamics": [
+        "Epidemic transmission with early exponential growth and saturation as susceptibility falls",
+        "Demographic and epidemiological transition over decades",
+        "Policy feedback: outcomes and costs prompt new rules, which change behaviour and future outcomes",
+        "Social determinants producing persistent differences in health between groups",
+        "Collective behaviour and the spread of information, norms and trust"
+      ],
+      "upwardLinks": "This is the top level of the Atlas hierarchy. Beyond it lie global and planetary influences — international coordination, trade, climate and ecosystems — which the Atlas treats as the environment of health systems rather than as a separate level.",
+      "downwardLinks": "Law, regulation, public financing and infrastructure define what industry and organisations may and can do; population-level exposures and disease prevalence determine the conditions individuals develop; and selective pressures created by collective behaviour, such as antimicrobial use, act all the way down on microbial genomes.",
+      "domainIds": ["d26", "d27", "d28", "d30", "d24", "d29"],
+      "disciplineIds": ["disc-epidemiology", "disc-biostatistics", "disc-health-economics", "disc-behavioral-science", "disc-complex-systems-science", "disc-network-science"]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "cx-emergence",
+      "name": "Emergence",
+      "definition": "Emergence is the appearance of properties or behaviours at the level of a whole system that are not properties of any individual component and that arise from the interactions among components. Emergent properties are consistent with the laws governing the parts but cannot be obtained by examining the parts one at a time; they depend on how the parts are organised.",
+      "healthcareExample": "A heartbeat is emergent: no single cardiomyocyte pumps blood, but electrically coupled cells arranged in the heart's architecture contract in a coordinated wave. At a very different scale, emergency department crowding is emergent: it is not caused by any one patient or clinician but arises from the interaction of arrival patterns, inpatient bed availability, staffing and discharge timing across the hospital.",
+      "levels": [2, 3, 5, 7]
+    },
+    {
+      "id": "cx-feedback-loops",
+      "name": "Feedback loops",
+      "definition": "A feedback loop exists when the output of a process influences its own future input. Negative (balancing) feedback counteracts change and tends to stabilise a variable around a set point; positive (reinforcing) feedback amplifies change and tends to produce growth, collapse or switching between states. Delays within a loop can cause oscillation or overshoot.",
+      "healthcareExample": "Blood glucose regulation is a balancing loop: rising glucose stimulates insulin release from pancreatic beta cells, insulin promotes glucose uptake, and glucose falls. An organisational reinforcing loop occurs when staff shortages increase workload on remaining staff, higher workload contributes to burnout and departures, and departures deepen the shortage.",
+      "levels": [2, 3, 5, 6]
+    },
+    {
+      "id": "cx-nonlinear-dynamics",
+      "name": "Nonlinear dynamics",
+      "definition": "A system is nonlinear when its response is not proportional to its input, so that effects cannot simply be added together. Nonlinear systems can show thresholds, saturation, tipping points, multiple stable states and sensitivity to initial conditions; small changes may have negligible effect in one regime and very large effect in another.",
+      "healthcareExample": "Drug dose–response curves are typically sigmoidal: increasing a dose has little effect below a threshold and little additional effect once the target is saturated. In hospital operations, the queueing relationship between utilisation and waiting is nonlinear, so a unit running close to full capacity experiences sharply longer delays from a small rise in demand that would be absorbed easily at moderate occupancy.",
+      "levels": [1, 3, 5, 7]
+    },
+    {
+      "id": "cx-adaptation",
+      "name": "Adaptation",
+      "definition": "Adaptation is change in the structure or behaviour of a system's components in response to their environment, such that the system's future behaviour differs because of its past experience. In complex adaptive systems the components are agents that learn, evolve or adjust strategies, which means interventions alter the very system they act upon.",
+      "healthcareExample": "Bacterial populations exposed to an antibiotic adapt by selection of resistant variants, reducing the drug's future effectiveness. At the industry level, provider organisations adapt to a change in payment rules by altering documentation, coding, service lines and care pathways, sometimes in ways the rule's designers did not intend.",
+      "levels": [1, 2, 4, 5, 6]
+    },
+    {
+      "id": "cx-network-dependencies",
+      "name": "Network dependencies",
+      "definition": "A network dependency exists when the functioning of one component requires the functioning of others to which it is connected. The pattern of connections — which nodes are highly connected hubs, which links are bridges between otherwise separate groups, how much redundancy exists — strongly influences how robust the system is and how disturbances travel through it.",
+      "healthcareExample": "Inside a cell, a hub protein that interacts with many partners can affect several pathways when it is altered. In health IT, an interface engine that routes messages between the electronic health record, laboratory, pharmacy and imaging systems is a hub: when it stops, each connected system may be working but orders and results no longer move between them.",
+      "levels": [1, 2, 5, 6]
+    },
+    {
+      "id": "cx-cascading-failures",
+      "name": "Cascading failures",
+      "definition": "A cascading failure is a sequence in which the failure of one component shifts load or removes a required input from other components, causing some of them to fail in turn, so that an initially local problem spreads through the system. Cascades are favoured by tight coupling, little spare capacity and hidden common dependencies.",
+      "healthcareExample": "In severe sepsis, a dysregulated response to infection can impair circulation, reducing oxygen delivery and contributing to dysfunction of the kidneys, lungs and other organs in succession. In infrastructure, a regional electricity outage that outlasts backup arrangements can disable water pressure, communications and refrigeration, each of which hospitals also depend on.",
+      "levels": [3, 5, 6, 7]
+    },
+    {
+      "id": "cx-resource-constraints",
+      "name": "Resource constraints",
+      "definition": "A resource constraint is a limit on the supply of something a process consumes or occupies — capacity, material, energy, time, money or attention. Constraints determine maximum throughput, create competition and queues among users of the resource, and force allocation decisions; the most restrictive constraint (the bottleneck) governs the performance of the whole process.",
+      "healthcareExample": "Intensive care capacity is constrained jointly by beds, ventilators and, most often, trained nurses; adding beds without staff does not raise capacity. At the cellular level, tissue deprived of blood flow has too little oxygen to sustain energy production, which is the mechanism of injury in a myocardial infarction.",
+      "levels": [2, 3, 5, 6, 7]
+    },
+    {
+      "id": "cx-resilience",
+      "name": "Resilience",
+      "definition": "Resilience is the capacity of a system to anticipate, absorb, adapt to and recover from disturbance while continuing to perform its essential functions. It draws on redundancy (spare or duplicate components), diversity (different ways of achieving the same function), buffers (stock and slack capacity), modularity (limits on how far failure spreads) and the ability to reorganise.",
+      "healthcareExample": "Many organs have functional reserve, so a person can lose substantial kidney function before symptoms appear. A resilient hospital pairs engineered redundancy such as emergency power for critical areas with practised downtime procedures, mutual-aid agreements and safety stock of essential supplies, accepting some cost in day-to-day efficiency in exchange for continuity of care.",
+      "levels": [3, 4, 5, 6, 7]
+    },
+    {
+      "id": "cx-information-propagation",
+      "name": "Information propagation",
+      "definition": "Information propagation is the movement of signals through a system — who or what receives a signal, how quickly, with what fidelity and with what loss or distortion along the way. Because components act on the information they have, the speed, accuracy and completeness of propagation shape system behaviour as much as the underlying physical state does.",
+      "healthcareExample": "A hormone such as insulin carries information about nutrient state from the pancreas to tissues throughout the body. In care delivery, a laboratory result must travel from analyser to laboratory information system to electronic health record to the responsible clinician; if a critical value is delayed or delivered to the wrong recipient, treatment is delayed even though the measurement itself was correct.",
+      "levels": [2, 3, 4, 5, 6, 7]
+    },
+    {
+      "id": "cx-collective-behavior",
+      "name": "Collective behavior",
+      "definition": "Collective behaviour is a system-level pattern produced when many agents each follow local rules or respond to their neighbours without central coordination. Synchronisation, herding, norm formation and self-organisation are examples; the aggregate pattern can be orderly or disorderly and is frequently unintended by any participant.",
+      "healthcareExample": "During a suspected shortage, many pharmacies and hospitals independently ordering extra stock can together exhaust supply faster than underlying demand would, intensifying the shortage each was trying to avoid. In a population, individual decisions about vaccination combine to determine whether enough people are immune to limit transmission.",
+      "levels": [2, 4, 5, 6, 7]
+    },
+    {
+      "id": "cx-systemic-risk",
+      "name": "Systemic risk",
+      "definition": "Systemic risk is the risk that a disturbance impairs the functioning of a whole system rather than only the component where it begins. It arises from interdependence, concentration and common exposures, and it cannot be assessed by summing the risks of components evaluated separately, because the components are likely to fail together.",
+      "healthcareExample": "When many independent provider organisations rely on the same intermediary for a function such as claims routing or electronic prescribing, an outage at that intermediary can interrupt operations and cash flow across a large part of the sector simultaneously. Concentration of production of an essential medicine in a small number of plants creates a comparable common exposure in the supply chain.",
+      "levels": [5, 6, 7]
+    },
+    {
+      "id": "cx-interventions",
+      "name": "Interventions and leverage points",
+      "definition": "An intervention is a deliberate change made to a system to alter its behaviour. A leverage point is a place in a system's structure where a given amount of change produces a comparatively large effect. Systems thinking distinguishes adjusting parameters from changing information flows, rules, incentives or goals, which generally have deeper and more durable effects, and stresses that interventions in adaptive systems have side effects and delayed responses that must be monitored.",
+      "healthcareExample": "A targeted drug intervenes at a molecular leverage point by inhibiting a protein on which a disease process depends. At the industry level, changing the unit of payment from individual services to an episode of care alters incentives for every organisation involved, which can change behaviour more broadly than exhortation or small fee adjustments, though the actual effects depend on design and must be evaluated empirically.",
+      "levels": [1, 4, 5, 6, 7]
+    },
+    {
+      "id": "cx-cross-scale-interactions",
+      "name": "Cross-scale interactions",
+      "definition": "Cross-scale interactions are causal influences that pass between levels of organisation. Upward causation occurs when events at a small scale aggregate or amplify into large-scale effects; downward causation (or constraint) occurs when large-scale structures set the conditions under which smaller-scale processes operate. Fast, small-scale processes and slow, large-scale ones can also interact, so that a slow variable determines how the system responds to a fast shock.",
+      "healthcareExample": "A single nucleotide change in a pathogen's genome can alter transmissibility, which changes case numbers in a population, hospital occupancy and eventually public policy; in the downward direction, a national reimbursement decision determines whether a diagnostic test is offered, which determines whether a molecular abnormality in a given patient is ever detected and treated.",
+      "levels": [1, 2, 3, 4, 5, 6, 7]
+    }
+  ],
+  "caseStudies": [
+    {
+      "id": "cs-bcr-abl-imatinib",
+      "title": "From a chromosomal abnormality to a targeted therapy: BCR-ABL and imatinib",
+      "kind": "historical",
+      "summary": "The history of chronic myeloid leukaemia (CML) treatment is a well-documented example of a discovery at the molecular and cellular scales reshaping pharmaceutical research, clinical practice and laboratory monitoring over roughly four decades. Dates and findings below are limited to widely reported milestones; the account is simplified and educational.",
+      "steps": [
+        { "level": 2, "event": "In 1960 Peter Nowell and David Hungerford reported an abnormally small chromosome in the leukaemic cells of patients with CML, later named the Philadelphia chromosome — a consistent cellular marker associated with a specific cancer." },
+        { "level": 1, "event": "In 1973 Janet Rowley showed that the abnormality results from a translocation between chromosomes 9 and 22; work in the 1980s established that the rearrangement fuses the BCR and ABL1 genes, producing a BCR-ABL protein with persistently active tyrosine kinase function." },
+        { "level": 2, "event": "Laboratory studies showed that the BCR-ABL kinase drives the excessive proliferation of myeloid cells that characterises CML, identifying a single protein on which the disease process depends and therefore a rational drug target." },
+        { "level": 6, "event": "During the 1990s, industrial medicinal chemistry at Ciba-Geigy (subsequently part of Novartis), in collaboration with academic investigators including Brian Druker, produced the kinase inhibitor STI571, later named imatinib, selected for its activity against the ABL kinase." },
+        { "level": 4, "event": "Early clinical trials, with phase 1 results published in 2001, reported high rates of haematologic response in patients with chronic-phase CML in whom interferon-based treatment had failed, with generally manageable side effects." },
+        { "level": 7, "event": "The United States Food and Drug Administration approved imatinib for CML in 2001; the randomised IRIS trial, reported in 2003, found imatinib superior to interferon alfa plus low-dose cytarabine as initial therapy for chronic-phase disease." },
+        { "level": 1, "event": "Some patients developed resistance, frequently through mutations in the BCR-ABL kinase domain that reduce drug binding — an instance of adaptation under selective pressure — which motivated development of further BCR-ABL inhibitors such as dasatinib and nilotinib." },
+        { "level": 5, "event": "Clinical laboratories adopted quantitative molecular testing of BCR-ABL transcript levels to monitor treatment response, and care for many patients shifted toward long-term outpatient management with regular molecular monitoring." },
+        { "level": 6, "event": "Imatinib became a widely cited proof of principle for drugs designed against a specific molecular abnormality, encouraging pharmaceutical investment in kinase inhibitors and in pairing therapies with molecular diagnostics; most cancers, however, have proved less dependent on a single abnormality than CML." }
+      ],
+      "conceptIds": ["cx-cross-scale-interactions", "cx-interventions", "cx-adaptation", "cx-emergence"],
+      "domainIds": ["d01", "d02", "d04", "d05", "d09", "d06"],
+      "referenceIds": ["ref-sys-rowley-1973-translocation", "ref-sys-druker-2001-imatinib", "ref-sys-obrien-2003-iris", "ref-sys-nci-imatinib-story"]
+    },
+    {
+      "id": "cs-population-aging",
+      "title": "Population ageing increases hospital and caregiver demand",
+      "kind": "illustrative",
+      "summary": "An illustrative, generic trace of how a slow demographic shift at the societal scale travels downward to organisations, families and individual physiology, and then back upward as workforce and financing pressure. No specific country, facility or statistic is represented.",
+      "steps": [
+        { "level": 7, "event": "Over several decades, lower birth rates and longer life expectancy raise the proportion of older adults in a population, while the proportion of working-age adults available to provide and finance care falls." },
+        { "level": 3, "event": "Ageing is accompanied by gradual loss of organ reserve — for example in the kidneys, heart and musculoskeletal system — so that illnesses or injuries that a younger body would compensate for more often lead to decompensation." },
+        { "level": 4, "event": "More individuals live with several chronic conditions and multiple medicines at once, and with functional limitations that require help with daily activities; care needs become continuous rather than episodic." },
+        { "level": 4, "event": "Family members and other informal caregivers absorb much of the additional need, often reducing paid work and experiencing strain themselves, which can in turn affect their own health." },
+        { "level": 5, "event": "Hospitals see more admissions of frail patients with longer stays, and discharges are delayed when home support or long-term care places are unavailable, so occupied beds back up into emergency departments." },
+        { "level": 6, "event": "Demand rises for home health, long-term care, remote monitoring and geriatric-trained staff; where workforce supply does not keep pace, organisations compete for the same limited pool of nurses and care workers." },
+        { "level": 7, "event": "Public programmes and insurers face higher expenditure supported by a relatively smaller contributor base, prompting policy debate on financing, workforce training, immigration, prevention and support for caregivers." }
+      ],
+      "conceptIds": ["cx-cross-scale-interactions", "cx-resource-constraints", "cx-feedback-loops", "cx-resilience", "cx-emergence"],
+      "domainIds": ["d28", "d21", "d27", "d13", "d24", "d26"],
+      "referenceIds": ["ref-sys-who-ageing-and-health"]
+    },
+    {
+      "id": "cs-drug-shortage",
+      "title": "A pharmaceutical shortage disrupts clinical care",
+      "kind": "illustrative",
+      "summary": "An illustrative scenario in which a manufacturing problem for a generic sterile injectable medicine propagates through the supply chain to hospital pharmacies and bedside care. The medicine, manufacturer and hospital are deliberately unnamed and generic.",
+      "steps": [
+        { "level": 6, "event": "A manufacturing plant that supplies a large share of a low-margin generic sterile injectable suspends production to resolve a quality problem; few other manufacturers make the product and they have little spare capacity." },
+        { "level": 6, "event": "Wholesalers begin allocating remaining inventory among customers; lean stock levels across the chain mean the buffer is measured in weeks rather than months." },
+        { "level": 5, "event": "Hearing of the shortage, many hospital pharmacies place larger orders at the same time, which depletes distributor stock faster and deepens the shortfall — collective behaviour amplifying the original disturbance." },
+        { "level": 5, "event": "A hospital's pharmacy and therapeutics committee restricts use of the medicine to the highest-priority indications and approves substitute medicines, different concentrations or alternative suppliers." },
+        { "level": 5, "event": "Order sets, smart infusion pump drug libraries, barcode records and automated dispensing cabinet settings must all be updated for the substitutes; each change made under time pressure is an opportunity for error." },
+        { "level": 4, "event": "Individual patients receive an alternative that may be less familiar to staff, less well tolerated or less studied for their situation, and some non-urgent procedures or treatments are postponed." },
+        { "level": 3, "event": "Where a substitute has different pharmacological properties, organ-level effects and monitoring needs differ, so clinicians adjust dosing and observation to maintain the intended physiological effect." },
+        { "level": 7, "event": "Clinicians and professional bodies report the shortage; regulators publish shortage information and may work with manufacturers on mitigation, and policy discussion turns to supply-chain transparency and manufacturing redundancy." }
+      ],
+      "conceptIds": ["cx-cascading-failures", "cx-network-dependencies", "cx-collective-behavior", "cx-resource-constraints", "cx-systemic-risk", "cx-resilience"],
+      "domainIds": ["d22", "d25", "d11", "d07", "d30"],
+      "referenceIds": ["ref-sys-fda-drug-shortages"]
+    },
+    {
+      "id": "cs-infrastructure-outage",
+      "title": "An electricity outage affects medical equipment",
+      "kind": "illustrative",
+      "summary": "An illustrative scenario following a prolonged regional power outage down to the bedside and into patients' homes, highlighting the continuity measures that limit harm. It describes generic resilience concepts only and no real facility or vulnerability.",
+      "steps": [
+        { "level": 7, "event": "A severe storm damages regional electricity transmission, and the utility estimates that restoration will take longer than a day for a wide area that includes hospitals, clinics, pharmacies and many homes." },
+        { "level": 5, "event": "A generic hospital's emergency power system starts and supplies circuits designated for life safety and critical care; functions not on emergency circuits, including some imaging, air conditioning and elevators, are reduced or unavailable." },
+        { "level": 5, "event": "The hospital activates its incident command structure, postpones elective procedures, moves to downtime documentation where systems are affected, and monitors generator fuel, which now depends on road transport for resupply." },
+        { "level": 3, "event": "Battery-backed devices such as ventilators, infusion pumps and patient monitors continue to support organ function, but battery duration is finite, so staff prioritise powered outlets and keep manual alternatives at hand." },
+        { "level": 4, "event": "People in the community who rely on home oxygen concentrators, powered mobility or home dialysis, or who store temperature-sensitive medicines such as insulin, lose their normal arrangements and some come to the hospital for help." },
+        { "level": 5, "event": "The emergency department therefore receives additional patients whose need is electricity rather than acute illness, at the same time as its own capacity is reduced — demand and supply shift in opposite directions." },
+        { "level": 6, "event": "Community pharmacies, dialysis clinics and distributors in the area are also affected, refrigerated stock is at risk, and electronic prescribing and claims transactions are interrupted where local connectivity is lost." },
+        { "level": 7, "event": "Emergency management authorities prioritise restoration and fuel for health facilities, open shelters with power for medically dependent residents, and the event later informs updated preparedness planning." }
+      ],
+      "conceptIds": ["cx-cascading-failures", "cx-network-dependencies", "cx-resilience", "cx-resource-constraints", "cx-cross-scale-interactions"],
+      "domainIds": ["d29", "d11", "d14", "d21", "d22", "d28"],
+      "referenceIds": ["ref-sys-cisa-hph-sector", "ref-sys-aspr-tracie", "ref-sys-fema-community-lifelines"]
+    },
+    {
+      "id": "cs-outbreak-surge",
+      "title": "A disease outbreak increases hospital capacity requirements",
+      "kind": "illustrative",
+      "summary": "An illustrative trace of a generic respiratory virus outbreak from molecular change in a pathogen to surge demand on hospitals and the resulting feedback through public health policy. It is a schematic composite and does not describe a specific real outbreak.",
+      "steps": [
+        { "level": 1, "event": "Mutations in a respiratory virus alter a surface protein so that the virus binds human airway cells more effectively or partly evades existing immunity." },
+        { "level": 2, "event": "Within an infected person the virus replicates in airway cells; the immune response controls infection in most people but in some produces damaging inflammation." },
+        { "level": 3, "event": "In severe cases inflammation in the lungs impairs gas exchange, blood oxygen falls, and the person needs supplemental oxygen or mechanical ventilation." },
+        { "level": 4, "event": "Infected individuals transmit the virus to contacts before or while symptomatic; each person's contacts, behaviour and susceptibility determine how many others are infected." },
+        { "level": 7, "event": "While most of the population is susceptible, case numbers grow approximately exponentially, so the number of people needing hospital care doubles at regular intervals." },
+        { "level": 5, "event": "Hospitals convert wards, postpone elective care and redeploy staff; intensive care is limited by trained staff as much as by beds or ventilators, and staff infections reduce the workforce when it is most needed." },
+        { "level": 6, "event": "Simultaneous demand from many hospitals strains supplies of protective equipment, tests, oxygen and certain medicines, while deferred routine care creates a backlog and reduces revenue for providers." },
+        { "level": 7, "event": "Surveillance data on cases and hospital occupancy inform public health measures and vaccination campaigns that reduce transmission, a balancing feedback loop whose effect appears only after a delay." }
+      ],
+      "conceptIds": ["cx-nonlinear-dynamics", "cx-feedback-loops", "cx-resource-constraints", "cx-cross-scale-interactions", "cx-collective-behavior", "cx-information-propagation"],
+      "domainIds": ["d26", "d21", "d14", "d22", "d06"],
+      "referenceIds": []
+    },
+    {
+      "id": "cs-interoperability-failure",
+      "title": "A clinical data interoperability failure delays care",
+      "kind": "illustrative",
+      "summary": "An illustrative, synthetic scenario in which information that exists in one organisation's system does not reach another in usable form, showing how a failure of information propagation at the organisational and industry scales reaches an individual patient. All parties are generic.",
+      "steps": [
+        { "level": 4, "event": "A synthetic patient with chronic kidney disease and a documented drug allergy is seen at an outpatient clinic, where recent laboratory results and an updated medication list are recorded in the clinic's electronic health record." },
+        { "level": 5, "event": "Days later the patient arrives at the emergency department of an unaffiliated hospital; a query to the regional health information exchange returns no match because the patient's name and address are recorded differently in the two systems." },
+        { "level": 6, "event": "Even where records are found, the clinic's system sends some results with local codes rather than standard terminology, so the receiving system files them as unstructured text that does not populate the results view or trigger decision support." },
+        { "level": 5, "event": "Without the outside record, the emergency team repeats laboratory tests and reconstructs the medication list by interview, adding hours before a contrast-enhanced imaging decision can be made." },
+        { "level": 4, "event": "The allergy is caught only because the patient mentions it; the patient experiences a longer stay, duplicate blood draws and avoidable anxiety, and definitive treatment starts later than it could have." },
+        { "level": 3, "event": "During the delay the patient's condition is managed supportively; for time-sensitive conditions, such delays can allow organ dysfunction to progress before targeted treatment begins." },
+        { "level": 6, "event": "Duplicate testing adds cost for the payer and patient, and the event illustrates why identity matching, standard terminologies and exchange standards such as HL7 FHIR are industry-level coordination problems." },
+        { "level": 7, "event": "Accumulated experiences of this kind motivate regulators to adopt interoperability and information-sharing requirements, which in turn change vendor products and organisational practice over several years." }
+      ],
+      "conceptIds": ["cx-information-propagation", "cx-network-dependencies", "cx-cross-scale-interactions", "cx-interventions"],
+      "domainIds": ["d17", "d16", "d18", "d19", "d14", "d07"],
+      "referenceIds": ["ref-sys-astp-onc-interoperability", "ref-sys-hl7-fhir"]
+    },
+    {
+      "id": "cs-antimicrobial-resistance",
+      "title": "Antimicrobial resistance: selection in microbes, consequences for societies",
+      "kind": "illustrative",
+      "summary": "An illustrative trace of the generally accepted mechanism by which antimicrobial use selects for resistant organisms and how the consequences accumulate across scales. It is a schematic account of a real, well-documented phenomenon and does not describe a particular organism, outbreak or institution.",
+      "steps": [
+        { "level": 1, "event": "Within a bacterial population, random mutation or acquisition of genes from other bacteria gives some cells a mechanism that inactivates an antibiotic, alters its target or pumps it out of the cell." },
+        { "level": 2, "event": "When the antibiotic is present, susceptible cells are killed or inhibited while resistant cells survive and multiply, so the resistant fraction of the population increases." },
+        { "level": 4, "event": "A patient infected with the resistant strain does not improve on standard first-line treatment, requiring a change to an alternative agent that may be more toxic, more costly or available only intravenously." },
+        { "level": 5, "event": "Resistant organisms spread between patients in healthcare settings through contact and shared environments, prompting isolation precautions, screening and antimicrobial stewardship programmes that consume staff time and beds." },
+        { "level": 6, "event": "Development of new antibiotics is commercially unattractive relative to other medicines because new agents are deliberately held in reserve and used briefly, so the supply of novel classes is limited." },
+        { "level": 7, "event": "Across a society, the total volume of antimicrobial use in human medicine and agriculture sets the overall selective pressure; resistant organisms also move between regions with travel and trade." },
+        { "level": 7, "event": "Public health agencies respond with surveillance, stewardship guidance and infection-prevention policy — interventions aimed at reducing selective pressure and transmission rather than at any single infection." }
+      ],
+      "conceptIds": ["cx-adaptation", "cx-collective-behavior", "cx-cross-scale-interactions", "cx-feedback-loops", "cx-interventions", "cx-systemic-risk"],
+      "domainIds": ["d26", "d06", "d25", "d07", "d01"],
+      "referenceIds": ["ref-sys-who-antimicrobial-resistance", "ref-sys-cdc-antimicrobial-resistance"]
+    },
+    {
+      "id": "cs-payment-model-change",
+      "title": "A payment model change propagates downward to the bedside",
+      "kind": "illustrative",
+      "summary": "An illustrative scenario of downward causation: a change in how care is paid for at the societal and industry scales alters organisational behaviour and, through it, what happens to individual patients. The payer, programme and hospital are generic, and no outcome claims are made about any real payment programme.",
+      "steps": [
+        { "level": 7, "event": "A public insurance programme decides to pay for a common surgical procedure with a single bundled amount covering the operation and a defined period of recovery, instead of paying separately for each service." },
+        { "level": 6, "event": "Contracts between the payer, hospitals and post-acute providers are revised; financial risk for complications and readmissions during the episode shifts toward the organisations delivering care." },
+        { "level": 5, "event": "A generic hospital responds by standardising its care pathway, coordinating discharge planning earlier and selecting post-acute partners according to measured outcomes rather than proximity alone." },
+        { "level": 5, "event": "The hospital invests in data systems that follow patients across settings, because it now needs information on what happens after discharge that it was previously not paid to collect." },
+        { "level": 4, "event": "An individual patient receives preoperative education, an earlier mobilisation plan and follow-up calls after discharge, and is more likely to recover at home with support than in an inpatient facility." },
+        { "level": 3, "event": "Earlier mobilisation and closer follow-up are intended to reduce complications such as loss of function and blood clots, although whether they do so for a given population must be measured rather than assumed." },
+        { "level": 6, "event": "Organisations may also adapt in unintended ways, for example by avoiding higher-risk patients, so payers add risk adjustment and quality measures — the rule-makers and the regulated adapt to each other." }
+      ],
+      "conceptIds": ["cx-interventions", "cx-adaptation", "cx-feedback-loops", "cx-cross-scale-interactions", "cx-information-propagation"],
+      "domainIds": ["d23", "d24", "d21", "d18", "d30"],
+      "referenceIds": ["ref-sys-meadows-leverage-points", "ref-sys-plsek-2001-complexity"]
+    }
+  ]
+}

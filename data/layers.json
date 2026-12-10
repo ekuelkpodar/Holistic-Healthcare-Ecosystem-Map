@@ -1,0 +1,50 @@
+[
+  {
+    "id": "layer-1",
+    "slug": "life-sciences",
+    "number": 1,
+    "roman": "I",
+    "name": "Biology, biotechnology and life sciences",
+    "color": "purple"
+  },
+  {
+    "id": "layer-2",
+    "slug": "clinical-delivery",
+    "number": 2,
+    "roman": "II",
+    "name": "Clinical intelligence and healthcare delivery",
+    "color": "green"
+  },
+  {
+    "id": "layer-3",
+    "slug": "medical-devices",
+    "number": 3,
+    "roman": "III",
+    "name": "Medical devices, robotics and physical technology",
+    "color": "cyan"
+  },
+  {
+    "id": "layer-4",
+    "slug": "digital-infrastructure",
+    "number": 4,
+    "roman": "IV",
+    "name": "Healthcare information technology and data infrastructure",
+    "color": "blue"
+  },
+  {
+    "id": "layer-5",
+    "slug": "operations-economics",
+    "number": 5,
+    "roman": "V",
+    "name": "Healthcare operations, economics and transactions",
+    "color": "amber"
+  },
+  {
+    "id": "layer-6",
+    "slug": "governance-resilience",
+    "number": 6,
+    "roman": "VI",
+    "name": "Population health, governance and resilience",
+    "color": "rose"
+  }
+]

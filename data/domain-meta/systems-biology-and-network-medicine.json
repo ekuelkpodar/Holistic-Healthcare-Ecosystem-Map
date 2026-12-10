@@ -1,0 +1,125 @@
+{
+  "id": "d04",
+  "summary": "Systems biology and network medicine model living systems as interacting networks and dynamic processes, locating diseases in neighbourhoods of the molecular interactome and simulating feedback-driven behaviour, while distinguishing statistical association from experimentally established causal mechanism.",
+  "relatedDomainIds": ["d01", "d02", "d03", "d05", "d15", "d19", "d26"],
+  "technologyIds": [
+    "tech-network-science",
+    "tech-systems-biology",
+    "tech-graph-neural-networks",
+    "tech-knowledge-graphs",
+    "tech-causal-inference",
+    "tech-bioinformatics",
+    "tech-scientific-machine-learning",
+    "tech-bayesian-modeling",
+    "tech-system-dynamics",
+    "tech-agent-based-modeling"
+  ],
+  "stakeholderIds": [
+    "stk-academic-research-institutions",
+    "stk-nih",
+    "stk-pharmaceutical-manufacturers",
+    "stk-biotechnology-companies",
+    "stk-drug-discovery-laboratories",
+    "stk-fda"
+  ],
+  "companyIds": ["co-recursion", "co-insilico-medicine", "co-gsk"],
+  "standardIds": ["std-rdf", "std-owl", "std-sparql"],
+  "datasetIds": [
+    "ds-string",
+    "ds-reactome",
+    "ds-open-targets",
+    "ds-uniprot",
+    "ds-gene-ontology",
+    "ds-human-protein-atlas",
+    "ds-mondo",
+    "ds-hpo",
+    "ds-geo"
+  ],
+  "regulationIds": ["reg-fda-medical-device-oversight", "reg-fda-clinical-trial-requirements"],
+  "workflowIds": ["wf-drug-discovery-lifecycle", "wf-clinical-trial-lifecycle"],
+  "keyTakeaways": [
+    "Disease-associated gene products tend to cluster in connected neighbourhoods of the interactome called disease modules, which is the organising hypothesis of network medicine.",
+    "Network propagation spreads evidence from known disease genes across a network to prioritise candidates, but its scores are hypotheses that must be tested against null models and then experimentally.",
+    "Feedback loops and network motifs produce emergent behaviours such as homeostasis, oscillation and bistable switching that cannot be predicted from single components.",
+    "A statistical association, a physical interaction, a genetic causal estimate, an experimental perturbation and a randomized trial are different grades of evidence and should never be conflated.",
+    "Interactome maps are incomplete, biased toward well-studied proteins and largely context-agnostic, which limits every downstream analysis.",
+    "Dynamic models are exchanged in community formats such as SBML and need explicit credibility assessment before they can support regulatory or clinical decisions."
+  ],
+  "keyTerms": [
+    {
+      "term": "Interactome",
+      "definition": "The complete set of molecular interactions in a cell or organism, usually represented as a graph whose nodes are molecules such as proteins and whose edges are physical or functional interactions."
+    },
+    {
+      "term": "Disease module",
+      "definition": "A connected neighbourhood of the interactome in which the gene products implicated in a particular disease are concentrated, hypothesised to correspond to the disrupted cellular function."
+    },
+    {
+      "term": "Network propagation",
+      "definition": "A family of algorithms, including random walk with restart and heat diffusion, that spread scores from seed nodes through a network so that nodes well connected to the seeds receive high scores."
+    },
+    {
+      "term": "Feedback loop",
+      "definition": "A circuit in which the output of a process influences its own production; negative feedback stabilises a quantity whereas positive feedback amplifies change and can create switch-like behaviour."
+    },
+    {
+      "term": "Emergence",
+      "definition": "The appearance of system-level properties, such as oscillation or robustness, that arise from interactions among components and are not properties of any single component."
+    },
+    {
+      "term": "Bistability",
+      "definition": "The property of a dynamic system having two stable steady states under the same conditions, so that a transient stimulus can flip it durably from one state to the other."
+    },
+    {
+      "term": "Causal mechanism",
+      "definition": "A relationship in which intervening on one component has been shown experimentally to change another, as opposed to a statistical association in which the two merely co-vary in observed data."
+    },
+    {
+      "term": "Network motif",
+      "definition": "A small wiring pattern, such as a feed-forward loop, that occurs in a biological network significantly more often than in comparable randomised networks and performs a characteristic dynamic function."
+    }
+  ],
+  "knowledgeChecks": [
+    {
+      "question": "A gene receives a high score from network propagation seeded with known disease genes. What does this establish?",
+      "options": [
+        "The gene causes the disease",
+        "The gene is a prioritised hypothesis that needs null-model testing and experimental validation",
+        "The gene physically binds every seed gene",
+        "The gene is a validated drug target"
+      ],
+      "answerIndex": 1,
+      "explanation": "Propagation scores reflect network proximity to seeds and are influenced by hub bias; they generate hypotheses, and only perturbation experiments or trials establish causal mechanism."
+    },
+    {
+      "question": "Which circuit feature is most associated with switch-like, bistable cell decisions?",
+      "options": ["Negative feedback", "Positive feedback", "Random edges", "High node degree alone"],
+      "answerIndex": 1,
+      "explanation": "Positive feedback amplifies change and, with sufficient nonlinearity, creates two stable states; negative feedback tends instead to stabilise or produce oscillations."
+    },
+    {
+      "question": "Why are degree-preserving randomised networks used when evaluating a putative disease module?",
+      "options": [
+        "To increase the number of interactions",
+        "To control for the tendency of well-studied hub proteins to appear connected to almost any gene set",
+        "To convert an undirected network into a directed one",
+        "To estimate kinetic parameters"
+      ],
+      "answerIndex": 1,
+      "explanation": "Hubs and study bias inflate apparent connectivity, so significance must be judged against random gene sets or networks with the same degree distribution."
+    },
+    {
+      "question": "Which of the following provides the strongest evidence that a protein mechanistically contributes to a cellular phenotype?",
+      "options": [
+        "Its expression correlates with the phenotype across samples",
+        "It lies close to disease genes in the interactome",
+        "Selectively knocking it out changes the phenotype in a controlled experiment",
+        "It is frequently mentioned alongside the disease in the literature"
+      ],
+      "answerIndex": 2,
+      "explanation": "A controlled perturbation tests what happens when the component is changed, which is the defining feature of causal, rather than associational, evidence."
+    }
+  ],
+  "reviewStatus": "ai-drafted-unreviewed",
+  "lastReviewedAt": null
+}

@@ -1,0 +1,145 @@
+{
+  "id": "d13",
+  "summary": "Wearables and remote monitoring cover body-worn and implanted sensors, the wireless links and signal-processing pipelines that turn their noisy measurements into trustworthy physiological data, the alert logic built on that data, and the clinical programmes that review and act on it outside the hospital.",
+  "relatedDomainIds": ["d11", "d10", "d14", "d09", "d15", "d27", "d28", "d17", "d29"],
+  "technologyIds": [
+    "tech-medical-signal-processing",
+    "tech-time-series-forecasting",
+    "tech-anomaly-detection",
+    "tech-edge-ai",
+    "tech-machine-learning",
+    "tech-deep-learning",
+    "tech-federated-learning"
+  ],
+  "stakeholderIds": [
+    "stk-patients-and-caregivers",
+    "stk-physicians",
+    "stk-nurses",
+    "stk-medical-device-manufacturers",
+    "stk-digital-health-companies",
+    "stk-home-health-agencies",
+    "stk-primary-care-clinics",
+    "stk-government-insurance-programs",
+    "stk-fda"
+  ],
+  "companyIds": [
+    "co-dexcom",
+    "co-abbott",
+    "co-medtronic",
+    "co-tandem-diabetes-care",
+    "co-insulet",
+    "co-irhythm-technologies",
+    "co-alivecor",
+    "co-masimo",
+    "co-biointellisense",
+    "co-resmed",
+    "co-apple",
+    "co-oura",
+    "co-whoop",
+    "co-withings"
+  ],
+  "standardIds": ["std-hl7-fhir", "std-loinc", "std-hl7-v2", "std-smart-on-fhir"],
+  "datasetIds": ["ds-physionet", "ds-fda-ai-device-list", "ds-fda-device-databases", "ds-openfda"],
+  "regulationIds": [
+    "reg-fda-medical-device-oversight",
+    "reg-samd",
+    "reg-fda-pccp",
+    "reg-fda-device-cybersecurity",
+    "reg-eu-mdr",
+    "reg-iec-60601",
+    "reg-iec-62366-1",
+    "reg-hipaa-privacy-rule",
+    "reg-gdpr"
+  ],
+  "workflowIds": ["wf-patient-care-journey", "wf-medical-device-lifecycle", "wf-healthcare-data-exchange"],
+  "keyTakeaways": [
+    "Every remote monitoring system is a pipeline of sensing, on-device processing, wireless communication, analytics and human or automated response; a weakness at any stage limits the whole.",
+    "Wearable signals are collected in uncontrolled conditions, so artefact rejection and signal-quality assessment matter as much as the headline algorithm.",
+    "Device accuracy is always defined against a reference method and can differ across activities, physiological states and patient groups, including by skin pigmentation for optical sensors.",
+    "Because serious events are rare among monitored people, even specific detectors generate many false alerts; alert design is a trade-off between missed events and alarm burden.",
+    "Regulatory status follows intended use: a cleared or authorised medical function is distinct from a general wellness estimate, and authorisation for one use does not validate another.",
+    "Earlier detection improves outcomes only when a programme defines who reviews the data, how quickly, and what they can do in response."
+  ],
+  "keyTerms": [
+    {
+      "term": "Remote patient monitoring (RPM)",
+      "definition": "A care model in which physiological data collected by devices outside a clinical facility are transmitted to a care team that reviews them and adjusts treatment or escalates care."
+    },
+    {
+      "term": "Photoplethysmography (PPG)",
+      "definition": "An optical technique that shines light into tissue and measures changes in absorbed or reflected light caused by pulsing blood volume, used to estimate pulse rate, rhythm irregularity and oxygen saturation."
+    },
+    {
+      "term": "Motion artefact",
+      "definition": "Distortion of a physiological signal caused by movement of the sensor relative to the body or by movement of tissue itself, and the main source of error in wearable measurements."
+    },
+    {
+      "term": "Signal-quality index",
+      "definition": "A computed score indicating whether a segment of a physiological signal is clean enough to analyse, used to suppress measurements and alerts derived from unreliable data."
+    },
+    {
+      "term": "Bland–Altman analysis",
+      "definition": "A method for comparing two measurement techniques by plotting their differences against their means to show systematic bias and the limits within which most differences fall."
+    },
+    {
+      "term": "Bluetooth Low Energy (BLE)",
+      "definition": "A short-range, low-power radio protocol in the 2.4 GHz band that most wearables use to send data to a smartphone or home hub."
+    },
+    {
+      "term": "General wellness product",
+      "definition": "A low-risk product intended only to support a healthy lifestyle rather than to diagnose or treat disease, which US FDA policy does not actively regulate as a medical device."
+    },
+    {
+      "term": "Digital biomarker",
+      "definition": "A physiological or behavioural measure derived from digital sensor data, such as step count or heart-rate variability, that is used as an indicator of health status or treatment response."
+    }
+  ],
+  "knowledgeChecks": [
+    {
+      "question": "Why can a fall or arrhythmia detector with high specificity still produce mostly false alerts in routine use?",
+      "options": [
+        "Because wearable batteries degrade over time",
+        "Because the events are rare in the monitored population, so false positives outnumber true positives",
+        "Because Bluetooth transmission corrupts most alerts",
+        "Because specificity measures how many true events are caught"
+      ],
+      "answerIndex": 1,
+      "explanation": "Positive predictive value depends on prevalence. When true events are rare, even a small false-positive rate applied to a very large number of event-free hours or people produces more false alerts than true ones."
+    },
+    {
+      "question": "Which statement best describes how a wearable's regulatory status is determined?",
+      "options": [
+        "By the type of sensor it contains",
+        "By whether it connects to a smartphone",
+        "By the intended use claimed by the manufacturer, such as diagnosing or monitoring disease versus general wellness",
+        "By the price of the device"
+      ],
+      "answerIndex": 2,
+      "explanation": "Regulators classify products by intended use. The same optical sensor may be part of an unregulated wellness feature or of an authorised medical function, depending on the claims made for it."
+    },
+    {
+      "question": "What is the primary purpose of a signal-quality index in a wearable pipeline?",
+      "options": [
+        "To compress data for storage",
+        "To encrypt the signal before transmission",
+        "To identify segments too noisy to analyse so that unreliable measurements and alerts are suppressed",
+        "To increase the sampling rate"
+      ],
+      "answerIndex": 2,
+      "explanation": "Signal-quality indices gate downstream analysis. Declining to report a value from a corrupted segment is safer than reporting a wrong value or raising a false alarm."
+    },
+    {
+      "question": "A remote monitoring programme detects weight gain in heart-failure patients earlier but shows no reduction in admissions. Which explanation is most consistent with what is known about monitoring programmes?",
+      "options": [
+        "Earlier detection has no possible clinical value",
+        "The benefit of monitoring depends on a timely, effective response pathway, which may be missing",
+        "Weight cannot be measured at home",
+        "Regulators prohibit acting on home measurements"
+      ],
+      "answerIndex": 1,
+      "explanation": "Monitoring is a diagnostic step, not a treatment. Outcomes improve only when detection is linked to review and action, such as protocol-driven medication adjustment."
+    }
+  ],
+  "reviewStatus": "ai-drafted-unreviewed",
+  "lastReviewedAt": null
+}

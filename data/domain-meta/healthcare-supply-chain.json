@@ -1,0 +1,126 @@
+{
+  "id": "d22",
+  "summary": "The healthcare supply chain is the network of manufacturers, distributors, purchasing organizations and hospital logistics teams that moves drugs, devices, consumables and laboratory materials to the point of care. This domain explains how that network is structured, why it is prone to shortages, and how forecasting, inventory science, traceability standards and supplier analytics are used to make it more resilient.",
+  "relatedDomainIds": ["d25", "d21", "d11", "d12", "d26", "d29", "d23", "d18", "d15", "d30"],
+  "technologyIds": [
+    "tech-time-series-forecasting",
+    "tech-operations-research",
+    "tech-optimization-algorithms",
+    "tech-anomaly-detection",
+    "tech-machine-learning",
+    "tech-knowledge-graphs",
+    "tech-network-science",
+    "tech-system-dynamics",
+    "tech-agent-based-modeling",
+    "tech-digital-twins",
+    "tech-robotics",
+    "tech-edge-ai",
+    "tech-uncertainty-quantification",
+    "tech-natural-language-processing"
+  ],
+  "stakeholderIds": [
+    "stk-pharmaceutical-manufacturers",
+    "stk-contract-development-and-manufacturing-organizations",
+    "stk-medical-device-manufacturers",
+    "stk-pharmaceutical-wholesalers-and-distributors",
+    "stk-group-purchasing-organizations",
+    "stk-hospitals",
+    "stk-retail-and-specialty-pharmacies",
+    "stk-pharmacists",
+    "stk-nurses",
+    "stk-diagnostic-laboratories",
+    "stk-fda",
+    "stk-hhs"
+  ],
+  "companyIds": [
+    "co-mckesson",
+    "co-cardinal-health",
+    "co-cencora",
+    "co-owens-and-minor",
+    "co-medline",
+    "co-premier-inc",
+    "co-vizient",
+    "co-ghx",
+    "co-omnicell",
+    "co-swisslog-healthcare",
+    "co-bd",
+    "co-baxter-international"
+  ],
+  "standardIds": ["std-hl7-fhir", "std-rxnorm", "std-hcpcs"],
+  "datasetIds": ["ds-openfda", "ds-fda-drug-databases", "ds-fda-device-databases", "ds-dailymed", "ds-cms-open-data"],
+  "regulationIds": [
+    "reg-fda-medical-device-oversight",
+    "reg-fda-qmsr",
+    "reg-fda-device-cybersecurity",
+    "reg-iso-13485",
+    "reg-eu-mdr",
+    "reg-nist-csf"
+  ],
+  "workflowIds": ["wf-healthcare-supply-chain", "wf-medical-device-lifecycle", "wf-electronic-prescription-lifecycle"],
+  "keyTakeaways": [
+    "Healthcare supply chains are multi-tier networks: a hospital sees its distributor, but the fragility often sits two or three tiers upstream in active-ingredient plants, component makers and sterilization facilities.",
+    "Shortages of older generic sterile injectables are driven largely by economics: low margins discourage redundant capacity and quality investment, so a single plant problem can remove much of the supply.",
+    "Inventory policy is a quantified trade-off between holding cost and stock-out risk; safety stock grows with demand variability and with the square root of lead time, so long, uncertain lead times are expensive.",
+    "Traceability identifiers (NDC, GTIN, serialized product identifiers under the US DSCSA, and UDI for devices) are what make recalls, verification and automated replenishment possible.",
+    "Lean, just-in-time practices lower cost in normal times but remove buffers; resilience comes from visibility, diversification, buffers and substitution plans, each of which has a cost someone must bear.",
+    "Forecasting and supplier-risk models are decision aids: they cannot predict rare shocks, and their value depends on clean item masters and shared data that many organizations lack."
+  ],
+  "keyTerms": [
+    { "term": "Group purchasing organization (GPO)", "definition": "An entity that aggregates the purchasing volume of many hospitals and other providers to negotiate contracts with manufacturers and distributors; members buy on those contracts rather than from the GPO itself." },
+    { "term": "Periodic automatic replenishment (PAR) level", "definition": "The target quantity of an item kept at a storage location such as a nursing-unit supply room; stock is counted on a schedule and topped back up to this level." },
+    { "term": "Safety stock", "definition": "Inventory held beyond expected demand during the replenishment lead time, sized to absorb variability in demand and supply so that a chosen service level is met." },
+    { "term": "Bullwhip effect", "definition": "The amplification of order variability as one moves upstream in a supply chain, caused by forecast updating, order batching, price fluctuation and shortage gaming." },
+    { "term": "Drug Supply Chain Security Act (DSCSA)", "definition": "A 2013 US federal law that phases in unit-level serialization, verification and electronic, interoperable tracing of prescription drug packages among manufacturers, wholesalers and dispensers." },
+    { "term": "Unique device identifier (UDI)", "definition": "A code on a medical device label consisting of a device identifier for the model and a production identifier such as lot, serial number or expiry date, used for tracing and recalls." },
+    { "term": "Item master", "definition": "The reference file in a hospital's enterprise resource planning system that lists every purchasable product with its identifiers, units of measure, supplier and contract price." },
+    { "term": "Active pharmaceutical ingredient (API)", "definition": "The biologically active substance in a medicine, often manufactured at a different site and by a different company from the finished dosage form, creating an upstream dependency." }
+  ],
+  "knowledgeChecks": [
+    {
+      "question": "Why does safety stock rise when a supplier's lead time becomes longer and less predictable?",
+      "options": [
+        "Because distributors charge more for slow deliveries",
+        "Because more demand uncertainty accumulates over the longer exposure period before the next delivery can arrive",
+        "Because regulators require larger stockpiles for slow suppliers",
+        "Because longer lead times reduce average demand"
+      ],
+      "answerIndex": 1,
+      "explanation": "Safety stock covers uncertainty during the replenishment lead time. With independent daily demand, the standard deviation of lead-time demand grows with the square root of lead time, and lead-time variability adds further uncertainty."
+    },
+    {
+      "question": "Which statement best describes the role of a group purchasing organization?",
+      "options": [
+        "It manufactures generic drugs for its member hospitals",
+        "It physically warehouses and delivers products to hospitals",
+        "It negotiates contracts on behalf of many providers, who then purchase through distributors or directly on those terms",
+        "It inspects manufacturing plants on behalf of the FDA"
+      ],
+      "answerIndex": 2,
+      "explanation": "GPOs aggregate purchasing volume to negotiate pricing and terms. Physical distribution is handled by wholesalers and distributors; plant inspection is a regulatory function."
+    },
+    {
+      "question": "According to FDA's 2019 analysis, what is a principal root cause of persistent US drug shortages?",
+      "options": [
+        "Excessive profitability of generic injectables",
+        "A lack of economic incentives to produce less profitable drugs and to invest in mature quality management",
+        "Hospitals ordering too far in advance",
+        "The absence of any product identifiers on drug packages"
+      ],
+      "answerIndex": 1,
+      "explanation": "The FDA Drug Shortages Task Force report identified weak incentives to produce low-margin drugs, a market that does not reward quality maturity, and logistical and regulatory hurdles to recovery after disruptions."
+    },
+    {
+      "question": "What does the production identifier portion of a UDI convey?",
+      "options": [
+        "The reimbursement code for the device",
+        "The specific model and labeler only",
+        "Variable data such as lot or batch, serial number and expiration date",
+        "The hospital department that owns the device"
+      ],
+      "answerIndex": 2,
+      "explanation": "A UDI combines a fixed device identifier (labeler and model/version) with a production identifier carrying lot, serial, manufacture and expiry information, which is what allows a recall to be targeted."
+    }
+  ],
+  "reviewStatus": "ai-drafted-unreviewed",
+  "lastReviewedAt": null
+}

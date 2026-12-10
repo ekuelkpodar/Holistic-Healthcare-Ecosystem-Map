@@ -1,0 +1,2149 @@
+{
+  "_note": "Canonical ID registry. Entity detail files must define exactly these IDs; all cross-references must use these IDs.",
+  "technologies": [
+    {
+      "id": "tech-machine-learning",
+      "name": "Machine learning"
+    },
+    {
+      "id": "tech-deep-learning",
+      "name": "Deep learning"
+    },
+    {
+      "id": "tech-generative-ai",
+      "name": "Generative AI"
+    },
+    {
+      "id": "tech-large-language-models",
+      "name": "Large language models"
+    },
+    {
+      "id": "tech-multimodal-ai",
+      "name": "Multimodal AI"
+    },
+    {
+      "id": "tech-computer-vision",
+      "name": "Computer vision"
+    },
+    {
+      "id": "tech-natural-language-processing",
+      "name": "Natural language processing"
+    },
+    {
+      "id": "tech-agentic-ai",
+      "name": "Agentic AI"
+    },
+    {
+      "id": "tech-multi-agent-systems",
+      "name": "Multi-agent systems"
+    },
+    {
+      "id": "tech-retrieval-augmented-generation",
+      "name": "Retrieval-augmented generation"
+    },
+    {
+      "id": "tech-graphrag",
+      "name": "GraphRAG"
+    },
+    {
+      "id": "tech-knowledge-graphs",
+      "name": "Knowledge graphs"
+    },
+    {
+      "id": "tech-biomedical-foundation-models",
+      "name": "Biomedical foundation models"
+    },
+    {
+      "id": "tech-graph-neural-networks",
+      "name": "Graph neural networks"
+    },
+    {
+      "id": "tech-time-series-forecasting",
+      "name": "Time-series forecasting"
+    },
+    {
+      "id": "tech-anomaly-detection",
+      "name": "Anomaly detection"
+    },
+    {
+      "id": "tech-reinforcement-learning",
+      "name": "Reinforcement learning"
+    },
+    {
+      "id": "tech-causal-inference",
+      "name": "Causal inference"
+    },
+    {
+      "id": "tech-bayesian-modeling",
+      "name": "Bayesian modeling"
+    },
+    {
+      "id": "tech-survival-analysis",
+      "name": "Survival analysis"
+    },
+    {
+      "id": "tech-network-science",
+      "name": "Network science"
+    },
+    {
+      "id": "tech-systems-biology",
+      "name": "Systems biology"
+    },
+    {
+      "id": "tech-computational-chemistry",
+      "name": "Computational chemistry"
+    },
+    {
+      "id": "tech-cheminformatics",
+      "name": "Cheminformatics"
+    },
+    {
+      "id": "tech-bioinformatics",
+      "name": "Bioinformatics"
+    },
+    {
+      "id": "tech-federated-learning",
+      "name": "Federated learning"
+    },
+    {
+      "id": "tech-digital-twins",
+      "name": "Digital twins"
+    },
+    {
+      "id": "tech-robotics",
+      "name": "Robotics"
+    },
+    {
+      "id": "tech-edge-ai",
+      "name": "Edge AI"
+    },
+    {
+      "id": "tech-distributed-systems",
+      "name": "Distributed systems"
+    },
+    {
+      "id": "tech-operations-research",
+      "name": "Operations research"
+    },
+    {
+      "id": "tech-optimization-algorithms",
+      "name": "Optimization algorithms"
+    },
+    {
+      "id": "tech-agent-based-modeling",
+      "name": "Agent-based modeling"
+    },
+    {
+      "id": "tech-system-dynamics",
+      "name": "System dynamics"
+    },
+    {
+      "id": "tech-privacy-preserving-computation",
+      "name": "Privacy-preserving computation"
+    },
+    {
+      "id": "tech-medical-signal-processing",
+      "name": "Medical signal processing"
+    },
+    {
+      "id": "tech-scientific-machine-learning",
+      "name": "Scientific machine learning"
+    },
+    {
+      "id": "tech-uncertainty-quantification",
+      "name": "Uncertainty quantification"
+    },
+    {
+      "id": "tech-information-retrieval",
+      "name": "Information retrieval"
+    },
+    {
+      "id": "tech-semantic-reasoning",
+      "name": "Semantic reasoning"
+    }
+  ],
+  "standards": [
+    {
+      "id": "std-hl7-fhir",
+      "name": "HL7 FHIR"
+    },
+    {
+      "id": "std-hl7-v2",
+      "name": "HL7 v2"
+    },
+    {
+      "id": "std-c-cda",
+      "name": "C-CDA"
+    },
+    {
+      "id": "std-smart-on-fhir",
+      "name": "SMART on FHIR"
+    },
+    {
+      "id": "std-uscdi",
+      "name": "USCDI"
+    },
+    {
+      "id": "std-dicom",
+      "name": "DICOM"
+    },
+    {
+      "id": "std-x12-837",
+      "name": "X12 837"
+    },
+    {
+      "id": "std-x12-835",
+      "name": "X12 835"
+    },
+    {
+      "id": "std-x12-270-271",
+      "name": "X12 270/271"
+    },
+    {
+      "id": "std-x12-276-277",
+      "name": "X12 276/277"
+    },
+    {
+      "id": "std-x12-278",
+      "name": "X12 278"
+    },
+    {
+      "id": "std-ncpdp-script",
+      "name": "NCPDP SCRIPT"
+    },
+    {
+      "id": "std-icd-10-cm",
+      "name": "ICD-10-CM"
+    },
+    {
+      "id": "std-icd-10-pcs",
+      "name": "ICD-10-PCS"
+    },
+    {
+      "id": "std-cpt",
+      "name": "CPT"
+    },
+    {
+      "id": "std-hcpcs",
+      "name": "HCPCS"
+    },
+    {
+      "id": "std-snomed-ct",
+      "name": "SNOMED CT"
+    },
+    {
+      "id": "std-loinc",
+      "name": "LOINC"
+    },
+    {
+      "id": "std-rxnorm",
+      "name": "RxNorm"
+    },
+    {
+      "id": "std-omop-cdm",
+      "name": "OMOP CDM"
+    },
+    {
+      "id": "std-cdisc",
+      "name": "CDISC"
+    },
+    {
+      "id": "std-rdf",
+      "name": "RDF"
+    },
+    {
+      "id": "std-owl",
+      "name": "OWL"
+    },
+    {
+      "id": "std-sparql",
+      "name": "SPARQL"
+    }
+  ],
+  "regulations": [
+    {
+      "id": "reg-hipaa-privacy-rule",
+      "name": "HIPAA Privacy Rule"
+    },
+    {
+      "id": "reg-hipaa-security-rule",
+      "name": "HIPAA Security Rule"
+    },
+    {
+      "id": "reg-hipaa-breach-notification-rule",
+      "name": "HIPAA Breach Notification Rule"
+    },
+    {
+      "id": "reg-hitech-act",
+      "name": "HITECH Act"
+    },
+    {
+      "id": "reg-21st-century-cures-act",
+      "name": "21st Century Cures Act"
+    },
+    {
+      "id": "reg-information-blocking",
+      "name": "Information blocking regulations"
+    },
+    {
+      "id": "reg-fda-medical-device-oversight",
+      "name": "FDA medical device oversight"
+    },
+    {
+      "id": "reg-samd",
+      "name": "Software as a Medical Device (SaMD)"
+    },
+    {
+      "id": "reg-fda-cds-guidance",
+      "name": "FDA clinical decision support software guidance"
+    },
+    {
+      "id": "reg-fda-qmsr",
+      "name": "FDA Quality Management System Regulation (QMSR)"
+    },
+    {
+      "id": "reg-fda-pccp",
+      "name": "FDA predetermined change control plans for AI-enabled devices"
+    },
+    {
+      "id": "reg-fda-device-cybersecurity",
+      "name": "FDA premarket cybersecurity requirements (FD&C Act section 524B)"
+    },
+    {
+      "id": "reg-fda-clinical-trial-requirements",
+      "name": "FDA clinical trial requirements (IND, GCP, 21 CFR Parts 50/56/312)"
+    },
+    {
+      "id": "reg-common-rule",
+      "name": "Common Rule (45 CFR 46)"
+    },
+    {
+      "id": "reg-cms-administrative-simplification",
+      "name": "CMS administrative simplification"
+    },
+    {
+      "id": "reg-cms-interoperability-rules",
+      "name": "CMS interoperability and prior authorization rules"
+    },
+    {
+      "id": "reg-onc-hti-1",
+      "name": "ONC HTI-1 rule and decision support intervention transparency"
+    },
+    {
+      "id": "reg-gdpr",
+      "name": "GDPR"
+    },
+    {
+      "id": "reg-eu-mdr",
+      "name": "EU Medical Device Regulation (MDR)"
+    },
+    {
+      "id": "reg-eu-ivdr",
+      "name": "EU In Vitro Diagnostic Medical Device Regulation (IVDR)"
+    },
+    {
+      "id": "reg-eu-ai-act",
+      "name": "EU AI Act"
+    },
+    {
+      "id": "reg-ehds",
+      "name": "European Health Data Space Regulation"
+    },
+    {
+      "id": "reg-imdrf",
+      "name": "International Medical Device Regulators Forum (IMDRF)"
+    },
+    {
+      "id": "reg-who-digital-health",
+      "name": "WHO digital health frameworks"
+    },
+    {
+      "id": "reg-ich-e6-gcp",
+      "name": "ICH E6 Good Clinical Practice"
+    },
+    {
+      "id": "reg-iso-13485",
+      "name": "ISO 13485"
+    },
+    {
+      "id": "reg-iso-14971",
+      "name": "ISO 14971"
+    },
+    {
+      "id": "reg-iec-62304",
+      "name": "IEC 62304"
+    },
+    {
+      "id": "reg-iec-62366-1",
+      "name": "IEC 62366-1"
+    },
+    {
+      "id": "reg-iec-60601",
+      "name": "IEC 60601 series"
+    },
+    {
+      "id": "reg-iec-81001-5-1",
+      "name": "IEC 81001-5-1"
+    },
+    {
+      "id": "reg-iso-27001",
+      "name": "ISO/IEC 27001"
+    },
+    {
+      "id": "reg-nist-csf",
+      "name": "NIST Cybersecurity Framework"
+    },
+    {
+      "id": "reg-nist-ai-rmf",
+      "name": "NIST AI Risk Management Framework"
+    }
+  ],
+  "stakeholders": [
+    {
+      "id": "stk-hospitals",
+      "name": "Hospitals",
+      "category": "Healthcare delivery organizations"
+    },
+    {
+      "id": "stk-academic-medical-centers",
+      "name": "Academic medical centers",
+      "category": "Healthcare delivery organizations"
+    },
+    {
+      "id": "stk-primary-care-clinics",
+      "name": "Primary care clinics",
+      "category": "Healthcare delivery organizations"
+    },
+    {
+      "id": "stk-specialty-clinics",
+      "name": "Specialty clinics",
+      "category": "Healthcare delivery organizations"
+    },
+    {
+      "id": "stk-ambulatory-surgical-centers",
+      "name": "Ambulatory surgical centers",
+      "category": "Healthcare delivery organizations"
+    },
+    {
+      "id": "stk-urgent-care-centers",
+      "name": "Urgent care centers",
+      "category": "Healthcare delivery organizations"
+    },
+    {
+      "id": "stk-diagnostic-laboratories",
+      "name": "Diagnostic laboratories",
+      "category": "Healthcare delivery organizations"
+    },
+    {
+      "id": "stk-imaging-centers",
+      "name": "Imaging centers",
+      "category": "Healthcare delivery organizations"
+    },
+    {
+      "id": "stk-dialysis-centers",
+      "name": "Dialysis centers",
+      "category": "Healthcare delivery organizations"
+    },
+    {
+      "id": "stk-skilled-nursing-facilities",
+      "name": "Skilled nursing facilities",
+      "category": "Healthcare delivery organizations"
+    },
+    {
+      "id": "stk-rehabilitation-centers",
+      "name": "Rehabilitation centers",
+      "category": "Healthcare delivery organizations"
+    },
+    {
+      "id": "stk-hospice-organizations",
+      "name": "Hospice organizations",
+      "category": "Healthcare delivery organizations"
+    },
+    {
+      "id": "stk-home-health-agencies",
+      "name": "Home health agencies",
+      "category": "Healthcare delivery organizations"
+    },
+    {
+      "id": "stk-commercial-insurers",
+      "name": "Commercial insurers",
+      "category": "Healthcare financing organizations"
+    },
+    {
+      "id": "stk-government-insurance-programs",
+      "name": "Government insurance programs",
+      "category": "Healthcare financing organizations"
+    },
+    {
+      "id": "stk-managed-care-organizations",
+      "name": "Managed care organizations",
+      "category": "Healthcare financing organizations"
+    },
+    {
+      "id": "stk-employers",
+      "name": "Employers",
+      "category": "Healthcare financing organizations"
+    },
+    {
+      "id": "stk-third-party-administrators",
+      "name": "Third-party administrators",
+      "category": "Healthcare financing organizations"
+    },
+    {
+      "id": "stk-claims-clearinghouses",
+      "name": "Claims clearinghouses",
+      "category": "Healthcare financing organizations"
+    },
+    {
+      "id": "stk-pharmacy-benefit-managers",
+      "name": "Pharmacy benefit managers",
+      "category": "Healthcare financing organizations"
+    },
+    {
+      "id": "stk-pharmaceutical-manufacturers",
+      "name": "Pharmaceutical manufacturers",
+      "category": "Life sciences organizations"
+    },
+    {
+      "id": "stk-biotechnology-companies",
+      "name": "Biotechnology companies",
+      "category": "Life sciences organizations"
+    },
+    {
+      "id": "stk-contract-research-organizations",
+      "name": "Contract research organizations",
+      "category": "Life sciences organizations"
+    },
+    {
+      "id": "stk-contract-development-and-manufacturing-organizations",
+      "name": "Contract development and manufacturing organizations",
+      "category": "Life sciences organizations"
+    },
+    {
+      "id": "stk-clinical-research-sites",
+      "name": "Clinical research sites",
+      "category": "Life sciences organizations"
+    },
+    {
+      "id": "stk-academic-research-institutions",
+      "name": "Academic research institutions",
+      "category": "Life sciences organizations"
+    },
+    {
+      "id": "stk-drug-discovery-laboratories",
+      "name": "Drug discovery laboratories",
+      "category": "Life sciences organizations"
+    },
+    {
+      "id": "stk-ehr-vendors",
+      "name": "EHR vendors",
+      "category": "Healthcare technology organizations"
+    },
+    {
+      "id": "stk-medical-device-manufacturers",
+      "name": "Medical device manufacturers",
+      "category": "Healthcare technology organizations"
+    },
+    {
+      "id": "stk-medical-robotics-companies",
+      "name": "Medical robotics companies",
+      "category": "Healthcare technology organizations"
+    },
+    {
+      "id": "stk-healthcare-interoperability-companies",
+      "name": "Healthcare interoperability companies",
+      "category": "Healthcare technology organizations"
+    },
+    {
+      "id": "stk-healthcare-ai-startups",
+      "name": "Healthcare AI startups",
+      "category": "Healthcare technology organizations"
+    },
+    {
+      "id": "stk-healthcare-cloud-providers",
+      "name": "Healthcare cloud providers",
+      "category": "Healthcare technology organizations"
+    },
+    {
+      "id": "stk-digital-health-companies",
+      "name": "Digital health companies",
+      "category": "Healthcare technology organizations"
+    },
+    {
+      "id": "stk-healthcare-cybersecurity-vendors",
+      "name": "Healthcare cybersecurity vendors",
+      "category": "Healthcare technology organizations"
+    },
+    {
+      "id": "stk-revenue-cycle-management-companies",
+      "name": "Revenue cycle management companies",
+      "category": "Healthcare technology organizations"
+    },
+    {
+      "id": "stk-world-health-organization",
+      "name": "World Health Organization",
+      "category": "Government and regulatory organizations"
+    },
+    {
+      "id": "stk-fda",
+      "name": "FDA",
+      "category": "Government and regulatory organizations"
+    },
+    {
+      "id": "stk-cms",
+      "name": "CMS",
+      "category": "Government and regulatory organizations"
+    },
+    {
+      "id": "stk-nih",
+      "name": "NIH",
+      "category": "Government and regulatory organizations"
+    },
+    {
+      "id": "stk-cdc",
+      "name": "CDC",
+      "category": "Government and regulatory organizations"
+    },
+    {
+      "id": "stk-hhs",
+      "name": "HHS",
+      "category": "Government and regulatory organizations"
+    },
+    {
+      "id": "stk-astp-onc",
+      "name": "ASTP/ONC",
+      "category": "Government and regulatory organizations"
+    },
+    {
+      "id": "stk-ahrq",
+      "name": "AHRQ",
+      "category": "Government and regulatory organizations"
+    },
+    {
+      "id": "stk-european-medicines-agency",
+      "name": "European Medicines Agency",
+      "category": "Government and regulatory organizations"
+    },
+    {
+      "id": "stk-national-and-regional-healthcare-authorities",
+      "name": "National and regional healthcare authorities",
+      "category": "Government and regulatory organizations"
+    },
+    {
+      "id": "stk-patients-and-caregivers",
+      "name": "Patients and caregivers",
+      "category": "People and professionals"
+    },
+    {
+      "id": "stk-physicians",
+      "name": "Physicians",
+      "category": "People and professionals"
+    },
+    {
+      "id": "stk-nurses",
+      "name": "Nurses",
+      "category": "People and professionals"
+    },
+    {
+      "id": "stk-pharmacists",
+      "name": "Pharmacists",
+      "category": "People and professionals"
+    },
+    {
+      "id": "stk-pharmaceutical-wholesalers-and-distributors",
+      "name": "Pharmaceutical wholesalers and distributors",
+      "category": "People and professionals"
+    },
+    {
+      "id": "stk-retail-and-specialty-pharmacies",
+      "name": "Retail and specialty pharmacies",
+      "category": "People and professionals"
+    },
+    {
+      "id": "stk-group-purchasing-organizations",
+      "name": "Group purchasing organizations",
+      "category": "People and professionals"
+    },
+    {
+      "id": "stk-institutional-review-boards",
+      "name": "Institutional review boards",
+      "category": "People and professionals"
+    }
+  ],
+  "dataSources": [
+    {
+      "id": "ds-cms-open-data",
+      "name": "CMS Open Data"
+    },
+    {
+      "id": "ds-medicare-public-use-files",
+      "name": "Medicare public use files"
+    },
+    {
+      "id": "ds-nppes",
+      "name": "NPPES NPI Registry"
+    },
+    {
+      "id": "ds-cdc-data",
+      "name": "CDC data (data.cdc.gov and CDC WONDER)"
+    },
+    {
+      "id": "ds-nih-reporter",
+      "name": "NIH RePORTER"
+    },
+    {
+      "id": "ds-openfda",
+      "name": "openFDA"
+    },
+    {
+      "id": "ds-ahrq-data",
+      "name": "AHRQ data (HCUP and MEPS)"
+    },
+    {
+      "id": "ds-who-gho",
+      "name": "WHO Global Health Observatory"
+    },
+    {
+      "id": "ds-world-bank-health",
+      "name": "World Bank health indicators"
+    },
+    {
+      "id": "ds-oecd-health",
+      "name": "OECD Health Statistics"
+    },
+    {
+      "id": "ds-pubmed",
+      "name": "PubMed"
+    },
+    {
+      "id": "ds-europe-pmc",
+      "name": "Europe PMC"
+    },
+    {
+      "id": "ds-clinicaltrials-gov",
+      "name": "ClinicalTrials.gov"
+    },
+    {
+      "id": "ds-open-targets",
+      "name": "Open Targets Platform"
+    },
+    {
+      "id": "ds-uniprot",
+      "name": "UniProt"
+    },
+    {
+      "id": "ds-chembl",
+      "name": "ChEMBL"
+    },
+    {
+      "id": "ds-pubchem",
+      "name": "PubChem"
+    },
+    {
+      "id": "ds-ensembl",
+      "name": "Ensembl"
+    },
+    {
+      "id": "ds-ncbi-gene",
+      "name": "NCBI Gene"
+    },
+    {
+      "id": "ds-geo",
+      "name": "Gene Expression Omnibus (GEO)"
+    },
+    {
+      "id": "ds-pdb",
+      "name": "Protein Data Bank (RCSB PDB / wwPDB)"
+    },
+    {
+      "id": "ds-alphafold-db",
+      "name": "AlphaFold Protein Structure Database"
+    },
+    {
+      "id": "ds-reactome",
+      "name": "Reactome"
+    },
+    {
+      "id": "ds-string",
+      "name": "STRING"
+    },
+    {
+      "id": "ds-human-protein-atlas",
+      "name": "Human Protein Atlas"
+    },
+    {
+      "id": "ds-human-cell-atlas",
+      "name": "Human Cell Atlas"
+    },
+    {
+      "id": "ds-hpo",
+      "name": "Human Phenotype Ontology"
+    },
+    {
+      "id": "ds-mondo",
+      "name": "Mondo Disease Ontology"
+    },
+    {
+      "id": "ds-gene-ontology",
+      "name": "Gene Ontology"
+    },
+    {
+      "id": "ds-clinvar",
+      "name": "ClinVar"
+    },
+    {
+      "id": "ds-gnomad",
+      "name": "gnomAD"
+    },
+    {
+      "id": "ds-gdc-tcga",
+      "name": "NCI Genomic Data Commons (TCGA)"
+    },
+    {
+      "id": "ds-umls",
+      "name": "UMLS"
+    },
+    {
+      "id": "ds-synthea",
+      "name": "Synthea"
+    },
+    {
+      "id": "ds-hl7-fhir-docs",
+      "name": "HL7 FHIR specification"
+    },
+    {
+      "id": "ds-ohdsi",
+      "name": "OHDSI resources"
+    },
+    {
+      "id": "ds-omop-cdm-docs",
+      "name": "OMOP Common Data Model documentation"
+    },
+    {
+      "id": "ds-fda-ai-device-list",
+      "name": "FDA AI-enabled medical device list"
+    },
+    {
+      "id": "ds-fda-device-databases",
+      "name": "FDA device databases (510(k), PMA, MAUDE, GUDID)"
+    },
+    {
+      "id": "ds-fda-drug-databases",
+      "name": "FDA drug databases (Drugs@FDA, Orange Book, NDC, FAERS)"
+    },
+    {
+      "id": "ds-mimic-iv",
+      "name": "MIMIC-IV"
+    },
+    {
+      "id": "ds-physionet",
+      "name": "PhysioNet"
+    },
+    {
+      "id": "ds-tcia",
+      "name": "The Cancer Imaging Archive"
+    },
+    {
+      "id": "ds-dailymed",
+      "name": "DailyMed"
+    }
+  ],
+  "workflows": [
+    {
+      "id": "wf-patient-care-journey",
+      "name": "Patient care journey"
+    },
+    {
+      "id": "wf-insurance-claims-lifecycle",
+      "name": "Insurance claims lifecycle"
+    },
+    {
+      "id": "wf-drug-discovery-lifecycle",
+      "name": "Drug discovery lifecycle"
+    },
+    {
+      "id": "wf-medical-imaging-lifecycle",
+      "name": "Medical imaging lifecycle"
+    },
+    {
+      "id": "wf-electronic-prescription-lifecycle",
+      "name": "Electronic prescription lifecycle"
+    },
+    {
+      "id": "wf-laboratory-testing-lifecycle",
+      "name": "Laboratory testing lifecycle"
+    },
+    {
+      "id": "wf-medical-device-lifecycle",
+      "name": "Medical device lifecycle"
+    },
+    {
+      "id": "wf-healthcare-supply-chain",
+      "name": "Healthcare supply chain"
+    },
+    {
+      "id": "wf-hospital-cybersecurity-incident",
+      "name": "Hospital cybersecurity incident"
+    },
+    {
+      "id": "wf-public-health-surveillance",
+      "name": "Public health surveillance"
+    },
+    {
+      "id": "wf-clinical-trial-lifecycle",
+      "name": "Clinical trial lifecycle"
+    },
+    {
+      "id": "wf-healthcare-data-exchange",
+      "name": "Healthcare data exchange"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "disc-anatomy",
+      "name": "Anatomy"
+    },
+    {
+      "id": "disc-physiology",
+      "name": "Physiology"
+    },
+    {
+      "id": "disc-molecular-biology",
+      "name": "Molecular biology"
+    },
+    {
+      "id": "disc-biochemistry",
+      "name": "Biochemistry"
+    },
+    {
+      "id": "disc-genetics",
+      "name": "Genetics"
+    },
+    {
+      "id": "disc-immunology",
+      "name": "Immunology"
+    },
+    {
+      "id": "disc-microbiology",
+      "name": "Microbiology"
+    },
+    {
+      "id": "disc-pathology",
+      "name": "Pathology"
+    },
+    {
+      "id": "disc-pharmacology",
+      "name": "Pharmacology"
+    },
+    {
+      "id": "disc-toxicology",
+      "name": "Toxicology"
+    },
+    {
+      "id": "disc-epidemiology",
+      "name": "Epidemiology"
+    },
+    {
+      "id": "disc-biostatistics",
+      "name": "Biostatistics"
+    },
+    {
+      "id": "disc-health-economics",
+      "name": "Health economics"
+    },
+    {
+      "id": "disc-biomedical-engineering",
+      "name": "Biomedical engineering"
+    },
+    {
+      "id": "disc-medical-physics",
+      "name": "Medical physics"
+    },
+    {
+      "id": "disc-health-informatics",
+      "name": "Health informatics"
+    },
+    {
+      "id": "disc-computational-biology",
+      "name": "Computational biology"
+    },
+    {
+      "id": "disc-systems-biology",
+      "name": "Systems biology"
+    },
+    {
+      "id": "disc-network-medicine",
+      "name": "Network medicine"
+    },
+    {
+      "id": "disc-cheminformatics",
+      "name": "Cheminformatics"
+    },
+    {
+      "id": "disc-bioinformatics",
+      "name": "Bioinformatics"
+    },
+    {
+      "id": "disc-operations-research",
+      "name": "Operations research"
+    },
+    {
+      "id": "disc-systems-engineering",
+      "name": "Systems engineering"
+    },
+    {
+      "id": "disc-complex-systems-science",
+      "name": "Complex systems science"
+    },
+    {
+      "id": "disc-cybernetics",
+      "name": "Cybernetics"
+    },
+    {
+      "id": "disc-network-science",
+      "name": "Network science"
+    },
+    {
+      "id": "disc-information-theory",
+      "name": "Information theory"
+    },
+    {
+      "id": "disc-control-theory",
+      "name": "Control theory"
+    },
+    {
+      "id": "disc-computer-science",
+      "name": "Computer science"
+    },
+    {
+      "id": "disc-artificial-intelligence",
+      "name": "Artificial intelligence"
+    },
+    {
+      "id": "disc-human-factors-engineering",
+      "name": "Human factors engineering"
+    },
+    {
+      "id": "disc-behavioral-science",
+      "name": "Behavioral science"
+    }
+  ],
+  "simulations": [
+    {
+      "id": "sim-hospital-patient-flow",
+      "name": "Hospital patient flow"
+    },
+    {
+      "id": "sim-disease-transmission",
+      "name": "Infectious disease transmission"
+    },
+    {
+      "id": "sim-supply-chain-disruption",
+      "name": "Healthcare supply chain disruption"
+    },
+    {
+      "id": "sim-claims-cash-flow",
+      "name": "Healthcare financial workflow"
+    },
+    {
+      "id": "sim-network-propagation",
+      "name": "Biological network propagation"
+    },
+    {
+      "id": "sim-infrastructure-cascade",
+      "name": "Healthcare infrastructure cascade"
+    }
+  ],
+  "companies": [
+    {
+      "id": "co-epic-systems",
+      "name": "Epic Systems",
+      "primarySegment": "EHR"
+    },
+    {
+      "id": "co-oracle-health",
+      "name": "Oracle Health",
+      "primarySegment": "EHR"
+    },
+    {
+      "id": "co-meditech",
+      "name": "MEDITECH",
+      "primarySegment": "EHR"
+    },
+    {
+      "id": "co-athenahealth",
+      "name": "athenahealth",
+      "primarySegment": "EHR"
+    },
+    {
+      "id": "co-eclinicalworks",
+      "name": "eClinicalWorks",
+      "primarySegment": "EHR"
+    },
+    {
+      "id": "co-nextgen-healthcare",
+      "name": "NextGen Healthcare",
+      "primarySegment": "EHR"
+    },
+    {
+      "id": "co-veradigm",
+      "name": "Veradigm",
+      "primarySegment": "EHR"
+    },
+    {
+      "id": "co-greenway-health",
+      "name": "Greenway Health",
+      "primarySegment": "EHR"
+    },
+    {
+      "id": "co-modmed",
+      "name": "ModMed",
+      "primarySegment": "EHR"
+    },
+    {
+      "id": "co-netsmart",
+      "name": "Netsmart",
+      "primarySegment": "EHR"
+    },
+    {
+      "id": "co-intersystems",
+      "name": "InterSystems",
+      "primarySegment": "Healthcare interoperability"
+    },
+    {
+      "id": "co-redox",
+      "name": "Redox",
+      "primarySegment": "Healthcare interoperability"
+    },
+    {
+      "id": "co-health-gorilla",
+      "name": "Health Gorilla",
+      "primarySegment": "Healthcare interoperability"
+    },
+    {
+      "id": "co-particle-health",
+      "name": "Particle Health",
+      "primarySegment": "Healthcare interoperability"
+    },
+    {
+      "id": "co-rhapsody",
+      "name": "Rhapsody",
+      "primarySegment": "Healthcare interoperability"
+    },
+    {
+      "id": "co-1uphealth",
+      "name": "1upHealth",
+      "primarySegment": "Healthcare interoperability"
+    },
+    {
+      "id": "co-surescripts",
+      "name": "Surescripts",
+      "primarySegment": "Healthcare interoperability"
+    },
+    {
+      "id": "co-commonwell-health-alliance",
+      "name": "CommonWell Health Alliance",
+      "primarySegment": "Healthcare interoperability"
+    },
+    {
+      "id": "co-abridge",
+      "name": "Abridge",
+      "primarySegment": "Clinical AI"
+    },
+    {
+      "id": "co-ambience-healthcare",
+      "name": "Ambience Healthcare",
+      "primarySegment": "Clinical AI"
+    },
+    {
+      "id": "co-suki",
+      "name": "Suki",
+      "primarySegment": "Clinical AI"
+    },
+    {
+      "id": "co-microsoft",
+      "name": "Microsoft",
+      "primarySegment": "Clinical AI"
+    },
+    {
+      "id": "co-hippocratic-ai",
+      "name": "Hippocratic AI",
+      "primarySegment": "Clinical AI"
+    },
+    {
+      "id": "co-openevidence",
+      "name": "OpenEvidence",
+      "primarySegment": "Clinical AI"
+    },
+    {
+      "id": "co-nabla",
+      "name": "Nabla",
+      "primarySegment": "Clinical AI"
+    },
+    {
+      "id": "co-bayesian-health",
+      "name": "Bayesian Health",
+      "primarySegment": "Clinical AI"
+    },
+    {
+      "id": "co-aidoc",
+      "name": "Aidoc",
+      "primarySegment": "Medical imaging AI"
+    },
+    {
+      "id": "co-viz-ai",
+      "name": "Viz.ai",
+      "primarySegment": "Medical imaging AI"
+    },
+    {
+      "id": "co-lunit",
+      "name": "Lunit",
+      "primarySegment": "Medical imaging AI"
+    },
+    {
+      "id": "co-rad-ai",
+      "name": "Rad AI",
+      "primarySegment": "Medical imaging AI"
+    },
+    {
+      "id": "co-heartflow",
+      "name": "HeartFlow",
+      "primarySegment": "Medical imaging AI"
+    },
+    {
+      "id": "co-paige",
+      "name": "Paige",
+      "primarySegment": "Medical imaging AI"
+    },
+    {
+      "id": "co-pathai",
+      "name": "PathAI",
+      "primarySegment": "Medical imaging AI"
+    },
+    {
+      "id": "co-qure-ai",
+      "name": "Qure.ai",
+      "primarySegment": "Medical imaging AI"
+    },
+    {
+      "id": "co-harrison-ai",
+      "name": "Harrison.ai",
+      "primarySegment": "Medical imaging AI"
+    },
+    {
+      "id": "co-medtronic",
+      "name": "Medtronic",
+      "primarySegment": "Medical devices"
+    },
+    {
+      "id": "co-abbott",
+      "name": "Abbott",
+      "primarySegment": "Medical devices"
+    },
+    {
+      "id": "co-ge-healthcare",
+      "name": "GE HealthCare",
+      "primarySegment": "Medical devices"
+    },
+    {
+      "id": "co-siemens-healthineers",
+      "name": "Siemens Healthineers",
+      "primarySegment": "Medical devices"
+    },
+    {
+      "id": "co-philips",
+      "name": "Philips",
+      "primarySegment": "Medical devices"
+    },
+    {
+      "id": "co-boston-scientific",
+      "name": "Boston Scientific",
+      "primarySegment": "Medical devices"
+    },
+    {
+      "id": "co-bd",
+      "name": "BD (Becton, Dickinson and Company)",
+      "primarySegment": "Medical devices"
+    },
+    {
+      "id": "co-baxter-international",
+      "name": "Baxter International",
+      "primarySegment": "Medical devices"
+    },
+    {
+      "id": "co-fresenius-medical-care",
+      "name": "Fresenius Medical Care",
+      "primarySegment": "Medical devices"
+    },
+    {
+      "id": "co-edwards-lifesciences",
+      "name": "Edwards Lifesciences",
+      "primarySegment": "Medical devices"
+    },
+    {
+      "id": "co-stryker",
+      "name": "Stryker",
+      "primarySegment": "Medical devices"
+    },
+    {
+      "id": "co-zimmer-biomet",
+      "name": "Zimmer Biomet",
+      "primarySegment": "Medical devices"
+    },
+    {
+      "id": "co-resmed",
+      "name": "ResMed",
+      "primarySegment": "Medical devices"
+    },
+    {
+      "id": "co-insulet",
+      "name": "Insulet",
+      "primarySegment": "Medical devices"
+    },
+    {
+      "id": "co-masimo",
+      "name": "Masimo",
+      "primarySegment": "Medical devices"
+    },
+    {
+      "id": "co-tandem-diabetes-care",
+      "name": "Tandem Diabetes Care",
+      "primarySegment": "Medical devices"
+    },
+    {
+      "id": "co-olympus",
+      "name": "Olympus",
+      "primarySegment": "Medical devices"
+    },
+    {
+      "id": "co-roche",
+      "name": "Roche",
+      "primarySegment": "Medical devices"
+    },
+    {
+      "id": "co-danaher",
+      "name": "Danaher",
+      "primarySegment": "Medical devices"
+    },
+    {
+      "id": "co-thermo-fisher-scientific",
+      "name": "Thermo Fisher Scientific",
+      "primarySegment": "Medical devices"
+    },
+    {
+      "id": "co-hologic",
+      "name": "Hologic",
+      "primarySegment": "Medical devices"
+    },
+    {
+      "id": "co-outset-medical",
+      "name": "Outset Medical",
+      "primarySegment": "Medical devices"
+    },
+    {
+      "id": "co-intuitive-surgical",
+      "name": "Intuitive Surgical",
+      "primarySegment": "Medical robotics"
+    },
+    {
+      "id": "co-cmr-surgical",
+      "name": "CMR Surgical",
+      "primarySegment": "Medical robotics"
+    },
+    {
+      "id": "co-johnson-and-johnson",
+      "name": "Johnson & Johnson",
+      "primarySegment": "Medical robotics"
+    },
+    {
+      "id": "co-globus-medical",
+      "name": "Globus Medical",
+      "primarySegment": "Medical robotics"
+    },
+    {
+      "id": "co-procept-biorobotics",
+      "name": "PROCEPT BioRobotics",
+      "primarySegment": "Medical robotics"
+    },
+    {
+      "id": "co-diligent-robotics",
+      "name": "Diligent Robotics",
+      "primarySegment": "Medical robotics"
+    },
+    {
+      "id": "co-ekso-bionics",
+      "name": "Ekso Bionics",
+      "primarySegment": "Medical robotics"
+    },
+    {
+      "id": "co-swisslog-healthcare",
+      "name": "Swisslog Healthcare",
+      "primarySegment": "Medical robotics"
+    },
+    {
+      "id": "co-omnicell",
+      "name": "Omnicell",
+      "primarySegment": "Medical robotics"
+    },
+    {
+      "id": "co-pfizer",
+      "name": "Pfizer",
+      "primarySegment": "Pharmaceutical research"
+    },
+    {
+      "id": "co-novartis",
+      "name": "Novartis",
+      "primarySegment": "Pharmaceutical research"
+    },
+    {
+      "id": "co-merck-and-co",
+      "name": "Merck & Co.",
+      "primarySegment": "Pharmaceutical research"
+    },
+    {
+      "id": "co-astrazeneca",
+      "name": "AstraZeneca",
+      "primarySegment": "Pharmaceutical research"
+    },
+    {
+      "id": "co-eli-lilly-and-company",
+      "name": "Eli Lilly and Company",
+      "primarySegment": "Pharmaceutical research"
+    },
+    {
+      "id": "co-novo-nordisk",
+      "name": "Novo Nordisk",
+      "primarySegment": "Pharmaceutical research"
+    },
+    {
+      "id": "co-sanofi",
+      "name": "Sanofi",
+      "primarySegment": "Pharmaceutical research"
+    },
+    {
+      "id": "co-gsk",
+      "name": "GSK",
+      "primarySegment": "Pharmaceutical research"
+    },
+    {
+      "id": "co-abbvie",
+      "name": "AbbVie",
+      "primarySegment": "Pharmaceutical research"
+    },
+    {
+      "id": "co-bristol-myers-squibb",
+      "name": "Bristol Myers Squibb",
+      "primarySegment": "Pharmaceutical research"
+    },
+    {
+      "id": "co-amgen",
+      "name": "Amgen",
+      "primarySegment": "Pharmaceutical research"
+    },
+    {
+      "id": "co-gilead-sciences",
+      "name": "Gilead Sciences",
+      "primarySegment": "Pharmaceutical research"
+    },
+    {
+      "id": "co-takeda",
+      "name": "Takeda",
+      "primarySegment": "Pharmaceutical research"
+    },
+    {
+      "id": "co-bayer",
+      "name": "Bayer",
+      "primarySegment": "Pharmaceutical research"
+    },
+    {
+      "id": "co-recursion",
+      "name": "Recursion",
+      "primarySegment": "AI drug discovery"
+    },
+    {
+      "id": "co-insilico-medicine",
+      "name": "Insilico Medicine",
+      "primarySegment": "AI drug discovery"
+    },
+    {
+      "id": "co-isomorphic-labs",
+      "name": "Isomorphic Labs",
+      "primarySegment": "AI drug discovery"
+    },
+    {
+      "id": "co-schr-dinger",
+      "name": "Schrödinger",
+      "primarySegment": "AI drug discovery"
+    },
+    {
+      "id": "co-relay-therapeutics",
+      "name": "Relay Therapeutics",
+      "primarySegment": "AI drug discovery"
+    },
+    {
+      "id": "co-absci",
+      "name": "Absci",
+      "primarySegment": "AI drug discovery"
+    },
+    {
+      "id": "co-generate-biomedicines",
+      "name": "Generate:Biomedicines",
+      "primarySegment": "AI drug discovery"
+    },
+    {
+      "id": "co-iambic-therapeutics",
+      "name": "Iambic Therapeutics",
+      "primarySegment": "AI drug discovery"
+    },
+    {
+      "id": "co-xtalpi",
+      "name": "XtalPi",
+      "primarySegment": "AI drug discovery"
+    },
+    {
+      "id": "co-moderna",
+      "name": "Moderna",
+      "primarySegment": "Biotechnology"
+    },
+    {
+      "id": "co-biontech",
+      "name": "BioNTech",
+      "primarySegment": "Biotechnology"
+    },
+    {
+      "id": "co-regeneron",
+      "name": "Regeneron",
+      "primarySegment": "Biotechnology"
+    },
+    {
+      "id": "co-vertex-pharmaceuticals",
+      "name": "Vertex Pharmaceuticals",
+      "primarySegment": "Biotechnology"
+    },
+    {
+      "id": "co-crispr-therapeutics",
+      "name": "CRISPR Therapeutics",
+      "primarySegment": "Biotechnology"
+    },
+    {
+      "id": "co-alnylam-pharmaceuticals",
+      "name": "Alnylam Pharmaceuticals",
+      "primarySegment": "Biotechnology"
+    },
+    {
+      "id": "co-ginkgo-bioworks",
+      "name": "Ginkgo Bioworks",
+      "primarySegment": "Biotechnology"
+    },
+    {
+      "id": "co-intellia-therapeutics",
+      "name": "Intellia Therapeutics",
+      "primarySegment": "Biotechnology"
+    },
+    {
+      "id": "co-illumina",
+      "name": "Illumina",
+      "primarySegment": "Genomics"
+    },
+    {
+      "id": "co-tempus",
+      "name": "Tempus",
+      "primarySegment": "Genomics"
+    },
+    {
+      "id": "co-foundation-medicine",
+      "name": "Foundation Medicine",
+      "primarySegment": "Genomics"
+    },
+    {
+      "id": "co-guardant-health",
+      "name": "Guardant Health",
+      "primarySegment": "Genomics"
+    },
+    {
+      "id": "co-natera",
+      "name": "Natera",
+      "primarySegment": "Genomics"
+    },
+    {
+      "id": "co-exact-sciences",
+      "name": "Exact Sciences",
+      "primarySegment": "Genomics"
+    },
+    {
+      "id": "co-oxford-nanopore-technologies",
+      "name": "Oxford Nanopore Technologies",
+      "primarySegment": "Genomics"
+    },
+    {
+      "id": "co-pacbio",
+      "name": "PacBio",
+      "primarySegment": "Genomics"
+    },
+    {
+      "id": "co-10x-genomics",
+      "name": "10x Genomics",
+      "primarySegment": "Genomics"
+    },
+    {
+      "id": "co-genedx",
+      "name": "GeneDx",
+      "primarySegment": "Genomics"
+    },
+    {
+      "id": "co-iqvia",
+      "name": "IQVIA",
+      "primarySegment": "Clinical trials"
+    },
+    {
+      "id": "co-veeva-systems",
+      "name": "Veeva Systems",
+      "primarySegment": "Clinical trials"
+    },
+    {
+      "id": "co-medidata",
+      "name": "Medidata",
+      "primarySegment": "Clinical trials"
+    },
+    {
+      "id": "co-icon-plc",
+      "name": "ICON plc",
+      "primarySegment": "Clinical trials"
+    },
+    {
+      "id": "co-parexel",
+      "name": "Parexel",
+      "primarySegment": "Clinical trials"
+    },
+    {
+      "id": "co-syneos-health",
+      "name": "Syneos Health",
+      "primarySegment": "Clinical trials"
+    },
+    {
+      "id": "co-fortrea",
+      "name": "Fortrea",
+      "primarySegment": "Clinical trials"
+    },
+    {
+      "id": "co-flatiron-health",
+      "name": "Flatiron Health",
+      "primarySegment": "Clinical trials"
+    },
+    {
+      "id": "co-trinetx",
+      "name": "TriNetX",
+      "primarySegment": "Clinical trials"
+    },
+    {
+      "id": "co-claroty",
+      "name": "Claroty",
+      "primarySegment": "Healthcare cybersecurity"
+    },
+    {
+      "id": "co-armis",
+      "name": "Armis",
+      "primarySegment": "Healthcare cybersecurity"
+    },
+    {
+      "id": "co-cynerio",
+      "name": "Cynerio",
+      "primarySegment": "Healthcare cybersecurity"
+    },
+    {
+      "id": "co-medcrypt",
+      "name": "Medcrypt",
+      "primarySegment": "Healthcare cybersecurity"
+    },
+    {
+      "id": "co-asimily",
+      "name": "Asimily",
+      "primarySegment": "Healthcare cybersecurity"
+    },
+    {
+      "id": "co-ordr",
+      "name": "Ordr",
+      "primarySegment": "Healthcare cybersecurity"
+    },
+    {
+      "id": "co-fortified-health-security",
+      "name": "Fortified Health Security",
+      "primarySegment": "Healthcare cybersecurity"
+    },
+    {
+      "id": "co-imprivata",
+      "name": "Imprivata",
+      "primarySegment": "Healthcare cybersecurity"
+    },
+    {
+      "id": "co-censinet",
+      "name": "Censinet",
+      "primarySegment": "Healthcare cybersecurity"
+    },
+    {
+      "id": "co-waystar",
+      "name": "Waystar",
+      "primarySegment": "Revenue cycle management"
+    },
+    {
+      "id": "co-availity",
+      "name": "Availity",
+      "primarySegment": "Revenue cycle management"
+    },
+    {
+      "id": "co-r1-rcm",
+      "name": "R1 RCM",
+      "primarySegment": "Revenue cycle management"
+    },
+    {
+      "id": "co-optum",
+      "name": "Optum",
+      "primarySegment": "Revenue cycle management"
+    },
+    {
+      "id": "co-finthrive",
+      "name": "FinThrive",
+      "primarySegment": "Revenue cycle management"
+    },
+    {
+      "id": "co-ensemble-health-partners",
+      "name": "Ensemble Health Partners",
+      "primarySegment": "Revenue cycle management"
+    },
+    {
+      "id": "co-akasa",
+      "name": "AKASA",
+      "primarySegment": "Revenue cycle management"
+    },
+    {
+      "id": "co-experian-health",
+      "name": "Experian Health",
+      "primarySegment": "Revenue cycle management"
+    },
+    {
+      "id": "co-cedar",
+      "name": "Cedar",
+      "primarySegment": "Revenue cycle management"
+    },
+    {
+      "id": "co-solventum",
+      "name": "Solventum",
+      "primarySegment": "Revenue cycle management"
+    },
+    {
+      "id": "co-cotiviti",
+      "name": "Cotiviti",
+      "primarySegment": "Revenue cycle management"
+    },
+    {
+      "id": "co-inovalon",
+      "name": "Inovalon",
+      "primarySegment": "Revenue cycle management"
+    },
+    {
+      "id": "co-unitedhealth-group",
+      "name": "UnitedHealth Group",
+      "primarySegment": "Health insurance"
+    },
+    {
+      "id": "co-elevance-health",
+      "name": "Elevance Health",
+      "primarySegment": "Health insurance"
+    },
+    {
+      "id": "co-cvs-health",
+      "name": "CVS Health",
+      "primarySegment": "Health insurance"
+    },
+    {
+      "id": "co-the-cigna-group",
+      "name": "The Cigna Group",
+      "primarySegment": "Health insurance"
+    },
+    {
+      "id": "co-humana",
+      "name": "Humana",
+      "primarySegment": "Health insurance"
+    },
+    {
+      "id": "co-centene",
+      "name": "Centene",
+      "primarySegment": "Health insurance"
+    },
+    {
+      "id": "co-kaiser-permanente",
+      "name": "Kaiser Permanente",
+      "primarySegment": "Health insurance"
+    },
+    {
+      "id": "co-oscar-health",
+      "name": "Oscar Health",
+      "primarySegment": "Health insurance"
+    },
+    {
+      "id": "co-molina-healthcare",
+      "name": "Molina Healthcare",
+      "primarySegment": "Health insurance"
+    },
+    {
+      "id": "co-cohere-health",
+      "name": "Cohere Health",
+      "primarySegment": "Health insurance"
+    },
+    {
+      "id": "co-walgreens",
+      "name": "Walgreens",
+      "primarySegment": "Pharmacy"
+    },
+    {
+      "id": "co-express-scripts",
+      "name": "Express Scripts",
+      "primarySegment": "Pharmacy"
+    },
+    {
+      "id": "co-amazon-pharmacy",
+      "name": "Amazon Pharmacy",
+      "primarySegment": "Pharmacy"
+    },
+    {
+      "id": "co-mark-cuban-cost-plus-drug-company",
+      "name": "Mark Cuban Cost Plus Drug Company",
+      "primarySegment": "Pharmacy"
+    },
+    {
+      "id": "co-goodrx",
+      "name": "GoodRx",
+      "primarySegment": "Pharmacy"
+    },
+    {
+      "id": "co-mckesson",
+      "name": "McKesson",
+      "primarySegment": "Healthcare supply chain"
+    },
+    {
+      "id": "co-cardinal-health",
+      "name": "Cardinal Health",
+      "primarySegment": "Healthcare supply chain"
+    },
+    {
+      "id": "co-cencora",
+      "name": "Cencora",
+      "primarySegment": "Healthcare supply chain"
+    },
+    {
+      "id": "co-owens-and-minor",
+      "name": "Owens & Minor",
+      "primarySegment": "Healthcare supply chain"
+    },
+    {
+      "id": "co-medline",
+      "name": "Medline",
+      "primarySegment": "Healthcare supply chain"
+    },
+    {
+      "id": "co-premier-inc",
+      "name": "Premier Inc.",
+      "primarySegment": "Healthcare supply chain"
+    },
+    {
+      "id": "co-vizient",
+      "name": "Vizient",
+      "primarySegment": "Healthcare supply chain"
+    },
+    {
+      "id": "co-ghx",
+      "name": "GHX",
+      "primarySegment": "Healthcare supply chain"
+    },
+    {
+      "id": "co-teladoc-health",
+      "name": "Teladoc Health",
+      "primarySegment": "Telemedicine"
+    },
+    {
+      "id": "co-amwell",
+      "name": "Amwell",
+      "primarySegment": "Telemedicine"
+    },
+    {
+      "id": "co-doximity",
+      "name": "Doximity",
+      "primarySegment": "Telemedicine"
+    },
+    {
+      "id": "co-hims-and-hers-health",
+      "name": "Hims & Hers Health",
+      "primarySegment": "Telemedicine"
+    },
+    {
+      "id": "co-included-health",
+      "name": "Included Health",
+      "primarySegment": "Telemedicine"
+    },
+    {
+      "id": "co-talkspace",
+      "name": "Talkspace",
+      "primarySegment": "Telemedicine"
+    },
+    {
+      "id": "co-lyra-health",
+      "name": "Lyra Health",
+      "primarySegment": "Telemedicine"
+    },
+    {
+      "id": "co-omada-health",
+      "name": "Omada Health",
+      "primarySegment": "Telemedicine"
+    },
+    {
+      "id": "co-hinge-health",
+      "name": "Hinge Health",
+      "primarySegment": "Telemedicine"
+    },
+    {
+      "id": "co-sword-health",
+      "name": "Sword Health",
+      "primarySegment": "Telemedicine"
+    },
+    {
+      "id": "co-dexcom",
+      "name": "Dexcom",
+      "primarySegment": "Remote patient monitoring"
+    },
+    {
+      "id": "co-irhythm-technologies",
+      "name": "iRhythm Technologies",
+      "primarySegment": "Remote patient monitoring"
+    },
+    {
+      "id": "co-biointellisense",
+      "name": "BioIntelliSense",
+      "primarySegment": "Remote patient monitoring"
+    },
+    {
+      "id": "co-oura",
+      "name": "Oura",
+      "primarySegment": "Remote patient monitoring"
+    },
+    {
+      "id": "co-whoop",
+      "name": "WHOOP",
+      "primarySegment": "Remote patient monitoring"
+    },
+    {
+      "id": "co-withings",
+      "name": "Withings",
+      "primarySegment": "Remote patient monitoring"
+    },
+    {
+      "id": "co-alivecor",
+      "name": "AliveCor",
+      "primarySegment": "Remote patient monitoring"
+    },
+    {
+      "id": "co-eko-health",
+      "name": "Eko Health",
+      "primarySegment": "Remote patient monitoring"
+    },
+    {
+      "id": "co-apple",
+      "name": "Apple",
+      "primarySegment": "Remote patient monitoring"
+    },
+    {
+      "id": "co-amazon-web-services",
+      "name": "Amazon Web Services",
+      "primarySegment": "Healthcare cloud infrastructure"
+    },
+    {
+      "id": "co-google-cloud",
+      "name": "Google Cloud",
+      "primarySegment": "Healthcare cloud infrastructure"
+    },
+    {
+      "id": "co-nvidia",
+      "name": "NVIDIA",
+      "primarySegment": "Healthcare cloud infrastructure"
+    },
+    {
+      "id": "co-snowflake",
+      "name": "Snowflake",
+      "primarySegment": "Healthcare cloud infrastructure"
+    },
+    {
+      "id": "co-databricks",
+      "name": "Databricks",
+      "primarySegment": "Healthcare cloud infrastructure"
+    },
+    {
+      "id": "co-palantir",
+      "name": "Palantir",
+      "primarySegment": "Biomedical data platforms"
+    },
+    {
+      "id": "co-datavant",
+      "name": "Datavant",
+      "primarySegment": "Biomedical data platforms"
+    },
+    {
+      "id": "co-truveta",
+      "name": "Truveta",
+      "primarySegment": "Biomedical data platforms"
+    },
+    {
+      "id": "co-komodo-health",
+      "name": "Komodo Health",
+      "primarySegment": "Biomedical data platforms"
+    },
+    {
+      "id": "co-healthverity",
+      "name": "HealthVerity",
+      "primarySegment": "Biomedical data platforms"
+    },
+    {
+      "id": "co-benchling",
+      "name": "Benchling",
+      "primarySegment": "Biomedical data platforms"
+    },
+    {
+      "id": "co-dnanexus",
+      "name": "DNAnexus",
+      "primarySegment": "Biomedical data platforms"
+    },
+    {
+      "id": "co-innovaccer",
+      "name": "Innovaccer",
+      "primarySegment": "Healthcare analytics"
+    },
+    {
+      "id": "co-health-catalyst",
+      "name": "Health Catalyst",
+      "primarySegment": "Healthcare analytics"
+    },
+    {
+      "id": "co-arcadia",
+      "name": "Arcadia",
+      "primarySegment": "Healthcare analytics"
+    },
+    {
+      "id": "co-clarify-health",
+      "name": "Clarify Health",
+      "primarySegment": "Healthcare analytics"
+    },
+    {
+      "id": "co-qventus",
+      "name": "Qventus",
+      "primarySegment": "Healthcare analytics"
+    },
+    {
+      "id": "co-leantaas",
+      "name": "LeanTaaS",
+      "primarySegment": "Healthcare analytics"
+    },
+    {
+      "id": "co-definitive-healthcare",
+      "name": "Definitive Healthcare",
+      "primarySegment": "Healthcare analytics"
+    },
+    {
+      "id": "co-pointclickcare",
+      "name": "PointClickCare",
+      "primarySegment": "Senior care technology"
+    },
+    {
+      "id": "co-wellsky",
+      "name": "WellSky",
+      "primarySegment": "Senior care technology"
+    },
+    {
+      "id": "co-matrixcare",
+      "name": "MatrixCare",
+      "primarySegment": "Senior care technology"
+    },
+    {
+      "id": "co-hhaexchange",
+      "name": "HHAeXchange",
+      "primarySegment": "Senior care technology"
+    },
+    {
+      "id": "co-honor",
+      "name": "Honor",
+      "primarySegment": "Senior care technology"
+    },
+    {
+      "id": "co-carepredict",
+      "name": "CarePredict",
+      "primarySegment": "Senior care technology"
+    },
+    {
+      "id": "co-papa",
+      "name": "Papa",
+      "primarySegment": "Senior care technology"
+    },
+    {
+      "id": "co-homecare-homebase",
+      "name": "Homecare Homebase",
+      "primarySegment": "Senior care technology"
+    },
+    {
+      "id": "co-alayacare",
+      "name": "AlayaCare",
+      "primarySegment": "Senior care technology"
+    },
+    {
+      "id": "co-mayo-clinic",
+      "name": "Mayo Clinic",
+      "primarySegment": "Care delivery and laboratories"
+    },
+    {
+      "id": "co-cleveland-clinic",
+      "name": "Cleveland Clinic",
+      "primarySegment": "Care delivery and laboratories"
+    },
+    {
+      "id": "co-hca-healthcare",
+      "name": "HCA Healthcare",
+      "primarySegment": "Care delivery and laboratories"
+    },
+    {
+      "id": "co-davita",
+      "name": "DaVita",
+      "primarySegment": "Care delivery and laboratories"
+    },
+    {
+      "id": "co-labcorp",
+      "name": "Labcorp",
+      "primarySegment": "Care delivery and laboratories"
+    },
+    {
+      "id": "co-quest-diagnostics",
+      "name": "Quest Diagnostics",
+      "primarySegment": "Care delivery and laboratories"
+    }
+  ],
+  "companySegments": [
+    "EHR",
+    "Healthcare interoperability",
+    "Clinical AI",
+    "Medical imaging AI",
+    "Medical devices",
+    "Medical robotics",
+    "Pharmaceutical research",
+    "AI drug discovery",
+    "Biotechnology",
+    "Genomics",
+    "Clinical trials",
+    "Healthcare cybersecurity",
+    "Revenue cycle management",
+    "Health insurance",
+    "Pharmacy",
+    "Healthcare supply chain",
+    "Telemedicine",
+    "Remote patient monitoring",
+    "Healthcare cloud infrastructure",
+    "Biomedical data platforms",
+    "Healthcare analytics",
+    "Senior care technology",
+    "Care delivery and laboratories"
+  ]
+}

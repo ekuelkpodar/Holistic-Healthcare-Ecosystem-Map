@@ -1,0 +1,167 @@
+{
+  "id": "d08",
+  "summary": "Clinical documentation is the authored record of patient care, from SOAP notes to discharge summaries, serving care continuity, patients, coding, quality and legal needs. AI scribes and drafting tools reduce clerical burden but introduce hallucination, omission, transcription and privacy risks that make clinician review essential.",
+  "relatedDomainIds": [
+    "d16",
+    "d23",
+    "d07",
+    "d17",
+    "d24",
+    "d29",
+    "d30",
+    "d19",
+    "d10"
+  ],
+  "technologyIds": [
+    "tech-large-language-models",
+    "tech-generative-ai",
+    "tech-natural-language-processing",
+    "tech-deep-learning",
+    "tech-retrieval-augmented-generation",
+    "tech-information-retrieval",
+    "tech-medical-signal-processing"
+  ],
+  "stakeholderIds": [
+    "stk-physicians",
+    "stk-nurses",
+    "stk-patients-and-caregivers",
+    "stk-hospitals",
+    "stk-primary-care-clinics",
+    "stk-specialty-clinics",
+    "stk-ehr-vendors",
+    "stk-healthcare-ai-startups",
+    "stk-cms",
+    "stk-revenue-cycle-management-companies"
+  ],
+  "companyIds": [
+    "co-abridge",
+    "co-ambience-healthcare",
+    "co-suki",
+    "co-nabla",
+    "co-microsoft",
+    "co-epic-systems",
+    "co-oracle-health",
+    "co-solventum",
+    "co-optum"
+  ],
+  "standardIds": [
+    "std-c-cda",
+    "std-hl7-fhir",
+    "std-smart-on-fhir",
+    "std-loinc",
+    "std-uscdi",
+    "std-hl7-v2",
+    "std-icd-10-cm",
+    "std-icd-10-pcs",
+    "std-cpt",
+    "std-snomed-ct"
+  ],
+  "datasetIds": [
+    "ds-mimic-iv",
+    "ds-synthea"
+  ],
+  "regulationIds": [
+    "reg-hipaa-privacy-rule",
+    "reg-hipaa-security-rule",
+    "reg-21st-century-cures-act",
+    "reg-information-blocking",
+    "reg-hitech-act",
+    "reg-fda-cds-guidance",
+    "reg-cms-administrative-simplification"
+  ],
+  "workflowIds": [
+    "wf-patient-care-journey",
+    "wf-insurance-claims-lifecycle",
+    "wf-healthcare-data-exchange"
+  ],
+  "keyTakeaways": [
+    "A clinical note serves several audiences at once (the next clinician, the patient, coders, quality analysts and auditors), which explains both its length and its burden.",
+    "The documentation lifecycle runs from capture and composition through review, authentication, sharing, reuse and amendment; the author's signature establishes responsibility regardless of how the draft was produced.",
+    "Coding depends on documentation: coders may code only what is documented, so specificity and accuracy directly affect claims, risk adjustment and quality metrics.",
+    "AI documentation fails in characteristic ways: fabricated content (hallucination), omitted content, inaccurate transcription or speaker attribution, and privacy exposure from recording and data reuse.",
+    "Clinician review is a safety control, and fluent drafts make careful review harder; programs should audit drafts against source recordings and track error types.",
+    "Ambient recording requires patient agreement, limited retention, vendor contracts governing data use, and awareness of consent laws that vary by jurisdiction."
+  ],
+  "keyTerms": [
+    {
+      "term": "Problem-oriented medical record",
+      "definition": "A record structure proposed by Lawrence Weed in which data, assessments and plans are organized under each of the patient's numbered problems."
+    },
+    {
+      "term": "Encounter record",
+      "definition": "The administrative and clinical record of a single interaction between a patient and a provider, including date, location, participants, diagnoses and services."
+    },
+    {
+      "term": "History and physical",
+      "definition": "The admission document recording the presenting complaint, medical history, examination findings and initial assessment and plan, abbreviated H&P."
+    },
+    {
+      "term": "Evaluation and management coding",
+      "definition": "US billing codes for cognitive clinical services such as office visits, with levels selected by medical decision-making complexity or total time."
+    },
+    {
+      "term": "Authentication",
+      "definition": "The act by which an author signs a record entry, electronically or otherwise, attesting to its accuracy and accepting responsibility for it."
+    },
+    {
+      "term": "Addendum",
+      "definition": "A dated, signed addition to an existing note used to correct or supplement the record without altering the original entry."
+    },
+    {
+      "term": "Open notes",
+      "definition": "The practice, generally required in the US under information blocking rules, of making clinicians' visit notes readily available to patients."
+    },
+    {
+      "term": "Omission error",
+      "definition": "A documentation failure in which clinically relevant information that was said or done is absent from the note or summary."
+    }
+  ],
+  "knowledgeChecks": [
+    {
+      "question": "In a SOAP note, where does the clinician's reasoning about the diagnosis belong?",
+      "options": [
+        "Subjective",
+        "Objective",
+        "Assessment",
+        "Plan"
+      ],
+      "answerIndex": 2,
+      "explanation": "Subjective records what the patient reports, Objective what is observed or measured, Assessment the clinician's interpretation and diagnosis, and Plan the intended actions."
+    },
+    {
+      "question": "An AI scribe's draft states 'lungs clear to auscultation' although no lung examination was mentioned or performed. Which risk does this illustrate?",
+      "options": [
+        "Omission",
+        "Hallucination (fabrication)",
+        "Speaker diarization",
+        "Upcoding by the patient"
+      ],
+      "answerIndex": 1,
+      "explanation": "A statement not supported by the source conversation is a hallucination. If signed unreviewed it becomes a false entry in the legal record and may be relied on by others."
+    },
+    {
+      "question": "Why are omissions in AI-generated summaries considered especially hazardous?",
+      "options": [
+        "They make notes longer",
+        "They are easy to detect by reading the summary",
+        "The reader cannot see what is missing without consulting the source",
+        "They only affect billing"
+      ],
+      "answerIndex": 2,
+      "explanation": "A fabricated statement is at least visible to a reviewer; a missing fact leaves no trace in the summary, so it is detected only by comparison with the source."
+    },
+    {
+      "question": "Why does documentation quality affect payment?",
+      "options": [
+        "Payers pay by note length",
+        "Codes on a claim must be supported by what is documented in the record",
+        "Clinicians are paid per word dictated",
+        "Documentation is not connected to payment"
+      ],
+      "answerIndex": 1,
+      "explanation": "Diagnosis and procedure codes are assigned from the documentation; ambiguous or missing documentation leads to queries, lower-specificity codes or denied claims, and unsupported documentation creates compliance risk."
+    }
+  ],
+  "reviewStatus": "ai-drafted-unreviewed",
+  "lastReviewedAt": null
+}

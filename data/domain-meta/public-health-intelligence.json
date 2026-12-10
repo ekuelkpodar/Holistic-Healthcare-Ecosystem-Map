@@ -1,0 +1,169 @@
+{
+  "id": "d26",
+  "summary": "The measurement, surveillance, modeling and evaluation methods used to understand the health of populations: incidence, prevalence and mortality; infectious disease surveillance; SIR and SEIR transmission models; epidemiological study designs; environmental health; and assessment of interventions and population risk.",
+  "relatedDomainIds": [
+    "d27",
+    "d06",
+    "d17",
+    "d18",
+    "d21",
+    "d16",
+    "d02",
+    "d24",
+    "d05",
+    "d14"
+  ],
+  "technologyIds": [
+    "tech-system-dynamics",
+    "tech-agent-based-modeling",
+    "tech-bayesian-modeling",
+    "tech-time-series-forecasting",
+    "tech-anomaly-detection",
+    "tech-causal-inference",
+    "tech-network-science",
+    "tech-natural-language-processing",
+    "tech-machine-learning",
+    "tech-uncertainty-quantification",
+    "tech-bioinformatics",
+    "tech-privacy-preserving-computation"
+  ],
+  "stakeholderIds": [
+    "stk-cdc",
+    "stk-world-health-organization",
+    "stk-national-and-regional-healthcare-authorities",
+    "stk-hhs",
+    "stk-diagnostic-laboratories",
+    "stk-hospitals",
+    "stk-primary-care-clinics",
+    "stk-academic-research-institutions",
+    "stk-patients-and-caregivers"
+  ],
+  "companyIds": [
+    "co-palantir",
+    "co-epic-systems",
+    "co-oracle-health",
+    "co-labcorp",
+    "co-quest-diagnostics",
+    "co-illumina",
+    "co-oxford-nanopore-technologies",
+    "co-truveta"
+  ],
+  "standardIds": [
+    "std-hl7-v2",
+    "std-hl7-fhir",
+    "std-loinc",
+    "std-snomed-ct",
+    "std-icd-10-cm",
+    "std-omop-cdm",
+    "std-c-cda"
+  ],
+  "datasetIds": [
+    "ds-cdc-data",
+    "ds-who-gho",
+    "ds-world-bank-health",
+    "ds-oecd-health",
+    "ds-ahrq-data",
+    "ds-cms-open-data"
+  ],
+  "regulationIds": [
+    "reg-hipaa-privacy-rule",
+    "reg-common-rule",
+    "reg-gdpr",
+    "reg-who-digital-health"
+  ],
+  "workflowIds": [
+    "wf-public-health-surveillance",
+    "wf-laboratory-testing-lifecycle",
+    "wf-healthcare-data-exchange"
+  ],
+  "keyTakeaways": [
+    "Incidence counts new cases over time, prevalence counts existing cases at a point in time, and in a steady state prevalence is approximately incidence multiplied by average duration.",
+    "Surveillance is information for action: case reports, laboratory results, syndromic feeds, genomic sequencing and wastewater each see a different part of the true burden of infection.",
+    "In the SIR model R0 equals β/γ; an epidemic grows only while the effective reproduction number exceeds 1, and the simple herd immunity threshold 1 − 1/R0 assumes homogeneous mixing.",
+    "R0 is not a fixed property of a pathogen; it depends on contact patterns and setting, and model outputs are conditional on assumptions about behaviour.",
+    "Association is not causation: study design and causal inference methods are needed to separate real effects from confounding, selection bias and measurement error.",
+    "Forecasts are most reliable at short horizons and should be probabilistic; the Google Flu Trends episode shows how data-driven signals can drift without anchoring to conventional surveillance."
+  ],
+  "keyTerms": [
+    {
+      "term": "Incidence",
+      "definition": "The number of new cases of a condition arising in a population at risk during a specified period, expressed as a risk (proportion) or as a rate per unit of person-time."
+    },
+    {
+      "term": "Prevalence",
+      "definition": "The proportion of a population that has a condition at a specified point in time or during a specified period, reflecting both incidence and duration."
+    },
+    {
+      "term": "Case fatality",
+      "definition": "The proportion of people with a condition who die from it within a specified time, a measure of severity that depends on how completely cases are ascertained."
+    },
+    {
+      "term": "Age standardization",
+      "definition": "Adjustment of rates to a common reference age distribution so that populations with different age structures can be compared fairly."
+    },
+    {
+      "term": "Epidemic curve",
+      "definition": "A histogram of cases by date of onset that reveals the pattern, magnitude and likely mode of spread of an outbreak."
+    },
+    {
+      "term": "SEIR model",
+      "definition": "A compartmental transmission model with Susceptible, Exposed, Infectious and Removed states, in which the exposed state represents a latent period before infectiousness."
+    },
+    {
+      "term": "Confounding",
+      "definition": "Distortion of an exposure–outcome association by a third factor that is related to both the exposure and the outcome and is not on the causal pathway."
+    },
+    {
+      "term": "Serial interval",
+      "definition": "The time between symptom onset in a primary case and symptom onset in the secondary cases it infects, used to estimate reproduction numbers from incidence data."
+    }
+  ],
+  "knowledgeChecks": [
+    {
+      "question": "In an SIR model with transmission rate β = 0.6 per day and recovery rate γ = 0.2 per day, what is R0?",
+      "options": [
+        "0.33",
+        "1.2",
+        "3",
+        "0.12"
+      ],
+      "answerIndex": 2,
+      "explanation": "R0 = β/γ = 0.6/0.2 = 3, meaning each case infects three others on average in a fully susceptible population."
+    },
+    {
+      "question": "A new treatment keeps people with a chronic disease alive longer but does not cure them. What happens to prevalence, other things being equal?",
+      "options": [
+        "It falls",
+        "It rises",
+        "It is unchanged",
+        "It becomes equal to incidence"
+      ],
+      "answerIndex": 1,
+      "explanation": "Prevalence is approximately incidence times duration, so longer survival with disease increases prevalence even if incidence is unchanged."
+    },
+    {
+      "question": "What does the SEIR model add to the SIR model?",
+      "options": [
+        "A vaccinated compartment",
+        "An exposed (latent, not yet infectious) compartment",
+        "Age structure",
+        "Random mixing"
+      ],
+      "answerIndex": 1,
+      "explanation": "The E compartment holds people who are infected but not yet infectious, leaving at rate σ where 1/σ is the mean latent period."
+    },
+    {
+      "question": "Which statement about syndromic surveillance is correct?",
+      "options": [
+        "It relies on confirmed laboratory diagnoses",
+        "It monitors pre-diagnostic indicators such as emergency department chief complaints for early warning",
+        "It replaces case reporting",
+        "It measures prevalence exactly"
+      ],
+      "answerIndex": 1,
+      "explanation": "Syndromic surveillance trades specificity for timeliness by using data available before diagnoses are confirmed."
+    }
+  ],
+  "reviewStatus": "ai-drafted-unreviewed",
+  "lastReviewedAt": null
+}

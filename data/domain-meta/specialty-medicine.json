@@ -1,0 +1,187 @@
+{
+  "id": "d09",
+  "summary": "Specialty medicine covers the distinct workflows, diagnostic instruments, treatment systems and datasets of fields such as oncology, cardiology, neurology, nephrology and ophthalmology. AI evidence is strongest for narrow perception tasks on standardized images and signals, with whole-patient management remaining clinician-led.",
+  "relatedDomainIds": [
+    "d06",
+    "d11",
+    "d13",
+    "d02",
+    "d07",
+    "d14",
+    "d12",
+    "d05",
+    "d27",
+    "d03"
+  ],
+  "technologyIds": [
+    "tech-computer-vision",
+    "tech-deep-learning",
+    "tech-medical-signal-processing",
+    "tech-survival-analysis",
+    "tech-time-series-forecasting",
+    "tech-multimodal-ai",
+    "tech-biomedical-foundation-models",
+    "tech-bioinformatics",
+    "tech-machine-learning",
+    "tech-digital-twins"
+  ],
+  "stakeholderIds": [
+    "stk-specialty-clinics",
+    "stk-academic-medical-centers",
+    "stk-hospitals",
+    "stk-imaging-centers",
+    "stk-diagnostic-laboratories",
+    "stk-dialysis-centers",
+    "stk-medical-device-manufacturers",
+    "stk-pharmaceutical-manufacturers",
+    "stk-primary-care-clinics",
+    "stk-physicians",
+    "stk-fda",
+    "stk-patients-and-caregivers"
+  ],
+  "companyIds": [
+    "co-tempus",
+    "co-foundation-medicine",
+    "co-guardant-health",
+    "co-paige",
+    "co-pathai",
+    "co-lunit",
+    "co-flatiron-health",
+    "co-heartflow",
+    "co-irhythm-technologies",
+    "co-alivecor",
+    "co-medtronic",
+    "co-abbott",
+    "co-boston-scientific",
+    "co-viz-ai",
+    "co-aidoc",
+    "co-fresenius-medical-care",
+    "co-davita",
+    "co-siemens-healthineers",
+    "co-ge-healthcare",
+    "co-dexcom",
+    "co-olympus",
+    "co-resmed",
+    "co-stryker",
+    "co-zimmer-biomet"
+  ],
+  "standardIds": [
+    "std-dicom",
+    "std-hl7-fhir",
+    "std-hl7-v2",
+    "std-loinc",
+    "std-snomed-ct"
+  ],
+  "datasetIds": [
+    "ds-gdc-tcga",
+    "ds-tcia",
+    "ds-physionet",
+    "ds-mimic-iv",
+    "ds-fda-ai-device-list",
+    "ds-clinicaltrials-gov"
+  ],
+  "regulationIds": [
+    "reg-fda-medical-device-oversight",
+    "reg-samd",
+    "reg-fda-cds-guidance",
+    "reg-fda-pccp",
+    "reg-eu-mdr",
+    "reg-eu-ivdr"
+  ],
+  "workflowIds": [
+    "wf-patient-care-journey",
+    "wf-medical-imaging-lifecycle",
+    "wf-laboratory-testing-lifecycle",
+    "wf-medical-device-lifecycle"
+  ],
+  "keyTakeaways": [
+    "Specialties differ in biology, instruments, treatment systems and decision tempo, so their data types and technology needs differ; a deployment pattern from one specialty rarely transfers unchanged.",
+    "AI evidence is strongest for narrow detection, triage and quantification tasks on standardized images and signals such as mammograms, pathology slides, ECGs and retinal photographs.",
+    "Most published results are retrospective; prospective trials in the intended care setting, such as the pivotal trial of autonomous diabetic retinopathy screening, are rarer and more informative.",
+    "Software that analyzes images or physiological signals to detect disease is generally regulated as a medical device, and an authorization covers only the stated intended use.",
+    "Detection has value only when linked to an effective, accessible treatment pathway; otherwise it produces over-diagnosis or unmet referrals.",
+    "Related specialties such as endocrinology, gastroenterology, psychiatry, dermatology, pulmonology, orthopedics and obstetrics show the same pattern with their own signature technologies."
+  ],
+  "keyTerms": [
+    {
+      "term": "Medical specialty",
+      "definition": "A branch of medical practice focused on a defined organ system, disease group, patient population or set of techniques, with its own training and certification."
+    },
+    {
+      "term": "Multidisciplinary team",
+      "definition": "A group of clinicians from different specialties and professions who jointly review a patient's case and agree a coordinated management plan."
+    },
+    {
+      "term": "Staging",
+      "definition": "Classification of the extent or severity of a disease, such as cancer stage or chronic kidney disease stage, used to guide prognosis and treatment."
+    },
+    {
+      "term": "Computer-aided detection",
+      "definition": "Software that marks regions of an image or signal that may contain an abnormality for a clinician to review, abbreviated CADe."
+    },
+    {
+      "term": "Reference standard",
+      "definition": "The best available method for establishing whether a condition is truly present, against which a new test or algorithm is evaluated."
+    },
+    {
+      "term": "Over-diagnosis",
+      "definition": "Detection of a condition that would never have caused symptoms or harm in the person's lifetime, leading to unnecessary treatment."
+    },
+    {
+      "term": "Opportunistic screening",
+      "definition": "Extraction of additional health information from tests or images obtained for a different clinical reason, such as estimating bone density from a CT scan."
+    },
+    {
+      "term": "De Novo classification",
+      "definition": "A US FDA pathway for novel low- to moderate-risk devices with no legally marketed predicate, which creates a new device type that later products can cite."
+    }
+  ],
+  "knowledgeChecks": [
+    {
+      "question": "Why did ophthalmology become an early success area for medical deep learning?",
+      "options": [
+        "Eye disease is rare",
+        "Retinal imaging is non-invasive, standardized, digital and abundant, with a clear screening use case",
+        "Ophthalmologists do not use images",
+        "Regulators exempt eye software"
+      ],
+      "answerIndex": 1,
+      "explanation": "Standardized, plentiful images with well-defined grading and a clear unmet screening need made diabetic retinopathy detection tractable for deep learning and suitable for prospective trials."
+    },
+    {
+      "question": "A stroke triage tool sends an alert for a suspected large vessel occlusion. What is its role?",
+      "options": [
+        "It issues the final diagnosis",
+        "It prioritizes and notifies so that a physician reviews the images sooner",
+        "It performs the thrombectomy",
+        "It replaces the radiologist's report"
+      ],
+      "answerIndex": 1,
+      "explanation": "Computer-aided triage and notification software flags and prioritizes cases; the diagnosis is made by the clinician reviewing the full study, and a negative result must not delay normal reading."
+    },
+    {
+      "question": "Which inputs does the four-variable Kidney Failure Risk Equation use?",
+      "options": [
+        "Age, sex, eGFR and urine albumin-to-creatinine ratio",
+        "Blood pressure, weight, height and glucose",
+        "Kidney biopsy, ultrasound, CT and MRI",
+        "Dialysis dose, hemoglobin, potassium and phosphate"
+      ],
+      "answerIndex": 0,
+      "explanation": "The equation uses routinely available variables (age, sex, eGFR and urine albumin-to-creatinine ratio) to estimate the probability of progression to kidney failure."
+    },
+    {
+      "question": "Why is a retrospective reader study insufficient to show that a cancer-screening algorithm benefits patients?",
+      "options": [
+        "Retrospective studies cannot measure accuracy",
+        "It shows accuracy on past cases but not effects on outcomes, workflow or over-diagnosis in real use",
+        "Algorithms cannot be tested on stored images",
+        "Regulators forbid retrospective studies"
+      ],
+      "answerIndex": 1,
+      "explanation": "Accuracy on archived cases is necessary but does not establish that using the tool in practice changes clinical outcomes; that requires prospective evaluation in the intended setting."
+    }
+  ],
+  "reviewStatus": "ai-drafted-unreviewed",
+  "lastReviewedAt": null
+}

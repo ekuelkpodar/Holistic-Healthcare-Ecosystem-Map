@@ -1,0 +1,3380 @@
+[
+  {
+    "id": "tech-machine-learning",
+    "name": "Machine learning",
+    "aliases": [
+      "ML",
+      "Statistical learning",
+      "Predictive modeling"
+    ],
+    "category": "Machine learning and AI",
+    "definition": "Machine learning is the family of computational methods that fit a parameterized function to data so that it can predict, classify, rank or group new cases without the decision rule being hand-written. In healthcare it most often means supervised models trained on tabular clinical, claims or laboratory data to estimate a risk or assign a category.",
+    "foundations": "Supervised learning is framed as empirical risk minimization: given examples (xᵢ, yᵢ) drawn from an unknown distribution, choose parameters θ that minimize the average loss (1/n) Σ L(f_θ(xᵢ), yᵢ) plus a regularization penalty λ·Ω(θ) that discourages overly complex functions. Statistical learning theory explains why this can work on unseen cases: expected error decomposes into bias (the model family cannot represent the truth), variance (the fit depends too strongly on the particular sample) and irreducible noise, and generalization bounds relate the gap between training and test error to model capacity and sample size. Logistic regression models the log-odds of an outcome as a linear function, log(p/(1−p)) = β₀ + βᵀx, and is fitted by maximum likelihood. Decision trees recursively partition feature space to reduce impurity (Gini or entropy); random forests average many decorrelated trees grown on bootstrap samples, and gradient boosting adds trees sequentially, each fitted to the negative gradient of the loss of the current ensemble. Support vector machines maximize the margin between classes and use kernel functions to obtain nonlinear boundaries. Unsupervised methods look for structure without labels: k-means minimizes within-cluster squared distance, and principal component analysis finds orthogonal directions of maximal variance through the eigendecomposition of the covariance matrix. All of these rest on the assumption that training and deployment data come from the same distribution. That assumption is routinely violated in medicine, where coding practices, patient mix, devices and treatment patterns shift over time and between institutions, which is why discrimination (how well cases are ranked), calibration (whether a predicted 20% risk corresponds to an observed 20% frequency) and clinical utility have to be assessed separately, and reassessed after deployment. Class imbalance, informative missingness and label definitions derived from billing codes are further recurring sources of error in clinical data.",
+    "coreAlgorithms": [
+      "Linear and logistic regression with L1/L2 (lasso, ridge, elastic net) regularization",
+      "Decision trees and random forests",
+      "Gradient-boosted decision trees",
+      "Support vector machines",
+      "k-nearest neighbors",
+      "Naive Bayes classifiers",
+      "k-means and hierarchical clustering",
+      "Principal component analysis and other dimensionality reduction",
+      "Cross-validation and hyperparameter search"
+    ],
+    "applications": [
+      {
+        "domainId": "d07",
+        "description": "Risk scores embedded in clinical decision support, such as models estimating the probability of deterioration, readmission or sepsis from vital signs, laboratory values and history; widely deployed, although independent external validations have reported weaker performance than vendor-reported figures for some tools.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d24",
+        "description": "Health plans use regression and tree-ensemble models for risk adjustment, cost prediction and identification of members who may benefit from care management programs.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d23",
+        "description": "Classifiers predict which claims are likely to be denied and prioritize work queues so that billing staff correct errors before submission.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d21",
+        "description": "Models forecast no-shows, length of stay and discharge readiness to support scheduling, bed management and staffing decisions.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d06",
+        "description": "Classical classifiers combine laboratory analytes, demographics and image-derived features into diagnostic or triage scores, for example in laboratory medicine and radiomics.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d01",
+        "description": "Quantitative structure-activity relationship (QSAR) models predict potency, toxicity and ADMET properties of candidate molecules from computed descriptors.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d02",
+        "description": "Variant-effect predictors and polygenic risk scores combine many genomic features to estimate pathogenicity or inherited disease risk; clinical utility varies by ancestry group and condition.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d03",
+        "description": "Clustering and dimensionality reduction group cells and samples in transcriptomic and proteomic datasets to identify cell types and molecular subtypes.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d05",
+        "description": "Models estimate site enrollment performance and patient eligibility likelihood to support trial feasibility planning and recruitment.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d13",
+        "description": "Classifiers convert accelerometer and photoplethysmography features into activity, sleep-stage and rhythm-irregularity labels on consumer and medical wearables.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d26",
+        "description": "Public health agencies and researchers use machine learning with surveillance, environmental and mobility data to estimate disease burden and flag unusual patterns.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d29",
+        "description": "Security tools score network traffic, logins and email for likelihood of malicious activity in hospital environments.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d22",
+        "description": "Demand-prediction models support inventory levels for medical supplies and drugs and help anticipate shortages.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d28",
+        "description": "Models estimate fall risk, frailty and likelihood of nursing-home admission from assessments and sensor data in long-term care settings.",
+        "maturity": "research"
+      }
+    ],
+    "datasetIds": [
+      "ds-mimic-iv",
+      "ds-synthea",
+      "ds-medicare-public-use-files",
+      "ds-ahrq-data",
+      "ds-chembl",
+      "ds-gdc-tcga",
+      "ds-physionet"
+    ],
+    "inputs": [
+      "Structured EHR data (diagnoses, laboratory results, vital signs, medications)",
+      "Administrative claims and enrollment records",
+      "Engineered features from images, signals or text",
+      "Molecular descriptors and omics measurements",
+      "Labels from outcomes, codes or expert annotation"
+    ],
+    "outputs": [
+      "Predicted probabilities and risk scores",
+      "Class labels and rankings",
+      "Cluster assignments and low-dimensional embeddings",
+      "Feature importance estimates"
+    ],
+    "advantages": [
+      "Performs well on tabular data with modest sample sizes and limited compute",
+      "Many model families (linear models, shallow trees) are directly inspectable",
+      "Mature tooling, well-understood statistical behavior and established reporting guidelines"
+    ],
+    "limitations": [
+      "Performance degrades under dataset shift between sites, populations and time periods",
+      "Learns associations, not causal effects, so predictions may not indicate what intervention would help",
+      "Can reproduce or amplify bias present in historical data or in proxy labels such as cost",
+      "Depends on feature engineering and on consistent data definitions across sources",
+      "Good discrimination does not guarantee good calibration or clinical benefit"
+    ],
+    "validationMethods": [
+      "Internal validation with cross-validation or bootstrapping",
+      "Temporal and geographic external validation on independent populations",
+      "Calibration assessment (calibration plots, slope and intercept)",
+      "Decision-curve analysis of net benefit",
+      "Subgroup performance and fairness audits",
+      "Prospective silent-mode evaluation followed by impact studies or randomized trials",
+      "Reporting according to TRIPOD-family guidelines",
+      "Post-deployment monitoring for drift"
+    ],
+    "libraries": [
+      "scikit-learn",
+      "XGBoost",
+      "LightGBM",
+      "CatBoost",
+      "statsmodels",
+      "SHAP",
+      "OHDSI PatientLevelPrediction"
+    ],
+    "relatedTechnologyIds": [
+      "tech-deep-learning",
+      "tech-survival-analysis",
+      "tech-causal-inference",
+      "tech-bayesian-modeling",
+      "tech-anomaly-detection",
+      "tech-time-series-forecasting",
+      "tech-uncertainty-quantification",
+      "tech-federated-learning"
+    ],
+    "researchOpportunities": [
+      "Methods that remain reliable under distribution shift and that detect when they are no longer reliable",
+      "Fairness-aware training and evaluation that account for measurement bias in labels",
+      "Linking prediction to action through causal and decision-analytic evaluation",
+      "Standardized infrastructure for continuous post-deployment performance monitoring"
+    ],
+    "referenceIds": [
+      "ref-tech1-breiman-2001-random-forests",
+      "ref-tech1-rajkomar-2019-ml-in-medicine",
+      "ref-tech1-chen-2016-xgboost",
+      "ref-tech1-tripod-statement"
+    ]
+  },
+  {
+    "id": "tech-deep-learning",
+    "name": "Deep learning",
+    "aliases": [
+      "Deep neural networks",
+      "DNNs",
+      "Representation learning"
+    ],
+    "category": "Machine learning and AI",
+    "definition": "Deep learning is the branch of machine learning that uses neural networks with many stacked layers to learn hierarchical representations directly from raw or minimally processed data such as pixels, waveforms, sequences and text, rather than from hand-engineered features.",
+    "foundations": "A feed-forward network composes layers of the form h⁽ˡ⁾ = σ(W⁽ˡ⁾h⁽ˡ⁻¹⁾ + b⁽ˡ⁾), where W and b are learned weights and biases and σ is a nonlinearity such as ReLU(z) = max(0, z). The universal approximation theorem states that such networks can approximate any continuous function on a compact domain given enough hidden units; depth makes many useful functions far cheaper to represent. Training minimizes a loss L(θ), typically cross-entropy for classification, by stochastic gradient descent: θ ← θ − η·∇θL computed on mini-batches, with gradients obtained efficiently by backpropagation, which is the chain rule applied backwards through the computation graph. Architectures encode assumptions about the data. Convolutional networks share small filters across spatial positions, giving translation equivariance suited to images. Recurrent networks, including long short-term memory units, carry a hidden state across sequence steps. Transformers replace recurrence with self-attention, Attention(Q, K, V) = softmax(QKᵀ/√dₖ)V, letting every element of a sequence weigh every other. Residual connections, normalization layers, dropout, weight decay and data augmentation make very deep networks trainable and reduce overfitting. Self-supervised objectives (masked prediction, contrastive learning) let a network learn from unlabeled data and then be fine-tuned on a smaller labeled set, which matters in medicine because expert labels are expensive. Deep networks are high-capacity models: they can fit spurious correlations such as scanner type, hospital-specific markers in images or documentation habits, and their softmax outputs are often overconfident. These properties, more than raw accuracy on a held-out split, determine whether a model transfers safely to a new clinical setting.",
+    "coreAlgorithms": [
+      "Backpropagation with stochastic gradient descent and adaptive optimizers (Adam)",
+      "Convolutional neural networks (ResNet, U-Net)",
+      "Recurrent networks (LSTM, GRU)",
+      "Transformers and self-attention",
+      "Autoencoders",
+      "Self-supervised and contrastive pretraining",
+      "Transfer learning and fine-tuning",
+      "Regularization (dropout, weight decay, augmentation)"
+    ],
+    "applications": [
+      {
+        "domainId": "d06",
+        "description": "Convolutional and transformer networks detect and triage findings in radiology, pathology and retinal images; many such products hold FDA clearance in the US, while evidence of improved patient outcomes remains limited for most.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d09",
+        "description": "Specialty applications include automated diabetic retinopathy screening, dermatology lesion classification and polyp detection during colonoscopy, the last supported by randomized trials of detection rates.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d11",
+        "description": "Deep networks embedded in imaging devices reconstruct and denoise MRI and CT images and guide ultrasound acquisition for less experienced operators.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d08",
+        "description": "Neural speech recognition transcribes dictation and clinician-patient conversations as the front end of documentation tools.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d01",
+        "description": "Networks predict protein structure, molecular properties and binding from sequences and molecular graphs to support target assessment and lead optimization.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d02",
+        "description": "Deep variant callers and splicing or regulatory-effect predictors interpret sequencing reads and DNA sequence.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d03",
+        "description": "Autoencoders and transformers learn embeddings of single-cell and multi-omic profiles for integration, batch correction and cell-type annotation.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d13",
+        "description": "Networks classify cardiac rhythm from single-lead ECG and photoplethysmography recorded by wearables, including cleared atrial fibrillation notification features.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d14",
+        "description": "Sequence models trained on ICU time series predict deterioration, hypotension or sepsis onset; prospective evidence is mixed and site-specific.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d12",
+        "description": "Vision networks segment instruments and anatomy in surgical video for skill assessment, phase recognition and navigation research.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d16",
+        "description": "Sequence models over longitudinal EHR events predict outcomes such as mortality, readmission and diagnoses across a patient timeline.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d26",
+        "description": "Deep models applied to wastewater, syndromic and genomic surveillance streams aim to forecast outbreaks and classify pathogen lineages.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d28",
+        "description": "Camera- and radar-based deep learning systems detect falls and changes in gait or daily activity in assisted-living environments.",
+        "maturity": "emerging"
+      }
+    ],
+    "datasetIds": [
+      "ds-tcia",
+      "ds-physionet",
+      "ds-mimic-iv",
+      "ds-gdc-tcga",
+      "ds-pdb",
+      "ds-alphafold-db",
+      "ds-fda-ai-device-list",
+      "ds-human-cell-atlas"
+    ],
+    "inputs": [
+      "Medical images and video",
+      "Physiological waveforms (ECG, EEG, PPG)",
+      "Clinical text and speech audio",
+      "Biological sequences and molecular structures",
+      "Longitudinal event sequences from health records"
+    ],
+    "outputs": [
+      "Classifications and probabilities",
+      "Segmentation masks and detections",
+      "Reconstructed or enhanced images",
+      "Learned embeddings",
+      "Generated sequences"
+    ],
+    "advantages": [
+      "Learns features directly from raw high-dimensional data, removing much manual feature engineering",
+      "State-of-the-art accuracy on perception tasks such as imaging, speech and sequence modeling",
+      "Pretrained representations transfer across tasks and reduce labeled-data requirements"
+    ],
+    "limitations": [
+      "Requires large, well-labeled or carefully curated datasets and significant compute",
+      "Vulnerable to shortcut learning from confounders such as acquisition site or device",
+      "Limited interpretability; saliency explanations can be misleading",
+      "Predicted probabilities are often poorly calibrated without correction",
+      "Performance can drop sharply on populations, devices or protocols not represented in training"
+    ],
+    "validationMethods": [
+      "Held-out test sets separated at the patient and institution level",
+      "Multi-site external validation across scanners, vendors and populations",
+      "Multi-reader multi-case reader studies comparing clinicians with and without the model",
+      "Calibration analysis and subgroup performance reporting",
+      "Stress testing for artifacts, shortcuts and out-of-distribution inputs",
+      "Prospective clinical studies and randomized trials where feasible",
+      "Reporting under CONSORT-AI, SPIRIT-AI and related guidelines"
+    ],
+    "libraries": [
+      "PyTorch",
+      "TensorFlow",
+      "Keras",
+      "JAX",
+      "MONAI",
+      "PyTorch Lightning",
+      "Hugging Face Transformers",
+      "ONNX Runtime"
+    ],
+    "relatedTechnologyIds": [
+      "tech-machine-learning",
+      "tech-computer-vision",
+      "tech-natural-language-processing",
+      "tech-large-language-models",
+      "tech-generative-ai",
+      "tech-graph-neural-networks",
+      "tech-biomedical-foundation-models",
+      "tech-medical-signal-processing",
+      "tech-edge-ai",
+      "tech-uncertainty-quantification"
+    ],
+    "researchOpportunities": [
+      "Robustness to acquisition and population shift without site-specific retraining",
+      "Label-efficient learning from unlabeled and weakly labeled clinical data",
+      "Trustworthy uncertainty estimates and abstention",
+      "Mechanistic interpretability that clinicians can act upon",
+      "Evidence from prospective outcome studies, not only retrospective accuracy"
+    ],
+    "referenceIds": [
+      "ref-tech1-lecun-2015-deep-learning",
+      "ref-tech1-gulshan-2016-diabetic-retinopathy",
+      "ref-tech1-esteva-2017-skin-cancer",
+      "ref-tech1-goodfellow-2016-deep-learning-book",
+      "ref-tech1-fda-ai-enabled-devices"
+    ]
+  },
+  {
+    "id": "tech-generative-ai",
+    "name": "Generative AI",
+    "aliases": [
+      "GenAI",
+      "Generative models",
+      "Deep generative modeling"
+    ],
+    "category": "Machine learning and AI",
+    "definition": "Generative AI comprises models that learn the probability distribution of training data and sample from it to produce new content such as text, images, audio, molecules, protein sequences or synthetic patient records, optionally conditioned on a prompt or other input.",
+    "foundations": "A generative model approximates a data distribution p(x), or a conditional p(x | c), so that new samples can be drawn. Four model families dominate. Autoregressive models factor the joint distribution by the chain rule, p(x) = Πₜ p(xₜ | x₁…xₜ₋₁), and are trained by maximum likelihood to predict the next token; large language models are the main example. Variational autoencoders introduce a latent variable z, with an encoder q(z | x) and a decoder p(x | z), and maximize the evidence lower bound: log p(x) ≥ E_q[log p(x | z)] − KL(q(z | x) ‖ p(z)). Generative adversarial networks train a generator G against a discriminator D in a minimax game, min_G max_D E[log D(x)] + E[log(1 − D(G(z)))], which yields sharp samples but can be unstable and can drop modes of the distribution. Diffusion models define a forward process that gradually adds Gaussian noise to data and train a network ε_θ to predict that noise, minimizing E‖ε − ε_θ(xₜ, t)‖²; sampling then reverses the process from pure noise, and conditioning signals steer generation. Flow-based and flow-matching models learn invertible or continuous transformations between a simple distribution and the data. None of these objectives rewards factual correctness: the model is trained to produce outputs that are probable under the training distribution, which is why fluent but false text, anatomically implausible images or chemically invalid molecules can occur. Models can also memorize and reproduce training examples, a privacy concern for clinical data. Evaluation is correspondingly difficult, because likelihood and sample-quality metrics do not measure whether an output is true, safe or useful for a clinical or scientific task.",
+    "coreAlgorithms": [
+      "Autoregressive transformers",
+      "Variational autoencoders",
+      "Generative adversarial networks",
+      "Denoising diffusion and score-based models",
+      "Normalizing flows and flow matching",
+      "Conditional generation and classifier-free guidance",
+      "Parameter-efficient fine-tuning (LoRA, adapters)"
+    ],
+    "applications": [
+      {
+        "domainId": "d08",
+        "description": "Ambient documentation tools draft visit notes from recorded clinician-patient conversations for clinician review and sign-off; deployment is growing while evidence on accuracy, burden and downstream effects is still accumulating.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d01",
+        "description": "Generative models propose novel small molecules and protein binders with desired properties; some AI-designed candidates have entered clinical trials, but whether the approach improves success rates over conventional design is not yet established.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d16",
+        "description": "Generative features in health record systems draft replies to patient portal messages and summarize chart history for clinician editing.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d18",
+        "description": "Synthetic patient data generators produce artificial records for software testing, education and privacy-reducing data sharing; statistical fidelity and residual privacy risk must be evaluated per use.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d06",
+        "description": "Diffusion and GAN models synthesize or translate medical images for augmentation, modality conversion and reconstruction research.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d03",
+        "description": "Generative models of single-cell data simulate cellular responses to genetic or drug perturbations that have not been measured.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d05",
+        "description": "Models draft protocol sections, consent language and study reports, and generate synthetic control data in exploratory work.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d23",
+        "description": "Tools draft appeal letters for denied claims and prior authorization requests from chart content.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d24",
+        "description": "Payers and vendors apply generative models to summarize clinical submissions and draft member communications, an area drawing regulatory scrutiny over automated coverage decisions.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d10",
+        "description": "Conversational systems generate intake summaries and patient-facing explanations in virtual care, generally with clinician oversight.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d27",
+        "description": "Consumer health applications generate personalized wellness, nutrition and lifestyle content; these are usually positioned outside medical device regulation.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d30",
+        "description": "Regulatory teams use generative drafting for submission documents and summaries of guidance, with human verification required.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d15",
+        "description": "Generative models are proposed for producing virtual patient cohorts and counterfactual trajectories for in silico experiments.",
+        "maturity": "research"
+      }
+    ],
+    "datasetIds": [
+      "ds-synthea",
+      "ds-mimic-iv",
+      "ds-chembl",
+      "ds-pdb",
+      "ds-pubmed",
+      "ds-tcia",
+      "ds-human-cell-atlas"
+    ],
+    "inputs": [
+      "Text prompts and instructions",
+      "Conditioning data such as transcripts, images, structures or property targets",
+      "Large unlabeled training corpora"
+    ],
+    "outputs": [
+      "Generated text",
+      "Synthetic images and audio",
+      "Candidate molecules and protein sequences",
+      "Synthetic tabular or longitudinal patient records"
+    ],
+    "advantages": [
+      "Produces draft content for tasks that previously required manual authoring",
+      "Explores very large design spaces such as chemical or sequence space",
+      "Can generate synthetic data where real data are scarce or restricted",
+      "A single pretrained model adapts to many tasks through prompting or fine-tuning"
+    ],
+    "limitations": [
+      "Generates plausible but incorrect or unsupported content (hallucination or confabulation)",
+      "May memorize and leak training data, including personal information",
+      "Outputs are non-deterministic and hard to evaluate at scale",
+      "Automation bias: reviewers may under-check fluent drafts",
+      "Generated molecules or designs may be invalid, unsynthesizable or unsafe without experimental testing",
+      "Intellectual property and provenance of generated content can be unclear"
+    ],
+    "validationMethods": [
+      "Expert review of outputs against source material with error taxonomies (omissions, fabrications, harmful content)",
+      "Task-specific benchmarks combined with real-workflow pilot studies",
+      "Privacy testing such as membership-inference and memorization audits for synthetic data",
+      "Fidelity and utility metrics for synthetic datasets (train-on-synthetic, test-on-real)",
+      "Experimental wet-lab validation for generated molecules and proteins",
+      "Prospective studies measuring clinician time, edit rates and patient outcomes",
+      "Ongoing monitoring after model or prompt updates"
+    ],
+    "libraries": [
+      "PyTorch",
+      "Hugging Face Transformers",
+      "Hugging Face Diffusers",
+      "MONAI Generative Models",
+      "SDV (Synthetic Data Vault)",
+      "Synthea"
+    ],
+    "relatedTechnologyIds": [
+      "tech-large-language-models",
+      "tech-deep-learning",
+      "tech-multimodal-ai",
+      "tech-biomedical-foundation-models",
+      "tech-retrieval-augmented-generation",
+      "tech-agentic-ai",
+      "tech-cheminformatics",
+      "tech-privacy-preserving-computation"
+    ],
+    "researchOpportunities": [
+      "Reliable automatic measurement of factual consistency for clinical text",
+      "Generation with formal privacy guarantees such as differential privacy",
+      "Closed-loop design that couples generative models with automated experiments",
+      "Evaluation frameworks linking generated content to patient-relevant outcomes"
+    ],
+    "referenceIds": [
+      "ref-tech1-goodfellow-2014-gan",
+      "ref-tech1-kingma-2013-vae",
+      "ref-tech1-ho-2020-ddpm",
+      "ref-tech1-vaswani-2017-attention"
+    ]
+  },
+  {
+    "id": "tech-large-language-models",
+    "name": "Large language models",
+    "aliases": [
+      "LLMs",
+      "Foundation language models",
+      "Generative pretrained transformers"
+    ],
+    "category": "Language, retrieval and knowledge",
+    "definition": "Large language models are transformer neural networks with very large numbers of parameters, pretrained on extensive text corpora to predict tokens, that can then follow natural-language instructions to summarize, extract, classify, translate, answer questions and generate text or code.",
+    "foundations": "Text is split into tokens (sub-word units), each mapped to a vector. A decoder-only transformer models the sequence autoregressively, p(x₁…x_T) = Πₜ p(xₜ | x₍<ₜ₎), and is trained to minimize cross-entropy, L = −Σₜ log p_θ(xₜ | x₍<ₜ₎), over very large corpora. Each layer applies multi-head self-attention, Attention(Q, K, V) = softmax(QKᵀ/√dₖ)V, followed by a feed-forward network, with residual connections and normalization; positional information is injected because attention itself is order-agnostic. Encoder-only models such as BERT are instead trained with masked-token prediction and are used for classification and embedding. After pretraining, models are commonly adapted by instruction tuning and by reinforcement learning from human feedback or related preference-based methods, which shape them to follow requests. At inference, text is generated one token at a time by sampling from the predicted distribution; a temperature parameter τ rescales the logits, with lower values giving more deterministic output. The context window bounds how much text the model can attend to at once; in-context learning lets the model perform a task from instructions and examples supplied in the prompt without changing weights. Knowledge is stored implicitly in parameters, so it is fixed at the training cutoff, cannot be cited directly and may be wrong; the training objective rewards probable continuations, not verified facts. Tool calling (structured function invocation) and retrieval address some of these limits by giving the model external information and actions. Model outputs are sensitive to prompt wording, and performance on medical licensing-style examinations does not by itself establish safety or effectiveness in clinical workflows, which involve incomplete information, local context and accountability.",
+    "coreAlgorithms": [
+      "Sub-word tokenization (byte-pair encoding, SentencePiece)",
+      "Transformer self-attention",
+      "Autoregressive and masked-language-model pretraining",
+      "Instruction tuning and reinforcement learning from human feedback",
+      "Parameter-efficient fine-tuning (LoRA)",
+      "Decoding strategies (temperature, nucleus sampling, constrained/structured output)",
+      "In-context learning and prompt engineering",
+      "Tool and function calling"
+    ],
+    "applications": [
+      {
+        "domainId": "d08",
+        "description": "LLMs convert visit transcripts into structured draft notes and summarize long charts for handoffs and discharge, with clinician review before signing.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d16",
+        "description": "Embedded assistants draft responses to patient messages and answer questions over a patient's record inside EHR products.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d07",
+        "description": "LLM-based reference tools answer clinical questions with citations to literature and guidelines; diagnostic or treatment-suggesting uses are largely at research or pilot stage.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d23",
+        "description": "Models suggest diagnosis and procedure codes from documentation and draft prior authorization and appeal text for human coders and billers to confirm.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d05",
+        "description": "LLMs parse free-text eligibility criteria and patient records to pre-screen candidates for trials, and assist with protocol and report drafting.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d19",
+        "description": "Models extract entities and relations from literature to help curate ontologies and knowledge bases, with curator verification.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d17",
+        "description": "LLMs are used experimentally to map local codes to standard terminologies and to convert unstructured documents into FHIR resources.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d10",
+        "description": "Conversational agents perform symptom intake, triage support and after-visit instructions in telehealth and patient-access settings.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d24",
+        "description": "Health plans apply LLMs to member service chat, document summarization and review preparation for utilization management.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d30",
+        "description": "Teams use LLMs to search, compare and summarize regulations, guidance documents and device or drug submission precedents.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d25",
+        "description": "Applications include drafting medical information responses, summarizing safety case narratives for pharmacovigilance and answering drug-label questions grounded in labeling.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d02",
+        "description": "LLMs draft plain-language explanations of genetic test reports and assist variant curation by summarizing evidence from literature.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d29",
+        "description": "Security teams use LLMs to summarize alerts and assist with detection logic, while LLM-enabled applications introduce new risks such as prompt injection and data leakage.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d27",
+        "description": "Consumer chat assistants answer general health questions; quality varies and they are not substitutes for professional evaluation.",
+        "maturity": "emerging"
+      }
+    ],
+    "datasetIds": [
+      "ds-pubmed",
+      "ds-europe-pmc",
+      "ds-mimic-iv",
+      "ds-umls",
+      "ds-dailymed",
+      "ds-clinicaltrials-gov",
+      "ds-hl7-fhir-docs"
+    ],
+    "inputs": [
+      "Natural-language prompts and instructions",
+      "Documents, transcripts and record excerpts placed in context",
+      "Tool results and retrieved passages",
+      "Fine-tuning examples"
+    ],
+    "outputs": [
+      "Generated or summarized text",
+      "Structured data (JSON, codes, extracted fields)",
+      "Embeddings",
+      "Tool calls and code"
+    ],
+    "advantages": [
+      "One model handles many language tasks without task-specific training",
+      "Works with unstructured text, which holds much of clinical information",
+      "Natural-language interface lowers the barrier for non-programmers",
+      "Strong few-shot performance where labeled data are scarce"
+    ],
+    "limitations": [
+      "Produces fluent statements that may be false, outdated or unsupported",
+      "Sensitive to prompt phrasing; outputs vary between runs and model versions",
+      "Can encode and reproduce demographic and other biases from training text",
+      "Privacy, security and contractual issues when protected health information is sent to hosted models",
+      "Hard to audit: reasoning is not directly inspectable and stated explanations may not reflect internal computation",
+      "Benchmark and examination scores overstate readiness for real clinical tasks"
+    ],
+    "validationMethods": [
+      "Evaluation on task-specific, locally representative data rather than only public benchmarks",
+      "Clinician rating of outputs for correctness, completeness and potential harm",
+      "Faithfulness checks of summaries against source documents",
+      "Red-teaming for unsafe advice, bias and prompt injection",
+      "Regression testing when the underlying model or prompt changes",
+      "Prospective workflow studies and, where claims are clinical, controlled trials",
+      "Human-in-the-loop review with audit of edit and override rates"
+    ],
+    "libraries": [
+      "Hugging Face Transformers",
+      "llama.cpp",
+      "vLLM",
+      "Ollama",
+      "LangChain",
+      "LlamaIndex",
+      "DSPy",
+      "PEFT"
+    ],
+    "relatedTechnologyIds": [
+      "tech-generative-ai",
+      "tech-natural-language-processing",
+      "tech-retrieval-augmented-generation",
+      "tech-agentic-ai",
+      "tech-multimodal-ai",
+      "tech-biomedical-foundation-models",
+      "tech-graphrag",
+      "tech-information-retrieval",
+      "tech-knowledge-graphs"
+    ],
+    "researchOpportunities": [
+      "Grounding and attribution so that each claim can be traced to a source",
+      "Calibrated expression of uncertainty and reliable abstention",
+      "Evaluation methods that predict real-world clinical performance",
+      "Smaller, locally deployable models for privacy-sensitive settings",
+      "Measuring and mitigating performance differences across languages and patient groups"
+    ],
+    "referenceIds": [
+      "ref-tech1-vaswani-2017-attention",
+      "ref-tech1-devlin-2018-bert",
+      "ref-tech1-singhal-2023-llm-clinical-knowledge",
+      "ref-tech1-who-2021-ethics-ai-health"
+    ]
+  },
+  {
+    "id": "tech-multimodal-ai",
+    "name": "Multimodal AI",
+    "aliases": [
+      "Multimodal learning",
+      "Vision-language models",
+      "Multimodal fusion"
+    ],
+    "category": "Machine learning and AI",
+    "definition": "Multimodal AI refers to models that jointly process and relate more than one type of data, such as images, text, waveforms, genomic profiles and structured records, in order to make predictions or generate outputs that draw on the combined information.",
+    "foundations": "Each modality is first encoded into vectors by a modality-specific network: a vision transformer splits an image into patches, a text encoder embeds tokens, a one-dimensional network encodes a waveform. The central problem is how to combine these representations. Early fusion concatenates raw or low-level features before a shared model; late fusion trains separate models and combines their predictions; intermediate fusion merges learned representations, increasingly through cross-attention, in which tokens from one modality attend to those of another. Contrastive pretraining aligns modalities in a shared embedding space without task labels. Given N paired examples (for instance an image and its report) with normalized embeddings uᵢ and vᵢ, the InfoNCE objective for one direction is L = −(1/N) Σᵢ log [exp(uᵢ·vᵢ/τ) / Σⱼ exp(uᵢ·vⱼ/τ)], which pulls matched pairs together and pushes mismatched pairs apart; τ is a temperature. The resulting space supports zero-shot classification by comparing an image embedding with embeddings of text labels. Generative vision-language models instead project image features into the token space of a language model, which then produces text conditioned on both. From an information-theoretic view, fusion helps when modalities carry complementary information about the target and hurts little when they are redundant, but real clinical data add complications: modalities are missing in patterns that depend on how sick the patient is, they are sampled at different times and resolutions, and one modality can dominate training so that others are ignored. Paired data linking, say, imaging, pathology, genomics and outcomes for the same patients are scarce, so many published systems are trained on single-institution cohorts and their generality is uncertain.",
+    "coreAlgorithms": [
+      "Contrastive language-image pretraining (CLIP-style)",
+      "Cross-attention fusion transformers",
+      "Early, intermediate and late fusion",
+      "Vision-language models with projected visual tokens",
+      "Multimodal variational autoencoders",
+      "Modality dropout and missing-modality imputation",
+      "Multiple-instance learning for whole-slide images combined with other data"
+    ],
+    "applications": [
+      {
+        "domainId": "d06",
+        "description": "Vision-language models trained on images paired with reports draft preliminary radiology findings or answer questions about an image; mostly research with early commercial offerings.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d09",
+        "description": "In oncology, models fuse histopathology slides, radiology, genomics and clinical variables to predict prognosis or treatment response.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d03",
+        "description": "Multimodal integration methods align transcriptomic, epigenomic, proteomic and spatial imaging measurements from the same cells or tissues.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d02",
+        "description": "Models combine genomic variants with phenotype descriptions or facial images to prioritize candidate diagnoses in rare disease.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d14",
+        "description": "ICU models combine waveforms, laboratory values, notes and imaging to predict deterioration; reported gains over single-modality baselines are often modest.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d08",
+        "description": "Documentation systems combine audio, transcript text and structured EHR context to produce notes.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d13",
+        "description": "Wearable analytics fuse accelerometry, heart-rate, temperature and self-reported data to infer sleep, stress or illness onset.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d12",
+        "description": "Surgical AI research joins endoscopic video, robot kinematics and audio to recognize operative phases and assess skill.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d01",
+        "description": "Models link chemical structure, cell-painting images, transcriptomic signatures and text to predict mechanism of action and toxicity.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d07",
+        "description": "Generalist assistants that accept images, laboratory results and notes together are proposed for diagnostic support and are under early evaluation.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d15",
+        "description": "Patient digital twins require fusing imaging-derived anatomy, physiological signals and molecular data into one individualized model.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d10",
+        "description": "Telehealth tools analyze video, voice and patient-submitted photographs alongside history, for example in teledermatology triage.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d28",
+        "description": "Ambient monitoring in care homes combines depth cameras, radar, audio and wearables to recognize activities and falls.",
+        "maturity": "research"
+      }
+    ],
+    "datasetIds": [
+      "ds-mimic-iv",
+      "ds-tcia",
+      "ds-gdc-tcga",
+      "ds-physionet",
+      "ds-human-cell-atlas",
+      "ds-hpo"
+    ],
+    "inputs": [
+      "Paired images and text reports",
+      "Structured records with time stamps",
+      "Physiological waveforms and wearable streams",
+      "Omics profiles",
+      "Audio and video"
+    ],
+    "outputs": [
+      "Joint embeddings",
+      "Predictions from fused evidence",
+      "Generated reports and answers about images",
+      "Cross-modal retrieval results"
+    ],
+    "advantages": [
+      "Mirrors clinical reasoning, which integrates several information sources",
+      "Complementary modalities can improve accuracy and robustness",
+      "Paired data provide supervision without manual labels",
+      "Enables zero-shot and cross-modal retrieval tasks"
+    ],
+    "limitations": [
+      "Large paired multimodal datasets are rare and hard to share",
+      "Missing modalities are common and not missing at random",
+      "Greater complexity makes failure analysis and attribution harder",
+      "Benefits over the best single modality are sometimes small or unproven",
+      "Linking modalities increases re-identification and privacy risk"
+    ],
+    "validationMethods": [
+      "Ablation against the strongest unimodal baselines",
+      "Testing with realistically missing or degraded modalities",
+      "External validation across institutions and devices",
+      "Reader studies for generated reports with error classification",
+      "Subgroup analysis and calibration",
+      "Prospective evaluation within the intended workflow"
+    ],
+    "libraries": [
+      "PyTorch",
+      "Hugging Face Transformers",
+      "OpenCLIP",
+      "MONAI",
+      "TorchXRayVision",
+      "scvi-tools"
+    ],
+    "relatedTechnologyIds": [
+      "tech-deep-learning",
+      "tech-computer-vision",
+      "tech-large-language-models",
+      "tech-biomedical-foundation-models",
+      "tech-generative-ai",
+      "tech-medical-signal-processing",
+      "tech-bioinformatics",
+      "tech-digital-twins"
+    ],
+    "researchOpportunities": [
+      "Principled handling of missing and asynchronously sampled modalities",
+      "Open, consented multimodal cohorts with outcome labels",
+      "Attribution methods showing which modality drove a prediction",
+      "Evaluating generalist medical models across many tasks with consistent protocols"
+    ],
+    "referenceIds": [
+      "ref-tech1-radford-2021-clip",
+      "ref-tech1-acosta-2022-multimodal-biomedical-ai",
+      "ref-tech1-vaswani-2017-attention"
+    ]
+  },
+  {
+    "id": "tech-computer-vision",
+    "name": "Computer vision",
+    "aliases": [
+      "Medical image analysis",
+      "Image analysis",
+      "Machine vision"
+    ],
+    "category": "Machine learning and AI",
+    "definition": "Computer vision is the field concerned with automatically extracting information from images and video, including classifying what an image shows, detecting and localizing objects, delineating structures pixel by pixel, registering images to one another and reconstructing images from sensor measurements.",
+    "foundations": "A digital image is a sampled function I(x, y) (or I(x, y, z) for volumes) whose values depend on the physics of acquisition: X-ray attenuation in radiography and CT, proton relaxation in MRI, acoustic reflection in ultrasound, stain absorption in pathology. Classical vision builds on linear filtering, where an image is convolved with a kernel, (I ∗ k)(x, y) = Σᵤ Σᵥ I(x − u, y − v)·k(u, v), to smooth, sharpen or detect edges, together with thresholding, morphological operations and hand-designed descriptors. Convolutional neural networks learn the kernels: stacked convolutions, nonlinearities and pooling build features from edges to textures to anatomical structures, with weight sharing providing translation equivariance. Vision transformers instead divide the image into patches and apply self-attention across them. Core tasks have characteristic formulations. Classification minimizes cross-entropy over image-level labels. Detection predicts bounding boxes with class scores and is evaluated by intersection over union, IoU = |A ∩ B| / |A ∪ B|. Semantic segmentation assigns a class to every pixel, often with encoder-decoder networks such as U-Net and overlap losses based on the Dice coefficient, Dice = 2|A ∩ B| / (|A| + |B|). Registration estimates a spatial transformation aligning two images by optimizing a similarity measure such as mutual information. Reconstruction solves an inverse problem, recovering an image from projections or k-space samples. Medical imaging differs from natural-image vision in important ways: images are often three-dimensional and high bit-depth, whole-slide pathology images contain billions of pixels and require multiple-instance learning over tiles, findings are small and rare, ground truth is subject to inter-observer disagreement, and scanner vendor, protocol and staining differences produce domain shift that models can mistake for signal.",
+    "coreAlgorithms": [
+      "Convolutional neural networks (ResNet, DenseNet, EfficientNet)",
+      "U-Net and nnU-Net segmentation",
+      "Vision transformers",
+      "Object detection (Faster R-CNN, YOLO, RetinaNet)",
+      "Image registration (rigid, affine, deformable)",
+      "Multiple-instance learning for whole-slide images",
+      "Radiomics feature extraction",
+      "Promptable segmentation foundation models",
+      "Learned image reconstruction"
+    ],
+    "applications": [
+      {
+        "domainId": "d06",
+        "description": "Detection and triage of findings such as intracranial hemorrhage, pulmonary embolism, lung nodules and mammographic lesions in radiology, and tumor detection and grading support in digital pathology; many products hold US FDA clearance.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d09",
+        "description": "Specialty uses include autonomous diabetic retinopathy screening from fundus photographs, real-time polyp detection in colonoscopy and skin-lesion assessment in dermatology.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d11",
+        "description": "Imaging devices embed vision algorithms for automatic measurements, view guidance in ultrasound, and dose- or time-reducing reconstruction.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d12",
+        "description": "Robotic and computer-assisted surgery uses vision for instrument tracking, tissue segmentation, registration of preoperative images and navigation.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d14",
+        "description": "Automated notification systems flag suspected large-vessel occlusion stroke on CT angiography to speed team activation.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d01",
+        "description": "High-content screening applies vision to microscopy images of cells to profile compound effects (image-based phenotypic profiling).",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d03",
+        "description": "Segmentation of cells and nuclei in microscopy and spatial-omics images underlies quantification of tissue architecture.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d05",
+        "description": "Automated tumor measurement and imaging-endpoint quantification support central reading in clinical trials.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d10",
+        "description": "Teledermatology, wound-care and remote eye-screening services analyze patient- or technician-captured photographs.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d28",
+        "description": "Camera-based systems monitor falls, mobility and pressure-injury risk in long-term care, raising privacy considerations.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d21",
+        "description": "Vision systems in operating rooms and wards estimate room status, hand-hygiene compliance or patient positioning for operational analytics.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d25",
+        "description": "Pharmacy automation uses vision to verify pill identity and fill accuracy in dispensing systems.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d13",
+        "description": "Camera-based photoplethysmography estimates heart and respiratory rate from smartphone or webcam video.",
+        "maturity": "research"
+      }
+    ],
+    "datasetIds": [
+      "ds-tcia",
+      "ds-gdc-tcga",
+      "ds-mimic-iv",
+      "ds-fda-ai-device-list",
+      "ds-human-protein-atlas"
+    ],
+    "inputs": [
+      "Radiology images (X-ray, CT, MRI, ultrasound) in DICOM format",
+      "Whole-slide pathology images",
+      "Fundus, dermatology and endoscopy images",
+      "Surgical and ambient video",
+      "Microscopy images"
+    ],
+    "outputs": [
+      "Image-level classifications and scores",
+      "Bounding boxes and heatmaps",
+      "Segmentation masks and volumetric measurements",
+      "Registered or reconstructed images",
+      "Quantitative imaging biomarkers"
+    ],
+    "advantages": [
+      "Consistent, fatigue-free analysis of large image volumes",
+      "Quantitative measurements that are tedious to obtain manually",
+      "Can prioritize urgent studies in a worklist",
+      "Strong evidence base of retrospective accuracy for several narrow tasks"
+    ],
+    "limitations": [
+      "Sensitive to scanner, protocol, stain and population differences",
+      "Usually narrow: one model per finding or task",
+      "Reference standards are affected by reader disagreement",
+      "May learn shortcuts such as laterality markers or portable-scanner cues",
+      "Alert fatigue and automation bias when integrated into reading workflows",
+      "Retrospective accuracy does not establish improved patient outcomes"
+    ],
+    "validationMethods": [
+      "Stand-alone performance testing against an expert-adjudicated reference standard",
+      "Multi-reader multi-case studies with and without AI assistance",
+      "External validation across sites, vendors and acquisition protocols",
+      "Free-response ROC and lesion-level analysis for detection tasks",
+      "Dice and surface-distance metrics for segmentation, with clinical acceptability review",
+      "Prospective and randomized studies (for example of detection rates)",
+      "Post-market performance monitoring"
+    ],
+    "libraries": [
+      "OpenCV",
+      "scikit-image",
+      "torchvision",
+      "MONAI",
+      "nnU-Net",
+      "SimpleITK",
+      "ITK",
+      "pydicom",
+      "OpenSlide",
+      "PyRadiomics",
+      "Cellpose"
+    ],
+    "relatedTechnologyIds": [
+      "tech-deep-learning",
+      "tech-multimodal-ai",
+      "tech-biomedical-foundation-models",
+      "tech-medical-signal-processing",
+      "tech-robotics",
+      "tech-edge-ai",
+      "tech-federated-learning",
+      "tech-uncertainty-quantification"
+    ],
+    "researchOpportunities": [
+      "Foundation models for radiology and pathology that adapt to new tasks with few labels",
+      "Robustness to acquisition shift and automated quality control",
+      "Opportunistic screening from images acquired for other reasons",
+      "Prospective evidence linking AI-assisted reading to outcomes and cost"
+    ],
+    "referenceIds": [
+      "ref-tech1-ronneberger-2015-unet",
+      "ref-tech1-litjens-2017-dl-medical-image-survey",
+      "ref-tech1-he-2015-resnet",
+      "ref-tech1-kirillov-2023-segment-anything",
+      "ref-tech1-gulshan-2016-diabetic-retinopathy"
+    ]
+  },
+  {
+    "id": "tech-natural-language-processing",
+    "name": "Natural language processing",
+    "aliases": [
+      "NLP",
+      "Clinical NLP",
+      "Text mining",
+      "Computational linguistics"
+    ],
+    "category": "Language, retrieval and knowledge",
+    "definition": "Natural language processing is the set of computational techniques for analyzing, understanding and generating human language. In healthcare it is used chiefly to turn free-text notes, reports, literature and speech into structured, coded or searchable information.",
+    "foundations": "NLP converts text into representations on which statistical models can operate. Early pipelines used rules, dictionaries and regular expressions, and these remain common in clinical settings because they are transparent and need no training data. Statistical NLP represents documents as sparse vectors; the TF-IDF weight of term t in document d is tf(t, d)·log(N / df(t)), which up-weights terms frequent in a document but rare across the collection. Language models assign probabilities to word sequences; n-gram models approximate p(wₜ | history) by the preceding n − 1 words. Sequence labeling tasks such as named entity recognition were long modeled with hidden Markov models and conditional random fields, which score a whole label sequence jointly. The distributional hypothesis, that words appearing in similar contexts have similar meanings, underlies learned embeddings such as word2vec, which place words in a dense vector space. Contextual models (BERT and successors) produce a different vector for each occurrence of a word depending on its sentence, and are fine-tuned for classification, extraction and question answering; domain variants are pretrained on biomedical literature or clinical notes. Clinical language poses particular problems. Notes are telegraphic, full of ambiguous abbreviations, copied text and templates. Meaning depends on assertion status: whether a condition is negated (no chest pain), uncertain, historical, or attributed to a family member. Extracted mentions must be normalized to concepts in controlled vocabularies such as SNOMED CT, RxNorm or LOINC, a step called entity linking or concept normalization. Text also contains identifiers, so de-identification is itself an NLP task. Standard evaluation uses precision, recall and F₁ = 2PR / (P + R) against expert annotation, with inter-annotator agreement as the practical ceiling.",
+    "coreAlgorithms": [
+      "Tokenization, sentence segmentation and section detection",
+      "Rule-based extraction and negation detection (NegEx/ConText-style)",
+      "TF-IDF and bag-of-words classifiers",
+      "Conditional random fields for sequence labeling",
+      "Word embeddings (word2vec, GloVe)",
+      "Transformer encoders fine-tuned for NER, relation extraction and classification",
+      "Entity linking to terminologies",
+      "Automatic speech recognition",
+      "Topic modeling"
+    ],
+    "applications": [
+      {
+        "domainId": "d08",
+        "description": "Speech recognition and computer-assisted documentation convert dictation into text and prompt clinicians for missing specificity (clinical documentation improvement).",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d23",
+        "description": "Computer-assisted coding systems read documentation and suggest diagnosis and procedure codes for professional coders to validate.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d16",
+        "description": "NLP extracts problems, medications, smoking status and other concepts from notes to populate registries, quality measures and cohort queries.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d19",
+        "description": "Literature mining identifies genes, diseases, chemicals and their relations in publications to support ontology and knowledge-base curation.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d05",
+        "description": "Text mining of notes and eligibility criteria supports trial feasibility assessment and identification of potentially eligible patients.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d25",
+        "description": "Pharmacovigilance teams apply NLP to adverse-event narratives, literature and other text to detect and code potential safety signals.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d26",
+        "description": "Syndromic surveillance classifies emergency department chief complaints and triage notes into syndrome categories.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d18",
+        "description": "De-identification pipelines detect and remove or replace personal identifiers in clinical text before secondary use.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d06",
+        "description": "Report-mining tools extract findings and follow-up recommendations from radiology and pathology reports to track incidental findings.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d07",
+        "description": "Extracted concepts from notes feed decision-support rules and risk models that structured data alone would miss.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d24",
+        "description": "Payers apply NLP to medical records for risk-adjustment chart review, quality measure abstraction and utilization review support.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d30",
+        "description": "Text analytics classify and search regulatory documents, adverse-event reports and device labeling.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d10",
+        "description": "Chat and voice interfaces interpret patient-entered symptoms and requests for routing in virtual care.",
+        "maturity": "emerging"
+      }
+    ],
+    "datasetIds": [
+      "ds-mimic-iv",
+      "ds-pubmed",
+      "ds-europe-pmc",
+      "ds-umls",
+      "ds-clinicaltrials-gov",
+      "ds-openfda",
+      "ds-dailymed",
+      "ds-hpo"
+    ],
+    "inputs": [
+      "Clinical notes and reports",
+      "Biomedical literature and trial registrations",
+      "Dictated or conversational speech",
+      "Patient messages and adverse-event narratives",
+      "Terminologies and lexicons"
+    ],
+    "outputs": [
+      "Extracted entities, attributes and relations",
+      "Concept codes mapped to standard terminologies",
+      "Document classifications",
+      "Transcripts",
+      "De-identified text",
+      "Searchable indexes and embeddings"
+    ],
+    "advantages": [
+      "Unlocks information that exists only in free text",
+      "Rule-based systems are transparent and auditable",
+      "Reduces manual chart abstraction effort",
+      "Mature open-source clinical toolkits exist"
+    ],
+    "limitations": [
+      "Clinical language varies across institutions, specialties and authors, limiting portability",
+      "Negation, uncertainty and temporality are frequent sources of error",
+      "Copy-forward and templated text create misleading redundancy",
+      "Annotated clinical corpora are scarce because of privacy constraints",
+      "Most resources are English-centric",
+      "De-identification is imperfect and residual risk must be managed"
+    ],
+    "validationMethods": [
+      "Precision, recall and F1 against a gold-standard corpus annotated by multiple experts",
+      "Inter-annotator agreement measurement",
+      "External validation on notes from other institutions and note types",
+      "Error analysis by category (negation, abbreviation, section)",
+      "Downstream validation of the task the extraction feeds (for example cohort accuracy via chart review)",
+      "Ongoing sampling audits in production"
+    ],
+    "libraries": [
+      "spaCy",
+      "scispaCy",
+      "medspaCy",
+      "Apache cTAKES",
+      "MedCAT",
+      "NLTK",
+      "Stanza",
+      "Hugging Face Transformers",
+      "Gensim",
+      "Microsoft Presidio"
+    ],
+    "relatedTechnologyIds": [
+      "tech-large-language-models",
+      "tech-information-retrieval",
+      "tech-knowledge-graphs",
+      "tech-retrieval-augmented-generation",
+      "tech-semantic-reasoning",
+      "tech-deep-learning",
+      "tech-generative-ai"
+    ],
+    "researchOpportunities": [
+      "Portable models that generalize across institutions without re-annotation",
+      "Temporal reasoning over longitudinal notes",
+      "Multilingual and low-resource clinical NLP",
+      "Combining rules, terminologies and neural models for auditable extraction",
+      "Shared, privacy-preserving annotated corpora"
+    ],
+    "referenceIds": [
+      "ref-tech1-jurafsky-martin-slp3",
+      "ref-tech1-lee-2020-biobert",
+      "ref-tech1-devlin-2018-bert"
+    ]
+  },
+  {
+    "id": "tech-agentic-ai",
+    "name": "Agentic AI",
+    "aliases": [
+      "AI agents",
+      "LLM agents",
+      "Autonomous agents",
+      "Tool-using AI"
+    ],
+    "category": "Machine learning and AI",
+    "definition": "Agentic AI describes systems in which a model, usually a large language model, pursues a goal over multiple steps by planning, calling external tools or APIs, observing the results and deciding what to do next, with some degree of autonomy rather than producing a single response.",
+    "foundations": "The agent abstraction comes from classical AI and control theory: an agent perceives its environment, selects actions and receives new observations, often formalized as a partially observable Markov decision process with states S, actions A, observations O, a transition function T(s′ | s, a) and an objective. Classical agents chose actions by search and symbolic planning or by learned policies π(a | s). Contemporary agentic systems instead use a language model as the policy. In each iteration the model receives the goal, the history of prior steps and the descriptions of available tools; it emits either a structured tool call (a function name with arguments conforming to a schema) or a final answer; the runtime executes the call and appends the result to the context; and the loop repeats until a stopping condition. The ReAct pattern interleaves written reasoning with actions; plan-and-execute designs first produce a task decomposition; reflection steps ask the model to critique and revise its own output. Memory is implemented outside the model, as a scratchpad in the context window, a retrievable store of past interactions, or files. Reliability is the central difficulty: if each step succeeds independently with probability p, an n-step task succeeds with probability about pⁿ, so small per-step error rates compound across long tasks. Agents also inherit the model's tendency to produce unsupported statements and add new risks, since text returned by tools or documents can contain instructions that hijack behavior (prompt injection) and actions may have real side effects such as placing an order or sending a message. Engineering controls therefore matter as much as the model: least-privilege tool permissions, human approval for consequential actions, sandboxing, deterministic validation of outputs and complete audit logs.",
+    "coreAlgorithms": [
+      "Reason-and-act (ReAct) loops",
+      "Plan-and-execute task decomposition",
+      "Structured tool and function calling",
+      "Reflection and self-critique",
+      "External memory with retrieval",
+      "Classical planning and search (for example Monte Carlo tree search)",
+      "Guardrails, output validation and human-in-the-loop approval gates"
+    ],
+    "applications": [
+      {
+        "domainId": "d23",
+        "description": "Agents work revenue-cycle tasks such as checking eligibility, assembling prior authorization packets and following up on claim status through payer portals; early commercial deployments with human oversight.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d10",
+        "description": "Voice and chat agents handle scheduling, reminders and pre-visit intake in patient-access operations.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d08",
+        "description": "Agents retrieve chart data, draft notes and queue suggested orders for clinician confirmation.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d05",
+        "description": "Research prototypes screen patients against trial criteria across multiple record sources and automate parts of data cleaning and query resolution.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d01",
+        "description": "So-called AI scientist systems plan literature searches, run computational analyses and propose experiments, in some cases directing automated laboratories.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d21",
+        "description": "Operations agents are proposed to coordinate bed assignment, staffing adjustments and discharge tasks by acting across scheduling and communication systems.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d24",
+        "description": "Payer-side agents assist member service and gather documentation for utilization review; fully automated adverse determinations raise legal and ethical concerns.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d07",
+        "description": "Multi-step diagnostic reasoning agents that order simulated tests and consult references have been studied in simulated cases, not routine care.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d18",
+        "description": "Data-engineering agents write and test queries, map schemas and document pipelines under engineer supervision.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d29",
+        "description": "Security operations use agents to triage alerts and run investigation playbooks, while agent deployments themselves expand the attack surface.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d30",
+        "description": "Agents monitor regulatory sources, compare new requirements with internal policies and draft gap analyses for compliance staff.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d25",
+        "description": "Pharmacy and pharma uses under exploration include automated refill coordination and assembling evidence dossiers.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d17",
+        "description": "Agents that discover and call FHIR and other health APIs to assemble records across organizations are an active prototype area.",
+        "maturity": "research"
+      }
+    ],
+    "datasetIds": [
+      "ds-synthea",
+      "ds-hl7-fhir-docs",
+      "ds-mimic-iv",
+      "ds-pubmed",
+      "ds-clinicaltrials-gov"
+    ],
+    "inputs": [
+      "A goal or task description",
+      "Tool and API definitions with schemas",
+      "Retrieved documents and system state",
+      "Results of previous actions",
+      "Policies and permission constraints"
+    ],
+    "outputs": [
+      "Sequences of tool calls and their effects in external systems",
+      "Final reports or completed work products",
+      "Execution traces and audit logs",
+      "Requests for human approval"
+    ],
+    "advantages": [
+      "Automates multi-step work that spans several systems",
+      "Can use current information and perform calculations through tools rather than relying on model memory",
+      "Adapts to variations that break rigid scripted automation",
+      "Execution traces provide a record for review"
+    ],
+    "limitations": [
+      "Errors compound over long action sequences",
+      "Susceptible to prompt injection through tool outputs and documents",
+      "Actions can have irreversible real-world effects",
+      "Behavior is hard to test exhaustively and can change with model updates",
+      "Accountability and liability for autonomous actions are unsettled",
+      "Cost and latency grow with the number of steps"
+    ],
+    "validationMethods": [
+      "End-to-end task success measurement in sandboxed or simulated environments",
+      "Trajectory review for unsafe, unnecessary or unauthorized actions",
+      "Adversarial testing including prompt-injection and permission-escalation scenarios",
+      "Staged rollout: shadow mode, then human-approved actions, then limited autonomy",
+      "Regression suites re-run on every model, prompt or tool change",
+      "Operational monitoring of error, escalation and override rates",
+      "Risk management aligned with frameworks such as the NIST AI Risk Management Framework"
+    ],
+    "libraries": [
+      "LangGraph",
+      "LangChain",
+      "LlamaIndex",
+      "AutoGen",
+      "CrewAI",
+      "Semantic Kernel",
+      "DSPy"
+    ],
+    "relatedTechnologyIds": [
+      "tech-large-language-models",
+      "tech-multi-agent-systems",
+      "tech-retrieval-augmented-generation",
+      "tech-reinforcement-learning",
+      "tech-generative-ai",
+      "tech-knowledge-graphs",
+      "tech-distributed-systems"
+    ],
+    "researchOpportunities": [
+      "Benchmarks that reflect realistic healthcare workflows and systems",
+      "Formal permissioning and verification of agent actions",
+      "Defenses against prompt injection",
+      "Methods for agents to estimate their own uncertainty and escalate appropriately",
+      "Governance models defining responsibility for agent actions"
+    ],
+    "referenceIds": [
+      "ref-tech1-yao-2022-react",
+      "ref-tech1-nist-ai-rmf",
+      "ref-tech1-who-2021-ethics-ai-health"
+    ]
+  },
+  {
+    "id": "tech-multi-agent-systems",
+    "name": "Multi-agent systems",
+    "aliases": [
+      "MAS",
+      "Multi-agent AI",
+      "Agent orchestration",
+      "Distributed AI"
+    ],
+    "category": "Machine learning and AI",
+    "definition": "A multi-agent system is a collection of autonomous software agents, each with its own information, goals or role, that interact through communication, cooperation, negotiation or competition to solve problems that a single agent cannot solve as well alone.",
+    "foundations": "The field predates language models and draws on distributed computing, game theory and economics. Each agent i has a set of actions Aᵢ and a utility function uᵢ over joint outcomes. Game theory analyzes what happens when agents choose strategically: a strategy profile (s₁*, …, sₙ*) is a Nash equilibrium if no agent can gain by deviating alone, that is uᵢ(sᵢ*, s₋ᵢ*) ≥ uᵢ(sᵢ, s₋ᵢ*) for every alternative sᵢ. Mechanism design asks the reverse question: how to set rules, such as auction formats, so that self-interested behavior produces a desired collective result. Cooperative settings use coordination protocols. In the contract net protocol a manager announces a task, agents bid and the task is awarded. Distributed constraint optimization lets agents with local variables find a joint assignment. Consensus algorithms make agents agree on a value despite failures. Multi-agent reinforcement learning extends the Markov decision process to Markov games, where transitions and rewards depend on the joint action; from any one agent's point of view the environment is non-stationary because the others are also learning. A common architectural idea is the belief-desire-intention model, in which an agent maintains beliefs about the world, goals and committed plans. Recent LLM-based multi-agent frameworks assign language-model agents distinct roles (planner, retriever, coder, critic) that exchange messages under an orchestrator, in debate or in a hierarchy. Reported benefits include task decomposition and error catching by independent review, but agents sharing the same underlying model tend to share the same blind spots, communication overhead grows quickly with the number of agents, and errors can cascade from one agent to the next. Whether a multi-agent design outperforms a well-engineered single agent is an empirical question for each task.",
+    "coreAlgorithms": [
+      "Contract net protocol and auction-based task allocation",
+      "Distributed constraint optimization",
+      "Consensus and coordination protocols",
+      "Multi-agent reinforcement learning",
+      "Belief-desire-intention architectures",
+      "Orchestrator-worker and hierarchical LLM agent patterns",
+      "Multi-agent debate and critic-reviewer loops",
+      "Blackboard and shared-memory architectures"
+    ],
+    "applications": [
+      {
+        "domainId": "d21",
+        "description": "Agent-based scheduling and resource allocation approaches model departments, staff and rooms as negotiating agents for operating-room and bed planning; mostly studied in research and simulation.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d22",
+        "description": "Multi-agent models coordinate ordering, inventory and distribution decisions across suppliers, distributors and hospitals.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d07",
+        "description": "LLM agent teams simulating a multidisciplinary consultation (for example a virtual tumor board with specialist roles) have been evaluated on benchmark cases.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d01",
+        "description": "Role-specialized agent teams (literature, chemistry, biology, critique) are being explored for hypothesis generation and experimental planning.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d23",
+        "description": "Orchestrated agents divide revenue-cycle work, with separate agents for eligibility, coding review, claim submission and denial follow-up.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d12",
+        "description": "Coordination of multiple robots, such as fleets of autonomous mobile robots for hospital logistics, relies on multi-agent path planning and task allocation.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d26",
+        "description": "Multi-agent simulations represent individuals, households and institutions to study epidemic spread and intervention policies.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d14",
+        "description": "Dispatch and patient-distribution models treat ambulances and receiving hospitals as coordinating agents in mass-casualty and regional load-balancing studies.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d17",
+        "description": "Agent-to-agent communication protocols are proposed for negotiating data exchange between organizations' systems.",
+        "maturity": "conceptual"
+      },
+      {
+        "domainId": "d05",
+        "description": "Agent teams are prototyped to split trial tasks such as protocol review, eligibility matching and data-query generation.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d24",
+        "description": "Market simulations with insurer, provider and member agents are used to study plan design and policy effects.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d29",
+        "description": "Red-team and blue-team agent simulations are used to study attack and defense strategies in networked environments.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d28",
+        "description": "Coordinated assistive agents and smart-home devices that jointly support daily living are a subject of ambient assisted living research.",
+        "maturity": "research"
+      }
+    ],
+    "datasetIds": [
+      "ds-synthea",
+      "ds-mimic-iv",
+      "ds-cdc-data",
+      "ds-hl7-fhir-docs"
+    ],
+    "inputs": [
+      "Agent role definitions and goals",
+      "Communication protocols and shared state",
+      "Environment models or live system interfaces",
+      "Task queues and constraints"
+    ],
+    "outputs": [
+      "Coordinated plans, schedules and allocations",
+      "Negotiated agreements",
+      "Combined work products from specialized agents",
+      "Emergent system-level behavior in simulation",
+      "Inter-agent message logs"
+    ],
+    "advantages": [
+      "Decomposes complex problems into specialized, separately testable parts",
+      "Matches the distributed, multi-stakeholder structure of healthcare",
+      "Can remain functional when individual agents fail",
+      "Independent reviewer agents can catch some errors"
+    ],
+    "limitations": [
+      "Emergent behavior is difficult to predict and verify",
+      "Coordination overhead and cost rise with the number of agents",
+      "Errors and injected instructions can propagate between agents",
+      "Agents built on the same model may share correlated failures",
+      "Attribution of responsibility for a joint outcome is difficult",
+      "Evidence that LLM multi-agent designs outperform simpler designs is task-dependent"
+    ],
+    "validationMethods": [
+      "Comparison against single-agent and non-agent baselines on the same tasks",
+      "Simulation-based stress testing with failure and adversarial-agent injection",
+      "Analysis of inter-agent message traces for error cascades",
+      "Formal verification of coordination protocols where feasible",
+      "Sandboxed pilots with human supervisors before live operation",
+      "Monitoring of system-level outcomes, not only per-agent accuracy"
+    ],
+    "libraries": [
+      "AutoGen",
+      "LangGraph",
+      "CrewAI",
+      "PettingZoo",
+      "Ray RLlib",
+      "Mesa",
+      "JADE"
+    ],
+    "relatedTechnologyIds": [
+      "tech-agentic-ai",
+      "tech-agent-based-modeling",
+      "tech-reinforcement-learning",
+      "tech-large-language-models",
+      "tech-distributed-systems",
+      "tech-optimization-algorithms",
+      "tech-operations-research"
+    ],
+    "researchOpportunities": [
+      "Standards for inter-agent communication and identity across organizations",
+      "Theory and tooling for verifying collective behavior",
+      "Understanding when agent diversity improves reliability",
+      "Human oversight designs for teams of agents",
+      "Incentive-compatible mechanisms for data and resource sharing among healthcare organizations"
+    ],
+    "referenceIds": [
+      "ref-tech1-wooldridge-2009-multiagent-systems",
+      "ref-tech1-wu-2023-autogen",
+      "ref-tech1-yao-2022-react"
+    ]
+  },
+  {
+    "id": "tech-retrieval-augmented-generation",
+    "name": "Retrieval-augmented generation",
+    "aliases": [
+      "RAG",
+      "Grounded generation",
+      "Retrieval-grounded LLMs"
+    ],
+    "category": "Language, retrieval and knowledge",
+    "definition": "Retrieval-augmented generation is an architecture in which a system first retrieves passages relevant to a query from an external collection and then supplies them to a language model as context, so that the generated answer is based on, and can cite, specific source documents rather than only the model's internal parameters.",
+    "foundations": "RAG separates knowledge storage from language generation. In the original formulation the answer y to a query x is modeled by marginalizing over retrieved documents z: p(y | x) ≈ Σ_z p(z | x)·p(y | x, z), where p(z | x) is a retriever and p(y | x, z) a generator. In practice the pipeline has an offline and an online phase. Offline, documents are split into chunks, each chunk is converted by an embedding model into a dense vector, and the vectors are stored in an index. Online, the query is embedded with the same model and the nearest chunks are found by a similarity measure, most often cosine similarity, sim(q, d) = q·d / (‖q‖‖d‖), using approximate nearest-neighbor search structures such as HNSW graphs for speed. Sparse lexical retrieval with BM25, which scores term overlap with saturation and length normalization, is frequently combined with dense retrieval (hybrid search) because exact matches on drug names, codes and identifiers matter in medicine. A cross-encoder reranker may then reorder candidates by reading query and passage together. The top passages are inserted into the prompt with instructions to answer only from them and to cite them. System quality is bounded by each stage: if the relevant passage is not retrieved the generator cannot use it, and even with correct passages the model may ignore them, blend them with parametric memory or cite a source that does not support the claim. Chunking strategy, embedding model choice, metadata filtering (for example by document date or patient) and access control have large effects. RAG reduces but does not eliminate unsupported statements, and it makes the answer only as current and correct as the underlying collection.",
+    "coreAlgorithms": [
+      "Document chunking and metadata enrichment",
+      "Dense embedding retrieval (bi-encoders)",
+      "BM25 sparse retrieval and hybrid search",
+      "Approximate nearest-neighbor indexing (HNSW, IVF)",
+      "Cross-encoder reranking",
+      "Query rewriting and decomposition",
+      "Context assembly with citation prompting",
+      "Reciprocal rank fusion"
+    ],
+    "applications": [
+      {
+        "domainId": "d07",
+        "description": "Clinical reference assistants answer point-of-care questions by retrieving guidelines, drug monographs and literature and generating cited summaries.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d16",
+        "description": "Chart question-answering and summarization tools retrieve relevant notes and results from a patient's record before generating a response.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d05",
+        "description": "Literature and trial-registry retrieval grounds evidence summaries, and retrieval over patient records supports eligibility pre-screening.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d30",
+        "description": "Assistants retrieve passages from regulations, guidance and standards to answer compliance questions with citations.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d24",
+        "description": "Systems retrieve medical policy and benefit documents to answer coverage questions for staff and members.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d23",
+        "description": "Coding and billing assistants ground suggestions in coding guidelines and payer rules retrieved at query time.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d25",
+        "description": "Medical information and pharmacy tools retrieve approved labeling to answer drug questions.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d19",
+        "description": "RAG over curated knowledge bases and ontologies provides natural-language access for researchers and curators.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d08",
+        "description": "Documentation tools retrieve prior notes, results and templates to give generated notes patient-specific context.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d01",
+        "description": "Research assistants retrieve from literature, patents and bioactivity databases to support target and compound assessment.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d10",
+        "description": "Patient-facing virtual assistants retrieve from an organization's approved education content rather than answering from model memory.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d26",
+        "description": "Public health teams prototype retrieval over surveillance reports and guidance to answer staff queries.",
+        "maturity": "research"
+      }
+    ],
+    "datasetIds": [
+      "ds-pubmed",
+      "ds-europe-pmc",
+      "ds-dailymed",
+      "ds-clinicaltrials-gov",
+      "ds-umls",
+      "ds-mimic-iv",
+      "ds-hl7-fhir-docs",
+      "ds-openfda"
+    ],
+    "inputs": [
+      "User question",
+      "Document collection (guidelines, notes, policies, literature)",
+      "Embedding model and vector index",
+      "Access-control and metadata filters"
+    ],
+    "outputs": [
+      "Generated answer with source citations",
+      "Ranked list of retrieved passages",
+      "Confidence or sufficiency signals"
+    ],
+    "advantages": [
+      "Answers can reflect current, organization-specific content without retraining the model",
+      "Citations let users verify claims against sources",
+      "Access controls can be enforced at retrieval time",
+      "Typically reduces unsupported statements relative to an unaided model"
+    ],
+    "limitations": [
+      "Retrieval failures silently degrade answers",
+      "The model may misattribute or go beyond the retrieved text",
+      "Outdated, conflicting or low-quality documents propagate into answers",
+      "Chunking can strip context such as patient, date or negation",
+      "Retrieved documents can carry injected instructions",
+      "Evaluation requires assessing both retrieval and generation"
+    ],
+    "validationMethods": [
+      "Retrieval metrics (recall@k, nDCG) on a labeled query set",
+      "Faithfulness or groundedness review: every claim checked against cited passages",
+      "Answer correctness rated by domain experts",
+      "Testing with unanswerable questions to confirm the system declines",
+      "Checks on citation accuracy and access-control enforcement",
+      "Regression testing after index, embedding-model or LLM changes",
+      "Pilot studies in the target workflow"
+    ],
+    "libraries": [
+      "LlamaIndex",
+      "LangChain",
+      "Haystack",
+      "FAISS",
+      "Chroma",
+      "Qdrant",
+      "pgvector",
+      "Sentence Transformers",
+      "Ragas"
+    ],
+    "relatedTechnologyIds": [
+      "tech-large-language-models",
+      "tech-information-retrieval",
+      "tech-graphrag",
+      "tech-knowledge-graphs",
+      "tech-natural-language-processing",
+      "tech-agentic-ai",
+      "tech-semantic-reasoning"
+    ],
+    "researchOpportunities": [
+      "Automatic verification that citations support the claims attached to them",
+      "Retrieval over longitudinal patient records with temporal awareness",
+      "Handling conflicting sources and evidence grading",
+      "Domain-specific embedding models for clinical language and codes",
+      "Robust evaluation suites for medical question answering"
+    ],
+    "referenceIds": [
+      "ref-tech1-lewis-2020-rag",
+      "ref-tech1-karpukhin-2020-dpr",
+      "ref-tech1-vaswani-2017-attention"
+    ]
+  },
+  {
+    "id": "tech-graphrag",
+    "name": "GraphRAG",
+    "aliases": [
+      "Graph retrieval-augmented generation",
+      "Knowledge-graph RAG",
+      "Graph-based RAG"
+    ],
+    "category": "Language, retrieval and knowledge",
+    "definition": "GraphRAG is a variant of retrieval-augmented generation in which the retrieval step operates over a graph of entities and relationships, either a curated knowledge graph or one extracted from documents by a language model, so that the generator receives connected, structured context such as subgraphs, paths or community summaries instead of only isolated text passages.",
+    "foundations": "Standard RAG retrieves text chunks by vector similarity, which works for questions answered by one passage but poorly for questions that require connecting facts spread across documents (multi-hop questions) or summarizing themes across a whole corpus. GraphRAG addresses this by representing knowledge as a graph G = (V, E), where nodes V are entities or concepts and edges E are typed relationships, often carrying source provenance. There are two broad construction routes. In the first, an existing curated graph or ontology is used directly, and entity linking maps mentions in the question to nodes. In the second, a language model reads each document chunk and extracts entities and relation triples (subject, predicate, object), which are merged and deduplicated into a graph; a community detection algorithm such as Leiden, which optimizes modularity, then partitions the graph into densely connected clusters, and the model writes a summary for each cluster at several levels of granularity. Retrieval then takes graph-aware forms. Local search starts from entities matched to the query and expands to their k-hop neighborhood, collecting linked facts and source text. Path-based retrieval finds chains connecting two entities, for example drug → target → pathway → disease. Global search answers corpus-level questions by map-reduce over community summaries. Structured graphs can also be queried by translating the question into a formal query language such as Cypher or SPARQL. Random-walk measures like personalized PageRank rank nodes by relevance to seed entities. The approach depends heavily on graph quality: language-model extraction introduces missing, duplicated and fabricated edges, entity resolution errors merge distinct concepts, and construction is computationally expensive. Explicit paths do make the evidence behind an answer easier to inspect than a list of similar passages.",
+    "coreAlgorithms": [
+      "LLM-based entity and relation extraction",
+      "Entity resolution and linking to ontologies",
+      "Community detection (Leiden, Louvain) with hierarchical summarization",
+      "k-hop neighborhood and subgraph retrieval",
+      "Path finding and personalized PageRank",
+      "Text-to-Cypher and text-to-SPARQL query generation",
+      "Hybrid vector plus graph retrieval",
+      "Map-reduce global summarization"
+    ],
+    "applications": [
+      {
+        "domainId": "d19",
+        "description": "Natural-language question answering over biomedical knowledge graphs and ontologies, returning answers with the supporting relationship paths; early deployments in research organizations.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d01",
+        "description": "Drug discovery teams query graphs linking targets, pathways, compounds and diseases to generate mechanistic hypotheses with traceable evidence chains.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d07",
+        "description": "Prototypes ground clinical question answering in guideline and terminology graphs to make multi-step reasoning, such as drug-disease-contraindication chains, explicit.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d02",
+        "description": "Rare-disease diagnostic support prototypes link patient phenotypes through ontology graphs to candidate genes and diseases and generate explanatory summaries.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d04",
+        "description": "Graph retrieval over interaction and pathway networks supports generated explanations of how perturbations may propagate to disease phenotypes.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d05",
+        "description": "Graphs connecting trials, interventions, conditions, sites and publications support landscape and competitive-intelligence summaries.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d16",
+        "description": "Patient-level graphs of problems, medications, encounters and results are explored as a retrieval substrate for longitudinal chart summarization.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d30",
+        "description": "Graphs of regulations, cross-references, definitions and obligations support compliance question answering that follows citation chains between provisions.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d25",
+        "description": "Pharmacovigilance and drug-interaction question answering use graphs relating drugs, ingredients, adverse events and labels.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d24",
+        "description": "Payer knowledge graphs linking policies, codes and benefit rules are prototyped for explaining coverage determinations.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d29",
+        "description": "Security teams apply graph-grounded retrieval over asset, identity and threat-intelligence graphs to investigate incidents.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d26",
+        "description": "Corpus-level summarization of public health reports and literature for thematic synthesis is an exploratory use.",
+        "maturity": "conceptual"
+      }
+    ],
+    "datasetIds": [
+      "ds-umls",
+      "ds-open-targets",
+      "ds-reactome",
+      "ds-string",
+      "ds-hpo",
+      "ds-mondo",
+      "ds-gene-ontology",
+      "ds-pubmed",
+      "ds-chembl"
+    ],
+    "inputs": [
+      "User question",
+      "A knowledge graph or a document corpus to build one from",
+      "Ontologies for entity normalization",
+      "Embedding and language models"
+    ],
+    "outputs": [
+      "Generated answers with supporting entities, paths and source citations",
+      "Retrieved subgraphs",
+      "Hierarchical community summaries",
+      "Generated graph queries"
+    ],
+    "advantages": [
+      "Handles multi-hop and corpus-wide questions that passage retrieval handles poorly",
+      "Evidence paths are inspectable",
+      "Reuses decades of curated biomedical ontologies and knowledge bases",
+      "Structured context reduces ambiguity between similarly named entities"
+    ],
+    "limitations": [
+      "Automatically extracted graphs contain erroneous and missing edges",
+      "Graph construction and maintenance are costly",
+      "Entity resolution errors propagate to every answer",
+      "Generated graph queries can be syntactically valid but semantically wrong",
+      "Curated graphs lag the literature and encode curation bias",
+      "Comparative evidence against well-tuned standard RAG is still limited"
+    ],
+    "validationMethods": [
+      "Sampling-based audit of extracted triples against source text",
+      "Multi-hop question-answering benchmarks with expert-written reference answers",
+      "Comparison with vector-only RAG baselines on the same queries",
+      "Expert review of returned paths for biological or clinical plausibility",
+      "Faithfulness checks that each generated claim maps to a graph edge or source passage",
+      "Monitoring graph freshness and coverage"
+    ],
+    "libraries": [
+      "Microsoft GraphRAG",
+      "LlamaIndex",
+      "LangChain",
+      "Neo4j (Community Edition)",
+      "NetworkX",
+      "RDFLib",
+      "igraph"
+    ],
+    "relatedTechnologyIds": [
+      "tech-retrieval-augmented-generation",
+      "tech-knowledge-graphs",
+      "tech-large-language-models",
+      "tech-semantic-reasoning",
+      "tech-information-retrieval",
+      "tech-network-science",
+      "tech-graph-neural-networks",
+      "tech-natural-language-processing"
+    ],
+    "researchOpportunities": [
+      "Reliable, low-cost graph construction with confidence scores on edges",
+      "Combining curated ontologies with automatically extracted relations",
+      "Temporal and provenance-aware graph retrieval",
+      "Rigorous head-to-head evaluations against simpler retrieval methods",
+      "Patient-level graphs that respect privacy and access controls"
+    ],
+    "referenceIds": [
+      "ref-tech1-edge-2024-graphrag",
+      "ref-tech1-lewis-2020-rag",
+      "ref-tech1-hogan-2021-knowledge-graphs"
+    ]
+  },
+  {
+    "id": "tech-knowledge-graphs",
+    "name": "Knowledge graphs",
+    "aliases": [
+      "KGs",
+      "Semantic networks",
+      "Biomedical knowledge graphs",
+      "Linked data"
+    ],
+    "category": "Language, retrieval and knowledge",
+    "definition": "A knowledge graph is a data structure that represents real-world entities as nodes and the relationships between them as typed, directed edges, usually governed by a schema or ontology that defines permitted entity types, relationship types and their meaning, so that facts from many sources can be integrated, queried and reasoned over.",
+    "foundations": "Formally a knowledge graph is a set of triples (h, r, t): a head entity, a relation and a tail entity, for example (metformin, treats, type 2 diabetes). Two data models dominate. The Resource Description Framework (RDF) identifies every entity and relation with a global identifier (IRI) and stores subject-predicate-object triples, queried with SPARQL; it underlies the semantic web and most biomedical ontologies. Labeled property graphs attach key-value properties to nodes and edges and are queried with languages such as Cypher. An ontology supplies the schema: classes, a subclass hierarchy and constraints on relations. The Web Ontology Language (OWL) is grounded in description logics, decidable fragments of first-order logic, so that a reasoner can infer facts not explicitly stated, for instance that if A is a subclass of B and B of C then every A is a C, or that a class definition is unsatisfiable. Most graphs follow the open-world assumption: a missing edge means unknown, not false, which matters when treating absent edges as negatives for machine learning. Building a graph requires entity resolution (deciding that two records denote the same thing), mapping between identifier systems and recording provenance for each assertion. Knowledge graph embedding methods learn vectors for entities and relations to predict missing links; TransE, for example, models a relation as a translation so that h + r ≈ t for true triples and scores candidates by the distance ‖h + r − t‖. Biomedical knowledge graphs integrate genes, proteins, compounds, diseases, phenotypes, pathways and literature. Their content reflects what has been studied and curated, so well-researched genes and diseases are densely connected while others are sparse, a bias that link prediction can amplify.",
+    "coreAlgorithms": [
+      "RDF triple stores and SPARQL querying",
+      "Labeled property graphs and Cypher",
+      "OWL description-logic reasoning",
+      "Entity resolution and ontology alignment",
+      "Knowledge graph embeddings (TransE, DistMult, ComplEx, RotatE)",
+      "Link prediction and graph completion",
+      "Graph traversal and path ranking",
+      "SHACL and ShEx validation"
+    ],
+    "applications": [
+      {
+        "domainId": "d19",
+        "description": "Biomedical ontologies and terminologies such as SNOMED CT, the Gene Ontology and the UMLS Metathesaurus are maintained and distributed as graph-structured knowledge and form the backbone of knowledge engineering.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d01",
+        "description": "Integrated graphs of targets, compounds, pathways and diseases support target identification and drug-repurposing hypothesis generation via link prediction.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d02",
+        "description": "Phenotype and disease ontologies link patient features to genes for variant prioritization in rare-disease diagnosis.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d04",
+        "description": "Protein-interaction, pathway and regulatory networks are represented as graphs for network-medicine analyses.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d07",
+        "description": "Drug-interaction and contraindication knowledge bases behind medication alerts are structured as relationships among drugs, ingredients and conditions.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d17",
+        "description": "Terminology servers use graph relationships (hierarchies, mappings) to translate codes between systems and expand value sets.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d16",
+        "description": "Terminology hierarchies inside EHRs support problem-list grouping, order-set logic and cohort queries by concept subsumption.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d25",
+        "description": "Drug knowledge graphs such as RxNorm relate brand names, ingredients, strengths and dose forms for e-prescribing and pharmacy systems.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d05",
+        "description": "Graphs linking trials, investigators, interventions and outcomes support research landscape analysis and site selection.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d18",
+        "description": "Enterprise metadata and lineage graphs catalog datasets, transformations and their dependencies in health data platforms.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d24",
+        "description": "Provider-network and entity-relationship graphs help detect suspicious billing relationships in payment-integrity analytics.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d29",
+        "description": "Asset, identity and attack-path graphs model how an intruder could move through a hospital network to prioritize defenses.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d26",
+        "description": "Graphs integrating pathogen, host, location and exposure data support outbreak investigation and One Health research.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d30",
+        "description": "Graph representations of regulatory provisions, device classifications and predicate relationships support regulatory research.",
+        "maturity": "research"
+      }
+    ],
+    "datasetIds": [
+      "ds-umls",
+      "ds-open-targets",
+      "ds-reactome",
+      "ds-string",
+      "ds-gene-ontology",
+      "ds-hpo",
+      "ds-mondo",
+      "ds-uniprot",
+      "ds-chembl",
+      "ds-clinvar"
+    ],
+    "inputs": [
+      "Structured databases and ontologies",
+      "Triples extracted from literature and records",
+      "Identifier mappings and cross-references",
+      "Schemas and constraints"
+    ],
+    "outputs": [
+      "Query results and subgraphs",
+      "Inferred facts from logical reasoning",
+      "Predicted links with scores",
+      "Entity embeddings",
+      "Integrated, deduplicated views of heterogeneous data"
+    ],
+    "advantages": [
+      "Integrates heterogeneous sources under shared identifiers and semantics",
+      "Supports explainable answers through explicit paths and provenance",
+      "Logical reasoning can check consistency and derive implied facts",
+      "Flexible schema accommodates new entity and relation types"
+    ],
+    "limitations": [
+      "Construction and curation are labor-intensive",
+      "Incomplete and biased toward well-studied entities",
+      "Entity resolution across identifier systems is error-prone",
+      "Edges often lack context such as dose, tissue, population or strength of evidence",
+      "Link predictions are hypotheses that require experimental or clinical confirmation",
+      "Licensing terms of source terminologies restrict redistribution"
+    ],
+    "validationMethods": [
+      "Schema and constraint validation (SHACL, ontology consistency checking)",
+      "Curator audits of sampled assertions against primary sources",
+      "Time-sliced link-prediction evaluation (train on older facts, test on later ones)",
+      "Competency questions the graph must be able to answer",
+      "Checks for information leakage and degree bias in embedding benchmarks",
+      "Experimental or clinical follow-up of predicted relationships"
+    ],
+    "libraries": [
+      "RDFLib",
+      "Apache Jena",
+      "Neo4j (Community Edition)",
+      "NetworkX",
+      "PyKEEN",
+      "Owlready2",
+      "ROBOT",
+      "Protege",
+      "PyTorch Geometric"
+    ],
+    "relatedTechnologyIds": [
+      "tech-semantic-reasoning",
+      "tech-graphrag",
+      "tech-graph-neural-networks",
+      "tech-network-science",
+      "tech-natural-language-processing",
+      "tech-information-retrieval",
+      "tech-retrieval-augmented-generation",
+      "tech-bioinformatics"
+    ],
+    "researchOpportunities": [
+      "Automated curation that keeps pace with the literature while recording evidence quality",
+      "Context-aware edges capturing conditions under which a relationship holds",
+      "Correcting study bias in link prediction",
+      "Harmonizing ontologies across clinical and research domains",
+      "Patient-level knowledge graphs for longitudinal care"
+    ],
+    "referenceIds": [
+      "ref-tech1-hogan-2021-knowledge-graphs",
+      "ref-tech1-bodenreider-2004-umls",
+      "ref-tech1-himmelstein-2017-hetionet",
+      "ref-tech1-w3c-rdf11-concepts"
+    ]
+  },
+  {
+    "id": "tech-biomedical-foundation-models",
+    "name": "Biomedical foundation models",
+    "aliases": [
+      "Medical foundation models",
+      "Biological foundation models",
+      "Protein language models",
+      "Generalist medical AI"
+    ],
+    "category": "Machine learning and AI",
+    "definition": "Biomedical foundation models are large neural networks pretrained with self-supervision on broad biomedical data, such as protein and nucleic acid sequences, single-cell profiles, medical images, clinical text or health records, and then adapted to many downstream tasks through fine-tuning, linear probing or prompting.",
+    "foundations": "The defining idea is to learn general representations from unlabeled data at scale and reuse them. Self-supervised objectives create a prediction task from the data itself. Masked modeling hides part of the input and trains the network to reconstruct it: L = −Σ_{i∈M} log p_θ(xᵢ | x_{∖M}), where M is the set of masked positions. Applied to amino-acid sequences this yields protein language models whose internal representations capture evolutionary constraints, secondary structure and residue contacts without structural labels; the same recipe applies to DNA, to genes ranked by expression in a cell, and to image patches. Autoregressive objectives predict the next element, and contrastive objectives align two views or two modalities of the same sample. Structure prediction systems such as AlphaFold combine attention over multiple sequence alignments and residue pairs with geometric reasoning to output three-dimensional coordinates and a per-residue confidence estimate. Adaptation ranges from freezing the model and training a small classifier on its embeddings, through parameter-efficient fine-tuning, to full fine-tuning; zero-shot use relies on prompts or likelihood scores, for example scoring a missense variant by the log-likelihood ratio between mutant and reference residues. The economic argument is that one costly pretraining run amortizes over many tasks, each needing few labels. The scientific caveats are equally important. Pretraining corpora over-represent well-studied organisms, protein families, ancestries and institutions. Overlap between pretraining data and evaluation benchmarks inflates reported performance. For several single-cell tasks, independent benchmarks have found that simple baselines match or outperform foundation models. A single upstream model also becomes a shared point of failure and bias for every downstream application built on it.",
+    "coreAlgorithms": [
+      "Masked language and masked image modeling",
+      "Autoregressive sequence modeling",
+      "Contrastive and self-distillation pretraining (CLIP-style, DINO-style)",
+      "Protein language models (ESM family)",
+      "Structure prediction networks (AlphaFold-style)",
+      "Single-cell transformers",
+      "Linear probing and parameter-efficient fine-tuning",
+      "Zero-shot likelihood scoring of variants"
+    ],
+    "applications": [
+      {
+        "domainId": "d01",
+        "description": "Protein structure prediction and protein language model embeddings are used routinely in target assessment and protein engineering; generative protein design models are an active area with early experimental validation.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d02",
+        "description": "Sequence-based foundation models score the likely effect of missense and non-coding variants as one line of computational evidence in variant interpretation.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d03",
+        "description": "Single-cell foundation models provide embeddings for cell-type annotation, batch integration and perturbation prediction, with benchmark results that are mixed relative to simpler methods.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d04",
+        "description": "Learned gene and protein representations are used to infer regulatory relationships and predict network-level responses to perturbation.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d06",
+        "description": "Pathology and radiology foundation models pretrained on large image collections serve as feature extractors for diagnostic, biomarker and prognostic models.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d09",
+        "description": "Specialty-specific models, for example retinal image and ECG foundation models, are adapted to detect ocular and systemic disease with limited labels.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d16",
+        "description": "Foundation models pretrained on coded longitudinal EHR sequences are fine-tuned for multiple prediction tasks within health systems.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d07",
+        "description": "Generalist medical models that accept text, images and structured data are proposed as a basis for broad decision support and are in early evaluation.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d13",
+        "description": "Models pretrained on large volumes of wearable photoplethysmography and accelerometer signals are adapted to health-state prediction tasks.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d05",
+        "description": "Embeddings from clinical and molecular foundation models are explored for patient stratification and biomarker discovery in trial design.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d08",
+        "description": "Clinical-text foundation models underlie summarization, coding support and information extraction from notes.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d25",
+        "description": "Chemical and protein foundation models support formulation, antibody developability and biologics engineering research.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d26",
+        "description": "Genomic language models applied to pathogen sequences are studied for predicting viral evolution and immune escape.",
+        "maturity": "research"
+      }
+    ],
+    "datasetIds": [
+      "ds-uniprot",
+      "ds-pdb",
+      "ds-alphafold-db",
+      "ds-human-cell-atlas",
+      "ds-geo",
+      "ds-ensembl",
+      "ds-gnomad",
+      "ds-clinvar",
+      "ds-gdc-tcga",
+      "ds-tcia",
+      "ds-mimic-iv",
+      "ds-pubmed",
+      "ds-chembl"
+    ],
+    "inputs": [
+      "Protein, DNA and RNA sequences",
+      "Single-cell expression matrices",
+      "Medical images and whole-slide images",
+      "Clinical text and coded EHR event sequences",
+      "Physiological signals",
+      "Small numbers of labeled examples for adaptation"
+    ],
+    "outputs": [
+      "General-purpose embeddings",
+      "Predicted three-dimensional structures with confidence scores",
+      "Variant-effect scores",
+      "Task predictions after fine-tuning",
+      "Generated sequences, text or designs"
+    ],
+    "advantages": [
+      "Reduces labeled-data requirements for each new task",
+      "Captures structure in data that hand-crafted features miss",
+      "One model supports many applications",
+      "Openly released models and databases accelerate research broadly"
+    ],
+    "limitations": [
+      "Training data are biased toward well-studied biology and well-resourced populations and institutions",
+      "Benchmark leakage between pretraining and test data can overstate performance",
+      "Simple baselines are sometimes competitive",
+      "Expensive to train, limiting who can build and audit them",
+      "Predicted structures and scores are hypotheses, not experimental measurements",
+      "Defects in an upstream model propagate to all downstream uses",
+      "Regulatory pathways for broad, adaptable models are still developing"
+    ],
+    "validationMethods": [
+      "Benchmarking against strong task-specific and simple baselines",
+      "Evaluation on data released after the pretraining cutoff or from held-out families, sites and ancestries",
+      "Experimental confirmation (structure determination, functional assays)",
+      "External multi-site clinical validation for each downstream task",
+      "Subgroup and ancestry-stratified performance analysis",
+      "Calibration of confidence outputs against observed accuracy",
+      "Task-specific prospective evaluation before clinical use"
+    ],
+    "libraries": [
+      "Hugging Face Transformers",
+      "ESM (fair-esm)",
+      "OpenFold",
+      "ColabFold",
+      "scGPT",
+      "scvi-tools",
+      "MONAI",
+      "PyTorch"
+    ],
+    "relatedTechnologyIds": [
+      "tech-deep-learning",
+      "tech-large-language-models",
+      "tech-multimodal-ai",
+      "tech-generative-ai",
+      "tech-bioinformatics",
+      "tech-computer-vision",
+      "tech-cheminformatics",
+      "tech-computational-chemistry",
+      "tech-federated-learning"
+    ],
+    "researchOpportunities": [
+      "Rigorous, leakage-free benchmarks for biological and clinical foundation models",
+      "Models that integrate molecular, cellular, imaging and clinical scales",
+      "Diverse and representative pretraining data",
+      "Efficient adaptation and auditing methods for resource-limited institutions",
+      "Understanding what biological knowledge the representations actually encode"
+    ],
+    "referenceIds": [
+      "ref-tech1-moor-2023-generalist-medical-ai",
+      "ref-tech1-jumper-2021-alphafold",
+      "ref-tech1-lee-2020-biobert",
+      "ref-tech1-devlin-2018-bert"
+    ]
+  },
+  {
+    "id": "tech-graph-neural-networks",
+    "name": "Graph neural networks",
+    "aliases": [
+      "GNNs",
+      "Message-passing neural networks",
+      "Geometric deep learning",
+      "Graph convolutional networks"
+    ],
+    "category": "Machine learning and AI",
+    "definition": "Graph neural networks are deep learning models that operate on data structured as graphs, learning representations of nodes, edges or whole graphs by repeatedly aggregating information from each node's neighbors, which makes them suited to molecules, biological networks, knowledge graphs and other relational data.",
+    "foundations": "A graph G = (V, E) has node features x_v and optionally edge features e_uv. Most GNNs follow the message-passing scheme. At layer k each node v collects messages from its neighbors N(v) and updates its state: m_v⁽ᵏ⁾ = AGG{ M(h_u⁽ᵏ⁻¹⁾, h_v⁽ᵏ⁻¹⁾, e_uv) : u ∈ N(v) }, then h_v⁽ᵏ⁾ = U(h_v⁽ᵏ⁻¹⁾, m_v⁽ᵏ⁾), where M and U are learned functions and AGG is a permutation-invariant operation such as sum, mean or max. After K layers a node's representation depends on its K-hop neighborhood. A readout function pools node states into a graph-level vector for tasks such as predicting a molecule's property. The graph convolutional network is a special case with the layer rule H⁽ᵏ⁾ = σ(D̃^(−1/2) Ã D̃^(−1/2) H⁽ᵏ⁻¹⁾ W⁽ᵏ⁾), where Ã is the adjacency matrix with self-loops and D̃ its degree matrix; it can be derived as a first-order approximation of spectral filtering with the graph Laplacian. Graph attention networks learn weights for each neighbor, and relational variants use separate transformations per edge type for knowledge graphs. Because aggregation ignores node ordering, outputs respect the symmetry of graphs. For three-dimensional molecular structures, equivariant networks additionally guarantee that predictions transform consistently under rotation and translation. Theory sets limits: standard message passing is no more powerful than the Weisfeiler-Lehman test at distinguishing graph structures; stacking many layers causes over-smoothing, in which node representations converge, and over-squashing, in which information from distant nodes is compressed through bottlenecks. In biomedicine the graph itself is often uncertain, since interaction networks are incomplete and noisy, and careless train-test splitting of similar molecules or connected nodes yields overly optimistic estimates.",
+    "coreAlgorithms": [
+      "Message-passing neural networks",
+      "Graph convolutional networks",
+      "Graph attention networks",
+      "GraphSAGE inductive neighborhood sampling",
+      "Relational GCNs for multi-relational graphs",
+      "SE(3)-equivariant networks for 3D structures",
+      "Graph transformers",
+      "Graph pooling and readout",
+      "Link prediction with encoder-decoder architectures"
+    ],
+    "applications": [
+      {
+        "domainId": "d01",
+        "description": "Molecular property prediction for activity, toxicity and ADMET from molecular graphs is integrated into virtual screening and lead optimization workflows, with prospective validation reported in antibiotic discovery.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d04",
+        "description": "GNNs over protein-interaction and pathway networks prioritize disease genes and predict drug-target and drug-disease associations.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d03",
+        "description": "Graph models of cell-cell neighborhoods in spatial transcriptomics and of gene regulatory networks capture tissue organization and interactions.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d19",
+        "description": "Relational GNNs perform knowledge graph completion to propose missing links for curator or experimental review.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d25",
+        "description": "Models predict drug-drug interactions and polypharmacy side effects from graphs of drugs, proteins and adverse events.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d06",
+        "description": "Graphs built from cells or tissue regions in whole-slide images are used to model tumor microenvironment structure for grading and prognosis.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d16",
+        "description": "Patient records are modeled as graphs of visits, diagnoses and medications to predict outcomes and recommend medications in research settings.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d26",
+        "description": "Spatiotemporal GNNs over mobility and contact graphs between regions are studied for epidemic forecasting.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d24",
+        "description": "Graph-based fraud detection analyzes networks of providers, patients and claims to find anomalous billing relationships.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d02",
+        "description": "GNNs over protein structure graphs and gene networks are used to predict variant effects and gene function.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d09",
+        "description": "Brain connectivity graphs from functional and diffusion MRI are analyzed with GNNs in neurology and psychiatry research.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d15",
+        "description": "Mesh-based GNN surrogates learn to emulate physics simulations such as blood flow, to speed up patient-specific modeling.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d22",
+        "description": "Graph models of supplier and distribution networks are explored for predicting disruptions and shortages.",
+        "maturity": "conceptual"
+      }
+    ],
+    "datasetIds": [
+      "ds-chembl",
+      "ds-pubchem",
+      "ds-pdb",
+      "ds-alphafold-db",
+      "ds-string",
+      "ds-reactome",
+      "ds-open-targets",
+      "ds-mimic-iv",
+      "ds-human-cell-atlas"
+    ],
+    "inputs": [
+      "Molecular graphs (atoms as nodes, bonds as edges)",
+      "Biological interaction networks",
+      "Knowledge graphs",
+      "Three-dimensional atomic coordinates",
+      "Patient, provider or location graphs with node features"
+    ],
+    "outputs": [
+      "Graph-level predictions such as molecular properties",
+      "Node classifications",
+      "Link predictions with scores",
+      "Node and graph embeddings"
+    ],
+    "advantages": [
+      "Uses relational structure that tabular or sequence models discard",
+      "Respects permutation, and optionally geometric, symmetries",
+      "Learns molecular representations without hand-crafted fingerprints",
+      "Inductive variants generalize to unseen nodes and graphs"
+    ],
+    "limitations": [
+      "Performance depends on the completeness and accuracy of the input graph",
+      "Over-smoothing and over-squashing limit depth and long-range reasoning",
+      "On some molecular benchmarks, fingerprint-based baselines remain competitive",
+      "Random data splits overestimate performance on novel chemistry or entities",
+      "Explanations of predictions are difficult to validate",
+      "Large graphs raise scalability challenges"
+    ],
+    "validationMethods": [
+      "Scaffold-based and time-based splits for molecular tasks",
+      "Edge- and node-disjoint or time-sliced splits for link prediction",
+      "Comparison with fingerprint plus tree-ensemble baselines",
+      "Prospective experimental testing of top-ranked predictions",
+      "Robustness tests with perturbed or incomplete graphs",
+      "Uncertainty estimation and applicability-domain analysis"
+    ],
+    "libraries": [
+      "PyTorch Geometric",
+      "Deep Graph Library (DGL)",
+      "RDKit",
+      "DeepChem",
+      "Chemprop",
+      "e3nn",
+      "NetworkX",
+      "PyKEEN"
+    ],
+    "relatedTechnologyIds": [
+      "tech-deep-learning",
+      "tech-knowledge-graphs",
+      "tech-network-science",
+      "tech-cheminformatics",
+      "tech-computational-chemistry",
+      "tech-systems-biology",
+      "tech-graphrag",
+      "tech-scientific-machine-learning",
+      "tech-biomedical-foundation-models"
+    ],
+    "researchOpportunities": [
+      "Architectures that capture long-range interactions without over-squashing",
+      "Pretrained graph foundation models for chemistry and biology",
+      "Learning with uncertain or incomplete network structure",
+      "Faithful, testable explanations of graph predictions",
+      "Benchmarks that reflect prospective discovery rather than random splits"
+    ],
+    "referenceIds": [
+      "ref-tech1-kipf-2016-gcn",
+      "ref-tech1-gilmer-2017-mpnn",
+      "ref-tech1-zitnik-2018-decagon",
+      "ref-tech1-stokes-2020-antibiotic-discovery"
+    ]
+  },
+  {
+    "id": "tech-time-series-forecasting",
+    "name": "Time-series forecasting",
+    "aliases": [
+      "Forecasting",
+      "Temporal prediction",
+      "Demand forecasting",
+      "Nowcasting"
+    ],
+    "category": "Machine learning and AI",
+    "definition": "Time-series forecasting is the estimation of future values of a quantity from its past observations and related variables, taking account of trend, seasonality, autocorrelation and external drivers, and ideally expressing the result as a predictive distribution or interval rather than a single number.",
+    "foundations": "A time series y₁, …, y_T is a sequence of observations ordered in time, and successive values are typically correlated, which violates the independence assumption behind most machine learning. Classical decomposition writes the series as yₜ = Tₜ + Sₜ + Rₜ, a trend, a seasonal component and a remainder. Exponential smoothing forecasts with a weighted average that discounts older observations, ℓₜ = α·yₜ + (1 − α)·ℓₜ₋₁, with extensions for trend and seasonality (Holt-Winters). ARIMA models describe a series, after differencing d times to remove non-stationarity, as a combination of p autoregressive terms and q moving-average terms: yₜ′ = c + φ₁yₜ₋₁′ + … + φ_p yₜ₋ₚ′ + θ₁εₜ₋₁ + … + θ_q εₜ₋q + εₜ. State-space models posit a hidden state evolving as xₜ = F·xₜ₋₁ + wₜ and observed as yₜ = H·xₜ + vₜ; the Kalman filter gives the optimal recursive estimate under linear-Gaussian assumptions and handles missing observations naturally. Machine learning approaches recast forecasting as supervised regression on lagged values, calendar features and covariates, commonly with gradient-boosted trees, or use neural sequence models (LSTMs, temporal convolutional networks, transformers) trained across many related series. Hierarchical forecasting reconciles predictions so that, for example, unit-level forecasts sum to the hospital total. Because forecasts inform decisions under uncertainty, probabilistic output matters: quantiles or full distributions are scored with proper scoring rules such as the pinball loss, the continuous ranked probability score or the weighted interval score. Evaluation must respect time order, using rolling-origin (expanding-window) validation instead of random splits. Healthcare series bring irregular sampling, reporting delays that require nowcasting, structural breaks such as a pandemic or a policy change, and feedback effects when forecasts change the behavior being forecast.",
+    "coreAlgorithms": [
+      "Exponential smoothing (ETS, Holt-Winters)",
+      "ARIMA and seasonal ARIMA",
+      "State-space models and Kalman filtering",
+      "Gradient-boosted trees on lag features",
+      "Recurrent networks (LSTM, DeepAR-style probabilistic models)",
+      "Temporal convolutional and transformer forecasters",
+      "Hierarchical forecast reconciliation",
+      "Forecast ensembling",
+      "Nowcasting with reporting-delay correction"
+    ],
+    "applications": [
+      {
+        "domainId": "d21",
+        "description": "Hospitals forecast emergency department arrivals, admissions, census and surgical volumes to plan staffing and bed capacity.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d26",
+        "description": "Public health agencies run collaborative forecasting efforts for influenza and other respiratory illness, combining many models into ensembles, and use nowcasting to correct for reporting delays.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d22",
+        "description": "Demand forecasting for pharmaceuticals, blood products and consumables informs purchasing and inventory policies.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d14",
+        "description": "Short-horizon forecasting of vital-sign trajectories and physiological state in intensive care aims to anticipate hypotension or respiratory failure; some products are cleared, with mixed outcome evidence.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d13",
+        "description": "Continuous glucose monitoring systems predict near-term glucose levels to issue alerts and drive automated insulin delivery algorithms.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d24",
+        "description": "Actuarial and analytics teams forecast claims cost and utilization trends for pricing, reserving and budgeting.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d23",
+        "description": "Finance teams forecast cash collections, denial volumes and accounts-receivable aging.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d25",
+        "description": "Manufacturers and pharmacies forecast product demand and prescription volume for production and stocking decisions.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d10",
+        "description": "Virtual care services forecast visit demand by hour and specialty to schedule clinician availability.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d20",
+        "description": "Infrastructure teams forecast compute, storage and network load of clinical systems for capacity planning and autoscaling.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d15",
+        "description": "Patient and facility digital twins use forecasting components to project physiological or operational state forward in time.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d28",
+        "description": "Models project long-term care demand and individual functional decline trajectories for planning services.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d09",
+        "description": "Disease-progression forecasting, such as projecting kidney function or glaucoma visual-field decline, supports monitoring intervals in research settings.",
+        "maturity": "research"
+      }
+    ],
+    "datasetIds": [
+      "ds-cdc-data",
+      "ds-who-gho",
+      "ds-physionet",
+      "ds-mimic-iv",
+      "ds-cms-open-data",
+      "ds-ahrq-data",
+      "ds-medicare-public-use-files"
+    ],
+    "inputs": [
+      "Historical observations of the target series",
+      "Calendar, weather, epidemiological and operational covariates",
+      "Related series for cross-learning",
+      "Known future events such as holidays or scheduled procedures"
+    ],
+    "outputs": [
+      "Point forecasts over a horizon",
+      "Prediction intervals and quantiles",
+      "Scenario projections",
+      "Decomposed trend and seasonal components",
+      "Early-warning alerts"
+    ],
+    "advantages": [
+      "Supports proactive resource and clinical decisions",
+      "Simple statistical methods are strong, transparent baselines",
+      "Probabilistic forecasts quantify uncertainty for planning",
+      "Ensembles of diverse models are consistently robust"
+    ],
+    "limitations": [
+      "Assumes the future resembles the past; structural breaks cause failure",
+      "Accuracy decays quickly with horizon",
+      "Clinical series are irregular, sparse and affected by measurement decisions",
+      "Reporting delays and data revisions distort recent values",
+      "Forecasts can alter behavior and thereby invalidate themselves",
+      "Complex neural forecasters do not reliably beat simpler methods on short or noisy series"
+    ],
+    "validationMethods": [
+      "Rolling-origin (time-series) cross-validation",
+      "Comparison with naive, seasonal-naive and classical baselines",
+      "Proper scoring rules (CRPS, weighted interval score, pinball loss)",
+      "Coverage checks of prediction intervals",
+      "Real-time prospective evaluation using only data available at forecast time",
+      "Evaluation of decision impact, such as staffing cost or alarm burden",
+      "Monitoring for drift and structural breaks"
+    ],
+    "libraries": [
+      "statsmodels",
+      "Prophet",
+      "sktime",
+      "Darts",
+      "GluonTS",
+      "StatsForecast",
+      "NeuralForecast",
+      "R forecast and fable packages"
+    ],
+    "relatedTechnologyIds": [
+      "tech-machine-learning",
+      "tech-deep-learning",
+      "tech-anomaly-detection",
+      "tech-bayesian-modeling",
+      "tech-medical-signal-processing",
+      "tech-operations-research",
+      "tech-system-dynamics",
+      "tech-uncertainty-quantification",
+      "tech-digital-twins"
+    ],
+    "researchOpportunities": [
+      "Forecasting under regime change and with sparse history",
+      "Combining mechanistic epidemic models with statistical learners",
+      "Pretrained time-series foundation models and their reliability on clinical signals",
+      "Linking forecast quality to decision quality",
+      "Handling irregularly sampled, informatively observed clinical series"
+    ],
+    "referenceIds": [
+      "ref-tech1-hyndman-fpp3",
+      "ref-tech1-hochreiter-1997-lstm",
+      "ref-tech1-cdc-flusight"
+    ]
+  },
+  {
+    "id": "tech-anomaly-detection",
+    "name": "Anomaly detection",
+    "aliases": [
+      "Outlier detection",
+      "Novelty detection",
+      "Out-of-distribution detection"
+    ],
+    "category": "Machine learning and AI",
+    "definition": "Anomaly detection is the identification of observations, events or patterns that deviate markedly from what a model of normal behavior would expect, typically without many labeled examples of the abnormal class, in order to surface errors, faults, fraud, intrusions or clinically significant changes for review.",
+    "foundations": "The task is usually framed as estimating what normal looks like and scoring departures from it. Statistical approaches fit a distribution to normal data and flag low-probability points. For a single variable the z-score z = (x − μ)/σ measures distance from the mean in standard deviations; for correlated variables the Mahalanobis distance D²(x) = (x − μ)ᵀ Σ⁻¹ (x − μ) accounts for covariance. Statistical process control monitors a stream over time: Shewhart charts signal when a point falls outside control limits, while CUSUM and EWMA charts accumulate small persistent shifts and detect them sooner. Distance- and density-based methods, such as k-nearest-neighbor distance and the local outlier factor, score a point by how isolated it is relative to its neighbors. Isolation forests exploit the fact that anomalies are few and different: random recursive splits isolate them in fewer steps, so a short average path length indicates an anomaly. One-class support vector machines learn a boundary enclosing normal data. Reconstruction-based deep methods train an autoencoder on normal data and use the reconstruction error ‖x − x̂‖² as the score, on the premise that the network cannot reproduce patterns it has not seen. Three types are distinguished: point anomalies, contextual anomalies (a value unusual only for its time or patient context) and collective anomalies (a sequence unusual as a whole). The base-rate problem dominates practice. When true anomalies are rare, even a detector with high specificity produces mostly false alarms: positive predictive value = sensitivity·prevalence / [sensitivity·prevalence + (1 − specificity)·(1 − prevalence)]. Thresholds therefore encode a trade-off between missed events and alert burden, and unusual does not mean wrong or harmful: a rare but legitimate treatment pattern is statistically anomalous too.",
+    "coreAlgorithms": [
+      "Z-score, Mahalanobis distance and robust statistical tests",
+      "Statistical process control (Shewhart, CUSUM, EWMA)",
+      "Isolation forest",
+      "Local outlier factor and k-nearest-neighbor distance",
+      "One-class support vector machines",
+      "Autoencoder and variational autoencoder reconstruction error",
+      "Gaussian mixture and kernel density estimation",
+      "Change-point detection",
+      "Spatial and space-time scan statistics"
+    ],
+    "applications": [
+      {
+        "domainId": "d24",
+        "description": "Payment-integrity programs screen claims for unusual billing patterns that may indicate fraud, waste or abuse, routing flagged cases to human investigators.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d29",
+        "description": "User-behavior analytics and network monitoring flag unusual access to patient records, abnormal device traffic and signs of ransomware activity.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d26",
+        "description": "Syndromic surveillance systems apply aberration-detection statistics to emergency visit and laboratory data to signal possible outbreaks.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d14",
+        "description": "Bedside monitors and early-warning systems detect abnormal physiological patterns, with alarm fatigue from false positives a well-documented problem.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d13",
+        "description": "Wearables and implantable devices flag irregular rhythms or deviations from a personal baseline in heart rate, activity or temperature.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d18",
+        "description": "Data-quality monitoring detects implausible values, schema drift and sudden changes in record volume in health data pipelines.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d11",
+        "description": "Predictive maintenance of imaging and other equipment uses machine log and sensor anomalies to anticipate component failure.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d25",
+        "description": "Disproportionality analysis of spontaneous adverse-event reports highlights drug-event combinations reported more often than expected; controlled-substance dispensing is monitored for diversion.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d23",
+        "description": "Charge-capture and coding audits flag encounters whose charges or codes deviate from expected patterns for similar cases.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d06",
+        "description": "Unsupervised models trained on normal images highlight regions that deviate from learned normal anatomy; laboratory systems use delta checks to catch specimen errors.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d22",
+        "description": "Monitoring of cold-chain temperature sensors and ordering patterns detects excursions, counterfeit risk signals and impending shortages.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d20",
+        "description": "Observability platforms detect anomalous latency, error rates and resource consumption in clinical application infrastructure.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d28",
+        "description": "Home sensors establish a resident's routine and alert caregivers to deviations such as reduced movement or missed activities.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d16",
+        "description": "Medication-order screening research flags prescriptions that are statistical outliers for a patient's context as possible errors.",
+        "maturity": "emerging"
+      }
+    ],
+    "datasetIds": [
+      "ds-physionet",
+      "ds-mimic-iv",
+      "ds-openfda",
+      "ds-fda-drug-databases",
+      "ds-fda-device-databases",
+      "ds-medicare-public-use-files",
+      "ds-cdc-data"
+    ],
+    "inputs": [
+      "Streams of transactions, events or sensor readings",
+      "Historical data representing normal behavior",
+      "Contextual attributes (time, patient, provider, device)",
+      "Occasional labeled incidents for tuning"
+    ],
+    "outputs": [
+      "Anomaly scores",
+      "Ranked alerts for human review",
+      "Detected change points",
+      "Explanatory features contributing to a score"
+    ],
+    "advantages": [
+      "Does not require large labeled sets of rare adverse events",
+      "Can surface previously unknown problem types",
+      "Applicable to continuous real-time monitoring",
+      "Simple statistical detectors are transparent and easy to maintain"
+    ],
+    "limitations": [
+      "Low base rates lead to many false positives and alert fatigue",
+      "Statistical rarity is not the same as clinical or operational importance",
+      "Definition of normal drifts over time and differs by subgroup",
+      "Training data contaminated with undetected anomalies weaken the detector",
+      "Hard to evaluate without ground-truth labels",
+      "Adversaries can adapt to stay within normal ranges"
+    ],
+    "validationMethods": [
+      "Retrospective evaluation against confirmed incidents with precision-recall analysis",
+      "Alert-burden and positive-predictive-value measurement at operating thresholds",
+      "Injection of synthetic anomalies to estimate sensitivity",
+      "Investigator or clinician adjudication of sampled alerts",
+      "Prospective silent-mode monitoring before activation",
+      "Timeliness-of-detection metrics for surveillance",
+      "Periodic re-baselining and drift review"
+    ],
+    "libraries": [
+      "PyOD",
+      "scikit-learn",
+      "statsmodels",
+      "ruptures",
+      "River",
+      "R surveillance package",
+      "Alibi Detect"
+    ],
+    "relatedTechnologyIds": [
+      "tech-machine-learning",
+      "tech-time-series-forecasting",
+      "tech-deep-learning",
+      "tech-medical-signal-processing",
+      "tech-uncertainty-quantification",
+      "tech-bayesian-modeling",
+      "tech-network-science",
+      "tech-edge-ai"
+    ],
+    "researchOpportunities": [
+      "Context-aware detectors that reduce false alarms in clinical monitoring",
+      "Out-of-distribution detection to guard deployed AI models",
+      "Explainable alerts that speed human triage",
+      "Evaluation methodology when labels are scarce and delayed",
+      "Personalized baselines from longitudinal wearable data"
+    ],
+    "referenceIds": [
+      "ref-tech1-chandola-2009-anomaly-detection-survey",
+      "ref-tech1-liu-2008-isolation-forest"
+    ]
+  },
+  {
+    "id": "tech-reinforcement-learning",
+    "name": "Reinforcement learning",
+    "aliases": [
+      "RL",
+      "Sequential decision learning",
+      "Dynamic treatment regime learning",
+      "Contextual bandits"
+    ],
+    "category": "Machine learning and AI",
+    "definition": "Reinforcement learning is the branch of machine learning concerned with learning a policy, a rule for choosing actions in each situation, that maximizes cumulative reward over a sequence of decisions, using feedback from the consequences of actions rather than labeled correct answers.",
+    "foundations": "The standard formalism is the Markov decision process (S, A, P, R, γ): states S, actions A, transition probabilities P(s′ | s, a), a reward function R(s, a) and a discount factor γ ∈ [0, 1). A policy π(a | s) induces a return Gₜ = Σₖ γᵏ rₜ₊ₖ₊₁, and the goal is to maximize its expectation. The action-value function Q^π(s, a) is the expected return from taking a in s and following π afterwards. The optimal value function satisfies the Bellman optimality equation, Q*(s, a) = E[r + γ·max_{a′} Q*(s′, a′)]. Dynamic programming solves it when the model is known. Temporal-difference methods learn from sampled experience: Q-learning updates Q(s, a) ← Q(s, a) + α[r + γ·max_{a′} Q(s′, a′) − Q(s, a)]. Policy-gradient methods instead adjust policy parameters in the direction ∇θJ = E[∇θ log π_θ(a | s)·Q^π(s, a)], and actor-critic methods combine both. Deep RL uses neural networks as function approximators. Multi-armed and contextual bandits are the one-step special case and balance exploration against exploitation, for example by Thompson sampling. Healthcare changes the problem fundamentally. Exploration by trial and error on patients is unacceptable, so learning must be offline, from logged observational data generated by clinicians' past decisions. Offline RL then faces distribution shift between the learned policy and the behavior that produced the data, and off-policy evaluation, typically by importance sampling with weights Πₜ π(aₜ | sₜ)/π_b(aₜ | sₜ), has high variance and relies on the assumption of no unmeasured confounding. The true patient state is only partially observed, rewards such as survival are delayed and sparse, and specifying a reward that reflects what patients and clinicians value is itself difficult. In biostatistics the same problem is studied as dynamic treatment regimes, estimated from sequential multiple-assignment randomized trials.",
+    "coreAlgorithms": [
+      "Dynamic programming (value and policy iteration)",
+      "Q-learning and deep Q-networks",
+      "Policy-gradient and actor-critic methods (PPO, SAC)",
+      "Multi-armed and contextual bandits (Thompson sampling, UCB)",
+      "Offline RL (conservative Q-learning, batch-constrained methods)",
+      "Off-policy evaluation (importance sampling, doubly robust estimators)",
+      "Model-based RL and Monte Carlo tree search",
+      "Imitation and inverse reinforcement learning",
+      "Q-learning and G-estimation for dynamic treatment regimes"
+    ],
+    "applications": [
+      {
+        "domainId": "d14",
+        "description": "Offline RL studies on ICU data derive policies for sepsis fluid and vasopressor dosing or ventilator settings; these are retrospective analyses whose methodology has been debated and they are not standard of care.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d05",
+        "description": "Response-adaptive randomization and bandit-style allocation shift trial participants toward better-performing arms, and sequential multiple-assignment randomized trials inform dynamic treatment regimes.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d27",
+        "description": "Mobile health apps use bandit and RL algorithms to personalize the timing and content of behavioral prompts (just-in-time adaptive interventions), evaluated in micro-randomized trials.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d01",
+        "description": "RL guides generative models to propose molecules optimizing multiple property objectives, and plans synthetic routes.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d12",
+        "description": "Robot-learning research trains policies in simulation and by imitation for surgical subtasks such as suturing and tissue manipulation; clinical systems remain surgeon-controlled.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d09",
+        "description": "Research applies RL to chronic disease regimens, including insulin dosing, anticoagulation, radiotherapy fractionation and chemotherapy scheduling.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d13",
+        "description": "Adaptive control of closed-loop devices such as automated insulin delivery has been studied with RL in simulators; marketed systems mostly use classical control algorithms.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d21",
+        "description": "RL is studied for patient scheduling, bed assignment, ambulance dispatch and staffing as sequential resource-allocation problems.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d22",
+        "description": "Inventory replenishment under uncertain demand and perishability, for example for blood products, is modeled as an RL problem.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d06",
+        "description": "RL agents have been proposed for choosing the next diagnostic test or image view so as to reach a diagnosis with fewer steps.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d15",
+        "description": "Digital twins and physiological simulators serve as environments in which treatment policies are trained and stress-tested before any clinical study.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d26",
+        "description": "RL with epidemic simulators is explored for sequencing public health interventions and allocating limited resources.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d10",
+        "description": "Conversational health systems use bandit methods to adapt message selection and outreach strategy.",
+        "maturity": "emerging"
+      }
+    ],
+    "datasetIds": [
+      "ds-mimic-iv",
+      "ds-physionet",
+      "ds-synthea",
+      "ds-chembl",
+      "ds-clinicaltrials-gov"
+    ],
+    "inputs": [
+      "State representations (patient physiology, system status)",
+      "Available actions and constraints",
+      "Reward definitions",
+      "Logged trajectories from past decisions, or a simulator"
+    ],
+    "outputs": [
+      "A policy mapping states to recommended actions",
+      "Value estimates for states and actions",
+      "Off-policy estimates of expected policy performance",
+      "Adaptive allocation probabilities"
+    ],
+    "advantages": [
+      "Explicitly models sequential decisions and delayed consequences",
+      "Optimizes long-term outcomes rather than immediate ones",
+      "Bandit methods adapt efficiently as evidence accrues",
+      "Natural fit for control problems with a reliable simulator"
+    ],
+    "limitations": [
+      "Online exploration on patients is ethically constrained",
+      "Offline policies are affected by unmeasured confounding in observational data",
+      "Off-policy evaluation is high-variance and can be misleading",
+      "Reward functions are hard to specify and can be gamed",
+      "Learned policies may recommend actions rarely observed in the data",
+      "Simulator-trained policies may not transfer to reality",
+      "Very little prospective clinical evidence exists"
+    ],
+    "validationMethods": [
+      "Off-policy evaluation with several estimators and confidence intervals",
+      "Checks of overlap between learned and clinician behavior policies",
+      "Clinician review of recommended actions for plausibility and safety",
+      "Evaluation in validated simulators with safety constraints",
+      "Micro-randomized and sequential multiple-assignment randomized trials",
+      "Prospective shadow-mode comparison, then randomized controlled trials",
+      "Sensitivity analysis for unmeasured confounding"
+    ],
+    "libraries": [
+      "Gymnasium",
+      "Stable-Baselines3",
+      "Ray RLlib",
+      "d3rlpy",
+      "CleanRL",
+      "Vowpal Wabbit",
+      "TorchRL"
+    ],
+    "relatedTechnologyIds": [
+      "tech-causal-inference",
+      "tech-agentic-ai",
+      "tech-multi-agent-systems",
+      "tech-optimization-algorithms",
+      "tech-operations-research",
+      "tech-digital-twins",
+      "tech-robotics",
+      "tech-deep-learning",
+      "tech-bayesian-modeling"
+    ],
+    "researchOpportunities": [
+      "Reliable off-policy evaluation with quantified uncertainty",
+      "Safe RL with hard constraints and clinician-in-the-loop designs",
+      "Integrating causal inference to address confounding in offline data",
+      "Reward specification that reflects patient preferences",
+      "Trial designs for prospectively testing learned policies"
+    ],
+    "referenceIds": [
+      "ref-tech1-sutton-barto-2018-rl",
+      "ref-tech1-komorowski-2018-ai-clinician",
+      "ref-tech1-gottesman-2019-rl-healthcare-guidelines"
+    ]
+  },
+  {
+    "id": "tech-causal-inference",
+    "name": "Causal inference",
+    "aliases": [
+      "Causal analysis",
+      "Comparative effectiveness methods",
+      "Target trial emulation",
+      "Causal machine learning"
+    ],
+    "category": "Statistics and inference",
+    "definition": "Causal inference is the body of methods for estimating the effect that an intervention, exposure or policy has on an outcome, as distinct from mere statistical association, by combining data with explicit, stated assumptions about how the data were generated.",
+    "foundations": "Two complementary frameworks are used. In the potential-outcomes framework each individual has an outcome Y(1) under treatment and Y(0) under control; only one is ever observed, so individual effects are not identifiable, but averages can be. The average treatment effect is ATE = E[Y(1) − Y(0)]. Randomization makes treatment independent of the potential outcomes, so a difference in means estimates the ATE. With observational data, identification requires assumptions: consistency (the observed outcome equals the potential outcome for the treatment received), conditional exchangeability or no unmeasured confounding (Y(a) ⫫ A | X), and positivity (0 < P(A = 1 | X) < 1). Under these, the effect can be estimated by standardization (the g-formula), E[Y(a)] = Σₓ E[Y | A = a, X = x]·P(X = x), or by weighting with the propensity score e(X) = P(A = 1 | X): inverse probability weighting uses weights 1/e(X) for the treated and 1/(1 − e(X)) for the untreated. Doubly robust estimators combine an outcome model and a propensity model and are consistent if either is correct. The structural framework represents assumptions as a directed acyclic graph; the backdoor criterion identifies which variables to adjust for, and shows that adjusting for a collider or a mediator can introduce bias. When confounders are unmeasured, designs exploiting special structure are used: instrumental variables (including Mendelian randomization, which uses genetic variants as instruments), difference-in-differences, regression discontinuity and interrupted time series. Time-varying treatments with treatment-confounder feedback require g-methods such as marginal structural models. Target trial emulation organizes an observational analysis by specifying the randomized trial one would have run, which avoids self-inflicted biases such as immortal time. The assumptions are untestable from the data alone, so results depend on subject-matter knowledge and sensitivity analysis.",
+    "coreAlgorithms": [
+      "Propensity score matching, stratification and inverse probability weighting",
+      "G-computation (standardization)",
+      "Doubly robust estimation (AIPW, targeted maximum likelihood)",
+      "Marginal structural models for time-varying treatment",
+      "Instrumental variables and Mendelian randomization",
+      "Difference-in-differences and synthetic control",
+      "Regression discontinuity and interrupted time series",
+      "Directed acyclic graphs and the backdoor criterion",
+      "Causal forests and meta-learners for heterogeneous effects",
+      "Negative controls and quantitative bias analysis"
+    ],
+    "applications": [
+      {
+        "domainId": "d05",
+        "description": "Target trial emulation and externally controlled designs use real-world data to estimate treatment effects where randomized trials are infeasible, and such evidence is considered by regulators in defined circumstances.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d25",
+        "description": "Pharmacoepidemiology uses active-comparator new-user cohort designs and self-controlled designs with claims and EHR data to study drug safety and comparative effectiveness after approval.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d26",
+        "description": "Public health evaluation applies difference-in-differences, interrupted time series and synthetic control methods to estimate the effects of policies, vaccination programs and interventions.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d24",
+        "description": "Health plans and policy analysts evaluate care-management programs, benefit designs and payment models with quasi-experimental methods.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d02",
+        "description": "Mendelian randomization uses germline genetic variants as instruments to assess whether a biomarker or exposure causally influences disease.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d01",
+        "description": "Human genetic evidence of a causal link between a target and a disease is used to prioritize drug targets.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d18",
+        "description": "Observational research networks run standardized, large-scale comparative analyses on common data models with propensity adjustment and negative-control calibration.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d30",
+        "description": "Regulatory frameworks for real-world evidence describe when observational causal analyses may support effectiveness or safety decisions for drugs and devices.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d07",
+        "description": "Estimating individualized treatment effects to guide therapy choice is an active research area, with concern about reliability of heterogeneity estimates.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d03",
+        "description": "Causal network inference from perturbation experiments such as CRISPR screens aims to distinguish regulatory cause from correlation in omics data.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d21",
+        "description": "Health systems evaluate operational changes and deployed prediction tools with stepped-wedge, interrupted time-series or other quasi-experimental designs.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d27",
+        "description": "Evaluations of digital health and prevention programs use randomized encouragement and observational causal designs to separate program effect from self-selection.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d04",
+        "description": "Network-medicine research uses causal reasoning over pathway models to predict downstream effects of modulating a node.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d28",
+        "description": "Long-term care research estimates effects of care settings and interventions on function and hospitalization from assessment and claims data.",
+        "maturity": "emerging"
+      }
+    ],
+    "datasetIds": [
+      "ds-medicare-public-use-files",
+      "ds-ohdsi",
+      "ds-omop-cdm-docs",
+      "ds-mimic-iv",
+      "ds-ahrq-data",
+      "ds-clinicaltrials-gov",
+      "ds-gnomad",
+      "ds-open-targets",
+      "ds-fda-drug-databases",
+      "ds-synthea"
+    ],
+    "inputs": [
+      "Treatment or exposure assignments with timing",
+      "Outcomes with follow-up times",
+      "Measured confounders and their timing relative to treatment",
+      "A causal model or protocol encoding assumptions",
+      "Instruments or natural experiments where available"
+    ],
+    "outputs": [
+      "Average and conditional treatment-effect estimates with confidence intervals",
+      "Counterfactual risk estimates under alternative strategies",
+      "Causal diagrams documenting assumptions",
+      "Sensitivity-analysis results (for example E-values)"
+    ],
+    "advantages": [
+      "Addresses the question decision-makers actually ask: what happens if we intervene",
+      "Makes assumptions explicit and open to criticism",
+      "Extends evidence to populations, comparisons and outcomes not covered by trials",
+      "Uses existing data at lower cost and with larger samples than trials"
+    ],
+    "limitations": [
+      "Rests on untestable assumptions, especially no unmeasured confounding",
+      "Vulnerable to measurement error, selection bias and misclassification in routinely collected data",
+      "Poor overlap between treatment groups makes estimates unstable",
+      "Analytic flexibility permits selective reporting unless protocols are prespecified",
+      "Estimates of effect heterogeneity are noisy and easy to over-interpret",
+      "Cannot fully substitute for randomization when confounding by indication is strong"
+    ],
+    "validationMethods": [
+      "Prespecified protocols and registered analysis plans (target trial specification)",
+      "Covariate balance diagnostics after weighting or matching",
+      "Negative control outcomes and exposures",
+      "Benchmarking against randomized trial results where available",
+      "Sensitivity analysis for unmeasured confounding (E-values, quantitative bias analysis)",
+      "Positivity and overlap diagnostics",
+      "Triangulation across designs with different bias structures",
+      "Replication across independent databases"
+    ],
+    "libraries": [
+      "DoWhy",
+      "EconML",
+      "CausalML",
+      "R MatchIt",
+      "R WeightIt",
+      "R tmle",
+      "R grf",
+      "OHDSI CohortMethod",
+      "DAGitty",
+      "R TwoSampleMR"
+    ],
+    "relatedTechnologyIds": [
+      "tech-machine-learning",
+      "tech-bayesian-modeling",
+      "tech-survival-analysis",
+      "tech-reinforcement-learning",
+      "tech-uncertainty-quantification",
+      "tech-network-science",
+      "tech-systems-biology",
+      "tech-agent-based-modeling"
+    ],
+    "researchOpportunities": [
+      "Reliable estimation of heterogeneous treatment effects",
+      "Combining randomized and observational evidence",
+      "Causal discovery from high-dimensional biomedical data",
+      "Causal evaluation of deployed AI tools and their feedback effects",
+      "Transportability of effect estimates across populations and health systems"
+    ],
+    "referenceIds": [
+      "ref-tech1-hernan-robins-what-if",
+      "ref-tech1-rosenbaum-rubin-1983-propensity",
+      "ref-tech1-hernan-robins-2016-target-trial",
+      "ref-tech1-fda-rwe-program"
+    ]
+  },
+  {
+    "id": "tech-bayesian-modeling",
+    "name": "Bayesian modeling",
+    "aliases": [
+      "Bayesian statistics",
+      "Bayesian inference",
+      "Probabilistic modeling",
+      "Hierarchical modeling"
+    ],
+    "category": "Statistics and inference",
+    "definition": "Bayesian modeling is an approach to statistics in which uncertainty about unknown quantities is represented by probability distributions, and prior knowledge is updated with observed data through Bayes' theorem to give a posterior distribution from which estimates, predictions and decisions are derived.",
+    "foundations": "Bayes' theorem relates the posterior distribution of parameters θ given data y to the likelihood and the prior: p(θ | y) = p(y | θ)·p(θ) / p(y), where the marginal likelihood p(y) = ∫ p(y | θ)·p(θ) dθ normalizes the result. The posterior is a complete description of what is known about θ after seeing the data, supporting direct probability statements such as the probability that a treatment effect exceeds a clinically meaningful threshold. Predictions for new data integrate over parameter uncertainty: p(ỹ | y) = ∫ p(ỹ | θ)·p(θ | y) dθ. The simplest clinical instance is diagnostic reasoning in odds form: post-test odds = pre-test odds × likelihood ratio. When prior and likelihood are conjugate, the posterior has closed form; for example a Beta(a, b) prior on a proportion combined with k successes in n trials gives a Beta(a + k, b + n − k) posterior. Most realistic models require computation. Markov chain Monte Carlo constructs a Markov chain whose stationary distribution is the posterior; Metropolis-Hastings and Gibbs sampling are classical algorithms, and Hamiltonian Monte Carlo with the No-U-Turn Sampler uses gradient information to explore high-dimensional posteriors efficiently. Variational inference instead fits a tractable approximating distribution by maximizing the evidence lower bound, trading accuracy for speed. Hierarchical (multilevel) models are a central tool: group-level parameters, such as hospital-specific effects, are assumed drawn from a common distribution whose parameters are also estimated, which produces partial pooling, shrinking noisy estimates for small groups toward the overall mean. Gaussian processes place priors over functions, and Bayesian networks factor a joint distribution according to a directed graph of conditional dependencies. Prior choice is both the method's strength, allowing formal use of earlier evidence, and its main point of contention, so priors must be justified and their influence examined.",
+    "coreAlgorithms": [
+      "Conjugate updating",
+      "Markov chain Monte Carlo (Metropolis-Hastings, Gibbs sampling)",
+      "Hamiltonian Monte Carlo and the No-U-Turn Sampler",
+      "Variational inference",
+      "Hierarchical (multilevel) models",
+      "Gaussian processes",
+      "Bayesian networks",
+      "Bayesian adaptive design and predictive probability monitoring",
+      "Bayesian optimization",
+      "Bayesian model averaging"
+    ],
+    "applications": [
+      {
+        "domainId": "d05",
+        "description": "Bayesian adaptive trial designs, including platform and basket trials with response-adaptive randomization, predictive-probability stopping and borrowing from historical controls, are used in drug and device development.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d11",
+        "description": "US FDA guidance describes the use of Bayesian statistics in medical device clinical trials, including formal incorporation of prior information.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d25",
+        "description": "Population pharmacokinetic models with Bayesian estimation support model-informed precision dosing, for example of vancomycin and other narrow-therapeutic-index drugs.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d26",
+        "description": "Hierarchical Bayesian models underpin small-area disease mapping, burden-of-disease estimation and real-time estimation of epidemic reproduction numbers.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d02",
+        "description": "Bayesian frameworks combine lines of evidence in variant pathogenicity classification, and Bayesian methods are used in genotype calling and statistical fine-mapping.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d06",
+        "description": "Diagnostic test interpretation uses Bayes' theorem to convert pre-test probability and likelihood ratios into post-test probability.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d30",
+        "description": "Health technology assessment uses Bayesian network meta-analysis and probabilistic sensitivity analysis in cost-effectiveness models.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d03",
+        "description": "Bayesian hierarchical models share information across genes in differential-expression analysis and underlie probabilistic models of single-cell data.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d24",
+        "description": "Actuarial credibility methods and hierarchical models stabilize cost and quality estimates for small groups and providers.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d21",
+        "description": "Hierarchical models are used for hospital and clinician performance profiling to avoid over-interpreting results from low-volume units.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d07",
+        "description": "Bayesian network models encode probabilistic relationships between findings and diseases for diagnostic decision support, historically and in current research.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d01",
+        "description": "Bayesian optimization guides the selection of the next compounds or experimental conditions to test in design-make-test cycles.",
+        "maturity": "emerging"
+      },
+      {
+        "domainId": "d15",
+        "description": "Bayesian calibration and data assimilation update the parameters of patient-specific physiological models as new measurements arrive.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d14",
+        "description": "Bayesian filtering methods track latent physiological state from noisy monitor signals.",
+        "maturity": "research"
+      }
+    ],
+    "datasetIds": [
+      "ds-clinicaltrials-gov",
+      "ds-cdc-data",
+      "ds-who-gho",
+      "ds-clinvar",
+      "ds-gnomad",
+      "ds-geo",
+      "ds-mimic-iv",
+      "ds-medicare-public-use-files"
+    ],
+    "inputs": [
+      "Observed data",
+      "A likelihood (data-generating model)",
+      "Prior distributions from earlier studies, expert elicitation or weakly informative defaults",
+      "Group or hierarchical structure"
+    ],
+    "outputs": [
+      "Posterior distributions and credible intervals",
+      "Posterior probabilities of hypotheses or thresholds being met",
+      "Posterior predictive distributions",
+      "Shrunken group-level estimates",
+      "Expected utilities for decision analysis"
+    ],
+    "advantages": [
+      "Gives directly interpretable probability statements about quantities of interest",
+      "Formally incorporates prior evidence and borrows strength across groups",
+      "Propagates all sources of uncertainty into predictions and decisions",
+      "Handles small samples, sequential monitoring and complex hierarchical structure coherently"
+    ],
+    "limitations": [
+      "Results can be sensitive to prior choice, which may be contested",
+      "Computation can be slow and requires convergence diagnostics",
+      "Model misspecification affects conclusions as in any parametric approach",
+      "Requires statistical expertise to build and check models",
+      "Communication to audiences trained in frequentist conventions can be difficult",
+      "Regulatory acceptance depends on prespecification and demonstrated operating characteristics"
+    ],
+    "validationMethods": [
+      "Prior and posterior predictive checks",
+      "Sensitivity analysis across alternative priors",
+      "MCMC convergence diagnostics (R-hat, effective sample size, divergences)",
+      "Simulation of frequentist operating characteristics (type I error, power) for trial designs",
+      "Out-of-sample predictive assessment (leave-one-out cross-validation, WAIC)",
+      "Simulation-based calibration of the inference algorithm",
+      "Calibration of posterior predictive intervals against held-out data"
+    ],
+    "libraries": [
+      "Stan",
+      "PyMC",
+      "NumPyro",
+      "ArviZ",
+      "R brms",
+      "R rstanarm",
+      "JAGS",
+      "NIMBLE",
+      "GPyTorch",
+      "BoTorch",
+      "pgmpy"
+    ],
+    "relatedTechnologyIds": [
+      "tech-uncertainty-quantification",
+      "tech-causal-inference",
+      "tech-survival-analysis",
+      "tech-machine-learning",
+      "tech-time-series-forecasting",
+      "tech-digital-twins",
+      "tech-optimization-algorithms",
+      "tech-scientific-machine-learning"
+    ],
+    "researchOpportunities": [
+      "Scalable inference for large models and datasets",
+      "Principled borrowing from real-world and historical data in trials",
+      "Bayesian deep learning with trustworthy uncertainty",
+      "Prior elicitation methods that are transparent and reproducible",
+      "Decision-theoretic designs that optimize patient benefit directly"
+    ],
+    "referenceIds": [
+      "ref-tech1-gelman-bda3",
+      "ref-tech1-fda-2010-bayesian-device-trials",
+      "ref-tech1-carpenter-2017-stan"
+    ]
+  },
+  {
+    "id": "tech-survival-analysis",
+    "name": "Survival analysis",
+    "aliases": [
+      "Time-to-event analysis",
+      "Event history analysis",
+      "Reliability analysis",
+      "Failure-time analysis"
+    ],
+    "category": "Statistics and inference",
+    "definition": "Survival analysis is the set of statistical methods for modeling the time until an event occurs, such as death, relapse, hospital readmission or device failure, while properly accounting for censoring, the fact that for some individuals the event has not been observed by the end of follow-up.",
+    "foundations": "Let T be the time to event. The survival function is S(t) = P(T > t) and the hazard function is the instantaneous event rate among those still at risk: h(t) = lim_{Δt→0} P(t ≤ T < t + Δt | T ≥ t)/Δt. They are linked through the cumulative hazard H(t) = ∫₀ᵗ h(u) du by S(t) = exp(−H(t)). Right censoring occurs when follow-up ends before the event; valid inference requires that censoring be non-informative, meaning that censored individuals have the same future risk as comparable individuals who remain under observation. The Kaplan-Meier estimator is the nonparametric estimate of survival: Ŝ(t) = Π_{tᵢ ≤ t} (1 − dᵢ/nᵢ), where dᵢ events occur among nᵢ at risk at each event time tᵢ. The log-rank test compares survival curves between groups. The Cox proportional hazards model relates covariates to the hazard without specifying its baseline shape: h(t | x) = h₀(t)·exp(βᵀx), so exp(β) is a hazard ratio assumed constant over time; β is estimated by maximizing a partial likelihood that depends only on the ordering of event times. Parametric models (exponential, Weibull, log-normal) and accelerated failure time models specify the distribution fully and allow extrapolation. Extensions handle time-varying covariates, left truncation, recurrent events and clustered data (frailty models). When several event types compete, for example death from another cause preventing relapse, the naive Kaplan-Meier complement overestimates risk; the cumulative incidence function and Fine-Gray subdistribution hazard model are used instead. Machine-learning variants include random survival forests and neural networks trained on the Cox partial likelihood or discrete-time hazards. Performance is summarized by the concordance index for discrimination and by time-dependent calibration and Brier scores. When hazards are not proportional, restricted mean survival time offers an alternative summary.",
+    "coreAlgorithms": [
+      "Kaplan-Meier estimator and Nelson-Aalen estimator",
+      "Log-rank test",
+      "Cox proportional hazards regression",
+      "Parametric and accelerated failure time models (Weibull, log-normal)",
+      "Competing-risks methods (cumulative incidence, Fine-Gray model)",
+      "Time-varying covariate and landmark analysis",
+      "Frailty and recurrent-event models",
+      "Random survival forests and gradient-boosted survival models",
+      "Neural survival models (DeepSurv-style, discrete-time)",
+      "Joint models of longitudinal and time-to-event data"
+    ],
+    "applications": [
+      {
+        "domainId": "d05",
+        "description": "Time-to-event endpoints such as overall and progression-free survival, analyzed with Kaplan-Meier curves, log-rank tests and Cox models, are the standard primary analyses in oncology and cardiovascular trials.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d09",
+        "description": "Prognostic models and staging systems in oncology, cardiology, nephrology and transplantation are derived from survival models and used to inform prognosis and allocation.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d07",
+        "description": "Clinical risk calculators that estimate multi-year risk of events such as cardiovascular disease are built on survival regression and embedded in decision support.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d30",
+        "description": "Regulatory and health technology assessment submissions rely on survival analyses, including parametric extrapolation of survival curves for cost-effectiveness models.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d11",
+        "description": "Reliability and time-to-failure analysis of implants and devices, and time-to-revision analyses in implant registries, use survival methods.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d25",
+        "description": "Post-marketing safety and effectiveness studies compare time to adverse events between drugs, and adherence research analyzes time to discontinuation.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d24",
+        "description": "Actuarial science uses life tables and survival models for mortality, morbidity and member-retention (lapse) estimation.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d02",
+        "description": "Genomic and transcriptomic signatures are associated with survival outcomes to develop prognostic and predictive biomarkers.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d26",
+        "description": "Life tables, life expectancy estimation and cohort studies of time to disease onset are core demographic and epidemiological methods.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d21",
+        "description": "Length of stay and time to readmission are modeled as time-to-event outcomes for capacity planning and quality measurement.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d28",
+        "description": "Studies of time to nursing-home admission, functional decline or death among older adults use survival and competing-risk models.",
+        "maturity": "established"
+      },
+      {
+        "domainId": "d16",
+        "description": "Machine-learning survival models trained on longitudinal EHR data predict time to events such as disease onset or deterioration.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d13",
+        "description": "Research links wearable-derived activity and physiological measures to time to hospitalization or mortality.",
+        "maturity": "research"
+      },
+      {
+        "domainId": "d03",
+        "description": "Multi-omic integration studies use penalized Cox models to identify molecular features associated with patient survival.",
+        "maturity": "emerging"
+      }
+    ],
+    "datasetIds": [
+      "ds-gdc-tcga",
+      "ds-mimic-iv",
+      "ds-clinicaltrials-gov",
+      "ds-cdc-data",
+      "ds-medicare-public-use-files",
+      "ds-who-gho",
+      "ds-fda-device-databases",
+      "ds-synthea"
+    ],
+    "inputs": [
+      "Follow-up time or start and stop times for each individual",
+      "Event indicator (event or censored) and event type",
+      "Baseline and time-varying covariates",
+      "Study entry and censoring information"
+    ],
+    "outputs": [
+      "Survival curves and median survival estimates",
+      "Hazard ratios with confidence intervals",
+      "Cumulative incidence estimates under competing risks",
+      "Individual predicted survival probabilities at chosen time horizons",
+      "Restricted mean survival time"
+    ],
+    "advantages": [
+      "Uses information from incomplete follow-up instead of discarding it",
+      "Cox models avoid assumptions about the baseline hazard shape",
+      "Well-established, widely understood by clinicians and regulators",
+      "Extends naturally to time-varying exposures and competing events"
+    ],
+    "limitations": [
+      "Informative censoring biases results",
+      "The proportional hazards assumption is often violated, for example with delayed treatment effects",
+      "Hazard ratios are frequently misinterpreted and have subtle causal interpretation issues",
+      "Ignoring competing risks overestimates event probabilities",
+      "Extrapolation beyond observed follow-up is highly model-dependent",
+      "Immortal time and other time-alignment errors readily arise in observational data"
+    ],
+    "validationMethods": [
+      "Proportional hazards diagnostics (Schoenfeld residuals, log-log plots)",
+      "Discrimination via Harrell's or Uno's concordance index and time-dependent AUC",
+      "Calibration at fixed time horizons and integrated Brier score",
+      "Internal validation with bootstrap optimism correction",
+      "External validation in independent cohorts and time periods",
+      "Sensitivity analyses for censoring assumptions and competing risks",
+      "Decision-curve analysis at clinically relevant horizons"
+    ],
+    "libraries": [
+      "lifelines",
+      "scikit-survival",
+      "R survival",
+      "R survminer",
+      "R cmprsk",
+      "R flexsurv",
+      "R randomForestSRC",
+      "pycox",
+      "XGBoost (survival objectives)"
+    ],
+    "relatedTechnologyIds": [
+      "tech-machine-learning",
+      "tech-causal-inference",
+      "tech-bayesian-modeling",
+      "tech-deep-learning",
+      "tech-time-series-forecasting",
+      "tech-uncertainty-quantification"
+    ],
+    "researchOpportunities": [
+      "Dynamic prediction that updates risk as new longitudinal measurements arrive",
+      "Survival modeling under non-proportional hazards, relevant to immunotherapy trials",
+      "Causal survival analysis with time-varying treatments",
+      "Well-calibrated deep survival models and their external validation",
+      "Principled extrapolation methods with honest uncertainty for health economic models"
+    ],
+    "referenceIds": [
+      "ref-tech1-kaplan-meier-1958",
+      "ref-tech1-cox-1972-regression-life-tables",
+      "ref-tech1-fine-gray-1999-competing-risks"
+    ]
+  }
+]

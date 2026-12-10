@@ -1,0 +1,1462 @@
+{
+  "disciplines": [
+    {
+      "id": "disc-anatomy",
+      "name": "Anatomy",
+      "group": "Biomedical sciences",
+      "definition": "Anatomy is the study of the structure of living organisms: the form, location and spatial relationships of body parts at every scale from whole regions down to tissues. Gross anatomy describes organs, vessels, nerves, bones and muscles visible to the naked eye; histology (microscopic anatomy) describes how cells are organized into tissues; embryology describes how structures develop; and neuroanatomy maps the nervous system. Anatomy also supplies medicine's spatial language, a standardized vocabulary of planes, directions and named structures that lets clinicians describe precisely where a finding or intervention is located. Human anatomy varies between individuals and changes with age and disease, so the discipline covers normal variants as well as the textbook arrangement.",
+      "coreConcepts": [
+        "Anatomical planes, directions and terminology",
+        "Organ systems and regional anatomy",
+        "Histology and tissue types",
+        "Embryological development",
+        "Anatomical variation",
+        "Cross-sectional and surface anatomy"
+      ],
+      "contributionToHealthcare": "Anatomy is the reference map against which nearly all diagnostic and interventional technology is interpreted. Radiologists read computed tomography and magnetic resonance images as cross-sectional anatomy, and image-analysis software depends on anatomical knowledge to segment organs, label vertebrae or measure chamber volumes; anatomical atlases provide the priors and the ground-truth labels used to train and evaluate computer-vision models. Surgical planning, navigation and robotic systems register preoperative images to the patient so that instruments can be guided relative to vessels and nerves. Implant and prosthesis design requires population measurements of bone geometry, while wearable sensors must be placed with regard to underlying vessels and muscle. In informatics, anatomical concepts form a major axis of clinical terminologies such as SNOMED CT body-structure concepts, of procedure coding systems, and of DICOM attributes describing the body part examined, which allows findings and procedures to be indexed by location. Patient-specific digital twins of organs begin with anatomical geometry extracted from imaging before physiological behaviour is layered on.",
+      "domainIds": [
+        "d06",
+        "d09",
+        "d11",
+        "d12",
+        "d15",
+        "d13"
+      ],
+      "relatedDisciplineIds": [
+        "disc-physiology",
+        "disc-pathology",
+        "disc-medical-physics",
+        "disc-biomedical-engineering"
+      ],
+      "technologyIds": [
+        "tech-computer-vision",
+        "tech-robotics",
+        "tech-digital-twins",
+        "tech-deep-learning"
+      ]
+    },
+    {
+      "id": "disc-physiology",
+      "name": "Physiology",
+      "group": "Biomedical sciences",
+      "definition": "Physiology is the study of how living systems function: the physical and chemical processes by which cells, tissues, organs and organ systems carry out their roles and how those processes are coordinated. It explains, for example, how the heart generates pressure and flow, how the lungs exchange gases, how kidneys regulate fluid and electrolytes, how nerves conduct signals and how hormones coordinate metabolism. A central organizing idea is homeostasis, the maintenance of a relatively stable internal environment through sensors, control centres and effectors linked by negative feedback. Physiology is quantitative and dynamic, describing variables such as pressures, flows, concentrations and electrical potentials and how they change over time, under stress and in disease (pathophysiology).",
+      "coreConcepts": [
+        "Homeostasis and negative feedback",
+        "Membrane potentials and excitable tissue",
+        "Cardiovascular haemodynamics",
+        "Gas exchange and acid-base balance",
+        "Renal and endocrine regulation",
+        "Pathophysiology"
+      ],
+      "contributionToHealthcare": "Most monitoring and life-support technology is applied physiology. Vital-sign monitors, electrocardiographs, pulse oximeters, capnographs and continuous glucose monitors each measure a physiological variable, and interpreting the signal requires knowing the mechanism that generates it and its normal range. Ventilators, dialysis machines, infusion pumps, pacemakers and automated insulin delivery systems act on physiological processes and are designed around models of respiratory mechanics, solute clearance, cardiac conduction or glucose-insulin dynamics. In critical care, early-warning scores and predictive models use physiological trends to detect deterioration, and clinical decision support encodes physiological reasoning, for example adjusting drug doses to kidney function. Wearables estimate heart rate, heart-rate variability, sleep and activity from physiological signals, and their validity depends on how well the measured surrogate tracks the underlying process. Mechanistic physiological models, including pharmacokinetic compartment models and cardiovascular simulations, form the core of patient-specific digital twins and of in-silico testing of devices. Physiology also sets limits on what an algorithm can infer, because variables that appear correlated in data may be linked through regulated feedback loops.",
+      "domainIds": [
+        "d06",
+        "d09",
+        "d11",
+        "d13",
+        "d14",
+        "d15",
+        "d07",
+        "d28"
+      ],
+      "relatedDisciplineIds": [
+        "disc-anatomy",
+        "disc-biochemistry",
+        "disc-pharmacology",
+        "disc-control-theory",
+        "disc-biomedical-engineering",
+        "disc-pathology"
+      ],
+      "technologyIds": [
+        "tech-medical-signal-processing",
+        "tech-digital-twins",
+        "tech-time-series-forecasting",
+        "tech-system-dynamics"
+      ]
+    },
+    {
+      "id": "disc-molecular-biology",
+      "name": "Molecular biology",
+      "group": "Biomedical sciences",
+      "definition": "Molecular biology studies the molecular basis of biological activity, focusing on how genetic information is stored, copied, expressed and regulated. Its organizing framework is the flow of information from DNA, which is replicated and transcribed into RNA, to proteins, which are synthesized by translation and carry out most cellular work, together with the regulatory layers that control when and where each gene is active. The discipline is also defined by its toolkit: methods for cutting, copying, sequencing, synthesizing and editing nucleic acids, including the polymerase chain reaction, recombinant DNA cloning, sequencing technologies and CRISPR-based genome editing. Molecular biology overlaps heavily with biochemistry and genetics and provides the experimental foundation for genomics and biotechnology.",
+      "coreConcepts": [
+        "DNA replication, transcription and translation",
+        "Gene regulation and epigenetics",
+        "Recombinant DNA and cloning",
+        "Polymerase chain reaction and sequencing",
+        "Genome editing",
+        "RNA biology"
+      ],
+      "contributionToHealthcare": "Molecular biology supplies both the measurement technologies and the therapeutic modalities of modern biomedicine. Diagnostic testing based on nucleic acid amplification detects pathogens and genetic variants, and high-throughput sequencing underlies clinical genomics, tumour profiling and the transcriptomic, epigenomic and single-cell assays that generate multi-omics datasets. Recombinant DNA technology made it possible to manufacture biologic medicines such as insulin and monoclonal antibodies in engineered cells, and more recent modalities, including messenger RNA vaccines, antisense oligonucleotides, small interfering RNA drugs, viral-vector gene therapies and genome-editing therapies, act directly on the information-carrying molecules themselves. For computational work, molecular biology defines the data types (sequences, expression counts, variants) and the biological meaning that bioinformatics pipelines and biological foundation models try to capture; a model of gene regulation is only useful if its outputs correspond to mechanisms that can be tested at the bench. Experimental validation by molecular methods remains the standard against which computational predictions about targets, variants and designed molecules are judged.",
+      "domainIds": [
+        "d01",
+        "d02",
+        "d03",
+        "d04",
+        "d06",
+        "d25"
+      ],
+      "relatedDisciplineIds": [
+        "disc-biochemistry",
+        "disc-genetics",
+        "disc-bioinformatics",
+        "disc-computational-biology",
+        "disc-immunology",
+        "disc-microbiology"
+      ],
+      "technologyIds": [
+        "tech-bioinformatics",
+        "tech-biomedical-foundation-models",
+        "tech-systems-biology",
+        "tech-deep-learning"
+      ]
+    },
+    {
+      "id": "disc-biochemistry",
+      "name": "Biochemistry",
+      "group": "Biomedical sciences",
+      "definition": "Biochemistry is the study of the chemical substances and processes that occur within living organisms. It examines the structure and function of the main classes of biomolecules, namely proteins, nucleic acids, carbohydrates and lipids, and the reactions that interconvert them. Core topics include how a protein's amino-acid sequence determines its three-dimensional fold and activity, how enzymes accelerate reactions and are regulated, how cells extract and store energy through metabolic pathways, and how signals are transmitted by molecular binding events and chemical modifications. Biochemistry is quantitative, using thermodynamics and kinetics to describe binding affinity, reaction rates and equilibria, and it bridges chemistry and biology by explaining cellular behaviour in terms of molecular interactions.",
+      "coreConcepts": [
+        "Protein structure and folding",
+        "Enzyme kinetics and inhibition",
+        "Metabolic pathways and bioenergetics",
+        "Binding affinity and thermodynamics",
+        "Signal transduction",
+        "Post-translational modification"
+      ],
+      "contributionToHealthcare": "Biochemistry underpins both laboratory diagnostics and drug discovery. Most routine blood tests are biochemical assays: clinical chemistry analysers measure enzymes, metabolites, electrolytes, lipids and hormones using enzymatic, colorimetric and immunoassay reactions, and interpreting results depends on knowing the metabolic pathways that produce each analyte. In drug discovery, a target is usually a protein whose biochemical activity is to be modulated; assays that measure enzyme inhibition or receptor binding generate the potency values (such as IC50 and Ki) stored in databases like ChEMBL and used to train structure-activity models. Structural biochemistry provides the protein structures used for docking and structure-based design, and concepts of binding thermodynamics define what scoring functions and free-energy calculations attempt to predict. Metabolomics and proteomics extend biochemical measurement to thousands of molecules at once using mass spectrometry. Biochemical knowledge of drug-metabolizing enzymes informs prediction of drug-drug interactions and pharmacogenomic dosing, and biomanufacturing of protein therapeutics relies on controlling biochemical properties such as glycosylation and stability.",
+      "domainIds": [
+        "d01",
+        "d03",
+        "d04",
+        "d06",
+        "d25",
+        "d02"
+      ],
+      "relatedDisciplineIds": [
+        "disc-molecular-biology",
+        "disc-pharmacology",
+        "disc-physiology",
+        "disc-cheminformatics",
+        "disc-toxicology"
+      ],
+      "technologyIds": [
+        "tech-computational-chemistry",
+        "tech-cheminformatics",
+        "tech-systems-biology",
+        "tech-bioinformatics"
+      ]
+    },
+    {
+      "id": "disc-genetics",
+      "name": "Genetics",
+      "group": "Biomedical sciences",
+      "definition": "Genetics is the study of genes, heredity and genetic variation. It explains how traits and disease susceptibilities are transmitted between generations, how differences in DNA sequence arise through mutation and recombination, and how genotype relates to observable phenotype. Classical (Mendelian) genetics describes inheritance patterns of single-gene conditions; population genetics describes how allele frequencies vary and change within populations; quantitative and statistical genetics address complex traits influenced by many variants and by environment; and cancer genetics studies somatic mutations acquired in tumours. Genomics extends genetics from single genes to the entire genome. A recurring theme is that most genotype-phenotype relationships are probabilistic rather than deterministic, shaped by penetrance, expressivity and gene-environment interaction.",
+      "coreConcepts": [
+        "Mendelian inheritance patterns",
+        "Germline and somatic variation",
+        "Penetrance and expressivity",
+        "Linkage disequilibrium and population genetics",
+        "Genome-wide association studies",
+        "Heritability and polygenic risk"
+      ],
+      "contributionToHealthcare": "Genetics provides the conceptual basis for precision medicine. Clinical genetic testing identifies variants responsible for inherited disorders, and laboratories classify each variant using evidence about inheritance, population frequency and functional effect, drawing on shared resources such as ClinVar and gnomAD. In oncology, tumour sequencing detects somatic alterations that can guide the selection of targeted therapies, and pharmacogenetics relates variants in drug-metabolizing enzymes and transporters to dosing and adverse-reaction risk. Human genetic evidence is also used in drug discovery, where targets supported by genetic association are prioritized by platforms such as Open Targets, and study designs such as Mendelian randomization use variants as instruments to probe causal relationships. Genetic knowledge shapes the informatics of the field: variant nomenclature, reference genomes, phenotype ontologies and the representation of genomic results in electronic health records. It also defines important limits. Polygenic scores transfer imperfectly across ancestry groups because of differences in allele frequencies and linkage patterns, and genetic prediction raises privacy, consent and discrimination questions that technology design must address.",
+      "domainIds": [
+        "d02",
+        "d03",
+        "d01",
+        "d06",
+        "d04",
+        "d09",
+        "d27"
+      ],
+      "relatedDisciplineIds": [
+        "disc-molecular-biology",
+        "disc-bioinformatics",
+        "disc-biostatistics",
+        "disc-epidemiology",
+        "disc-computational-biology"
+      ],
+      "technologyIds": [
+        "tech-bioinformatics",
+        "tech-causal-inference",
+        "tech-machine-learning",
+        "tech-biomedical-foundation-models"
+      ]
+    },
+    {
+      "id": "disc-immunology",
+      "name": "Immunology",
+      "group": "Biomedical sciences",
+      "definition": "Immunology is the study of the immune system, the network of cells, tissues and molecules that defends the body against infection and abnormal cells while tolerating the body's own tissues. It distinguishes innate immunity, a rapid and non-specific first response, from adaptive immunity, in which B and T lymphocytes recognize specific antigens, expand and form immunological memory. Central topics include antigen presentation, antibody structure and function, cytokine signalling, inflammation, immune tolerance and the generation of receptor diversity. Clinical immunology addresses what happens when the system fails or misfires: immunodeficiency, autoimmunity, allergy, transplant rejection and the ability of tumours to evade immune attack.",
+      "coreConcepts": [
+        "Innate and adaptive immunity",
+        "Antigens, antibodies and epitopes",
+        "T-cell and B-cell responses",
+        "Immunological memory",
+        "Cytokines and inflammation",
+        "Tolerance and autoimmunity"
+      ],
+      "contributionToHealthcare": "Immunology underlies several of the most important classes of medical technology. Vaccines work by inducing immunological memory, and vaccine design, whether protein-based, viral-vector or messenger RNA, depends on choosing antigens and delivery systems that elicit protective responses. Monoclonal antibodies, among the most widely used biologic medicines, exploit the specificity of antibody-antigen binding, and immuno-oncology treatments such as checkpoint inhibitors and chimeric antigen receptor T-cell therapies redirect the patient's own immune response against cancer. In diagnostics, immunoassays use antibodies as detection reagents for hormones, cardiac markers, infectious agents and drugs, and serological tests measure prior exposure to pathogens. Computational immunology applies sequence and structure models to predict which peptides are presented to T cells, to analyse immune-repertoire sequencing and to design antibodies. Single-cell profiling of immune cells is a major component of cell-atlas projects. Immunology also informs device and drug safety, since immune reactions to implanted materials and anti-drug antibodies against biologics are important failure modes, and it provides the mechanistic parameters used in models of infection and vaccination at the population level.",
+      "domainIds": [
+        "d01",
+        "d03",
+        "d04",
+        "d06",
+        "d09",
+        "d25",
+        "d26"
+      ],
+      "relatedDisciplineIds": [
+        "disc-microbiology",
+        "disc-molecular-biology",
+        "disc-pathology",
+        "disc-genetics",
+        "disc-pharmacology"
+      ],
+      "technologyIds": [
+        "tech-bioinformatics",
+        "tech-systems-biology",
+        "tech-biomedical-foundation-models",
+        "tech-agent-based-modeling"
+      ]
+    },
+    {
+      "id": "disc-microbiology",
+      "name": "Microbiology",
+      "group": "Biomedical sciences",
+      "definition": "Microbiology is the study of microscopic organisms and infectious agents, including bacteria, viruses, fungi and parasites, and of their interactions with hosts and environments. Medical microbiology concentrates on the microorganisms that cause human disease: how they are transmitted, how they establish infection and damage tissue, how they can be detected in clinical specimens, and how they respond to antimicrobial drugs. The field also covers microbial genetics and evolution, which explain the emergence of new variants and the spread of antimicrobial resistance, and the study of the microbiome, the communities of microorganisms that normally inhabit the body. Laboratory techniques such as culture, microscopy, antigen detection, nucleic acid amplification and genome sequencing are central to the discipline.",
+      "coreConcepts": [
+        "Bacteria, viruses, fungi and parasites",
+        "Pathogenesis and transmission",
+        "Culture and susceptibility testing",
+        "Antimicrobial resistance",
+        "Microbial genomics",
+        "The human microbiome"
+      ],
+      "contributionToHealthcare": "Microbiology drives the clinical laboratory workflows and public health systems that deal with infection. Diagnostic microbiology laboratories identify pathogens and test antimicrobial susceptibility using culture, mass spectrometry, rapid molecular panels and sequencing; their results flow through laboratory information systems, are coded with terminologies such as LOINC and SNOMED CT, and feed clinical decision support for antimicrobial stewardship. Hospital infection-prevention programmes use microbiological data to detect outbreaks and monitor resistant organisms. In public health, notifiable-disease reporting, wastewater surveillance and pathogen genomic sequencing are used to track transmission and the emergence of variants, providing inputs to epidemic models. Microbiology also shapes product development: antibiotics, antivirals and vaccines are designed against microbial targets, and computational methods are applied to search for new antimicrobial compounds and to predict resistance from genome sequence. Sterilization, cleanroom practice and contamination control in device and pharmaceutical manufacturing rest on microbiological principles and testing. Metagenomic analysis of the microbiome is an active research area, although many reported associations with disease remain correlational rather than established causal mechanisms.",
+      "domainIds": [
+        "d06",
+        "d26",
+        "d25",
+        "d01",
+        "d03",
+        "d14",
+        "d21"
+      ],
+      "relatedDisciplineIds": [
+        "disc-immunology",
+        "disc-epidemiology",
+        "disc-molecular-biology",
+        "disc-pathology",
+        "disc-pharmacology"
+      ],
+      "technologyIds": [
+        "tech-bioinformatics",
+        "tech-anomaly-detection",
+        "tech-machine-learning",
+        "tech-agent-based-modeling"
+      ]
+    },
+    {
+      "id": "disc-pathology",
+      "name": "Pathology",
+      "group": "Biomedical sciences",
+      "definition": "Pathology is the study of disease: its causes, the mechanisms by which it develops, the structural and functional changes it produces in cells, tissues and body fluids, and the consequences of those changes. As a medical specialty it is the discipline that establishes many definitive diagnoses. Anatomic pathology examines tissue removed at biopsy, surgery or autopsy, chiefly by microscopy of stained sections, and includes cytopathology. Clinical pathology, also called laboratory medicine, analyses blood and other fluids and encompasses clinical chemistry, haematology, microbiology and transfusion medicine. Molecular pathology applies nucleic acid and protein analysis to tissue. General pathology supplies the shared vocabulary of disease processes such as inflammation, necrosis, repair and neoplasia.",
+      "coreConcepts": [
+        "Aetiology and pathogenesis",
+        "Inflammation, injury and repair",
+        "Neoplasia, grading and staging",
+        "Histopathology and cytopathology",
+        "Laboratory medicine and reference intervals",
+        "Molecular pathology and biomarkers"
+      ],
+      "contributionToHealthcare": "A large share of the objective data in a patient record originates in pathology and laboratory medicine, which makes the discipline central to diagnostics and health data infrastructure. Clinical laboratories operate highly automated analysers connected to laboratory information systems, exchange orders and results using HL7 messages and LOINC codes, and apply statistical quality control to every assay. In anatomic pathology, whole-slide scanners digitize glass slides so that they can be viewed remotely and analysed computationally; deep-learning systems have been developed to detect and grade tumours and to quantify biomarkers, and some have received regulatory authorization, though validation across laboratories, scanners and staining protocols remains a practical challenge. Pathology diagnoses, including tumour type, grade, stage and molecular markers, are the labels against which imaging and genomic models are commonly trained and evaluated, and they determine eligibility for many targeted therapies and clinical trials. Cancer registries and resources such as the Genomic Data Commons combine pathology reports and slide images with molecular data. Understanding pre-analytical and analytical variability in laboratory results is essential for anyone building models on electronic health record data.",
+      "domainIds": [
+        "d06",
+        "d09",
+        "d02",
+        "d03",
+        "d07",
+        "d16",
+        "d05"
+      ],
+      "relatedDisciplineIds": [
+        "disc-anatomy",
+        "disc-physiology",
+        "disc-microbiology",
+        "disc-immunology",
+        "disc-genetics"
+      ],
+      "technologyIds": [
+        "tech-computer-vision",
+        "tech-deep-learning",
+        "tech-multimodal-ai",
+        "tech-biomedical-foundation-models"
+      ]
+    },
+    {
+      "id": "disc-pharmacology",
+      "name": "Pharmacology",
+      "group": "Biomedical sciences",
+      "definition": "Pharmacology is the study of how drugs and other chemical agents interact with living systems. It has two complementary branches. Pharmacodynamics describes what a drug does to the body: binding to molecular targets such as receptors, enzymes, ion channels and transporters, the resulting cellular and physiological effects, and the relationship between concentration and response. Pharmacokinetics describes what the body does to a drug: absorption, distribution, metabolism and excretion, which together determine the concentration at the site of action over time. Clinical pharmacology applies these principles to people, addressing dose selection, variability between patients, drug interactions and adverse effects, while pharmacogenomics studies the influence of genetic variation on drug response.",
+      "coreConcepts": [
+        "Pharmacodynamics and dose-response relationships",
+        "Pharmacokinetics (absorption, distribution, metabolism, excretion)",
+        "Receptor theory, agonists and antagonists",
+        "Therapeutic index and therapeutic drug monitoring",
+        "Drug-drug interactions",
+        "Pharmacogenomics"
+      ],
+      "contributionToHealthcare": "Pharmacology frames nearly every stage of medicine development and medication use. In discovery, pharmacological assays establish potency, selectivity and mechanism of action, and computational models predict these properties and absorption, distribution, metabolism, excretion and toxicity characteristics from chemical structure. During development, pharmacokinetic and pharmacodynamic modelling, including population and physiologically based approaches, is used to choose doses for clinical trials, to extrapolate to children or patients with impaired organ function, and to support regulatory submissions; this practice is often called model-informed drug development. In clinical care, pharmacological knowledge is encoded in drug knowledge bases that power electronic prescribing, drug-interaction and allergy alerts, dose-range checking and renal dose adjustment within electronic health records and pharmacy systems, with medications identified using terminologies such as RxNorm. Smart infusion pumps apply drug libraries with dose limits, and therapeutic drug monitoring software uses Bayesian methods to individualize dosing of drugs with narrow therapeutic ranges. Pharmacovigilance systems analyse adverse event reports and real-world data for safety signals after approval, and pharmacogenomic decision support links genotype results to prescribing guidance.",
+      "domainIds": [
+        "d01",
+        "d25",
+        "d05",
+        "d07",
+        "d02",
+        "d09",
+        "d14",
+        "d16"
+      ],
+      "relatedDisciplineIds": [
+        "disc-toxicology",
+        "disc-biochemistry",
+        "disc-physiology",
+        "disc-cheminformatics",
+        "disc-biostatistics",
+        "disc-genetics"
+      ],
+      "technologyIds": [
+        "tech-cheminformatics",
+        "tech-computational-chemistry",
+        "tech-bayesian-modeling",
+        "tech-machine-learning",
+        "tech-knowledge-graphs"
+      ]
+    },
+    {
+      "id": "disc-toxicology",
+      "name": "Toxicology",
+      "group": "Biomedical sciences",
+      "definition": "Toxicology is the study of the adverse effects of chemical, physical and biological agents on living organisms and of the conditions under which those effects occur. Its founding principle is that dose determines whether a substance is harmful, so the discipline characterizes dose-response relationships, exposure routes and durations, and the mechanisms by which toxicants injure specific organs such as the liver, heart, kidney and nervous system. Toxicokinetics describes how toxic agents are absorbed, distributed, metabolized (sometimes into more reactive metabolites) and eliminated. Branches include nonclinical safety assessment of new medicines, clinical toxicology dealing with poisoning and overdose, environmental and occupational toxicology, genetic toxicology concerned with DNA damage, and regulatory toxicology, which sets exposure limits.",
+      "coreConcepts": [
+        "Dose-response and thresholds",
+        "Organ-specific toxicity (hepatic, cardiac, renal, neural)",
+        "Genotoxicity and carcinogenicity",
+        "Toxicokinetics and reactive metabolites",
+        "Safety margins and exposure limits",
+        "Biocompatibility"
+      ],
+      "contributionToHealthcare": "Toxicology determines whether a candidate medicine or device is safe enough to be tested in and used by people. Before first-in-human trials, regulators expect a package of nonclinical safety studies covering general toxicity, safety pharmacology and genotoxicity, the results of which set the starting dose and the monitoring plan. Because unexpected toxicity is a leading cause of failure in drug development, considerable effort goes into predicting it earlier: in-vitro assays, organ-on-chip and stem-cell-derived tissue models, quantitative structure-activity relationship models and machine-learning classifiers are used to flag liabilities such as cardiac ion-channel blockade or liver injury from chemical structure, although their predictions are generally treated as prioritization aids rather than replacements for experimental studies. For medical devices, biological evaluation of materials for cytotoxicity, sensitization and other effects is part of the risk-management file. In clinical settings, toxicology laboratories screen for drugs and poisons, poison-control services maintain decision-support databases, and pharmacovigilance systems detect toxicities that emerge only after wide use. Toxicological data resources also support public health assessment of environmental exposures.",
+      "domainIds": [
+        "d01",
+        "d25",
+        "d05",
+        "d11",
+        "d06",
+        "d30",
+        "d26"
+      ],
+      "relatedDisciplineIds": [
+        "disc-pharmacology",
+        "disc-biochemistry",
+        "disc-pathology",
+        "disc-cheminformatics",
+        "disc-physiology"
+      ],
+      "technologyIds": [
+        "tech-cheminformatics",
+        "tech-machine-learning",
+        "tech-computational-chemistry",
+        "tech-uncertainty-quantification"
+      ]
+    },
+    {
+      "id": "disc-epidemiology",
+      "name": "Epidemiology",
+      "group": "Population and quantitative sciences",
+      "definition": "Epidemiology is the study of the distribution and determinants of health-related states and events in specified populations, and the application of that study to the control of health problems. Descriptive epidemiology measures how often diseases occur and how they vary by person, place and time, using measures such as incidence, prevalence and mortality rates. Analytic epidemiology investigates causes, comparing groups through cohort studies, case-control studies and randomized trials and quantifying associations with measures such as relative risk and odds ratios. Much of the discipline's methodology concerns threats to valid inference, namely confounding, selection bias and measurement error, and the conditions under which an observed association can be interpreted causally. Infectious disease epidemiology adds models of transmission dynamics.",
+      "coreConcepts": [
+        "Incidence, prevalence and mortality",
+        "Cohort, case-control and randomized study designs",
+        "Confounding, selection bias and information bias",
+        "Measures of association and causal inference",
+        "Surveillance and outbreak investigation",
+        "Transmission dynamics and the reproduction number"
+      ],
+      "contributionToHealthcare": "Epidemiology is the scientific basis of public health practice and of evidence generation from health data. Surveillance systems collect case reports, laboratory results, syndromic data from emergency departments and death records so that health agencies can detect outbreaks, monitor trends and evaluate interventions; the design of these pipelines, including case definitions and reporting standards, is an epidemiological task as much as an engineering one. Transmission models and statistical forecasts support planning for epidemics and vaccination programmes. In clinical research, epidemiological design principles govern clinical trials and the growing use of real-world data from electronic health records, claims and registries to study treatment effectiveness and safety, where methods such as target-trial emulation and propensity-score adjustment aim to limit bias. Epidemiology also provides essential discipline for clinical artificial intelligence: prediction models are affected by case mix, prevalence, label definition and dataset shift, and evaluating a diagnostic algorithm requires the same concepts of sensitivity, specificity, predictive value and spectrum bias that apply to any diagnostic test. Risk scores, screening programmes and population health management all rest on epidemiological estimates of baseline risk.",
+      "domainIds": [
+        "d26",
+        "d05",
+        "d27",
+        "d07",
+        "d18",
+        "d28",
+        "d24",
+        "d06"
+      ],
+      "relatedDisciplineIds": [
+        "disc-biostatistics",
+        "disc-microbiology",
+        "disc-health-economics",
+        "disc-behavioral-science",
+        "disc-network-science",
+        "disc-genetics"
+      ],
+      "technologyIds": [
+        "tech-causal-inference",
+        "tech-survival-analysis",
+        "tech-agent-based-modeling",
+        "tech-time-series-forecasting",
+        "tech-bayesian-modeling",
+        "tech-system-dynamics"
+      ]
+    },
+    {
+      "id": "disc-biostatistics",
+      "name": "Biostatistics",
+      "group": "Population and quantitative sciences",
+      "definition": "Biostatistics is the application of statistical reasoning and methods to problems in biology, medicine and public health. It provides the framework for designing studies, summarizing data, estimating quantities of interest with stated uncertainty, and testing hypotheses while controlling the probability of error. Core tools include probability models, estimation and confidence intervals, hypothesis tests, regression models for continuous, binary and count outcomes, survival analysis for time-to-event data with censoring, methods for longitudinal and clustered data, and Bayesian inference. Biostatistics also addresses practical problems characteristic of health data, such as missing observations, multiple comparisons, measurement error and small samples. In clinical research it governs sample-size calculation, randomization, interim monitoring and the pre-specified analysis of trial results.",
+      "coreConcepts": [
+        "Estimation, confidence intervals and hypothesis testing",
+        "Regression modelling",
+        "Survival analysis and censoring",
+        "Sample size and statistical power",
+        "Multiplicity and missing data",
+        "Bayesian inference"
+      ],
+      "contributionToHealthcare": "Biostatistics is the quantitative backbone of medical evidence. Regulatory approval of drugs and many devices depends on clinical trials whose design and analysis are specified in advance in a statistical analysis plan: the choice of endpoint, the sample size needed to detect a clinically meaningful effect, the randomization scheme, rules for interim analyses and methods for handling missing data. Adaptive and platform trial designs, group-sequential monitoring and Bayesian approaches are statistical innovations intended to make trials more efficient. The same principles apply to evaluating diagnostic tests and predictive algorithms, where discrimination, calibration, confidence intervals and external validation determine whether reported performance can be trusted. In genomics and other high-dimensional fields, biostatistical methods control false discoveries across many simultaneous tests and correct for batch effects. Observational analyses of electronic health record and claims data rely on regression, propensity scores and survival models. Machine learning in health care inherits these concerns: overfitting, data leakage, optimistic performance estimates and uncertainty quantification are statistical problems, and reporting guidelines for prediction models reflect biostatistical standards. Statistical process control is also used in laboratory and hospital quality monitoring.",
+      "domainIds": [
+        "d05",
+        "d02",
+        "d03",
+        "d06",
+        "d07",
+        "d26",
+        "d18",
+        "d01"
+      ],
+      "relatedDisciplineIds": [
+        "disc-epidemiology",
+        "disc-artificial-intelligence",
+        "disc-bioinformatics",
+        "disc-health-economics",
+        "disc-genetics"
+      ],
+      "technologyIds": [
+        "tech-survival-analysis",
+        "tech-bayesian-modeling",
+        "tech-causal-inference",
+        "tech-uncertainty-quantification",
+        "tech-machine-learning",
+        "tech-time-series-forecasting"
+      ]
+    },
+    {
+      "id": "disc-health-economics",
+      "name": "Health economics",
+      "group": "Population and quantitative sciences",
+      "definition": "Health economics applies economic theory and methods to health and health care. It studies how scarce resources are allocated to produce health, how individuals, providers, insurers and governments respond to incentives, and how health care markets differ from conventional markets because of uncertainty, asymmetric information between patients and professionals, third-party payment and externalities. Major areas include the demand for health and health insurance, problems of moral hazard and adverse selection, provider payment and its effect on behaviour, the organization and financing of health systems, and economic evaluation, which compares the costs and health consequences of alternative interventions. Health technology assessment and outcomes research draw heavily on the discipline, often expressing health benefit in quality-adjusted life years.",
+      "coreConcepts": [
+        "Moral hazard and adverse selection",
+        "Risk pooling and insurance design",
+        "Provider payment incentives",
+        "Cost-effectiveness analysis and quality-adjusted life years",
+        "Opportunity cost and budget impact",
+        "Health technology assessment"
+      ],
+      "contributionToHealthcare": "Health economics explains why health care technology is adopted, how it is paid for and which problems the industry tries to solve. Payment models, whether fee-for-service, bundled payment, capitation or value-based arrangements, create the incentives that determine demand for revenue cycle software, risk-adjustment analytics, utilization management, population health platforms and quality-reporting tools. Insurance operations such as underwriting, premium setting and risk adjustment are applied economics and actuarial science. In many countries, health technology assessment bodies use cost-effectiveness analysis to inform coverage and pricing of medicines and devices, so manufacturers generate economic evidence alongside clinical evidence, commonly through decision-analytic models such as Markov cohort models and microsimulations populated with trial and real-world data. For developers of digital health and artificial intelligence products, the economic questions of who captures the benefit, who bears the cost and whether a reimbursement pathway exists are often as decisive as technical performance. Hospital operations and supply chain decisions weigh costs against outcomes, and pharmaceutical markets, including rebates, formularies and generic competition, are a specialized area of economic analysis. Jurisdiction matters greatly: financing structures differ widely between health systems.",
+      "domainIds": [
+        "d24",
+        "d23",
+        "d25",
+        "d21",
+        "d26",
+        "d30",
+        "d22",
+        "d27",
+        "d28"
+      ],
+      "relatedDisciplineIds": [
+        "disc-epidemiology",
+        "disc-biostatistics",
+        "disc-operations-research",
+        "disc-behavioral-science",
+        "disc-complex-systems-science"
+      ],
+      "technologyIds": [
+        "tech-causal-inference",
+        "tech-operations-research",
+        "tech-system-dynamics",
+        "tech-machine-learning",
+        "tech-optimization-algorithms"
+      ]
+    },
+    {
+      "id": "disc-biomedical-engineering",
+      "name": "Biomedical engineering",
+      "group": "Engineering and physical sciences",
+      "definition": "Biomedical engineering applies the principles and design methods of engineering to biology and medicine in order to create devices, materials, systems and techniques for diagnosis, monitoring, treatment and rehabilitation. It is a broad, integrative field whose subdisciplines include biomedical instrumentation and sensors, biomechanics, biomaterials, medical imaging, biosignal processing, neural engineering, tissue engineering and rehabilitation engineering. Clinical engineering is the branch concerned with managing medical technology within hospitals. What distinguishes biomedical engineering from its parent engineering fields is the need to design for the living body, which is variable, adaptive and easily harmed, and to do so within a regulated development process built around risk management, verification, validation and documented design controls.",
+      "coreConcepts": [
+        "Biosensors and instrumentation",
+        "Biomechanics",
+        "Biomaterials and biocompatibility",
+        "Biosignal acquisition and processing",
+        "Design controls and risk management",
+        "Verification, validation and usability"
+      ],
+      "contributionToHealthcare": "Biomedical engineering is the discipline most directly responsible for medical devices, from disposable sensors to implantable and life-supporting systems. Engineers translate a physiological measurement or therapeutic principle into hardware and embedded software: electrodes, amplifiers and filters for electrocardiography; optical sensors for pulse oximetry; pumps and closed-loop algorithms for insulin delivery; pulse generators for cardiac pacing and neurostimulation; ventilators, dialysis machines and infusion systems. They select materials compatible with tissue and blood, analyse mechanical loads on orthopaedic and cardiovascular implants, and design surgical robots and rehabilitation exoskeletons. The work is governed by quality management and risk standards such as ISO 13485, ISO 14971, IEC 60601 for electrical safety and IEC 62304 for device software, and by regulatory pathways in each jurisdiction. Biomedical engineers increasingly work on connected and software-based products: wearables, remote monitoring, software as a medical device and machine-learning-enabled functions, which add requirements for cybersecurity, interoperability and post-market performance monitoring. Within hospitals, clinical engineering departments maintain equipment inventories, manage maintenance and recalls, and integrate devices with clinical networks and electronic health records.",
+      "domainIds": [
+        "d11",
+        "d12",
+        "d13",
+        "d14",
+        "d06",
+        "d15",
+        "d28",
+        "d09",
+        "d10"
+      ],
+      "relatedDisciplineIds": [
+        "disc-physiology",
+        "disc-medical-physics",
+        "disc-control-theory",
+        "disc-human-factors-engineering",
+        "disc-systems-engineering",
+        "disc-anatomy"
+      ],
+      "technologyIds": [
+        "tech-medical-signal-processing",
+        "tech-robotics",
+        "tech-edge-ai",
+        "tech-digital-twins",
+        "tech-anomaly-detection"
+      ]
+    },
+    {
+      "id": "disc-medical-physics",
+      "name": "Medical physics",
+      "group": "Engineering and physical sciences",
+      "definition": "Medical physics applies the concepts and methods of physics to the diagnosis and treatment of disease. Its main branches are diagnostic imaging physics, covering X-ray radiography and computed tomography, magnetic resonance imaging, ultrasound and related modalities; nuclear medicine physics, covering radioactive tracers and their detection in positron emission tomography and single-photon emission computed tomography; therapeutic physics, concerned chiefly with radiation therapy; and health physics, concerned with radiation protection. The discipline rests on understanding how different forms of energy, including ionizing radiation, radiofrequency fields in magnetic fields and sound waves, interact with tissue, how those interactions can be detected and reconstructed into images, and how radiation dose can be measured, delivered accurately and limited.",
+      "coreConcepts": [
+        "Interaction of radiation with matter",
+        "Image formation and reconstruction",
+        "Nuclear magnetic resonance and relaxation",
+        "Acoustic propagation and ultrasound",
+        "Dosimetry and radiation protection",
+        "Image quality (contrast, resolution, noise)"
+      ],
+      "contributionToHealthcare": "Medical physics is the foundation of medical imaging and radiation oncology. Every imaging modality is a physical measurement followed by computation: computed tomography reconstructs attenuation maps from X-ray projections, magnetic resonance imaging encodes spatial position in the frequency and phase of nuclear magnetic resonance signals, positron emission tomography localizes tracer decay by coincidence detection, and ultrasound forms images from reflected sound. The physics determines what each modality can show, its artefacts, its risks and the trade-offs among dose or scan time, resolution and noise, which is essential knowledge for anyone developing reconstruction or image-analysis algorithms. Deep-learning reconstruction and denoising methods are now used to shorten acquisitions or reduce dose, and their evaluation requires physical image-quality assessment as well as diagnostic accuracy studies. In radiation therapy, physicists commission linear accelerators, compute and verify three-dimensional dose distributions, and oversee treatment planning systems that optimize beam arrangements to cover a tumour while sparing normal tissue, increasingly assisted by automated contouring and planning tools. Clinical medical physicists also run quality assurance and radiation safety programmes that regulators and accreditation bodies require.",
+      "domainIds": [
+        "d06",
+        "d09",
+        "d11",
+        "d12",
+        "d15",
+        "d14"
+      ],
+      "relatedDisciplineIds": [
+        "disc-biomedical-engineering",
+        "disc-anatomy",
+        "disc-information-theory",
+        "disc-computer-science",
+        "disc-physiology"
+      ],
+      "technologyIds": [
+        "tech-computer-vision",
+        "tech-medical-signal-processing",
+        "tech-deep-learning",
+        "tech-optimization-algorithms",
+        "tech-scientific-machine-learning"
+      ]
+    },
+    {
+      "id": "disc-health-informatics",
+      "name": "Health informatics",
+      "group": "Computational and information sciences",
+      "definition": "Health informatics is the interdisciplinary field concerned with the effective use of data, information and knowledge in health care and biomedicine. It studies how health information is captured, represented, stored, exchanged, retrieved and applied to support clinical care, operations, research and public health. Its subject matter includes the design and evaluation of electronic health record systems, clinical terminologies and classifications, data models, interoperability standards, clinical decision support, data governance and privacy, and the sociotechnical factors that determine whether information systems improve or degrade work. Related labels mark its sub-areas: clinical informatics focuses on care delivery, public health informatics on population surveillance, consumer health informatics on patients, and bioinformatics on molecular data.",
+      "coreConcepts": [
+        "Electronic health records and clinical workflow",
+        "Controlled terminologies and ontologies",
+        "Interoperability standards and data exchange",
+        "Clinical decision support",
+        "Data quality, provenance and governance",
+        "Sociotechnical systems and usability"
+      ],
+      "contributionToHealthcare": "Health informatics supplies the conceptual and practical framework for the digital infrastructure of health care. Informaticians design how clinical concepts are represented, selecting and mapping terminologies such as SNOMED CT, LOINC, RxNorm and ICD so that a diagnosis, laboratory result or medication recorded in one system can be understood by another. They specify and implement exchange standards including HL7 v2 messaging, C-CDA documents, FHIR application programming interfaces and DICOM for imaging, and they build the interface engines, master patient indexes and health information exchanges that move data among organizations. Within the electronic health record, informatics governs order sets, documentation templates, alerts and other decision support, along with evaluation of unintended consequences such as alert fatigue and documentation burden. Secondary use of clinical data depends on informatics methods for extraction, standardization to common data models such as OMOP, de-identification and data-quality assessment. The field also provides the implementation science for clinical artificial intelligence: integrating a model into workflow, monitoring its performance and governing its use. In the United States, federal certification and interoperability rules make informatics expertise a regulatory necessity for vendors and providers.",
+      "domainIds": [
+        "d16",
+        "d17",
+        "d18",
+        "d07",
+        "d08",
+        "d19",
+        "d10",
+        "d26",
+        "d23",
+        "d29"
+      ],
+      "relatedDisciplineIds": [
+        "disc-computer-science",
+        "disc-human-factors-engineering",
+        "disc-artificial-intelligence",
+        "disc-bioinformatics",
+        "disc-systems-engineering",
+        "disc-information-theory"
+      ],
+      "technologyIds": [
+        "tech-natural-language-processing",
+        "tech-knowledge-graphs",
+        "tech-semantic-reasoning",
+        "tech-information-retrieval",
+        "tech-large-language-models",
+        "tech-distributed-systems"
+      ]
+    },
+    {
+      "id": "disc-computational-biology",
+      "name": "Computational biology",
+      "group": "Computational and information sciences",
+      "definition": "Computational biology develops and applies mathematical models, statistical methods and computer simulations to understand biological systems. Whereas bioinformatics is often characterized by its emphasis on tools and infrastructure for managing and analysing biological data, computational biology emphasizes using computation to answer biological questions and to build theories: how proteins fold and interact, how gene regulatory programmes produce cell types, how populations of cells evolve in a tumour, or how sequence variation affects molecular function. The boundary between the two labels is blurred in practice. Methods range from sequence and structure modelling, molecular simulation and phylogenetics to statistical genetics, dynamical models of cellular processes and, increasingly, machine learning trained on large experimental datasets.",
+      "coreConcepts": [
+        "Sequence, structure and function modelling",
+        "Protein structure prediction",
+        "Gene regulatory and cellular models",
+        "Molecular evolution and phylogenetics",
+        "Dimensionality reduction and latent representations",
+        "Model validation against experiment"
+      ],
+      "contributionToHealthcare": "Computational biology turns the large datasets of modern biology into mechanistic hypotheses and predictions that guide experiments and product development. Protein structure prediction with deep learning, exemplified by AlphaFold, provides structural models for targets that lack experimental structures, and related methods are used to design proteins and antibodies. Variant-effect predictors estimate which genetic changes disrupt function, supporting interpretation of sequencing results, although such predictions are treated as supporting rather than standalone evidence in clinical classification. In drug discovery, computational analysis of genetic, transcriptomic and proteomic data is used to nominate and prioritize targets, to identify biomarkers that select patients likely to respond, and to analyse perturbation screens. Single-cell and spatial methods reconstruct cell states and tissue organization, and tumour-evolution models help explain resistance to therapy. Foundation models trained on sequences, structures or expression profiles aim to provide reusable representations across tasks; their practical value depends on rigorous benchmarking and experimental confirmation. Computational biology also underlies the pipelines that translate laboratory measurements into the features used in multi-omics studies and precision medicine.",
+      "domainIds": [
+        "d01",
+        "d02",
+        "d03",
+        "d04",
+        "d15",
+        "d19",
+        "d06"
+      ],
+      "relatedDisciplineIds": [
+        "disc-bioinformatics",
+        "disc-systems-biology",
+        "disc-molecular-biology",
+        "disc-genetics",
+        "disc-artificial-intelligence",
+        "disc-biostatistics"
+      ],
+      "technologyIds": [
+        "tech-bioinformatics",
+        "tech-biomedical-foundation-models",
+        "tech-deep-learning",
+        "tech-systems-biology",
+        "tech-graph-neural-networks",
+        "tech-scientific-machine-learning"
+      ]
+    },
+    {
+      "id": "disc-systems-biology",
+      "name": "Systems biology",
+      "group": "Computational and information sciences",
+      "definition": "Systems biology studies biological function as a property of interacting components rather than of individual molecules in isolation. It combines comprehensive measurement of genes, transcripts, proteins and metabolites with mathematical modelling to explain how networks of interactions give rise to behaviours such as switching, oscillation, adaptation and robustness. Typical models include systems of ordinary differential equations describing signalling and metabolic pathways, constraint-based models of whole-cell metabolism, logical (Boolean) models of regulatory networks and stochastic models of processes involving small numbers of molecules. The approach is iterative: a model is built from existing knowledge, used to predict the outcome of perturbations, tested experimentally and then revised. Emergence, feedback and nonlinearity are recurring themes.",
+      "coreConcepts": [
+        "Biological networks and pathways",
+        "Feedback loops, bistability and oscillation",
+        "Ordinary differential equation and constraint-based models",
+        "Perturbation experiments and model fitting",
+        "Robustness and emergent behaviour",
+        "Multi-scale integration"
+      ],
+      "contributionToHealthcare": "Systems biology contributes mechanistic models that connect molecular interventions to cellular and physiological outcomes. In drug development, quantitative systems pharmacology extends pharmacokinetic and pharmacodynamic modelling with explicit representations of disease pathways, and is used to explore dosing regimens, combinations and sources of variability in response before or alongside clinical trials. Pathway models help explain why inhibiting a single target can fail when feedback or parallel routes compensate, which motivates rational combination therapy, particularly in oncology. Curated pathway resources such as Reactome and standard formats such as the Systems Biology Markup Language allow models and pathway knowledge to be shared and reused. Systems approaches provide the framework for interpreting multi-omics data, mapping measurements onto pathways and networks instead of analysing each molecule separately. They also underlie biological digital twins, in which a mechanistic model is personalized with a patient's data, an area that remains largely at the research stage. A persistent limitation is that many parameters are unknown or unidentifiable from available data, so model predictions carry substantial uncertainty and must be distinguished from experimentally established mechanisms.",
+      "domainIds": [
+        "d04",
+        "d03",
+        "d01",
+        "d15",
+        "d02",
+        "d19"
+      ],
+      "relatedDisciplineIds": [
+        "disc-computational-biology",
+        "disc-network-medicine",
+        "disc-control-theory",
+        "disc-biochemistry",
+        "disc-complex-systems-science",
+        "disc-bioinformatics"
+      ],
+      "technologyIds": [
+        "tech-systems-biology",
+        "tech-network-science",
+        "tech-digital-twins",
+        "tech-scientific-machine-learning",
+        "tech-uncertainty-quantification",
+        "tech-system-dynamics"
+      ]
+    },
+    {
+      "id": "disc-network-medicine",
+      "name": "Network medicine",
+      "group": "Computational and information sciences",
+      "definition": "Network medicine applies network science to human disease. Its premise is that a disease is rarely the consequence of an abnormality in a single gene product but reflects perturbation of the complex intracellular and intercellular network linking molecular components. The field represents proteins, genes, metabolites, drugs and diseases as nodes and their physical or functional relationships as edges, most prominently in the protein-protein interaction network or interactome. A central hypothesis is that the gene products associated with a given disease tend to cluster in a connected neighbourhood of the interactome, called a disease module, and that diseases whose modules overlap or lie close together share mechanisms, symptoms and comorbidity patterns.",
+      "coreConcepts": [
+        "The human interactome",
+        "Disease modules",
+        "Network proximity between drugs and diseases",
+        "Network propagation and diffusion",
+        "Comorbidity and diseasome networks",
+        "Incompleteness and study bias of interaction data"
+      ],
+      "contributionToHealthcare": "Network medicine offers a systematic way to integrate heterogeneous biomedical knowledge for target discovery, drug repurposing and disease classification. Network propagation algorithms spread signals from known disease genes across an interaction network to rank new candidate genes, which helps interpret loci from genome-wide association studies and hits from omics experiments. Measures of network proximity between the targets of an approved drug and a disease module have been used to propose repurposing candidates and to anticipate side effects or beneficial combinations; such predictions are hypotheses that require experimental and clinical validation. The same ideas motivate biomedical knowledge graphs, which link genes, diseases, drugs, pathways and phenotypes from resources such as STRING, Reactome, Open Targets and disease ontologies, and which serve as inputs to graph neural networks and to retrieval systems that ground language models. Analyses of comorbidity networks built from health records and claims suggest ways to refine disease taxonomy and identify patient subtypes. Important caveats are that current interactome maps are incomplete and biased toward well-studied proteins, and that network association is statistical evidence, not proof of causal mechanism.",
+      "domainIds": [
+        "d04",
+        "d01",
+        "d19",
+        "d03",
+        "d02",
+        "d07"
+      ],
+      "relatedDisciplineIds": [
+        "disc-network-science",
+        "disc-systems-biology",
+        "disc-computational-biology",
+        "disc-bioinformatics",
+        "disc-genetics",
+        "disc-complex-systems-science"
+      ],
+      "technologyIds": [
+        "tech-network-science",
+        "tech-knowledge-graphs",
+        "tech-graph-neural-networks",
+        "tech-graphrag",
+        "tech-systems-biology"
+      ]
+    },
+    {
+      "id": "disc-cheminformatics",
+      "name": "Cheminformatics",
+      "group": "Computational and information sciences",
+      "definition": "Cheminformatics is the application of computational and informational techniques to problems in chemistry, particularly the storage, retrieval, analysis and prediction of chemical structures and their properties. It begins with representation: molecules are encoded as graphs of atoms and bonds, as line notations such as SMILES and InChI, as fingerprints summarizing substructures, or as three-dimensional conformations, and each representation supports different operations. On this foundation the field builds methods for substructure and similarity searching, clustering and diversity selection of compound libraries, calculation of molecular descriptors, and quantitative structure-activity relationship models that relate structure to biological activity or physicochemical properties. Cheminformatics also covers reaction representation, synthesis planning and management of the large chemical databases used in research.",
+      "coreConcepts": [
+        "Molecular representations (graphs, SMILES, InChI, fingerprints)",
+        "Similarity and substructure search",
+        "Molecular descriptors",
+        "Quantitative structure-activity relationships",
+        "Chemical space and library design",
+        "Applicability domain"
+      ],
+      "contributionToHealthcare": "Cheminformatics is the computational core of small-molecule drug discovery. Virtual screening uses similarity search, pharmacophore models, docking and machine-learning predictors to rank very large compound libraries before any physical testing, reducing the number of molecules that must be synthesized or purchased. Models trained on bioactivity databases such as ChEMBL and PubChem predict potency against targets and absorption, distribution, metabolism, excretion and toxicity properties, helping chemists choose which compounds to make next. Generative models propose novel structures optimized for several properties at once, and synthesis-planning tools suggest routes for making them, with automated laboratories beginning to close the loop between design and testing. These methods depend on sound cheminformatics practice: structure standardization, careful handling of assay heterogeneity, splitting data so that test compounds are genuinely novel, and reporting the applicability domain within which a model can be trusted. Outside discovery, cheminformatics supports substance registration and identification in regulatory and pharmacy systems, mapping between drug identifiers and ingredient structures, hazard assessment in toxicology and the analysis of chemical patents.",
+      "domainIds": [
+        "d01",
+        "d25",
+        "d19",
+        "d04",
+        "d03"
+      ],
+      "relatedDisciplineIds": [
+        "disc-pharmacology",
+        "disc-toxicology",
+        "disc-biochemistry",
+        "disc-bioinformatics",
+        "disc-artificial-intelligence",
+        "disc-computer-science"
+      ],
+      "technologyIds": [
+        "tech-cheminformatics",
+        "tech-computational-chemistry",
+        "tech-generative-ai",
+        "tech-graph-neural-networks",
+        "tech-machine-learning"
+      ]
+    },
+    {
+      "id": "disc-bioinformatics",
+      "name": "Bioinformatics",
+      "group": "Computational and information sciences",
+      "definition": "Bioinformatics develops and uses computational methods, software tools and databases to acquire, store, organize and analyse biological data, especially molecular sequence, structure and omics data. Classic problems include aligning sequences to each other or to a reference genome, assembling genomes from short or long reads, identifying genes and other functional elements, calling genetic variants, quantifying gene expression, and comparing sequences across species to infer function and evolutionary history. The discipline is as much about data infrastructure as algorithms: it maintains the public archives, identifiers, ontologies and file formats on which life-science research depends, and it builds reproducible analysis workflows that turn raw instrument output into interpretable results at the scale of modern sequencing.",
+      "coreConcepts": [
+        "Sequence alignment and assembly",
+        "Variant calling and annotation",
+        "Expression quantification",
+        "Biological databases, identifiers and ontologies",
+        "Reproducible workflows and file formats",
+        "Quality control and batch effects"
+      ],
+      "contributionToHealthcare": "Bioinformatics is the operational layer between laboratory instruments and biological or clinical insight. In clinical genomics, a bioinformatics pipeline converts sequencer output into aligned reads, variant calls and annotated candidates using reference resources such as Ensembl, ClinVar and gnomAD; laboratories validate and version-control these pipelines because any change can alter a patient's reported result. Tumour sequencing, non-invasive prenatal testing, pathogen genomic surveillance and pharmacogenomic testing all depend on comparable workflows. In research and drug discovery, bioinformatics processes bulk and single-cell transcriptomics, proteomics and epigenomics data, corrects technical artefacts, performs differential and enrichment analysis against resources such as the Gene Ontology and Reactome, and integrates results across studies. The field's public databases, including UniProt, the Protein Data Bank, GEO and the Genomic Data Commons, are the training and reference data for machine-learning models in biology. Because genomic datasets are large, bioinformatics has driven adoption of workflow languages, containers and cloud computing in the life sciences, and because human genomic data are identifiable, it has also shaped controlled-access and privacy-preserving approaches to data sharing.",
+      "domainIds": [
+        "d02",
+        "d03",
+        "d01",
+        "d04",
+        "d06",
+        "d19",
+        "d20",
+        "d26"
+      ],
+      "relatedDisciplineIds": [
+        "disc-computational-biology",
+        "disc-genetics",
+        "disc-molecular-biology",
+        "disc-computer-science",
+        "disc-biostatistics",
+        "disc-health-informatics"
+      ],
+      "technologyIds": [
+        "tech-bioinformatics",
+        "tech-biomedical-foundation-models",
+        "tech-machine-learning",
+        "tech-distributed-systems",
+        "tech-knowledge-graphs",
+        "tech-privacy-preserving-computation"
+      ]
+    },
+    {
+      "id": "disc-operations-research",
+      "name": "Operations research",
+      "group": "Systems and human sciences",
+      "definition": "Operations research is the discipline of applying mathematical modelling and analytical methods to support better decisions in complex systems. It formulates a decision problem in terms of objectives, decision variables and constraints, and then uses optimization, probability or simulation to identify good courses of action. Its principal techniques include linear, integer and nonlinear programming, network optimization, dynamic programming and Markov decision processes for sequential decisions, queueing theory for systems in which demand waits for limited servers, inventory theory, scheduling theory, and discrete-event simulation for systems too complicated for closed-form analysis. The field also covers decision analysis under uncertainty and stochastic and robust optimization, in which plans must perform acceptably across many possible futures.",
+      "coreConcepts": [
+        "Mathematical programming and optimization",
+        "Queueing theory",
+        "Discrete-event simulation",
+        "Scheduling and resource allocation",
+        "Inventory and supply chain models",
+        "Decision-making under uncertainty"
+      ],
+      "contributionToHealthcare": "Health care delivery is full of the capacity, scheduling and logistics problems that operations research was created to solve. Queueing models and discrete-event simulation are used to analyse emergency department crowding, bed occupancy and patient flow, showing how variability in arrivals and length of stay, and not only average demand, produces delays. Optimization models build operating-room schedules, staff rosters and appointment templates, assign patients to beds, and route home-care staff and ambulances. In the supply chain, inventory models set stock levels for medicines, blood products and surgical supplies, balancing shortage risk against expiry and cost, while network design models locate facilities and distribution centres. Radiation therapy treatment planning is a large-scale optimization problem, and organ allocation policies are evaluated with simulation. Operations research methods also appear in public health, for example in allocating scarce vaccines or planning screening programmes, and in insurance, for example in designing provider networks. Commercial hospital operations platforms combine forecasting with optimization to recommend discharge priorities or staffing levels. Successful application depends on data quality and on designing recommendations that fit clinical workflow and professional judgement.",
+      "domainIds": [
+        "d21",
+        "d22",
+        "d14",
+        "d26",
+        "d24",
+        "d23",
+        "d28",
+        "d09"
+      ],
+      "relatedDisciplineIds": [
+        "disc-systems-engineering",
+        "disc-health-economics",
+        "disc-complex-systems-science",
+        "disc-control-theory",
+        "disc-computer-science",
+        "disc-biostatistics"
+      ],
+      "technologyIds": [
+        "tech-operations-research",
+        "tech-optimization-algorithms",
+        "tech-time-series-forecasting",
+        "tech-reinforcement-learning",
+        "tech-digital-twins",
+        "tech-agent-based-modeling"
+      ]
+    },
+    {
+      "id": "disc-systems-engineering",
+      "name": "Systems engineering",
+      "group": "Engineering and physical sciences",
+      "definition": "Systems engineering is an interdisciplinary approach to enabling the realization of successful systems. It concentrates on defining stakeholder needs and required functionality early in development, documenting requirements, and then proceeding through architecture, design, integration, verification and validation while considering the complete problem across the system's life cycle, including operation, maintenance and retirement. Characteristic practices include requirements engineering and traceability, decomposition of a system into subsystems with defined interfaces, trade-off analysis, risk and hazard analysis, configuration management and the V-model linking each level of specification to a corresponding level of testing. Systems thinking, attention to how parts interact and to emergent properties such as safety and reliability, distinguishes the discipline from component-level engineering.",
+      "coreConcepts": [
+        "Requirements engineering and traceability",
+        "System architecture and interface definition",
+        "Verification and validation (V-model)",
+        "Risk, hazard and failure-mode analysis",
+        "Life-cycle and configuration management",
+        "Systems of systems"
+      ],
+      "contributionToHealthcare": "Systems engineering provides the development discipline for safety-critical health technology and for the large integrated systems that hospitals run. Medical device regulations and standards in effect require a systems-engineering process: design controls demand traceable user needs, design inputs, outputs, verification and validation; ISO 14971 structures risk management; IEC 62304 defines a software life cycle; and usability engineering is integrated through IEC 62366-1. Techniques such as failure mode and effects analysis, fault tree analysis and hazard analysis are used to identify how component failures or unexpected interactions could harm patients. At a larger scale, a hospital's information environment is a system of systems, comprising the electronic health record, laboratory, imaging, pharmacy, device integration, identity management and revenue cycle applications linked by interfaces, and its reliability depends on architecture, interface management, change control and downtime planning. Systems engineering methods guide enterprise deployments, cloud migrations and integration of connected devices with attention to cybersecurity and resilience. Model-based systems engineering and simulation support the design of digital twins. The discipline is also applied to care processes themselves in patient-safety and quality-improvement work.",
+      "domainIds": [
+        "d11",
+        "d12",
+        "d16",
+        "d17",
+        "d20",
+        "d29",
+        "d21",
+        "d15",
+        "d30"
+      ],
+      "relatedDisciplineIds": [
+        "disc-biomedical-engineering",
+        "disc-human-factors-engineering",
+        "disc-operations-research",
+        "disc-control-theory",
+        "disc-computer-science",
+        "disc-complex-systems-science"
+      ],
+      "technologyIds": [
+        "tech-distributed-systems",
+        "tech-digital-twins",
+        "tech-robotics",
+        "tech-operations-research",
+        "tech-uncertainty-quantification"
+      ]
+    },
+    {
+      "id": "disc-complex-systems-science",
+      "name": "Complex systems science",
+      "group": "Systems and human sciences",
+      "definition": "Complex systems science studies systems composed of many interacting components whose collective behaviour cannot be readily inferred from the behaviour of the components alone. Such systems display emergence, in which large-scale patterns arise from local interactions; nonlinearity, in which effects are not proportional to causes; feedback loops that amplify or stabilize change; adaptation, as agents alter their behaviour in response to experience and to each other; and sensitivity to history and initial conditions. The field draws on dynamical systems theory, statistical physics, network science and computation, and its characteristic tools include agent-based models, system dynamics models, network analysis and the study of phase transitions and tipping points. A complex adaptive system is one whose components learn or evolve.",
+      "coreConcepts": [
+        "Emergence and self-organization",
+        "Nonlinearity and feedback",
+        "Adaptation and co-evolution",
+        "Tipping points and phase transitions",
+        "Path dependence",
+        "Resilience, robustness and cascading failure"
+      ],
+      "contributionToHealthcare": "Health and health care are complex at every scale, and complex systems science supplies the concepts for reasoning about them. Within the body, health emerges from interacting molecular, cellular and organ-level networks, and loss of physiological complexity or resilience has been proposed as a marker of ageing and critical illness. At the organizational scale, a hospital is a complex adaptive system in which clinicians, patients, managers and technologies continually adjust to one another; this is why interventions such as a new information system or payment rule often produce unintended consequences, workarounds and effects that differ from site to site. At the population scale, epidemics, health behaviours and misinformation spread through social networks with threshold effects. Agent-based and system dynamics models are used to explore policy options, for example in epidemic response, chronic disease prevention, workforce planning and supply chain resilience, where cascading shortages can propagate through interdependent suppliers. The perspective informs patient safety, which treats accidents as products of interacting system factors, and the evaluation of digital health and artificial intelligence tools, whose effects depend on the sociotechnical system into which they are introduced.",
+      "domainIds": [
+        "d04",
+        "d15",
+        "d21",
+        "d22",
+        "d26",
+        "d27",
+        "d24",
+        "d29"
+      ],
+      "relatedDisciplineIds": [
+        "disc-network-science",
+        "disc-cybernetics",
+        "disc-systems-biology",
+        "disc-operations-research",
+        "disc-behavioral-science",
+        "disc-systems-engineering"
+      ],
+      "technologyIds": [
+        "tech-agent-based-modeling",
+        "tech-system-dynamics",
+        "tech-network-science",
+        "tech-digital-twins",
+        "tech-multi-agent-systems"
+      ]
+    },
+    {
+      "id": "disc-cybernetics",
+      "name": "Cybernetics",
+      "group": "Systems and human sciences",
+      "definition": "Cybernetics is the study of control and communication in animals, machines and organizations. Emerging in the 1940s from work by Norbert Wiener and others, it proposed that purposeful behaviour in very different kinds of systems can be understood through the same abstract principles: information about a system's state is fed back and compared with a goal, and the difference drives corrective action. Its key ideas include feedback and circular causality, regulation and homeostasis, information as the medium of control, and Ashby's law of requisite variety, which states that a regulator must have at least as much variety in its responses as the disturbances it must counter. Second-order cybernetics extends the analysis to observers and to self-regulating organizations.",
+      "coreConcepts": [
+        "Feedback and circular causality",
+        "Homeostasis and regulation",
+        "Requisite variety",
+        "Information and communication in control",
+        "Self-regulating and self-organizing systems",
+        "Human-machine systems"
+      ],
+      "contributionToHealthcare": "Cybernetics provides a unifying vocabulary that links physiology, engineering and health system management. The physiological concept of homeostasis and the engineering concept of the feedback controller are the same idea seen from two sides, and that correspondence is what makes it natural to build devices that take over or augment a regulatory loop: pacemakers that sense and respond to cardiac activity, ventilators that adjust support to patient effort, and automated insulin delivery systems that close the loop between glucose sensing and insulin dosing. Although the detailed design of such devices now belongs to control theory and biomedical engineering, the cybernetic framing remains useful for thinking about any sense-decide-act cycle, including clinical decision support, remote monitoring programmes and digital twins that are continually updated from patient data. At the organizational level, the learning health system is a cybernetic concept: data from care are analysed, turned into knowledge and fed back to change practice. Requisite variety helps explain why rigid protocols or software can fail in the face of clinical variability. Cybernetic thinking also informs the design of human-automation interaction and the oversight of adaptive and agentic artificial intelligence systems.",
+      "domainIds": [
+        "d11",
+        "d13",
+        "d15",
+        "d07",
+        "d21",
+        "d14",
+        "d12"
+      ],
+      "relatedDisciplineIds": [
+        "disc-control-theory",
+        "disc-information-theory",
+        "disc-complex-systems-science",
+        "disc-physiology",
+        "disc-systems-engineering",
+        "disc-artificial-intelligence"
+      ],
+      "technologyIds": [
+        "tech-digital-twins",
+        "tech-reinforcement-learning",
+        "tech-agentic-ai",
+        "tech-system-dynamics",
+        "tech-robotics"
+      ]
+    },
+    {
+      "id": "disc-network-science",
+      "name": "Network science",
+      "group": "Computational and information sciences",
+      "definition": "Network science studies systems represented as graphs, sets of nodes connected by edges, and seeks general principles relating network structure to function and dynamics. It provides measures that characterize a node's position, such as degree and various centralities, and a network's overall organization, such as degree distribution, clustering, path lengths, modularity and community structure. Empirical work has shown that many real networks share features such as short average path lengths, high clustering and heavy-tailed degree distributions with a few highly connected hubs. The field also studies processes that unfold on networks, including diffusion, epidemic spreading, cascading failure and synchronization, and how these depend on topology, as well as models that explain how networks form and grow.",
+      "coreConcepts": [
+        "Graphs, nodes and edges",
+        "Degree, centrality and hubs",
+        "Community structure and modularity",
+        "Diffusion and spreading processes",
+        "Robustness and percolation",
+        "Bipartite, multilayer and temporal networks"
+      ],
+      "contributionToHealthcare": "Network representations appear throughout health care and biomedicine, and network science provides common tools for analysing them. In biology, protein interaction, gene regulatory and metabolic networks are analysed to find disease modules and candidate targets, the basis of network medicine. In epidemiology, contact networks determine how infections spread; models that account for heterogeneous contact patterns explain superspreading and guide targeted interventions such as contact tracing. Health services researchers study networks of patient sharing and referral among clinicians and hospitals to understand care coordination, the diffusion of new practices and the movement of resistant organisms between facilities. Supply chains are networks whose structure reveals critical suppliers and vulnerability to cascading disruption, and hospital computer networks are analysed in a similar way for segmentation and lateral-movement risk in cybersecurity. Fraud detection in insurance uses graph analysis of relationships among providers, patients and claims. In informatics, knowledge graphs encode biomedical entities and relations for reasoning and retrieval, and graph neural networks learn directly from such structures. Network statistics are descriptive, so conclusions about causation require additional evidence.",
+      "domainIds": [
+        "d04",
+        "d19",
+        "d26",
+        "d22",
+        "d29",
+        "d01",
+        "d24",
+        "d03"
+      ],
+      "relatedDisciplineIds": [
+        "disc-network-medicine",
+        "disc-complex-systems-science",
+        "disc-computer-science",
+        "disc-epidemiology",
+        "disc-information-theory",
+        "disc-systems-biology"
+      ],
+      "technologyIds": [
+        "tech-network-science",
+        "tech-knowledge-graphs",
+        "tech-graph-neural-networks",
+        "tech-graphrag",
+        "tech-agent-based-modeling",
+        "tech-anomaly-detection"
+      ]
+    },
+    {
+      "id": "disc-information-theory",
+      "name": "Information theory",
+      "group": "Computational and information sciences",
+      "definition": "Information theory is the mathematical study of the quantification, storage and communication of information, founded by Claude Shannon in 1948. Its central quantity, entropy, measures the average uncertainty of a random variable and sets the limit to which data from a source can be compressed without loss. Mutual information measures how much knowing one variable reduces uncertainty about another. Shannon's channel coding theorem establishes that every noisy communication channel has a capacity, a maximum rate at which information can be transmitted with arbitrarily small error using suitable codes. Closely allied with signal processing, the field also encompasses sampling theory, rate-distortion theory for lossy compression, error-detecting and error-correcting codes, and the information-theoretic foundations of cryptography and statistical inference.",
+      "coreConcepts": [
+        "Entropy and mutual information",
+        "Channel capacity and noise",
+        "Sampling and the Nyquist criterion",
+        "Lossless and lossy compression",
+        "Error detection and correction",
+        "Signal-to-noise ratio"
+      ],
+      "contributionToHealthcare": "Information theory and the signal-processing methods associated with it underlie how medical data are acquired, stored, transmitted and learned from. Sampling theory dictates how fast an electrocardiogram or electroencephalogram must be digitized and how finely an image must be sampled to avoid aliasing; in magnetic resonance imaging, image formation is a Fourier-domain sampling problem, and compressed-sensing methods exploit signal structure to reconstruct images from fewer measurements. Signal-to-noise ratio is the basic currency of imaging and sensing trade-offs. Compression makes storage and exchange of images and genomic data practical: the DICOM standard supports lossless and lossy transfer syntaxes, and specialized formats compress sequencing reads. Error-detecting and error-correcting codes protect data in device telemetry, wireless links and storage media. In machine learning, cross-entropy is the standard training objective for classifiers and language models, mutual information is used for image registration and feature selection, and entropy-based measures quantify model uncertainty. Information-theoretic ideas also inform privacy: measures of re-identification risk and formal frameworks such as differential privacy reason about how much a released dataset reveals about an individual. In diagnostics, the value of a test can be understood as the reduction in uncertainty it provides.",
+      "domainIds": [
+        "d06",
+        "d11",
+        "d13",
+        "d18",
+        "d20",
+        "d29",
+        "d02"
+      ],
+      "relatedDisciplineIds": [
+        "disc-medical-physics",
+        "disc-computer-science",
+        "disc-control-theory",
+        "disc-cybernetics",
+        "disc-artificial-intelligence",
+        "disc-biostatistics"
+      ],
+      "technologyIds": [
+        "tech-medical-signal-processing",
+        "tech-uncertainty-quantification",
+        "tech-privacy-preserving-computation",
+        "tech-deep-learning",
+        "tech-edge-ai",
+        "tech-information-retrieval"
+      ]
+    },
+    {
+      "id": "disc-control-theory",
+      "name": "Control theory",
+      "group": "Engineering and physical sciences",
+      "definition": "Control theory is the branch of engineering and applied mathematics that deals with the behaviour of dynamical systems and with the design of controllers that make such systems behave in a desired way. In a feedback control loop a sensor measures the system's output, the controller compares it with a reference value (the setpoint) and computes an input that an actuator applies to reduce the error. The theory provides mathematical models of dynamics, including transfer functions and state-space representations, and methods for analysing stability, speed of response, steady-state accuracy and robustness to disturbances, delays and modelling error. Common controller designs range from proportional-integral-derivative control to optimal, adaptive, robust and model predictive control, alongside state estimation techniques such as the Kalman filter.",
+      "coreConcepts": [
+        "Feedback and feedforward control",
+        "Stability and robustness",
+        "Proportional-integral-derivative control",
+        "State estimation and Kalman filtering",
+        "Model predictive control",
+        "Time delays, constraints and safety limits"
+      ],
+      "contributionToHealthcare": "Control theory is what allows a medical device to act automatically and safely on a changing patient. Automated insulin delivery systems use proportional-integral-derivative, model predictive or fuzzy-logic algorithms to adjust insulin infusion from continuous glucose monitor readings, and must cope with sensor lag, slow insulin action, meals and exercise while guarding against hypoglycaemia through constraints and safety limits. Mechanical ventilators regulate pressure and flow and, in some modes, adapt support to the patient's breathing; anaesthesia workstations, infusion pumps, dialysis machines, incubators and heart-lung machines all contain control loops. Rate-responsive pacemakers adjust pacing to activity, and neurostimulators with sensing capability adapt stimulation to recorded signals. Surgical robots and powered prostheses depend on precise motion and force control with stability guarantees. Kalman filters and related estimators fuse noisy sensor data in wearables and navigation systems. Physiological closed-loop control is subject to specific safety expectations, including the standard IEC 60601-1-10 and regulatory guidance, because a controller's errors act directly on the patient. Control concepts also help to analyse physiological regulation itself and connect to reinforcement learning, which is studied for sequential treatment decisions but remains largely investigational in clinical use.",
+      "domainIds": [
+        "d11",
+        "d12",
+        "d13",
+        "d14",
+        "d15",
+        "d09",
+        "d28"
+      ],
+      "relatedDisciplineIds": [
+        "disc-cybernetics",
+        "disc-physiology",
+        "disc-biomedical-engineering",
+        "disc-systems-engineering",
+        "disc-information-theory",
+        "disc-operations-research"
+      ],
+      "technologyIds": [
+        "tech-reinforcement-learning",
+        "tech-robotics",
+        "tech-digital-twins",
+        "tech-medical-signal-processing",
+        "tech-optimization-algorithms",
+        "tech-time-series-forecasting"
+      ]
+    },
+    {
+      "id": "disc-computer-science",
+      "name": "Computer science",
+      "group": "Computational and information sciences",
+      "definition": "Computer science is the study of computation, information and automation, spanning theoretical foundations and practical techniques for building software and computing systems. Its theoretical core concerns algorithms and data structures, computational complexity and the limits of what can be computed. Its systems areas cover computer architecture, operating systems, networks, databases and distributed systems, which address how data are stored, processed and communicated reliably and at scale. Software engineering addresses how large programs are specified, built, tested and maintained by teams. Further areas include programming languages, human-computer interaction, computer security and cryptography, graphics and visualization, and artificial intelligence. Abstraction, the management of complexity by hiding detail behind well-defined interfaces, is the discipline's characteristic method.",
+      "coreConcepts": [
+        "Algorithms and data structures",
+        "Databases and data modelling",
+        "Distributed systems and networking",
+        "Software engineering and testing",
+        "Security and cryptography",
+        "Abstraction and application programming interfaces"
+      ],
+      "contributionToHealthcare": "Almost every health care technology described in this Atlas is implemented in software, so computer science is a universal enabling discipline. Database theory and practice underlie electronic health records, claims systems, data warehouses and research data platforms, where transaction integrity, auditability and schema design directly affect patient safety and billing accuracy. Distributed systems and networking make it possible to run these applications with high availability, to exchange data through application programming interfaces and messaging, and to scale analytics and model training on cloud infrastructure. Software engineering practices, including version control, automated testing, continuous integration and formal life-cycle processes such as IEC 62304, are required for software in or as a medical device. Security engineering provides authentication, authorization, encryption and logging to protect health information, and cryptographic techniques support privacy-preserving computation. Algorithm design matters in sequence alignment, image reconstruction, record linkage and scheduling. Human-computer interaction informs clinician- and patient-facing interfaces. Computer science also supplies the machinery of artificial intelligence, from training frameworks and specialized hardware to retrieval systems. The discipline's limits are relevant too: software cannot repair poorly defined data or workflows.",
+      "domainIds": [
+        "d16",
+        "d17",
+        "d18",
+        "d20",
+        "d29",
+        "d19",
+        "d23",
+        "d08",
+        "d10",
+        "d24"
+      ],
+      "relatedDisciplineIds": [
+        "disc-artificial-intelligence",
+        "disc-health-informatics",
+        "disc-information-theory",
+        "disc-systems-engineering",
+        "disc-bioinformatics",
+        "disc-network-science"
+      ],
+      "technologyIds": [
+        "tech-distributed-systems",
+        "tech-privacy-preserving-computation",
+        "tech-information-retrieval",
+        "tech-optimization-algorithms",
+        "tech-edge-ai",
+        "tech-federated-learning"
+      ]
+    },
+    {
+      "id": "disc-artificial-intelligence",
+      "name": "Artificial intelligence",
+      "group": "Computational and information sciences",
+      "definition": "Artificial intelligence is the field concerned with building computational systems that perform tasks normally thought to require human intelligence, such as perception, language understanding, reasoning, planning and learning. Historically it has included symbolic approaches, which encode knowledge as explicit rules and logic, and statistical machine learning, in which models infer patterns from data. Since the 2010s deep learning, the training of multi-layer neural networks on large datasets, has dominated, producing strong results in image analysis, speech and natural language. Foundation models, including large language models, are trained on broad data and then adapted to many tasks, and generative models produce text, images or molecular structures. Agentic systems couple such models with tools and planning. Evaluation, robustness and alignment with human intent are central research problems.",
+      "coreConcepts": [
+        "Supervised, unsupervised and reinforcement learning",
+        "Neural networks and deep learning",
+        "Foundation models and generative models",
+        "Knowledge representation and reasoning",
+        "Generalization, bias and distribution shift",
+        "Evaluation, calibration and human oversight"
+      ],
+      "contributionToHealthcare": "Artificial intelligence is applied across the health ecosystem, with widely differing levels of maturity and evidence. In medical imaging, deep-learning systems that detect or triage findings on radiographs, computed tomography, mammograms and retinal photographs are the most established category, and many have received regulatory authorization as medical devices; authorization is distinct from proof of improved patient outcomes, which requires clinical studies. In documentation, speech recognition and large language models are used to draft clinical notes and summaries with clinician review. Predictive models estimate risks such as deterioration or readmission from electronic health record data, though performance often declines when models are moved to new sites or populations. In the life sciences, machine learning supports protein structure prediction, molecular design and analysis of omics data. Administrative uses include coding assistance, claims processing and prior-authorization support. Earlier rule-based expert systems persist as clinical decision support logic. Responsible deployment draws on other disciplines: biostatistics and epidemiology for validation, human factors for workflow integration and automation bias, informatics for data standards, and regulation and governance frameworks covering transparency, bias, privacy, cybersecurity and monitoring after deployment.",
+      "domainIds": [
+        "d01",
+        "d06",
+        "d07",
+        "d08",
+        "d03",
+        "d19",
+        "d23",
+        "d12",
+        "d10",
+        "d21"
+      ],
+      "relatedDisciplineIds": [
+        "disc-computer-science",
+        "disc-biostatistics",
+        "disc-information-theory",
+        "disc-human-factors-engineering",
+        "disc-health-informatics",
+        "disc-cybernetics"
+      ],
+      "technologyIds": [
+        "tech-machine-learning",
+        "tech-deep-learning",
+        "tech-large-language-models",
+        "tech-generative-ai",
+        "tech-computer-vision",
+        "tech-natural-language-processing",
+        "tech-agentic-ai",
+        "tech-retrieval-augmented-generation",
+        "tech-multimodal-ai"
+      ]
+    },
+    {
+      "id": "disc-human-factors-engineering",
+      "name": "Human factors engineering",
+      "group": "Systems and human sciences",
+      "definition": "Human factors engineering, also called ergonomics or, in the medical device context, usability engineering, applies knowledge about human capabilities and limitations to the design of tools, machines, systems, tasks and environments so that they can be used safely, effectively and comfortably. It draws on psychology, physiology and engineering to study perception, attention, memory, decision-making, physical capacities and teamwork, and how these interact with the features of an interface or a workplace. A defining stance is that most so-called human error is a predictable result of design and working conditions and is better prevented by changing the system than by exhorting individuals. Its methods include task analysis, heuristic evaluation, use-related risk analysis, and formative and summative usability testing with representative users.",
+      "coreConcepts": [
+        "Use error and use-related risk analysis",
+        "Cognitive workload and situation awareness",
+        "User interface and alarm design",
+        "Formative and summative usability testing",
+        "Automation bias and human-automation interaction",
+        "Sociotechnical work systems"
+      ],
+      "contributionToHealthcare": "Human factors engineering is a recognized requirement in medical device development and a major determinant of whether health information technology helps or harms. Regulators expect manufacturers to identify the intended users, uses and use environments, to analyse how use errors could lead to harm, and to demonstrate through usability validation that critical tasks can be performed safely; the international standard IEC 62366-1 and FDA human factors guidance describe this process. Infusion pump programming errors, confusing alarm signals and look-alike connectors are classic examples of design-induced hazards, and alarm fatigue in monitored units shows how well-intended features degrade performance when aggregated. In electronic health records, poor usability contributes to documentation burden, wrong-patient orders and alert override, so informatics teams apply human factors methods to order entry, medication reconciliation and decision support design. Devices intended for patients at home, such as insulin pumps, auto-injectors and remote monitoring kits, must suit users with varied vision, dexterity, health literacy and age. As automation and artificial intelligence enter clinical work, human factors addresses over-reliance, loss of situation awareness, explanation design and appropriate allocation of tasks between people and machines.",
+      "domainIds": [
+        "d11",
+        "d12",
+        "d16",
+        "d08",
+        "d07",
+        "d14",
+        "d10",
+        "d28",
+        "d13"
+      ],
+      "relatedDisciplineIds": [
+        "disc-systems-engineering",
+        "disc-behavioral-science",
+        "disc-biomedical-engineering",
+        "disc-health-informatics",
+        "disc-artificial-intelligence",
+        "disc-cybernetics"
+      ],
+      "technologyIds": [
+        "tech-robotics",
+        "tech-agentic-ai",
+        "tech-large-language-models",
+        "tech-anomaly-detection"
+      ]
+    },
+    {
+      "id": "disc-behavioral-science",
+      "name": "Behavioral science",
+      "group": "Systems and human sciences",
+      "definition": "Behavioural science is the systematic study of human behaviour, drawing on psychology, behavioural economics, sociology and related fields to explain how people make decisions and act. It examines how cognition, emotion, habit, social influence and context shape behaviour, often in ways that depart from the assumption of fully rational choice. Important ideas include heuristics and cognitive biases, present bias and the discounting of future rewards, loss aversion, the power of defaults and framing, social norms, habit formation, motivation and self-efficacy. Health psychology applies these ideas to health-related behaviour, using theoretical models of behaviour change to explain why people do or do not adopt preventive behaviours, adhere to treatment or seek care, and to design interventions accordingly.",
+      "coreConcepts": [
+        "Heuristics and cognitive biases",
+        "Present bias and loss aversion",
+        "Defaults, framing and choice architecture",
+        "Habit formation and motivation",
+        "Social norms and social determinants",
+        "Behaviour-change models and techniques"
+      ],
+      "contributionToHealthcare": "Many health outcomes depend on behaviour, so behavioural science is central to prevention, chronic disease management and the design of digital health products. Medication non-adherence, tobacco use, physical inactivity, diet and missed appointments are behavioural problems that clinical knowledge alone does not solve. Consumer health applications, wearables and digital therapeutics embed behaviour-change techniques such as goal setting, self-monitoring, feedback, reminders and social support; their sustained effectiveness varies and should be demonstrated in controlled studies, since engagement often declines over time. Cognitive behavioural therapy delivered through software is an established example of a behavioural intervention translated into a digital format. Health systems and insurers use choice architecture, for instance default appointment scheduling, reminder wording and incentive design, to improve screening uptake, vaccination and enrolment decisions. The same science applies to clinicians: prescribing and ordering are influenced by defaults in the electronic health record, peer comparison and alert design, which decision support teams can use deliberately. Public health communication, patient engagement, shared decision-making and the study of trust in artificial intelligence all draw on behavioural research, which also raises ethical questions about manipulation and autonomy.",
+      "domainIds": [
+        "d27",
+        "d10",
+        "d13",
+        "d26",
+        "d24",
+        "d28",
+        "d07",
+        "d09"
+      ],
+      "relatedDisciplineIds": [
+        "disc-human-factors-engineering",
+        "disc-health-economics",
+        "disc-epidemiology",
+        "disc-complex-systems-science",
+        "disc-artificial-intelligence"
+      ],
+      "technologyIds": [
+        "tech-reinforcement-learning",
+        "tech-causal-inference",
+        "tech-agent-based-modeling",
+        "tech-large-language-models",
+        "tech-machine-learning"
+      ]
+    }
+  ],
+  "combinations": [
+    {
+      "id": "combo-magnetic-resonance-imaging",
+      "title": "Magnetic resonance imaging",
+      "disciplineIds": [
+        "disc-medical-physics",
+        "disc-information-theory",
+        "disc-computer-science",
+        "disc-anatomy",
+        "disc-biomedical-engineering",
+        "disc-physiology"
+      ],
+      "domainIds": [
+        "d06",
+        "d09",
+        "d11"
+      ],
+      "explanation": "Magnetic resonance imaging (MRI) shows how several disciplines must combine before a single clinical picture can exist. Medical physics supplies the phenomenon: hydrogen nuclei in a strong magnetic field absorb and re-emit radiofrequency energy, and the signal's decay depends on the local tissue environment, which produces contrast between tissues. Information theory and signal processing supply the encoding: magnetic field gradients make frequency and phase depend on position, so the scanner samples the spatial-frequency domain (k-space) and the sampling pattern determines resolution, field of view and aliasing. Computer science supplies reconstruction, from the fast Fourier transform to iterative and deep-learning methods, as well as the pulse-sequence control software and DICOM storage and transfer. Biomedical engineering builds the superconducting magnet, gradient and radiofrequency coils and safety systems. Physiology explains functional and flow-sensitive techniques, and anatomy is required to plan slices and interpret what the images show. A weakness in any one layer, such as patient motion, undersampling or misread anatomy, limits the diagnostic value of the whole."
+    },
+    {
+      "id": "combo-pulse-oximetry",
+      "title": "Pulse oximetry",
+      "disciplineIds": [
+        "disc-physiology",
+        "disc-medical-physics",
+        "disc-biomedical-engineering",
+        "disc-information-theory",
+        "disc-human-factors-engineering",
+        "disc-biostatistics"
+      ],
+      "domainIds": [
+        "d11",
+        "d13",
+        "d14"
+      ],
+      "explanation": "The pulse oximeter estimates arterial oxygen saturation without drawing blood. Physiology provides the target and the trick: oxygen is carried by haemoglobin, and arterial blood volume in a fingertip pulses with each heartbeat while venous blood and tissue stay relatively constant. Physics provides the measurement principle: oxygenated and deoxygenated haemoglobin absorb red and infrared light differently, so comparing the pulsatile absorption at two wavelengths gives a ratio related to saturation. Biomedical engineering turns this into light-emitting diodes, a photodetector and low-noise electronics in a clip or adhesive probe. Signal processing extracts the small pulsatile component and rejects motion and ambient light. Because the relationship between the measured ratio and true saturation is established empirically, biostatistics enters through calibration studies against arterial blood samples, and the device's accuracy depends on who was included in them; published studies have reported that readings can overestimate saturation in people with darker skin pigmentation, which regulators have addressed in guidance. Human factors shapes alarm limits, displays and probe design for clinical and home use."
+    },
+    {
+      "id": "combo-closed-loop-insulin-delivery",
+      "title": "Closed-loop insulin delivery",
+      "disciplineIds": [
+        "disc-physiology",
+        "disc-control-theory",
+        "disc-biomedical-engineering",
+        "disc-human-factors-engineering",
+        "disc-pharmacology",
+        "disc-cybernetics"
+      ],
+      "domainIds": [
+        "d11",
+        "d13",
+        "d09",
+        "d27"
+      ],
+      "explanation": "Automated insulin delivery systems, sometimes called an artificial pancreas, replace part of a regulatory loop that type 1 diabetes has broken. Physiology defines the problem: blood glucose is normally held within a narrow range by pancreatic insulin secretion, and it is disturbed by meals, exercise, stress and sleep. Biomedical engineering supplies the hardware, a continuous glucose monitor whose sensor measures glucose in interstitial fluid and an insulin pump that infuses through a subcutaneous cannula, along with the wireless link and embedded software. Pharmacology describes the actuator's limits: subcutaneously infused insulin is absorbed and acts over hours, so its effect cannot be withdrawn once delivered. Control theory designs an algorithm, commonly model predictive or proportional-integral-derivative control, that predicts glucose and adjusts delivery while handling sensor lag, delayed insulin action and hard safety constraints against hypoglycaemia. Cybernetics frames the whole as a sense-compare-act cycle that restores homeostasis. Human factors is decisive because current commercial systems are hybrid: the user still announces meals, changes infusion sets and responds to alerts, so interface design and training determine real-world safety."
+    },
+    {
+      "id": "combo-mrna-vaccines",
+      "title": "Messenger RNA vaccines",
+      "disciplineIds": [
+        "disc-molecular-biology",
+        "disc-immunology",
+        "disc-biochemistry",
+        "disc-microbiology",
+        "disc-bioinformatics",
+        "disc-biostatistics",
+        "disc-epidemiology"
+      ],
+      "domainIds": [
+        "d01",
+        "d25",
+        "d05",
+        "d26"
+      ],
+      "explanation": "Messenger RNA (mRNA) vaccines deliver instructions for cells to make a pathogen protein, which the immune system then learns to recognize. Microbiology and immunology identify the antigen: for the vaccines against the virus that causes COVID-19, the spike protein was chosen, stabilized in its prefusion shape on the basis of earlier structural work on related viruses, because antibodies against it can neutralize the virus. Molecular biology designs the mRNA, including untranslated regions, a cap and poly-A tail, and modified nucleosides that reduce unwanted innate immune activation, building on research by Karikó and Weissman that was recognized with the 2023 Nobel Prize in Physiology or Medicine. Bioinformatics supports sequence design from the published viral genome and later tracking of variants. Biochemistry and pharmaceutical science provide lipid nanoparticles that protect the fragile RNA and carry it into cells, and in-vitro transcription for manufacture. Biostatistics and epidemiology designed the large randomized trials that estimated efficacy and the surveillance systems that monitor safety and effectiveness after authorization."
+    },
+    {
+      "id": "combo-ai-radiology",
+      "title": "AI-assisted radiology",
+      "disciplineIds": [
+        "disc-artificial-intelligence",
+        "disc-medical-physics",
+        "disc-anatomy",
+        "disc-pathology",
+        "disc-computer-science",
+        "disc-biostatistics",
+        "disc-human-factors-engineering",
+        "disc-health-informatics"
+      ],
+      "domainIds": [
+        "d06",
+        "d07",
+        "d09",
+        "d30"
+      ],
+      "explanation": "An artificial intelligence tool that flags a suspected finding on a scan is the visible tip of a multidisciplinary stack. Medical physics determines how the image was formed and therefore what artefacts, noise and scanner-to-scanner differences a model will meet. Anatomy and pathology define what is normal and what counts as disease, and they provide reference labels, whether from radiologist consensus, biopsy results or follow-up. Artificial intelligence contributes the learning method, typically convolutional or transformer-based networks trained on labelled images, and computer science the data pipelines, hardware and software engineering. Biostatistics and epidemiology govern evaluation: sensitivity and specificity with confidence intervals, external validation on independent sites, and attention to prevalence and spectrum, since performance in a curated dataset may not carry over to routine practice. Health informatics integrates the tool with DICOM, picture archiving and reporting systems so that results reach the radiologist at the right moment. Human factors examines how the output changes reader behaviour, including automation bias. Regulatory science adds device authorization and post-market monitoring; authorization alone does not show improved patient outcomes."
+    },
+    {
+      "id": "combo-epidemic-forecasting",
+      "title": "Epidemic forecasting",
+      "disciplineIds": [
+        "disc-epidemiology",
+        "disc-microbiology",
+        "disc-biostatistics",
+        "disc-network-science",
+        "disc-complex-systems-science",
+        "disc-behavioral-science",
+        "disc-computer-science",
+        "disc-health-informatics"
+      ],
+      "domainIds": [
+        "d26",
+        "d21",
+        "d22"
+      ],
+      "explanation": "Forecasting the course of an epidemic combines knowledge of the pathogen, the population and the data. Microbiology and immunology supply biological parameters such as incubation period, infectious period and the degree of protection after infection or vaccination. Epidemiology provides compartmental transmission models, in which people move between susceptible, infectious and recovered states, and the surveillance concepts needed to interpret case counts that depend on testing and reporting. Network science and complex systems science add the structure of contacts and mobility, explaining heterogeneity, superspreading and nonlinear effects such as thresholds. Behavioural science matters because people and governments change behaviour in response to an epidemic and to forecasts themselves, a feedback that makes long-range prediction inherently uncertain. Biostatistics handles parameter estimation, reporting delays, uncertainty intervals and the scoring of probabilistic forecasts; collaborative forecast hubs have found that ensembles combining many models tend to be more reliable than most individual models. Health informatics and computer science deliver the data streams, from electronic laboratory reporting to wastewater and hospital capacity feeds, and the computing needed to run and update models."
+    },
+    {
+      "id": "combo-pharmacokinetic-dosing",
+      "title": "Model-informed pharmacokinetic dosing",
+      "disciplineIds": [
+        "disc-pharmacology",
+        "disc-physiology",
+        "disc-biostatistics",
+        "disc-genetics",
+        "disc-health-informatics",
+        "disc-control-theory",
+        "disc-toxicology"
+      ],
+      "domainIds": [
+        "d25",
+        "d07",
+        "d02",
+        "d14"
+      ],
+      "explanation": "Choosing a dose for an individual patient can be treated as a modelling problem. Pharmacology describes the drug's absorption, distribution, metabolism and excretion using compartment models whose parameters, clearance and volume of distribution, determine concentration over time, and it links concentration to effect. Physiology explains why those parameters vary: kidney and liver function, body size, age, pregnancy and critical illness alter clearance. Genetics adds inherited differences in drug-metabolizing enzymes and transporters, the basis of pharmacogenomic dosing guidance for certain drugs. Toxicology defines the upper bound, the concentrations associated with harm, which is why drugs with a narrow therapeutic range such as some antibiotics, immunosuppressants and anticoagulants are monitored. Biostatistics contributes population pharmacokinetic models, built with nonlinear mixed-effects methods, and Bayesian estimation that combines population priors with a patient's measured drug levels to individualize the next dose. Control theory offers the feedback view of repeated measure-and-adjust cycles. Health informatics delivers the result at the point of care through dosing calculators and decision support connected to laboratory results and the medication order; such software supports, and does not replace, clinical judgement."
+    },
+    {
+      "id": "combo-electronic-health-record",
+      "title": "The electronic health record",
+      "disciplineIds": [
+        "disc-health-informatics",
+        "disc-computer-science",
+        "disc-human-factors-engineering",
+        "disc-systems-engineering",
+        "disc-health-economics",
+        "disc-behavioral-science",
+        "disc-pathology",
+        "disc-pharmacology"
+      ],
+      "domainIds": [
+        "d16",
+        "d17",
+        "d08",
+        "d23",
+        "d29"
+      ],
+      "explanation": "The electronic health record (EHR) is often seen as a database with screens, but it is better understood as a sociotechnical system assembled from many disciplines. Computer science provides the transactional database, application architecture, interfaces, identity management and security controls that keep records available, consistent and auditable. Health informatics provides the content model: problem lists, orders, results and notes structured with terminologies such as SNOMED CT, LOINC, RxNorm and ICD, and exchanged using HL7 v2, C-CDA and FHIR. Clinical sciences supply the knowledge embedded in the system; laboratory reference ranges come from pathology, and drug-interaction and dose checks from pharmacology. Human factors engineering addresses usability, alert design and documentation burden, which strongly affect safety and clinician workload. Systems engineering manages integration with laboratory, imaging, pharmacy and device systems, along with change control and downtime procedures. Health economics explains much of the EHR's shape: in the United States, documentation and coding requirements tied to payment, and federal incentive and certification programmes, drove both adoption and design. Behavioural science shows how defaults and order sets steer clinical decisions."
+    },
+    {
+      "id": "combo-surgical-robotics",
+      "title": "Robot-assisted surgery",
+      "disciplineIds": [
+        "disc-anatomy",
+        "disc-biomedical-engineering",
+        "disc-control-theory",
+        "disc-human-factors-engineering",
+        "disc-computer-science",
+        "disc-systems-engineering",
+        "disc-medical-physics"
+      ],
+      "domainIds": [
+        "d12",
+        "d11",
+        "d09"
+      ],
+      "explanation": "A robot-assisted surgical system places a computer between the surgeon's hands and the instruments. Anatomy defines the task: operating through small incisions near vessels and nerves in confined spaces, where a stable, magnified three-dimensional view is valuable. Biomedical engineering designs the manipulator arms, wristed instruments, endoscopic camera and sterile interfaces. Control theory makes teleoperation workable, mapping the surgeon's hand movements to instrument motion with scaling and tremor filtering while keeping each instrument pivoting about its entry point in the body wall and maintaining stability. Computer science supplies real-time software, vision processing and data recording; in image-guided orthopaedic and neurosurgical robots, medical physics and imaging provide the scans that are registered to the patient for planning and navigation. Human factors engineering shapes the console, hand controls and team communication, since the surgeon sits apart from the patient and bedside staff. Systems engineering ties these together through hazard analysis, fault detection and fail-safe behaviour under device standards. Most systems in clinical use are surgeon-controlled; autonomous performance of surgical tasks remains largely a research topic."
+    },
+    {
+      "id": "combo-clinical-genomic-sequencing",
+      "title": "Clinical genomic sequencing",
+      "disciplineIds": [
+        "disc-molecular-biology",
+        "disc-genetics",
+        "disc-bioinformatics",
+        "disc-biostatistics",
+        "disc-pathology",
+        "disc-health-informatics",
+        "disc-computational-biology"
+      ],
+      "domainIds": [
+        "d02",
+        "d06",
+        "d03",
+        "d19"
+      ],
+      "explanation": "Turning a blood or tumour sample into a genomic report involves a chain of disciplines, each of which can limit the result. Molecular biology provides library preparation and sequencing chemistry that convert DNA into millions of short or long reads. Bioinformatics aligns the reads to a reference genome, calls variants and annotates them using public resources, in a pipeline that the laboratory must validate and version. Biostatistics underlies the error models used in variant calling and the determination of the depth of coverage needed for a given sensitivity. Genetics supplies the interpretive framework: inheritance patterns, population allele frequencies and gene-disease validity, applied through professional guidelines that classify variants from pathogenic to benign and that leave many as variants of uncertain significance. Computational biology contributes predictors of variant effect, used as supporting evidence only. Pathology and laboratory medicine provide specimen handling, tumour content assessment, quality systems and the signed report. Health informatics determines whether the result arrives in the health record as structured, computable data that can trigger decision support, or as a static document that is hard to reuse."
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "id": "d25",
+  "summary": "The systems that carry a medicine from manufacturing through wholesale distribution, prescribing, benefit adjudication, dispensing and medication reconciliation to post-market safety surveillance, together with the pharmacists, manufacturers, wholesalers, pharmacy benefit managers and regulators who operate them.",
+  "relatedDomainIds": [
+    "d01",
+    "d05",
+    "d07",
+    "d16",
+    "d22",
+    "d24",
+    "d02",
+    "d11",
+    "d30",
+    "d17"
+  ],
+  "technologyIds": [
+    "tech-machine-learning",
+    "tech-natural-language-processing",
+    "tech-anomaly-detection",
+    "tech-causal-inference",
+    "tech-bayesian-modeling",
+    "tech-computer-vision",
+    "tech-distributed-systems",
+    "tech-digital-twins",
+    "tech-time-series-forecasting",
+    "tech-operations-research"
+  ],
+  "stakeholderIds": [
+    "stk-pharmacists",
+    "stk-retail-and-specialty-pharmacies",
+    "stk-pharmaceutical-manufacturers",
+    "stk-pharmaceutical-wholesalers-and-distributors",
+    "stk-pharmacy-benefit-managers",
+    "stk-contract-development-and-manufacturing-organizations",
+    "stk-fda",
+    "stk-european-medicines-agency",
+    "stk-physicians",
+    "stk-nurses",
+    "stk-patients-and-caregivers",
+    "stk-hospitals"
+  ],
+  "companyIds": [
+    "co-surescripts",
+    "co-cvs-health",
+    "co-walgreens",
+    "co-express-scripts",
+    "co-optum",
+    "co-amazon-pharmacy",
+    "co-mark-cuban-cost-plus-drug-company",
+    "co-goodrx",
+    "co-mckesson",
+    "co-cardinal-health",
+    "co-cencora",
+    "co-omnicell",
+    "co-bd",
+    "co-swisslog-healthcare",
+    "co-pfizer",
+    "co-novo-nordisk"
+  ],
+  "standardIds": [
+    "std-ncpdp-script",
+    "std-rxnorm",
+    "std-hl7-fhir",
+    "std-hl7-v2",
+    "std-omop-cdm",
+    "std-snomed-ct"
+  ],
+  "datasetIds": [
+    "ds-fda-drug-databases",
+    "ds-openfda",
+    "ds-dailymed",
+    "ds-medicare-public-use-files",
+    "ds-ohdsi",
+    "ds-cms-open-data"
+  ],
+  "regulationIds": [
+    "reg-hipaa-privacy-rule",
+    "reg-cms-administrative-simplification",
+    "reg-fda-cds-guidance",
+    "reg-samd",
+    "reg-gdpr",
+    "reg-hipaa-security-rule"
+  ],
+  "workflowIds": [
+    "wf-electronic-prescription-lifecycle",
+    "wf-healthcare-supply-chain",
+    "wf-insurance-claims-lifecycle",
+    "wf-drug-discovery-lifecycle",
+    "wf-patient-care-journey"
+  ],
+  "keyTakeaways": [
+    "A medicine passes through seven linked stages (manufacturing, distribution, prescribing, benefit adjudication, dispensing, reconciliation and safety surveillance), and most harm and waste arise at the hand-offs between them.",
+    "Electronic prescriptions travel as NCPDP SCRIPT messages, while pharmacy claims are adjudicated by pharmacy benefit managers in real time at the counter, unlike batched medical claims.",
+    "Drug product and drug money follow different paths: product moves manufacturer to wholesaler to pharmacy, while rebates flow from manufacturers back to PBMs and plans, so list and net prices diverge.",
+    "Good manufacturing practice relies on validated processes, complete batch records and independent quality release; serialization gives each package a traceable identity.",
+    "Pre-approval trials cannot detect rare or delayed reactions, so pharmacovigilance combines spontaneous reports with active analysis of claims and EHR data; disproportionality signals are hypotheses, not proof of causation.",
+    "Refill-based adherence measures show that a medicine was obtained, not that it was taken, and improving adherence requires addressing the specific barrier rather than sending generic reminders."
+  ],
+  "keyTerms": [
+    {
+      "term": "Pharmacy benefit manager (PBM)",
+      "definition": "An organization that administers prescription drug benefits for health plans and employers by designing formularies, negotiating manufacturer rebates, contracting pharmacy networks and adjudicating claims."
+    },
+    {
+      "term": "Formulary",
+      "definition": "A plan's list of covered medicines, usually arranged in tiers with different patient cost sharing and utilization controls such as prior authorization or quantity limits."
+    },
+    {
+      "term": "National Drug Code (NDC)",
+      "definition": "A US identifier for a drug product that encodes the labeler, the product and the package size, used on packaging, in dispensing systems and on pharmacy claims."
+    },
+    {
+      "term": "Drug Supply Chain Security Act (DSCSA)",
+      "definition": "A 2013 US law establishing phased requirements for trading partners to exchange transaction data and verify serialized product identifiers so prescription drugs can be traced at package level."
+    },
+    {
+      "term": "Adverse drug event (ADE)",
+      "definition": "An injury resulting from the use of a medicine, including harm from medication errors as well as adverse reactions that occur at normal doses."
+    },
+    {
+      "term": "Real-time claim adjudication",
+      "definition": "Processing of a pharmacy claim within seconds of submission, returning coverage, patient cost share and any reject or safety messages before the medicine is handed over."
+    },
+    {
+      "term": "Risk Evaluation and Mitigation Strategy (REMS)",
+      "definition": "A US FDA-required safety programme for certain medicines with serious risks, which may include prescriber certification, patient monitoring or restricted distribution."
+    },
+    {
+      "term": "Rebate",
+      "definition": "A payment from a manufacturer to a PBM or plan after a drug is dispensed, typically negotiated in exchange for favourable formulary placement, which lowers the net price below the list price."
+    }
+  ],
+  "knowledgeChecks": [
+    {
+      "question": "Which standard carries a new outpatient prescription from a prescriber's system to a US pharmacy?",
+      "options": [
+        "X12 837",
+        "NCPDP SCRIPT",
+        "DICOM",
+        "HL7 v2 ADT"
+      ],
+      "answerIndex": 1,
+      "explanation": "NCPDP SCRIPT defines the NewRx and related messages; X12 837 is a medical claim, DICOM is for imaging and ADT messages carry admission events."
+    },
+    {
+      "question": "Why can spontaneous adverse event reports not be used to calculate the incidence of a reaction?",
+      "options": [
+        "Reports are always inaccurate",
+        "The number of patients exposed to the drug is unknown and reporting is incomplete",
+        "Regulators do not store the reports",
+        "Reports are coded in MedDRA"
+      ],
+      "answerIndex": 1,
+      "explanation": "Incidence needs a denominator of exposed patients; spontaneous systems capture only a variable fraction of events and no exposure counts."
+    },
+    {
+      "question": "A patient's proportion of days covered (PDC) for a statin is 0.9. What does this establish?",
+      "options": [
+        "The patient swallowed 90% of doses",
+        "The patient had medicine available on 90% of days in the period",
+        "The statin is 90% effective",
+        "The prescriber reviewed the therapy"
+      ],
+      "answerIndex": 1,
+      "explanation": "PDC is computed from fills and days' supply, so it shows possession of the medicine, not ingestion."
+    },
+    {
+      "question": "How does pharmacy claim adjudication typically differ from medical claim processing in the US?",
+      "options": [
+        "It is done on paper",
+        "It happens in real time before dispensing",
+        "It does not involve a payer",
+        "It uses DICOM"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pharmacy claims are submitted through a switch to the PBM and answered within seconds, whereas medical claims are generally submitted after service and processed later."
+    }
+  ],
+  "reviewStatus": "ai-drafted-unreviewed",
+  "lastReviewedAt": null
+}

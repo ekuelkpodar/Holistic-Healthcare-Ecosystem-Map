@@ -1,0 +1,126 @@
+{
+  "id": "d05",
+  "summary": "Clinical trials are prospective, ethically overseen experiments that use randomization, controls, blinding and pre-specified endpoints to establish whether interventions are safe and effective; research intelligence is the data and software layer that designs, recruits for, monitors and complements those trials.",
+  "relatedDomainIds": ["d01", "d02", "d04", "d06", "d11", "d16", "d18", "d25", "d30"],
+  "technologyIds": [
+    "tech-causal-inference",
+    "tech-bayesian-modeling",
+    "tech-survival-analysis",
+    "tech-natural-language-processing",
+    "tech-large-language-models",
+    "tech-machine-learning",
+    "tech-privacy-preserving-computation",
+    "tech-federated-learning"
+  ],
+  "stakeholderIds": [
+    "stk-pharmaceutical-manufacturers",
+    "stk-biotechnology-companies",
+    "stk-contract-research-organizations",
+    "stk-clinical-research-sites",
+    "stk-institutional-review-boards",
+    "stk-academic-medical-centers",
+    "stk-physicians",
+    "stk-patients-and-caregivers",
+    "stk-fda",
+    "stk-european-medicines-agency",
+    "stk-nih"
+  ],
+  "companyIds": [
+    "co-iqvia",
+    "co-icon-plc",
+    "co-parexel",
+    "co-syneos-health",
+    "co-fortrea",
+    "co-medidata",
+    "co-veeva-systems",
+    "co-flatiron-health",
+    "co-trinetx",
+    "co-tempus"
+  ],
+  "standardIds": ["std-cdisc", "std-hl7-fhir", "std-omop-cdm", "std-loinc", "std-snomed-ct"],
+  "datasetIds": ["ds-clinicaltrials-gov", "ds-pubmed", "ds-ohdsi", "ds-omop-cdm-docs", "ds-fda-drug-databases", "ds-synthea"],
+  "regulationIds": [
+    "reg-fda-clinical-trial-requirements",
+    "reg-common-rule",
+    "reg-ich-e6-gcp",
+    "reg-hipaa-privacy-rule",
+    "reg-gdpr",
+    "reg-21st-century-cures-act"
+  ],
+  "workflowIds": ["wf-clinical-trial-lifecycle", "wf-drug-discovery-lifecycle"],
+  "keyTakeaways": [
+    "Randomization balances known and unknown prognostic factors between arms in expectation, which is what allows a difference in outcomes to be interpreted causally.",
+    "Trial phases escalate from small safety and dosing studies to large confirmatory studies, followed by post-marketing surveillance.",
+    "Sample size is driven by the significance level, the desired power, outcome variability and the smallest effect worth detecting; halving the target effect roughly quadruples the required size.",
+    "The sponsor bears regulatory responsibility, investigators conduct the trial at sites, contract research organizations perform delegated operations, and institutional review boards protect participants.",
+    "Surrogate endpoints, narrow eligibility criteria and limited follow-up constrain how far trial results generalise to routine care.",
+    "Real-world evidence, external controls and decentralized methods extend but do not replace randomized evidence, because they must address confounding and data-quality problems by design."
+  ],
+  "keyTerms": [
+    {
+      "term": "Randomized controlled trial",
+      "definition": "A prospective study in which participants are assigned by a chance mechanism to an intervention or a control group so that the groups are comparable and outcome differences can be attributed to the intervention."
+    },
+    {
+      "term": "Sponsor",
+      "definition": "The individual, company, institution or agency that initiates a clinical trial, finances it and holds regulatory responsibility for its conduct, even when tasks are delegated."
+    },
+    {
+      "term": "Institutional review board",
+      "definition": "An independent committee, called an ethics committee in many countries, that reviews and approves research protocols and consent materials to protect the rights and welfare of participants."
+    },
+    {
+      "term": "Statistical power",
+      "definition": "The probability that a study will detect a true effect of a specified size as statistically significant, conventionally set at 80 to 90 percent when planning sample size."
+    },
+    {
+      "term": "Primary endpoint",
+      "definition": "The single pre-specified outcome measure on which a trial's sample size calculation and main conclusion are based."
+    },
+    {
+      "term": "Surrogate endpoint",
+      "definition": "A laboratory measure or physical sign used in place of a direct measure of how patients feel, function or survive, valid only to the extent that it reliably predicts clinical benefit."
+    },
+    {
+      "term": "Good Clinical Practice",
+      "definition": "An international ethical and scientific quality standard, set out in ICH E6, for designing, conducting, recording and reporting trials involving human participants."
+    },
+    {
+      "term": "Estimand",
+      "definition": "A precise description of the treatment effect a trial aims to estimate, specifying the population, variable, handling of intercurrent events such as discontinuation, and summary measure."
+    }
+  ],
+  "knowledgeChecks": [
+    {
+      "question": "What is the main purpose of randomization in a clinical trial?",
+      "options": [
+        "To guarantee the treatment will work",
+        "To balance known and unknown prognostic factors between groups so differences can be attributed to the intervention",
+        "To reduce the number of participants needed",
+        "To keep participants unaware of the study's purpose"
+      ],
+      "answerIndex": 1,
+      "explanation": "Chance assignment makes the groups comparable on average, including on unmeasured factors, removing confounding as an explanation for outcome differences."
+    },
+    {
+      "question": "If a sponsor wants to detect an effect half as large with the same power and significance level, the required sample size will be approximately:",
+      "options": ["The same", "Twice as large", "Four times as large", "Half as large"],
+      "answerIndex": 2,
+      "explanation": "For a comparison of means the sample size is inversely proportional to the square of the effect size, so halving the effect multiplies the size by four."
+    },
+    {
+      "question": "Who retains ultimate regulatory responsibility for a trial when operations are delegated to a contract research organization?",
+      "options": ["The contract research organization", "The institutional review board", "The sponsor", "The participants"],
+      "answerIndex": 2,
+      "explanation": "Under Good Clinical Practice a sponsor may transfer duties to a contract research organization but remains responsible for the quality and integrity of the trial."
+    },
+    {
+      "question": "Which phase is primarily intended to confirm efficacy in a large patient population before a marketing application?",
+      "options": ["Phase 1", "Phase 2", "Phase 3", "Phase 4"],
+      "answerIndex": 2,
+      "explanation": "Phase 3 trials are the large confirmatory studies; Phase 1 focuses on safety and dose, Phase 2 on preliminary efficacy, and Phase 4 on post-approval experience."
+    }
+  ],
+  "reviewStatus": "ai-drafted-unreviewed",
+  "lastReviewedAt": null
+}

@@ -1,0 +1,152 @@
+{
+  "id": "d16",
+  "summary": "Electronic health records (EHRs) are the transactional systems in which clinical care is documented, ordered, scheduled and audited. This domain explains how registration, documentation, order entry, results, allergies, problem lists and audit logs fit together, how records are stored and exchanged, and why implementation, migration, downtime and usability are patient-safety issues as much as IT issues.",
+  "relatedDomainIds": ["d17", "d18", "d07", "d08", "d23", "d25", "d29", "d30", "d21", "d10"],
+  "technologyIds": [
+    "tech-distributed-systems",
+    "tech-natural-language-processing",
+    "tech-large-language-models",
+    "tech-machine-learning",
+    "tech-information-retrieval",
+    "tech-generative-ai"
+  ],
+  "stakeholderIds": [
+    "stk-hospitals",
+    "stk-primary-care-clinics",
+    "stk-ehr-vendors",
+    "stk-physicians",
+    "stk-nurses",
+    "stk-pharmacists",
+    "stk-patients-and-caregivers",
+    "stk-astp-onc",
+    "stk-cms"
+  ],
+  "companyIds": [
+    "co-epic-systems",
+    "co-oracle-health",
+    "co-meditech",
+    "co-athenahealth",
+    "co-eclinicalworks",
+    "co-nextgen-healthcare",
+    "co-veradigm",
+    "co-netsmart"
+  ],
+  "standardIds": [
+    "std-hl7-fhir",
+    "std-hl7-v2",
+    "std-c-cda",
+    "std-smart-on-fhir",
+    "std-uscdi",
+    "std-snomed-ct",
+    "std-loinc",
+    "std-rxnorm",
+    "std-icd-10-cm",
+    "std-ncpdp-script"
+  ],
+  "datasetIds": ["ds-synthea", "ds-mimic-iv", "ds-hl7-fhir-docs"],
+  "regulationIds": [
+    "reg-hitech-act",
+    "reg-21st-century-cures-act",
+    "reg-information-blocking",
+    "reg-onc-hti-1",
+    "reg-hipaa-privacy-rule",
+    "reg-hipaa-security-rule",
+    "reg-fda-cds-guidance"
+  ],
+  "workflowIds": [
+    "wf-patient-care-journey",
+    "wf-laboratory-testing-lifecycle",
+    "wf-electronic-prescription-lifecycle",
+    "wf-healthcare-data-exchange"
+  ],
+  "keyTakeaways": [
+    "An EHR is a transactional system of record: registration, orders, documentation, results and billing triggers all hang off a patient identity and an encounter, and every access is written to an audit log.",
+    "Order entry is a closed loop, not a form: an order is signed, checked, routed to pharmacy, laboratory or imaging, performed, resulted and acknowledged, and failures usually occur at the hand-offs between those steps.",
+    "Computerized order entry has been shown to reduce some serious medication errors, but the same systems can introduce new error types, so EHR safety has to be measured and managed rather than assumed.",
+    "EHR outcomes depend on sociotechnical fit: configuration, workflow, training, interfaces and governance matter at least as much as the software product.",
+    "Downtime is a clinical event. Organizations need rehearsed read-only access, paper procedures and a controlled back-entry process for both planned and unplanned outages.",
+    "In the United States, certification criteria and information-blocking rules shape what EHRs must expose through standardized APIs, but they do not make every EHR feature or standard version a universal legal mandate."
+  ],
+  "keyTerms": [
+    {
+      "term": "Electronic health record (EHR)",
+      "definition": "A longitudinal digital record of a patient's health information that is designed to be shared across care settings and that also provides the ordering, documentation and messaging functions clinicians use to deliver care."
+    },
+    {
+      "term": "Encounter",
+      "definition": "A single interaction between a patient and a healthcare provider, such as an office visit or hospital admission, that serves as the organizing unit to which orders, notes, charges and results are attached in an EHR."
+    },
+    {
+      "term": "Clinical data repository (CDR)",
+      "definition": "A patient-centric database that consolidates clinical data such as results, medications and documents from multiple source systems in near real time to support care delivery rather than retrospective analytics."
+    },
+    {
+      "term": "Audit log",
+      "definition": "A tamper-resistant record of who viewed, created, changed or transmitted which parts of a health record and when, used for privacy monitoring, security investigations and legal accountability."
+    },
+    {
+      "term": "Medication reconciliation",
+      "definition": "The process of comparing the medications a patient is actually taking with those newly ordered at a transition of care, in order to resolve omissions, duplications and dosing discrepancies."
+    },
+    {
+      "term": "Downtime procedure",
+      "definition": "A documented and rehearsed plan for continuing safe clinical care when the EHR is unavailable, typically including read-only record copies, paper order forms and rules for entering data after recovery."
+    },
+    {
+      "term": "Alert fatigue",
+      "definition": "The tendency of clinicians to override or ignore decision-support warnings after being exposed to large numbers of low-value interruptions, which reduces the protective effect of important alerts."
+    },
+    {
+      "term": "Data migration",
+      "definition": "The extraction, mapping, validation and loading of patient records from a legacy system into a replacement EHR, including decisions about which data are converted as discrete fields and which are archived."
+    }
+  ],
+  "knowledgeChecks": [
+    {
+      "question": "Which statement best describes the evidence on computerized physician order entry (CPOE) and medication safety?",
+      "options": [
+        "CPOE eliminates medication errors once it is installed.",
+        "CPOE has been shown to reduce some serious medication errors but can also facilitate new kinds of error.",
+        "CPOE has no measurable effect on medication errors.",
+        "CPOE only affects billing accuracy, not clinical safety."
+      ],
+      "answerIndex": 1,
+      "explanation": "A before-after study by Bates and colleagues found a large reduction in non-intercepted serious medication errors after CPOE, while Koppel and colleagues later documented many error risks that a CPOE system itself facilitated. Both findings are part of the evidence base."
+    },
+    {
+      "question": "Why is an encounter such an important concept in EHR data models?",
+      "options": [
+        "It is the only place where a patient's name is stored.",
+        "It replaces the need for a patient identifier.",
+        "Orders, notes, results and charges are attached to it, which gives clinical and financial data a shared context.",
+        "It is required only for research studies."
+      ],
+      "answerIndex": 2,
+      "explanation": "Most EHR activity is organized by encounter: the visit or admission provides the time frame, location, responsible clinicians and billing context for the data recorded during it."
+    },
+    {
+      "question": "During an unplanned EHR outage, which measure most directly supports safe medication administration?",
+      "options": [
+        "Waiting for the system to return before giving any medication.",
+        "A recent read-only or printed copy of each patient's medication administration record plus a paper documentation process.",
+        "Asking patients to recall their inpatient orders.",
+        "Disabling audit logging to speed recovery."
+      ],
+      "answerIndex": 1,
+      "explanation": "Downtime plans rely on business-continuity copies of key data, such as the medication administration record, and on paper workflows whose contents are back-entered under controlled rules once the system recovers."
+    },
+    {
+      "question": "In the United States, what does the ONC Health IT Certification Program do?",
+      "options": [
+        "It licenses physicians to use EHRs.",
+        "It certifies that health IT products meet specified functional, security and interoperability criteria.",
+        "It sets the price hospitals pay for EHR software.",
+        "It approves EHRs as medical devices."
+      ],
+      "answerIndex": 1,
+      "explanation": "The certification program is a voluntary program for health IT developers whose criteria are referenced by federal payment programs; it is separate from professional licensure and from FDA device regulation."
+    }
+  ],
+  "reviewStatus": "ai-drafted-unreviewed",
+  "lastReviewedAt": null
+}

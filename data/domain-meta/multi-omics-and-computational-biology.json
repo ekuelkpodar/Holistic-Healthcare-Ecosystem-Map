@@ -1,0 +1,147 @@
+{
+  "id": "d03",
+  "summary": "The biological information layers — genome, epigenome, transcriptome, proteome, metabolome — the experimental platforms that measure them, and the computational methods used to normalise, integrate and interpret them, including dimensionality reduction, batch-effect correction and biological foundation models.",
+  "relatedDomainIds": ["d01", "d02", "d04", "d06", "d18"],
+  "technologyIds": [
+    "tech-bioinformatics",
+    "tech-machine-learning",
+    "tech-deep-learning",
+    "tech-biomedical-foundation-models",
+    "tech-graph-neural-networks",
+    "tech-bayesian-modeling",
+    "tech-multimodal-ai",
+    "tech-systems-biology",
+    "tech-causal-inference",
+    "tech-uncertainty-quantification"
+  ],
+  "stakeholderIds": [
+    "stk-academic-research-institutions",
+    "stk-diagnostic-laboratories",
+    "stk-biotechnology-companies",
+    "stk-pharmaceutical-manufacturers",
+    "stk-nih",
+    "stk-academic-medical-centers",
+    "stk-healthcare-cloud-providers"
+  ],
+  "companyIds": [
+    "co-10x-genomics",
+    "co-illumina",
+    "co-thermo-fisher-scientific",
+    "co-danaher",
+    "co-oxford-nanopore-technologies",
+    "co-pacbio",
+    "co-tempus",
+    "co-benchling",
+    "co-dnanexus",
+    "co-nvidia",
+    "co-databricks",
+    "co-roche",
+    "co-ginkgo-bioworks"
+  ],
+  "standardIds": ["std-omop-cdm", "std-rdf", "std-owl", "std-sparql", "std-hl7-fhir", "std-loinc"],
+  "datasetIds": [
+    "ds-geo",
+    "ds-human-protein-atlas",
+    "ds-human-cell-atlas",
+    "ds-uniprot",
+    "ds-reactome",
+    "ds-string",
+    "ds-gene-ontology",
+    "ds-ensembl",
+    "ds-gdc-tcga",
+    "ds-pdb",
+    "ds-alphafold-db"
+  ],
+  "regulationIds": ["reg-common-rule", "reg-hipaa-privacy-rule", "reg-gdpr", "reg-samd", "reg-ehds"],
+  "workflowIds": ["wf-laboratory-testing-lifecycle", "wf-drug-discovery-lifecycle"],
+  "keyTakeaways": [
+    "Each omics layer answers a different question — what could happen, what is being transcribed, what protein is present, what chemistry is occurring — and correlation between layers is weaker than intuition suggests.",
+    "Batch effects are not a nuisance to be ignored but a first-order confounder that can entirely explain apparent biological findings when experimental design and measurement are entangled [[ref-d01-d03-leek-2010-batch-effects]].",
+    "Measurement is sparse and noisy at single-cell resolution, so most analytical steps — normalisation, imputation, dimensionality reduction, clustering — are modelling choices that change the conclusions [[ref-d01-d03-luecken-2019-scrna-best-practices]].",
+    "Mass spectrometry underpins proteomics and metabolomics, and its identification step is probabilistic inference, not direct reading of molecular identity [[ref-d01-d03-aebersold-2016-proteomics]].",
+    "Single-cell and spatial methods changed the unit of biological observation from tissue averages to individual cells in their tissue context [[ref-d01-d03-macosko-2015-dropseq]] [[ref-d01-d03-stahl-2016-spatial]].",
+    "Multi-omic integration is powerful for hypothesis generation and weak for causal claims; perturbation experiments remain the arbiter."
+  ],
+  "keyTerms": [
+    {
+      "term": "Batch effect",
+      "definition": "Systematic technical variation introduced by processing samples at different times, on different instruments or by different operators, which can mimic or mask biological differences."
+    },
+    {
+      "term": "Dimensionality reduction",
+      "definition": "Projection of high-dimensional measurements into few dimensions to permit visualisation and clustering, at the cost of distorting distances and sometimes creating apparent structure."
+    },
+    {
+      "term": "Dropout",
+      "definition": "The failure to detect a transcript that is actually present in a cell, caused by the small amount of starting material in single-cell assays and distinct from true absence of expression."
+    },
+    {
+      "term": "Tandem mass spectrometry",
+      "definition": "A technique that isolates ions of a selected mass and fragments them, using the fragment pattern to infer the sequence or structure of the original molecule."
+    },
+    {
+      "term": "Pseudotime",
+      "definition": "An inferred ordering of cells along a continuous process such as differentiation, reconstructed from expression similarity rather than measured over real time."
+    },
+    {
+      "term": "Multiple testing correction",
+      "definition": "Statistical adjustment for the enormous number of simultaneous hypotheses in omics experiments, without which apparent discoveries are dominated by chance."
+    },
+    {
+      "term": "Foundation model",
+      "definition": "A large model pretrained on broad unlabelled data — here biological sequences or single-cell profiles — intended to be adapted to many downstream tasks with limited labelled data."
+    },
+    {
+      "term": "Spatial transcriptomics",
+      "definition": "Measurement of gene expression while retaining the physical position of each measurement within a tissue section, linking molecular state to tissue architecture."
+    }
+  ],
+  "knowledgeChecks": [
+    {
+      "question": "An experiment finds hundreds of differentially expressed genes between disease and control samples. The disease samples were all processed in March and the controls in September. What is the most important concern?",
+      "options": [
+        "Insufficient sequencing depth",
+        "Batch effects are confounded with the biological comparison, so the result may be technical",
+        "Too few genes were measured",
+        "The wrong normalisation method was used"
+      ],
+      "answerIndex": 1,
+      "explanation": "When processing time aligns perfectly with the comparison of interest, technical and biological variation cannot be separated by any downstream correction. Randomising samples across batches at the design stage is the only reliable remedy [[ref-d01-d03-leek-2010-batch-effects]]."
+    },
+    {
+      "question": "Why does transcript abundance predict protein abundance only moderately well?",
+      "options": [
+        "RNA sequencing is fundamentally inaccurate",
+        "Translation rate, protein degradation, modification and transport all intervene between transcript and protein",
+        "Proteins are not encoded by transcripts in human cells",
+        "Mass spectrometry cannot quantify proteins"
+      ],
+      "answerIndex": 1,
+      "explanation": "The layers are separated by regulated processes with their own kinetics. Measuring one layer constrains but does not determine another, which is the central rationale for multi-omic measurement [[ref-d01-d03-aebersold-2016-proteomics]]."
+    },
+    {
+      "question": "What does a two-dimensional UMAP or t-SNE plot of single-cell data reliably show?",
+      "options": [
+        "Exact quantitative distances between cell populations",
+        "Causal relationships between cell states",
+        "Local neighbourhood structure, with global distances and cluster separation substantially distorted",
+        "The developmental time order of cells"
+      ],
+      "answerIndex": 2,
+      "explanation": "These methods preserve local neighbourhoods while distorting global geometry, so apparent gaps and inter-cluster distances should not be interpreted quantitatively [[ref-d01-d03-luecken-2019-scrna-best-practices]]."
+    },
+    {
+      "question": "A multi-omic integration identifies a pathway correlated with disease severity across transcriptomic, proteomic and metabolomic layers. What does this establish?",
+      "options": [
+        "That the pathway causes the disease",
+        "That targeting the pathway will be therapeutic",
+        "A consistent association worth testing by perturbation, not a causal relationship",
+        "That the disease is monogenic"
+      ],
+      "answerIndex": 2,
+      "explanation": "Consistency across layers raises confidence that an association is real rather than artefactual, but shared downstream consequences of disease produce exactly this pattern. Causality requires perturbation or genetic instruments."
+    }
+  ],
+  "reviewStatus": "ai-drafted-unreviewed",
+  "lastReviewedAt": null
+}

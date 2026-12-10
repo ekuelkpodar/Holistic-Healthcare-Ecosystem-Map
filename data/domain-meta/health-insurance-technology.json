@@ -1,0 +1,129 @@
+{
+  "id": "d24",
+  "summary": "Health insurance technology covers how health coverage is financed, designed and administered, and the systems payers use to enroll members, verify eligibility, authorize services, pay claims, price risk and detect fraud. This domain explains public and private coverage, cost-sharing mechanics, managed care and provider networks, with a primary focus on the United States and with jurisdiction-specific rules labeled as such.",
+  "relatedDomainIds": ["d23", "d30", "d17", "d25", "d26", "d16", "d18", "d07", "d28", "d29"],
+  "technologyIds": [
+    "tech-machine-learning",
+    "tech-anomaly-detection",
+    "tech-graph-neural-networks",
+    "tech-network-science",
+    "tech-bayesian-modeling",
+    "tech-survival-analysis",
+    "tech-time-series-forecasting",
+    "tech-causal-inference",
+    "tech-natural-language-processing",
+    "tech-large-language-models",
+    "tech-privacy-preserving-computation",
+    "tech-uncertainty-quantification"
+  ],
+  "stakeholderIds": [
+    "stk-commercial-insurers",
+    "stk-government-insurance-programs",
+    "stk-managed-care-organizations",
+    "stk-employers",
+    "stk-third-party-administrators",
+    "stk-pharmacy-benefit-managers",
+    "stk-claims-clearinghouses",
+    "stk-cms",
+    "stk-hhs",
+    "stk-patients-and-caregivers",
+    "stk-physicians",
+    "stk-hospitals",
+    "stk-national-and-regional-healthcare-authorities"
+  ],
+  "companyIds": [
+    "co-unitedhealth-group",
+    "co-elevance-health",
+    "co-cvs-health",
+    "co-the-cigna-group",
+    "co-humana",
+    "co-centene",
+    "co-kaiser-permanente",
+    "co-oscar-health",
+    "co-molina-healthcare",
+    "co-cohere-health",
+    "co-cotiviti",
+    "co-inovalon",
+    "co-availity"
+  ],
+  "standardIds": [
+    "std-x12-270-271",
+    "std-x12-278",
+    "std-x12-837",
+    "std-x12-835",
+    "std-x12-276-277",
+    "std-hl7-fhir",
+    "std-smart-on-fhir",
+    "std-icd-10-cm",
+    "std-cpt",
+    "std-hcpcs",
+    "std-ncpdp-script"
+  ],
+  "datasetIds": ["ds-cms-open-data", "ds-medicare-public-use-files", "ds-ahrq-data", "ds-nppes", "ds-oecd-health", "ds-who-gho", "ds-world-bank-health"],
+  "regulationIds": [
+    "reg-cms-administrative-simplification",
+    "reg-cms-interoperability-rules",
+    "reg-hipaa-privacy-rule",
+    "reg-hipaa-security-rule",
+    "reg-21st-century-cures-act",
+    "reg-gdpr",
+    "reg-nist-ai-rmf"
+  ],
+  "workflowIds": ["wf-insurance-claims-lifecycle", "wf-patient-care-journey", "wf-electronic-prescription-lifecycle", "wf-healthcare-data-exchange"],
+  "keyTakeaways": [
+    "Insurance pools risk: many people pay predictable premiums so that the few who incur large costs in a given year are protected; adverse selection and moral hazard are the two classic problems every design must manage.",
+    "A member's cost for care is governed by four levers: the premium paid regardless of use, the deductible paid before coverage begins, copayments and coinsurance paid per service, and an out-of-pocket maximum that caps annual exposure.",
+    "US coverage is a patchwork: employer-sponsored insurance (often self-funded and administered by an insurer or third-party administrator), Medicare for people 65 and over and some with disabilities, Medicaid for low-income groups run jointly by states and the federal government, and individual-market plans.",
+    "Managed care controls cost and quality through networks, negotiated rates, utilization management such as prior authorization, and payment models that shift financial risk to providers.",
+    "Risk adjustment pays plans more for sicker enrollees to blunt incentives to avoid them, but it depends on coded diagnoses and so creates incentives around coding intensity that must be audited.",
+    "Algorithms used in coverage and payment decisions, from prior authorization to fraud scoring, need governance for accuracy, transparency and bias; a cost-trained risk algorithm has been shown to under-identify need in Black patients."
+  ],
+  "keyTerms": [
+    { "term": "Premium", "definition": "The fixed amount paid, usually monthly, to keep health coverage in force regardless of whether any care is used; for employer plans it is typically split between employer and employee." },
+    { "term": "Deductible", "definition": "The amount a member must pay for covered services in a plan year before the plan begins to share costs, apart from services the plan covers before the deductible such as certain preventive care." },
+    { "term": "Copayment", "definition": "A fixed amount a member pays for a specific covered service or prescription, such as a set fee per office visit, as defined in the plan's benefit design." },
+    { "term": "Coinsurance", "definition": "The percentage of the allowed amount for a covered service that the member pays after meeting the deductible, with the plan paying the remaining percentage." },
+    { "term": "Out-of-pocket maximum", "definition": "The most a member pays in deductibles, copayments and coinsurance for covered in-network services in a plan year, after which the plan pays the full allowed amount." },
+    { "term": "Self-funded plan", "definition": "An employer health plan in which the employer bears the financial risk for claims, usually hiring an insurer or third-party administrator to process claims and rent a provider network." },
+    { "term": "Capitation", "definition": "A payment method in which a plan or provider receives a fixed amount per enrolled person per period to cover a defined set of services, regardless of how many services are used." },
+    { "term": "Medical loss ratio (MLR)", "definition": "The share of premium revenue an insurer spends on medical claims and quality improvement rather than administration and profit; US law sets minimum ratios for many plans." }
+  ],
+  "knowledgeChecks": [
+    {
+      "question": "A plan has a $500 deductible (none met) and 20% coinsurance. The member receives one in-network service with an allowed amount of $1,500. What does the member owe?",
+      "options": ["$300", "$500", "$700", "$1,500"],
+      "answerIndex": 2,
+      "explanation": "The member pays the first $500 (deductible), then 20% of the remaining $1,000 ($200), for a total of $700; the plan pays $800. Cost sharing is calculated on the allowed amount, not the billed charge."
+    },
+    {
+      "question": "Which statement correctly distinguishes Medicare from Medicaid in the United States?",
+      "options": [
+        "Medicare is run by states; Medicaid is purely federal",
+        "Medicare is a federal program mainly for people aged 65 and over and certain people with disabilities; Medicaid is a joint federal-state program for eligible low-income people",
+        "Medicare covers only prescription drugs; Medicaid covers only hospital care",
+        "Both are employer-sponsored insurance programs"
+      ],
+      "answerIndex": 1,
+      "explanation": "Medicare is federally administered and primarily age- and disability-based. Medicaid is financed jointly and administered by states within federal rules, so eligibility and benefits vary by state."
+    },
+    {
+      "question": "Why do risk-adjusted payment systems create a need for auditing of diagnosis coding?",
+      "options": [
+        "Because diagnoses are irrelevant to payment",
+        "Because plans are paid more for enrollees with more documented conditions, which rewards more intensive coding whether or not health status differs",
+        "Because auditing lowers premiums directly",
+        "Because risk adjustment uses only age and sex"
+      ],
+      "answerIndex": 1,
+      "explanation": "Models such as CMS-HCC raise payment for enrollees with qualifying coded diagnoses, so payers have a financial incentive to capture more codes; audits check that submitted diagnoses are supported by medical records."
+    },
+    {
+      "question": "In a self-funded employer plan administered by an insurance company, who bears the financial risk for members' claims?",
+      "options": ["The insurance company", "The employer", "The provider network", "The state Medicaid agency"],
+      "answerIndex": 1,
+      "explanation": "In self-funded arrangements the employer pays claims from its own funds (often with stop-loss insurance for very large claims); the insurer or third-party administrator supplies administration and network access for a fee."
+    }
+  ],
+  "reviewStatus": "ai-drafted-unreviewed",
+  "lastReviewedAt": null
+}

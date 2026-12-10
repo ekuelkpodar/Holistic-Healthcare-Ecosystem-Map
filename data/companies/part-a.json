@@ -1,0 +1,3350 @@
+[
+  {
+    "id": "co-epic-systems",
+    "name": "Epic Systems",
+    "website": "https://www.epic.com/",
+    "description": "Epic Systems develops an integrated electronic health record (EHR) suite used mainly by large health systems, academic medical centers and affiliated physician groups. A single patient database underlies its inpatient and ambulatory clinical modules, registration and scheduling, hospital and professional billing, specialty modules, a patient portal and population-health tooling. Epic also operates record-exchange services that let its customers query one another and outside networks, a de-identified research dataset contributed by participating customers, and an app marketplace and developer programme built around HL7 FHIR and SMART on FHIR interfaces. The company is employee- and founder-owned and develops its software in-house rather than through acquisition.",
+    "headquarters": "Verona, United States",
+    "segments": [
+      "EHR",
+      "Healthcare interoperability",
+      "Revenue cycle management",
+      "Healthcare analytics"
+    ],
+    "products": [
+      "EpicCare (inpatient and ambulatory EHR)",
+      "MyChart patient portal",
+      "Care Everywhere record exchange",
+      "Epic Cosmos de-identified research dataset",
+      "Epic Nexus (TEFCA Qualified Health Information Network)",
+      "Resolute billing modules",
+      "Epic Showroom app and vendor marketplace"
+    ],
+    "targetCustomers": [
+      "Large health systems and academic medical centers",
+      "Children's hospitals",
+      "Multi-specialty physician groups",
+      "Community hospitals served through a host health system"
+    ],
+    "domainIds": [
+      "d16",
+      "d17",
+      "d08",
+      "d07",
+      "d23"
+    ],
+    "technologies": [
+      "HL7 FHIR and SMART on FHIR APIs",
+      "HL7 v2 interfaces",
+      "C-CDA document exchange",
+      "InterSystems-derived MUMPS/Caché-family database technology",
+      "Generative AI features built with Microsoft Azure OpenAI Service (publicly announced)"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-oracle-health",
+      "co-meditech",
+      "co-athenahealth",
+      "co-intersystems",
+      "co-microsoft",
+      "co-abridge"
+    ],
+    "sourceUrls": [
+      "https://www.epic.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Product names reflect the vendor's public naming as of 2025; module branding changes frequently."
+  },
+  {
+    "id": "co-oracle-health",
+    "name": "Oracle Health",
+    "website": "https://www.oracle.com/health/",
+    "description": "Oracle Health is the healthcare business of Oracle Corporation, formed after Oracle acquired the EHR vendor Cerner in 2022. It supplies electronic health record, revenue cycle, population-health and health-data software to hospitals, health systems, ambulatory practices and government health agencies, including large US federal deployments for the Department of Veterans Affairs and Department of Defense. The business is migrating the former Cerner Millennium platform onto Oracle Cloud Infrastructure and has announced a redesigned, AI-assisted EHR and clinical documentation agent. Oracle also sells general-purpose database, cloud and enterprise resource planning software that many healthcare organizations use for finance, supply chain and human resources.",
+    "headquarters": "Austin, United States",
+    "segments": [
+      "EHR",
+      "Healthcare cloud infrastructure",
+      "Revenue cycle management",
+      "Healthcare analytics"
+    ],
+    "products": [
+      "Oracle Health EHR (formerly Cerner Millennium)",
+      "Oracle Health Clinical AI Agent",
+      "Oracle Health Data Intelligence (population health and analytics)",
+      "Revenue cycle and patient accounting software",
+      "Oracle Cloud Infrastructure",
+      "Oracle Fusion Cloud ERP, supply chain and HCM applications"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Government and military health agencies",
+      "Ambulatory and community providers",
+      "Life sciences organizations using real-world data services"
+    ],
+    "domainIds": [
+      "d16",
+      "d17",
+      "d20",
+      "d08",
+      "d23"
+    ],
+    "technologies": [
+      "Oracle Cloud Infrastructure",
+      "Oracle Database",
+      "HL7 FHIR APIs",
+      "Voice- and LLM-based clinical documentation"
+    ],
+    "ownership": "subsidiary",
+    "parentOrTicker": "Oracle Corporation (NYSE: ORCL)",
+    "relatedCompanyIds": [
+      "co-epic-systems",
+      "co-meditech",
+      "co-commonwell-health-alliance",
+      "co-amazon-web-services",
+      "co-microsoft",
+      "co-google-cloud"
+    ],
+    "sourceUrls": [
+      "https://www.oracle.com/health/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Oracle completed its acquisition of Cerner in 2022 and rebranded the unit Oracle Health. Headquarters shown is Oracle's corporate headquarters as of 2025 (Oracle has publicly discussed a future move to Nashville); legacy Cerner operations are centered in the Kansas City area. Product names are in transition."
+  },
+  {
+    "id": "co-meditech",
+    "name": "MEDITECH",
+    "website": "https://ehr.meditech.com/",
+    "description": "MEDITECH (Medical Information Technology, Inc.) is one of the longest-established EHR vendors, founded in 1969. Its current web-based platform, Expanse, covers acute, ambulatory, emergency, oncology, long-term and home care, laboratory and pharmacy functions, patient access and revenue cycle on a single record. Its customer base is concentrated in community, rural and critical access hospitals and regional health systems in the United States and Canada, with further installations in the United Kingdom, Ireland, Africa and Asia-Pacific. MEDITECH offers subscription-hosted deployments for smaller hospitals and participates in national exchange frameworks through its own interoperability network.",
+    "headquarters": "Massachusetts, United States",
+    "segments": [
+      "EHR",
+      "Healthcare interoperability",
+      "Revenue cycle management"
+    ],
+    "products": [
+      "MEDITECH Expanse EHR",
+      "MEDITECH as a Service (MaaS) subscription deployment",
+      "Traverse Exchange interoperability network",
+      "Expanse Patient Connect and patient portal tools",
+      "Revenue cycle modules"
+    ],
+    "targetCustomers": [
+      "Community and critical access hospitals",
+      "Regional health systems",
+      "Canadian provincial and regional health authorities",
+      "Behavioral health and long-term care facilities"
+    ],
+    "domainIds": [
+      "d16",
+      "d17",
+      "d08",
+      "d23"
+    ],
+    "technologies": [
+      "HL7 FHIR APIs",
+      "HL7 v2 and C-CDA exchange",
+      "Google Cloud-based search and summarization features (publicly announced collaboration)"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-epic-systems",
+      "co-oracle-health",
+      "co-google-cloud",
+      "co-commonwell-health-alliance"
+    ],
+    "sourceUrls": [
+      "https://ehr.meditech.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Headquarters given at state level; the company relocated its main campus within Massachusetts in recent years, so the exact city should be confirmed against the official site."
+  },
+  {
+    "id": "co-athenahealth",
+    "name": "athenahealth",
+    "website": "https://www.athenahealth.com/",
+    "description": "athenahealth provides cloud-based EHR, practice management, medical billing and patient engagement software and services, principally to ambulatory practices, physician groups, federally qualified health centers and smaller hospitals in the United States. Its model combines a multi-tenant software platform with back-office services, such as claim submission, denial follow-up and document handling, performed on behalf of customers, and a shared rules engine that encodes payer billing requirements across its network. The company also runs a marketplace of third-party applications that integrate through its APIs. athenahealth was publicly traded until 2019 and has since been owned by private equity investors.",
+    "headquarters": "Boston, United States",
+    "segments": [
+      "EHR",
+      "Revenue cycle management",
+      "Healthcare interoperability"
+    ],
+    "products": [
+      "athenaOne (integrated EHR, practice management and patient engagement suite)",
+      "athenaClinicals EHR",
+      "athenaCollector revenue cycle service",
+      "athenaCommunicator patient engagement",
+      "athenahealth Marketplace of partner applications"
+    ],
+    "targetCustomers": [
+      "Independent physician practices",
+      "Multi-specialty medical groups",
+      "Federally qualified health centers",
+      "Urgent care and specialty clinics",
+      "Small hospitals"
+    ],
+    "domainIds": [
+      "d16",
+      "d23",
+      "d17",
+      "d08"
+    ],
+    "technologies": [
+      "Multi-tenant cloud SaaS",
+      "HL7 FHIR and proprietary REST APIs",
+      "X12 EDI claim transactions"
+    ],
+    "ownership": "private",
+    "parentOrTicker": "Owned by Bain Capital and Hellman & Friedman (as of 2022 acquisition)",
+    "relatedCompanyIds": [
+      "co-eclinicalworks",
+      "co-nextgen-healthcare",
+      "co-veradigm",
+      "co-greenway-health",
+      "co-epic-systems",
+      "co-commonwell-health-alliance"
+    ],
+    "sourceUrls": [
+      "https://www.athenahealth.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Ownership reflects the acquisition announced in late 2021 and completed in 2022; confirm current investors and headquarters (Boston area) against the official site."
+  },
+  {
+    "id": "co-eclinicalworks",
+    "name": "eClinicalWorks",
+    "website": "https://www.eclinicalworks.com/",
+    "description": "eClinicalWorks is a privately held vendor of cloud-based EHR and practice management software for ambulatory care. Its products are used by independent practices, multi-specialty groups, community health centers, urgent care operators and some health systems' outpatient networks, mostly in the United States. The suite covers clinical documentation, e-prescribing, scheduling, billing and revenue cycle services, population-health and quality reporting, telehealth visits and patient-facing apps. In recent years the company has added AI features for documentation, fax and document triage and contact-center automation, and has moved its hosted customers onto public cloud infrastructure.",
+    "headquarters": "Westborough, United States",
+    "segments": [
+      "EHR",
+      "Revenue cycle management",
+      "Telemedicine"
+    ],
+    "products": [
+      "eClinicalWorks EHR and practice management",
+      "healow patient engagement and telehealth apps",
+      "Revenue cycle management services",
+      "Population health and quality reporting tools",
+      "AI-assisted documentation and document-handling features"
+    ],
+    "targetCustomers": [
+      "Independent and group ambulatory practices",
+      "Community health centers",
+      "Urgent care operators",
+      "Specialty practices"
+    ],
+    "domainIds": [
+      "d16",
+      "d08",
+      "d23",
+      "d10"
+    ],
+    "technologies": [
+      "Cloud-hosted SaaS on Microsoft Azure (publicly announced)",
+      "HL7 FHIR APIs",
+      "NCPDP SCRIPT e-prescribing"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-athenahealth",
+      "co-nextgen-healthcare",
+      "co-veradigm",
+      "co-greenway-health",
+      "co-modmed"
+    ],
+    "sourceUrls": [
+      "https://www.eclinicalworks.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "co-nextgen-healthcare",
+    "name": "NextGen Healthcare",
+    "website": "https://www.nextgen.com/",
+    "description": "NextGen Healthcare supplies EHR, practice management, revenue cycle and interoperability software for ambulatory care organizations in the United States. Its enterprise platform targets larger multi-specialty and specialty groups, community health centers and behavioral health providers, while a separate cloud product serves small practices. The company also offers managed billing services, patient engagement tools, population-health analytics, ambient documentation assistance and health information exchange technology. It is associated with the Mirth interface engine, which is widely used for HL7 message routing. NextGen was a NASDAQ-listed company until it was taken private by the investment firm Thoma Bravo in 2023.",
+    "headquarters": null,
+    "segments": [
+      "EHR",
+      "Revenue cycle management",
+      "Healthcare interoperability"
+    ],
+    "products": [
+      "NextGen Enterprise EHR and practice management",
+      "NextGen Office (cloud EHR for small practices)",
+      "Mirth Connect interface engine and related interoperability products",
+      "Revenue cycle management services",
+      "Patient engagement and population health tools",
+      "Ambient documentation assistant"
+    ],
+    "targetCustomers": [
+      "Multi-specialty and specialty physician groups",
+      "Federally qualified health centers",
+      "Behavioral health and integrated care organizations",
+      "Small independent practices",
+      "Health information exchanges"
+    ],
+    "domainIds": [
+      "d16",
+      "d23",
+      "d17",
+      "d08"
+    ],
+    "technologies": [
+      "HL7 v2 integration (Mirth Connect)",
+      "HL7 FHIR APIs",
+      "X12 EDI"
+    ],
+    "ownership": "private",
+    "parentOrTicker": "Thoma Bravo (acquired 2023)",
+    "relatedCompanyIds": [
+      "co-athenahealth",
+      "co-eclinicalworks",
+      "co-veradigm",
+      "co-greenway-health",
+      "co-rhapsody"
+    ],
+    "sourceUrls": [
+      "https://www.nextgen.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Taken private by Thoma Bravo in 2023; ownership stated as of that transaction. The company has described itself as remote-first, so no headquarters city is given. Licensing of Mirth Connect changed in 2025 (newer versions moved to a commercial licence); confirm current terms."
+  },
+  {
+    "id": "co-veradigm",
+    "name": "Veradigm",
+    "website": "https://veradigm.com/",
+    "description": "Veradigm, formerly Allscripts Healthcare Solutions, provides ambulatory EHR and practice management software, a payer and provider connectivity network, and data and analytics services built on de-identified records from its provider footprint. Allscripts sold its hospital and large-practice EHR business in 2022 and adopted the Veradigm name in 2023, concentrating on independent practices, health plans and life sciences companies. Its offerings include cloud EHRs for small practices, claims clearinghouse and revenue cycle services, e-prescribing, and real-world data products used for research and commercial analytics. Its shares were removed from NASDAQ in 2024 after delayed financial filings and trade over the counter.",
+    "headquarters": "Chicago, United States",
+    "segments": [
+      "EHR",
+      "Revenue cycle management",
+      "Biomedical data platforms",
+      "Healthcare analytics"
+    ],
+    "products": [
+      "Veradigm EHR and practice management",
+      "Practice Fusion cloud EHR",
+      "Veradigm Payerpath claims and revenue cycle tools",
+      "Veradigm Network connecting providers, payers and life sciences",
+      "Real-world data and analytics services",
+      "e-Prescribing tools"
+    ],
+    "targetCustomers": [
+      "Independent and small-group physician practices",
+      "Health plans",
+      "Biopharmaceutical and life sciences companies"
+    ],
+    "domainIds": [
+      "d16",
+      "d23",
+      "d18",
+      "d05"
+    ],
+    "technologies": [
+      "HL7 FHIR APIs",
+      "X12 EDI clearinghouse transactions",
+      "De-identified real-world data linkage"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "OTC: MDRX",
+    "relatedCompanyIds": [
+      "co-athenahealth",
+      "co-eclinicalworks",
+      "co-nextgen-healthcare",
+      "co-greenway-health",
+      "co-commonwell-health-alliance"
+    ],
+    "sourceUrls": [
+      "https://veradigm.com/",
+      "https://investor.veradigm.com/"
+    ],
+    "lastVerified": "2026-12-09",
+    "verificationStatus": "verified",
+    "notes": "Checked December 2026: company releases from 2026 still identify the stock as OTC-traded (MDRX) following the 2024 NASDAQ delisting, with relisting on a national exchange a stated goal rather than a completed event. Recheck listing status before relying on it."
+  },
+  {
+    "id": "co-greenway-health",
+    "name": "Greenway Health",
+    "website": "https://www.greenwayhealth.com/",
+    "description": "Greenway Health develops EHR, practice management and revenue cycle products for ambulatory care providers in the United States. Its customers are mostly independent primary care and specialty practices and community health centers. The company's portfolio combines an EHR and practice management platform with outsourced billing services, patient engagement tools, clearinghouse connectivity, interoperability services and regulatory reporting support for US quality programmes. Greenway was formed through the combination of several earlier ambulatory software vendors and has been owned by a private equity firm since 2013. It has more recently introduced a cloud-based EHR and ambient documentation features.",
+    "headquarters": "Tampa, United States",
+    "segments": [
+      "EHR",
+      "Revenue cycle management"
+    ],
+    "products": [
+      "Intergy EHR and practice management",
+      "Prime Suite EHR",
+      "Greenway Revenue Services",
+      "Patient engagement and telehealth tools",
+      "Interoperability and data exchange services"
+    ],
+    "targetCustomers": [
+      "Independent primary care practices",
+      "Specialty practices",
+      "Federally qualified and community health centers"
+    ],
+    "domainIds": [
+      "d16",
+      "d23",
+      "d08"
+    ],
+    "technologies": [
+      "HL7 FHIR APIs",
+      "X12 EDI clearinghouse connectivity"
+    ],
+    "ownership": "private",
+    "parentOrTicker": "Vista Equity Partners (as of 2024)",
+    "relatedCompanyIds": [
+      "co-athenahealth",
+      "co-eclinicalworks",
+      "co-nextgen-healthcare",
+      "co-veradigm",
+      "co-commonwell-health-alliance"
+    ],
+    "sourceUrls": [
+      "https://www.greenwayhealth.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Ownership and product line-up stated as of 2024; newer cloud EHR branding should be confirmed on the official site."
+  },
+  {
+    "id": "co-modmed",
+    "name": "ModMed",
+    "website": "https://www.modmed.com/",
+    "description": "ModMed (Modernizing Medicine) builds specialty-specific cloud software for outpatient medical practices. Rather than a general-purpose EHR, it offers versions tailored to individual specialties, including dermatology, ophthalmology, orthopedics, gastroenterology, otolaryngology, plastic surgery, urology, pain management and podiatry, with documentation workflows and structured content designed for each. The suite extends to practice management, revenue cycle services, patient engagement, payment processing, analytics, inventory and, for some specialties, pathology and ambulatory surgery center tools. Its products are used mainly by independent specialty practices and by multi-site groups, including practices owned by management services organizations in the United States.",
+    "headquarters": "Boca Raton, United States",
+    "segments": [
+      "EHR",
+      "Revenue cycle management"
+    ],
+    "products": [
+      "EMA specialty EHR",
+      "gGastro EHR for gastroenterology",
+      "Practice management software",
+      "Revenue cycle management services",
+      "Patient engagement and payment tools",
+      "ModMed Scribe ambient documentation"
+    ],
+    "targetCustomers": [
+      "Independent specialty practices",
+      "Multi-site specialty groups and management services organizations",
+      "Ambulatory surgery centers"
+    ],
+    "domainIds": [
+      "d16",
+      "d09",
+      "d08",
+      "d23"
+    ],
+    "technologies": [
+      "Cloud-native SaaS",
+      "Touch-based mobile documentation",
+      "Structured specialty data capture"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-athenahealth",
+      "co-eclinicalworks",
+      "co-nextgen-healthcare",
+      "co-greenway-health"
+    ],
+    "sourceUrls": [
+      "https://www.modmed.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Privately held with private equity investors; an additional majority investment was reported in 2025, so current ownership should be confirmed."
+  },
+  {
+    "id": "co-netsmart",
+    "name": "Netsmart",
+    "website": "https://www.ntst.com/",
+    "description": "Netsmart provides EHR and related software for provider types outside general acute care: behavioral health and addiction treatment, intellectual and developmental disability services, child and family services, public health agencies, home health, hospice, palliative care and senior living. Its platforms handle documentation, scheduling, billing and regulatory reporting designed for these settings, alongside care coordination, referral, analytics, telehealth and revenue cycle services. Because its customers frequently coordinate with hospitals and physician practices, the company also operates a network for exchanging records with other health IT systems and national frameworks. Netsmart is privately held and owned by investment firms.",
+    "headquarters": "Overland Park, United States",
+    "segments": [
+      "EHR",
+      "Senior care technology",
+      "Healthcare interoperability",
+      "Revenue cycle management"
+    ],
+    "products": [
+      "myAvatar and myEvolv EHRs (behavioral health and human services)",
+      "myUnity EHR (home health, hospice and senior living)",
+      "CareFabric platform",
+      "Care coordination and interoperability network",
+      "Revenue cycle and managed services"
+    ],
+    "targetCustomers": [
+      "Behavioral health and addiction treatment providers",
+      "Human services and public sector agencies",
+      "Home health and hospice agencies",
+      "Senior living and long-term care operators"
+    ],
+    "domainIds": [
+      "d16",
+      "d28",
+      "d17",
+      "d23"
+    ],
+    "technologies": [
+      "HL7 FHIR and C-CDA exchange",
+      "Cloud-hosted SaaS"
+    ],
+    "ownership": "private",
+    "parentOrTicker": "GI Partners and TA Associates (as of 2024)",
+    "relatedCompanyIds": [
+      "co-pointclickcare",
+      "co-wellsky",
+      "co-matrixcare",
+      "co-homecare-homebase",
+      "co-oracle-health"
+    ],
+    "sourceUrls": [
+      "https://www.ntst.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Investor ownership stated as of 2024 and may have changed."
+  },
+  {
+    "id": "co-intersystems",
+    "name": "InterSystems",
+    "website": "https://www.intersystems.com/",
+    "description": "InterSystems is a privately held software company whose data platforms underpin many healthcare applications. Its database and integration technology is embedded in other vendors' clinical systems and is used directly by hospitals, health information exchanges, national health services, payers and laboratories. The healthcare portfolio includes a data platform with native support for healthcare message formats, a product family for aggregating records across organizations into a longitudinal patient record with a master patient index, and an EHR sold mainly outside the United States. The same core technology is also used in financial services and supply chain applications.",
+    "headquarters": "Boston, United States",
+    "segments": [
+      "Healthcare interoperability",
+      "EHR",
+      "Biomedical data platforms"
+    ],
+    "products": [
+      "InterSystems IRIS for Health data platform",
+      "InterSystems HealthShare (unified care record, patient index, health insight)",
+      "InterSystems TrakCare EHR",
+      "InterSystems IntelliCare EHR",
+      "InterSystems Caché and Ensemble (legacy products)"
+    ],
+    "targetCustomers": [
+      "Health information exchanges and national health services",
+      "Hospitals and integrated delivery networks",
+      "Health IT software vendors embedding the platform",
+      "Payers",
+      "Laboratories"
+    ],
+    "domainIds": [
+      "d17",
+      "d16",
+      "d18",
+      "d20"
+    ],
+    "technologies": [
+      "Multi-model database (IRIS)",
+      "HL7 v2, CDA, FHIR and IHE profile support",
+      "Master patient index and record linkage",
+      "Vector search in IRIS (publicly documented)"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-epic-systems",
+      "co-rhapsody",
+      "co-redox",
+      "co-health-gorilla"
+    ],
+    "sourceUrls": [
+      "https://www.intersystems.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Headquarters moved from Cambridge to Boston, Massachusetts in the early 2020s; confirm against the official site."
+  },
+  {
+    "id": "co-redox",
+    "name": "Redox",
+    "website": "https://www.redoxengine.com/",
+    "description": "Redox operates a cloud integration platform that connects healthcare software products with the EHRs and other systems used by provider organizations. A digital health company, payer or life sciences firm builds one connection to the Redox API and data model; Redox then handles translation to and from each site's local interfaces, such as HL7 v2 feeds, FHIR endpoints, CDA documents and vendor-specific APIs, along with connection monitoring. The company also offers access to national record-exchange networks and tooling to deliver normalized clinical data into cloud data platforms for analytics and AI use. It is a venture-backed private company.",
+    "headquarters": "Madison, United States",
+    "segments": [
+      "Healthcare interoperability",
+      "Biomedical data platforms"
+    ],
+    "products": [
+      "Redox integration platform and API",
+      "Standardized healthcare data models",
+      "Network access for record retrieval",
+      "Cloud data-platform connectors for analytics"
+    ],
+    "targetCustomers": [
+      "Digital health and health IT software vendors",
+      "Provider organizations",
+      "Payers",
+      "Life sciences and medical device companies"
+    ],
+    "domainIds": [
+      "d17",
+      "d18",
+      "d20"
+    ],
+    "technologies": [
+      "HL7 v2",
+      "HL7 FHIR",
+      "C-CDA",
+      "X12",
+      "REST/JSON APIs"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-health-gorilla",
+      "co-particle-health",
+      "co-rhapsody",
+      "co-1uphealth",
+      "co-intersystems",
+      "co-google-cloud",
+      "co-databricks",
+      "co-snowflake"
+    ],
+    "sourceUrls": [
+      "https://www.redoxengine.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "co-health-gorilla",
+    "name": "Health Gorilla",
+    "website": "https://www.healthgorilla.com/",
+    "description": "Health Gorilla runs a health information network and API platform for retrieving and exchanging clinical data in the United States. Through one integration, customers can query for patient records across national exchange networks, place diagnostic orders, and receive laboratory and imaging results. The company was among the first organizations designated as a Qualified Health Information Network (QHIN) under the federal Trusted Exchange Framework and Common Agreement (TEFCA), and it also provides services for de-duplicating and normalizing the retrieved data. Its users include digital health companies, provider groups, laboratories, payers and public sector organizations. It is privately held.",
+    "headquarters": null,
+    "segments": [
+      "Healthcare interoperability",
+      "Biomedical data platforms"
+    ],
+    "products": [
+      "Patient record retrieval APIs",
+      "Qualified Health Information Network services under TEFCA",
+      "Diagnostic ordering and results network",
+      "Data normalization and identity matching services"
+    ],
+    "targetCustomers": [
+      "Digital health companies",
+      "Provider organizations",
+      "Laboratories",
+      "Health plans",
+      "Public health and government agencies"
+    ],
+    "domainIds": [
+      "d17",
+      "d18",
+      "d06"
+    ],
+    "technologies": [
+      "HL7 FHIR APIs",
+      "C-CDA",
+      "IHE document-exchange profiles",
+      "Record de-duplication"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-particle-health",
+      "co-redox",
+      "co-1uphealth",
+      "co-commonwell-health-alliance",
+      "co-epic-systems",
+      "co-surescripts"
+    ],
+    "sourceUrls": [
+      "https://www.healthgorilla.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "QHIN designation announced by US federal authorities in December 2023; TEFCA participation and permitted exchange purposes continue to evolve. Headquarters (California; some sources list Florida) not confirmed, so left null."
+  },
+  {
+    "id": "co-particle-health",
+    "name": "Particle Health",
+    "website": "https://www.particlehealth.com/",
+    "description": "Particle Health offers an API platform that aggregates patient medical records from national health information networks in the United States and returns them to its customers in a consolidated, developer-friendly form. Its users are typically digital health companies, value-based care organizations and other healthcare businesses that need a patient's history from many outside providers without integrating with each one. Beyond record retrieval, the platform provides de-duplication, conversion of documents into structured FHIR resources, ongoing monitoring that signals new encounters, and summarization features. The permitted purposes for network-based exchange, particularly treatment versus other uses, are an important constraint on services of this kind.",
+    "headquarters": "New York, United States",
+    "segments": [
+      "Healthcare interoperability",
+      "Biomedical data platforms"
+    ],
+    "products": [
+      "Clinical record retrieval API",
+      "Record de-duplication and FHIR conversion",
+      "Patient monitoring and encounter alerts",
+      "Record summarization and analytics tools"
+    ],
+    "targetCustomers": [
+      "Digital health companies",
+      "Value-based care organizations",
+      "Provider groups",
+      "Health plans"
+    ],
+    "domainIds": [
+      "d17",
+      "d18"
+    ],
+    "technologies": [
+      "HL7 FHIR",
+      "C-CDA",
+      "IHE query-based document exchange"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-health-gorilla",
+      "co-redox",
+      "co-1uphealth",
+      "co-commonwell-health-alliance",
+      "co-epic-systems"
+    ],
+    "sourceUrls": [
+      "https://www.particlehealth.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "As of 2024-2025 the company was involved in a publicly reported dispute and litigation with Epic concerning data-exchange access; outcome not confirmed here."
+  },
+  {
+    "id": "co-rhapsody",
+    "name": "Rhapsody",
+    "website": "https://rhapsody.health/",
+    "description": "Rhapsody develops healthcare integration software: interface engines that route, transform and monitor messages between clinical and administrative systems, together with identity and terminology management products. The company brings together two long-standing integration engines, Rhapsody and Corepoint, which merged under the name Lyniate before the combined business readopted the Rhapsody name in 2023. Its products are used by hospitals, laboratories, public health agencies, health information exchanges and health IT vendors to connect systems using HL7 v2, FHIR, X12, DICOM-related and proprietary formats, deployed on premises or as a managed cloud service. It is owned by private investors.",
+    "headquarters": "Boston, United States",
+    "segments": [
+      "Healthcare interoperability"
+    ],
+    "products": [
+      "Rhapsody Integration Engine",
+      "Corepoint Integration Engine",
+      "Rhapsody EMPI (enterprise master patient index)",
+      "Rhapsody Semantic terminology management",
+      "Managed integration-as-a-service offerings"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Health IT and digital health vendors",
+      "Public health agencies",
+      "Health information exchanges",
+      "Laboratories and imaging providers"
+    ],
+    "domainIds": [
+      "d17",
+      "d18",
+      "d26"
+    ],
+    "technologies": [
+      "HL7 v2 message routing and transformation",
+      "HL7 FHIR",
+      "X12",
+      "Master patient index matching",
+      "Terminology mapping"
+    ],
+    "ownership": "private",
+    "parentOrTicker": "Hg (private equity; as of 2023)",
+    "relatedCompanyIds": [
+      "co-intersystems",
+      "co-redox",
+      "co-nextgen-healthcare",
+      "co-health-gorilla"
+    ],
+    "sourceUrls": [
+      "https://rhapsody.health/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Formerly Lyniate; renamed Rhapsody in 2023. Investor ownership stated as of 2023."
+  },
+  {
+    "id": "co-1uphealth",
+    "name": "1upHealth",
+    "website": "https://1up.health/",
+    "description": "1upHealth provides a cloud data platform built natively on the HL7 FHIR standard. Its largest use is helping US health plans meet federal interoperability and prior-authorization API requirements from the Centers for Medicare & Medicaid Services, including patient access, provider access and payer-to-payer exchange. The platform ingests claims and clinical data, converts it to FHIR, stores it and exposes standards-based APIs, and it supports analytics, clinical data acquisition for quality measurement and risk adjustment, and exchange with providers. Customers include health plans, state Medicaid programmes, provider organizations, digital health developers and life sciences companies. It is a venture-backed private company.",
+    "headquarters": "Boston, United States",
+    "segments": [
+      "Healthcare interoperability",
+      "Biomedical data platforms",
+      "Health insurance"
+    ],
+    "products": [
+      "FHIR-native health data platform",
+      "Payer interoperability API compliance products (patient access, provider access, payer-to-payer)",
+      "Clinical data acquisition and exchange tools",
+      "FHIR analytics services"
+    ],
+    "targetCustomers": [
+      "Health plans",
+      "State Medicaid agencies",
+      "Provider organizations",
+      "Digital health developers",
+      "Life sciences companies"
+    ],
+    "domainIds": [
+      "d17",
+      "d24",
+      "d18"
+    ],
+    "technologies": [
+      "HL7 FHIR R4",
+      "SMART on FHIR and OAuth 2.0",
+      "Bulk FHIR",
+      "Cloud hosting on Amazon Web Services (publicly documented)"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-redox",
+      "co-health-gorilla",
+      "co-particle-health",
+      "co-amazon-web-services",
+      "co-innovaccer"
+    ],
+    "sourceUrls": [
+      "https://1up.health/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "References to CMS interoperability rules are US-specific; compliance dates vary by rule and should be checked against CMS sources."
+  },
+  {
+    "id": "co-surescripts",
+    "name": "Surescripts",
+    "website": "https://surescripts.com/",
+    "description": "Surescripts operates a US health information network best known for electronic prescribing. It routes prescriptions and related messages between prescribers' EHR systems and pharmacies, and connects those parties with pharmacy benefit managers and health plans for eligibility, formulary and benefit checks. Further services include medication history for reconciliation, real-time prescription benefit information at the point of prescribing, electronic prior authorization, clinical direct messaging and record location. Most participants reach the network through certified EHR, pharmacy and payer software rather than directly. Surescripts was formed in 2008 by merging networks created by pharmacy associations and pharmacy benefit managers.",
+    "headquarters": "Arlington, United States",
+    "segments": [
+      "Healthcare interoperability",
+      "Pharmacy"
+    ],
+    "products": [
+      "E-Prescribing network",
+      "Medication History",
+      "Real-Time Prescription Benefit",
+      "Electronic Prior Authorization",
+      "Eligibility and formulary services",
+      "Clinical Direct Messaging",
+      "Record Locator & Exchange"
+    ],
+    "targetCustomers": [
+      "EHR and health IT vendors",
+      "Pharmacies and pharmacy software vendors",
+      "Pharmacy benefit managers and health plans",
+      "Prescribers and health systems (via their software)"
+    ],
+    "domainIds": [
+      "d17",
+      "d25",
+      "d16",
+      "d24"
+    ],
+    "technologies": [
+      "NCPDP SCRIPT",
+      "NCPDP Formulary and Benefit and Real-Time Prescription Benefit standards",
+      "Direct secure messaging",
+      "HL7 FHIR"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-cvs-health",
+      "co-express-scripts",
+      "co-epic-systems",
+      "co-commonwell-health-alliance",
+      "co-health-gorilla"
+    ],
+    "sourceUrls": [
+      "https://surescripts.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Historically owned by pharmacy trade associations and pharmacy benefit managers; a sale to the investment firm TPG was announced in 2024. Current ownership not confirmed here."
+  },
+  {
+    "id": "co-commonwell-health-alliance",
+    "name": "CommonWell Health Alliance",
+    "website": "https://www.commonwellalliance.org/",
+    "description": "CommonWell Health Alliance is a US not-for-profit trade association of health IT vendors and other healthcare organizations that operates a nationwide network for exchanging patient records. Announced in 2013 by a group of EHR vendors, it provides shared services, including patient identity matching, record location and query-based document retrieval, that members embed into their software so clinicians can find and retrieve records held by other organizations regardless of vendor. CommonWell contracts with a technology service provider to run the infrastructure, has long had a bridging arrangement with the Carequality framework, and has been designated a Qualified Health Information Network under the federal TEFCA framework.",
+    "headquarters": null,
+    "segments": [
+      "Healthcare interoperability"
+    ],
+    "products": [
+      "Nationwide record-location and document-query network",
+      "Patient identity and record-linking services",
+      "Qualified Health Information Network services under TEFCA",
+      "Connections to other national exchange frameworks"
+    ],
+    "targetCustomers": [
+      "Health IT and EHR vendors (members)",
+      "Provider organizations using member software",
+      "Health plans and other participants"
+    ],
+    "domainIds": [
+      "d17",
+      "d16"
+    ],
+    "technologies": [
+      "IHE cross-community document exchange profiles",
+      "HL7 FHIR",
+      "C-CDA",
+      "Patient matching and record locator services"
+    ],
+    "ownership": "nonprofit",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-oracle-health",
+      "co-athenahealth",
+      "co-meditech",
+      "co-greenway-health",
+      "co-veradigm",
+      "co-epic-systems",
+      "co-health-gorilla",
+      "co-surescripts"
+    ],
+    "sourceUrls": [
+      "https://www.commonwellalliance.org/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "QHIN designation announced by US federal authorities in December 2023. Membership and service-provider arrangements change over time."
+  },
+  {
+    "id": "co-abridge",
+    "name": "Abridge",
+    "website": "https://www.abridge.com/",
+    "description": "Abridge develops generative AI software for clinical documentation. Its core product listens, with consent, to clinician-patient conversations and drafts a structured clinical note that the clinician reviews, edits and signs in the EHR. Each generated statement can be traced back to the supporting passage in the transcript and audio, a design the company presents as a safeguard against unsupported content. The product has been extended to inpatient, emergency and nursing workflows, multiple languages and specialties, and to downstream tasks such as coding support and order preparation. Abridge sells mainly to health systems and is integrated with major EHRs, most deeply with Epic.",
+    "headquarters": "Pittsburgh, United States",
+    "segments": [
+      "Clinical AI"
+    ],
+    "products": [
+      "Ambient AI clinical documentation platform",
+      "Evidence-linked note review tools",
+      "Nursing and inpatient documentation workflows",
+      "Coding and revenue cycle support features"
+    ],
+    "targetCustomers": [
+      "Health systems and academic medical centers",
+      "Physician groups",
+      "Clinicians and nurses"
+    ],
+    "domainIds": [
+      "d08",
+      "d16",
+      "d07"
+    ],
+    "technologies": [
+      "Automatic speech recognition",
+      "Large language models",
+      "Ambient clinical intelligence",
+      "EHR integration via vendor APIs"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-microsoft",
+      "co-ambience-healthcare",
+      "co-suki",
+      "co-nabla",
+      "co-epic-systems"
+    ],
+    "sourceUrls": [
+      "https://www.abridge.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Generated notes are drafts requiring clinician review. Company operates from Pittsburgh and San Francisco; headquarters stated as of 2025."
+  },
+  {
+    "id": "co-ambience-healthcare",
+    "name": "Ambience Healthcare",
+    "website": "https://www.ambiencehealthcare.com/",
+    "description": "Ambience Healthcare builds an AI platform for clinical documentation, coding and clinical documentation integrity aimed at health systems. Its ambient product records clinical encounters and drafts specialty-specific notes inside the EHR for clinician review, and associated tools suggest diagnosis and billing codes at the point of care, prepare pre-visit summaries, draft patient instructions and referral letters, and support inpatient and emergency department documentation. The company emphasizes configuration for many specialties and care settings and integration with major EHR platforms. It is a venture-backed private company founded in 2020.",
+    "headquarters": "San Francisco, United States",
+    "segments": [
+      "Clinical AI",
+      "Revenue cycle management"
+    ],
+    "products": [
+      "Ambient AI documentation platform",
+      "Point-of-care coding and clinical documentation integrity assistance",
+      "Pre-visit summaries and after-visit patient summaries",
+      "Referral letter and inpatient documentation tools"
+    ],
+    "targetCustomers": [
+      "Health systems and academic medical centers",
+      "Multi-specialty groups",
+      "Clinicians across ambulatory, emergency and inpatient settings"
+    ],
+    "domainIds": [
+      "d08",
+      "d23",
+      "d16"
+    ],
+    "technologies": [
+      "Automatic speech recognition",
+      "Large language models",
+      "Ambient clinical intelligence"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-abridge",
+      "co-microsoft",
+      "co-suki",
+      "co-nabla",
+      "co-epic-systems"
+    ],
+    "sourceUrls": [
+      "https://www.ambiencehealthcare.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "co-suki",
+    "name": "Suki",
+    "website": "https://www.suki.ai/",
+    "description": "Suki develops an AI assistant for clinicians that combines ambient note generation with voice commands. It drafts clinical notes from the patient conversation, and clinicians can also dictate, ask it to retrieve information from the chart, suggest diagnosis and billing codes, and stage orders, depending on the EHR integration available. The company additionally licenses its underlying speech and ambient technology as a platform that other health IT and telehealth vendors embed in their own products. Suki integrates with several major EHR systems and is used by health systems and medical groups. It is a venture-backed private company.",
+    "headquarters": "Redwood City, United States",
+    "segments": [
+      "Clinical AI"
+    ],
+    "products": [
+      "Suki Assistant (ambient documentation, dictation, coding and chart question-answering)",
+      "Suki Platform (embeddable ambient and voice AI for partners)"
+    ],
+    "targetCustomers": [
+      "Health systems",
+      "Medical groups and independent practices",
+      "Health IT and telehealth vendors (platform partners)"
+    ],
+    "domainIds": [
+      "d08",
+      "d16"
+    ],
+    "technologies": [
+      "Automatic speech recognition",
+      "Large language models",
+      "Natural language understanding of voice commands"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-abridge",
+      "co-ambience-healthcare",
+      "co-microsoft",
+      "co-nabla",
+      "co-amwell"
+    ],
+    "sourceUrls": [
+      "https://www.suki.ai/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "co-microsoft",
+    "name": "Microsoft",
+    "website": "https://www.microsoft.com/",
+    "description": "Microsoft is a global technology company whose healthcare activity centers on cloud infrastructure, data services and clinical AI. Its 2022 acquisition of Nuance Communications brought in widely used medical speech recognition, radiology reporting and ambient documentation products, which have since been combined into an AI assistant for clinicians. The Azure cloud offers managed services for FHIR, DICOM and device data, healthcare-specific analytics tooling and access to foundation models, and many EHR and health IT vendors build on it. Microsoft's productivity, collaboration and security software is also widely deployed in provider, payer and life sciences organizations.",
+    "headquarters": "Redmond, United States",
+    "segments": [
+      "Clinical AI",
+      "Healthcare cloud infrastructure",
+      "Healthcare analytics"
+    ],
+    "products": [
+      "Microsoft Dragon Copilot (ambient and dictation assistant for clinicians)",
+      "PowerScribe radiology reporting",
+      "Azure Health Data Services (FHIR, DICOM and MedTech services)",
+      "Healthcare data solutions in Microsoft Fabric",
+      "Azure AI Foundry and Azure OpenAI services",
+      "Microsoft Cloud for Healthcare",
+      "Microsoft Teams and Microsoft 365"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Radiology departments and practices",
+      "Health IT software vendors",
+      "Payers",
+      "Life sciences companies"
+    ],
+    "domainIds": [
+      "d08",
+      "d20",
+      "d18",
+      "d06",
+      "d29"
+    ],
+    "technologies": [
+      "Automatic speech recognition",
+      "Large language models",
+      "Cloud computing (Azure)",
+      "HL7 FHIR and DICOMweb managed services"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NASDAQ: MSFT",
+    "relatedCompanyIds": [
+      "co-abridge",
+      "co-ambience-healthcare",
+      "co-suki",
+      "co-nabla",
+      "co-amazon-web-services",
+      "co-google-cloud",
+      "co-epic-systems",
+      "co-paige"
+    ],
+    "sourceUrls": [
+      "https://www.microsoft.com/",
+      "https://www.microsoft.com/en-us/health-solutions"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Nuance was acquired in 2022; Dragon Copilot was announced in 2025 as the successor branding to DAX Copilot and Dragon Medical One. Product names as of 2025."
+  },
+  {
+    "id": "co-hippocratic-ai",
+    "name": "Hippocratic AI",
+    "website": "https://www.hippocraticai.com/",
+    "description": "Hippocratic AI develops generative AI agents for healthcare that conduct voice conversations with patients. The company positions its agents for non-diagnostic, lower-risk tasks such as pre-procedure instructions, post-discharge follow-up calls, chronic care check-ins, medication adherence reminders, appointment preparation and health plan member outreach, with escalation to human clinicians when needed. It describes its system as a constellation of specialized language models with supervising models intended to improve safety, and reports testing agents with licensed nurses and physicians before deployment. Customers are health systems, payers and life sciences companies. It is a venture-backed private company founded in 2023.",
+    "headquarters": "Palo Alto, United States",
+    "segments": [
+      "Clinical AI",
+      "Telemedicine"
+    ],
+    "products": [
+      "Generative AI healthcare agents for patient-facing phone and voice outreach",
+      "Agent library and agent-creation tools for clinicians",
+      "Polaris safety-focused multi-model architecture"
+    ],
+    "targetCustomers": [
+      "Health systems",
+      "Health plans",
+      "Pharmaceutical and life sciences companies"
+    ],
+    "domainIds": [
+      "d10",
+      "d07",
+      "d27",
+      "d21"
+    ],
+    "technologies": [
+      "Large language models",
+      "Multi-agent (constellation) model architectures",
+      "Speech recognition and synthesis"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-abridge",
+      "co-openevidence",
+      "co-nvidia",
+      "co-microsoft"
+    ],
+    "sourceUrls": [
+      "https://www.hippocraticai.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Safety and performance statements are the company's own descriptions; independent clinical validation evidence should be assessed separately."
+  },
+  {
+    "id": "co-openevidence",
+    "name": "OpenEvidence",
+    "website": "https://www.openevidence.com/",
+    "description": "OpenEvidence provides an AI-powered medical information tool for clinicians. Users pose clinical questions in natural language and receive synthesized answers with citations to the medical literature, guidelines and other references. The service is offered free of charge to verified healthcare professionals in the United States and is supported by advertising; the company has announced content agreements with medical publishers and journals so that licensed material can be used in answers. It has added features such as documentation assistance and deeper literature research modes. The product is intended as a reference aid for professionals rather than a diagnostic device.",
+    "headquarters": null,
+    "segments": [
+      "Clinical AI"
+    ],
+    "products": [
+      "AI medical search and question-answering application for clinicians",
+      "Literature-grounded research and summarization features",
+      "Clinical documentation assistance features"
+    ],
+    "targetCustomers": [
+      "Physicians and other licensed healthcare professionals",
+      "Medical trainees",
+      "Pharmaceutical and medical-device advertisers"
+    ],
+    "domainIds": [
+      "d07",
+      "d19",
+      "d08"
+    ],
+    "technologies": [
+      "Large language models",
+      "Retrieval-augmented generation over medical literature"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-hippocratic-ai",
+      "co-abridge",
+      "co-doximity",
+      "co-microsoft"
+    ],
+    "sourceUrls": [
+      "https://www.openevidence.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-unreachable",
+    "notes": "Founded in the Boston area; current headquarters location (reported as Miami, Florida) not confirmed, so left null. Feature set as of 2025."
+  },
+  {
+    "id": "co-nabla",
+    "name": "Nabla",
+    "website": "https://www.nabla.com/",
+    "description": "Nabla is a company founded in Paris that develops an ambient AI assistant for clinicians. The product transcribes clinical encounters and generates draft notes, patient instructions and coding suggestions that the clinician reviews and exports to the EHR. It supports numerous specialties and languages, works in person and during telehealth visits, and offers dictation and other assistive features alongside ambient capture. Nabla integrates with major EHR systems and is deployed by health systems and medical groups, largely in the United States, as well as by individual practitioners in Europe. It is a venture-backed private company with offices in France and the United States.",
+    "headquarters": "Paris, France",
+    "segments": [
+      "Clinical AI"
+    ],
+    "products": [
+      "Ambient AI assistant for clinical documentation",
+      "Dictation and coding-suggestion features",
+      "EHR integrations and APIs"
+    ],
+    "targetCustomers": [
+      "Health systems",
+      "Medical groups",
+      "Individual clinicians"
+    ],
+    "domainIds": [
+      "d08",
+      "d16",
+      "d10"
+    ],
+    "technologies": [
+      "Automatic speech recognition",
+      "Large language models"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-abridge",
+      "co-ambience-healthcare",
+      "co-suki",
+      "co-microsoft"
+    ],
+    "sourceUrls": [
+      "https://www.nabla.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "co-bayesian-health",
+    "name": "Bayesian Health",
+    "website": "https://www.bayesianhealth.com/",
+    "description": "Bayesian Health develops an AI platform for early detection of clinical deterioration that runs inside hospital EHR workflows. The company grew out of machine-learning research at Johns Hopkins University on a sepsis early-warning system, for which prospective multi-site studies of deployment and clinician adoption were published in peer-reviewed journals in 2022. Its software continuously analyzes EHR data to flag patients at risk of sepsis and other conditions, and presents the alert with supporting context to clinicians, who retain decision authority. The company sells to hospitals and health systems and is privately held.",
+    "headquarters": "New York, United States",
+    "segments": [
+      "Clinical AI"
+    ],
+    "products": [
+      "EHR-integrated clinical AI platform for early warning",
+      "Sepsis early detection module",
+      "Modules for other deterioration and patient-safety conditions"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Quality and patient safety teams",
+      "Emergency and inpatient clinicians"
+    ],
+    "domainIds": [
+      "d07",
+      "d14",
+      "d16"
+    ],
+    "technologies": [
+      "Machine-learning risk prediction on EHR time-series data",
+      "Clinical decision support integrated into EHR workflows"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-epic-systems",
+      "co-oracle-health",
+      "co-aidoc"
+    ],
+    "sourceUrls": [
+      "https://www.bayesianhealth.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Regulatory status of specific modules is not asserted here; headquarters stated as of 2023."
+  },
+  {
+    "id": "co-aidoc",
+    "name": "Aidoc",
+    "website": "https://www.aidoc.com/",
+    "description": "Aidoc develops clinical AI software centered on medical imaging. Its algorithms analyze scans such as CT studies in the background to flag suspected acute findings, for example intracranial hemorrhage, pulmonary embolism and large vessel occlusion, so that radiologists can prioritize those studies and care teams can be notified. Many of its algorithms hold US FDA 510(k) clearances for triage and notification. The company also provides an orchestration platform that runs its own and third-party algorithms, connects to imaging and EHR systems, and supports care-coordination workflows across specialties. Aidoc is a private company founded in Israel with major US operations.",
+    "headquarters": "Tel Aviv, Israel",
+    "segments": [
+      "Medical imaging AI",
+      "Clinical AI"
+    ],
+    "products": [
+      "aiOS enterprise AI orchestration platform",
+      "Radiology triage and notification algorithms",
+      "Care coordination workflows for stroke, pulmonary embolism and other pathways",
+      "CARE clinical foundation model (company-announced)"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Radiology departments and teleradiology groups",
+      "Neurovascular, cardiology and vascular care teams"
+    ],
+    "domainIds": [
+      "d06",
+      "d07",
+      "d14"
+    ],
+    "technologies": [
+      "Deep learning for image analysis (convolutional and transformer networks)",
+      "DICOM integration with PACS and worklists",
+      "Foundation models for imaging"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-viz-ai",
+      "co-rad-ai",
+      "co-qure-ai",
+      "co-harrison-ai",
+      "co-lunit",
+      "co-nvidia"
+    ],
+    "sourceUrls": [
+      "https://www.aidoc.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "FDA-cleared indications are algorithm-specific (computer-aided triage and notification, and some detection); check the FDA device database for current scope."
+  },
+  {
+    "id": "co-viz-ai",
+    "name": "Viz.ai",
+    "website": "https://www.viz.ai/",
+    "description": "Viz.ai develops AI-driven care coordination software. Its first product analyzes CT angiography for suspected large vessel occlusion stroke and alerts the stroke team on mobile devices; in 2018 it received US FDA De Novo authorization, which established the regulatory category for computer-aided triage and notification software. The company has since added algorithms and workflows for other neurovascular, cardiovascular, pulmonary and vascular conditions, with secure image viewing and team communication in one application. It also works with life sciences and device companies on patient identification programmes. Viz.ai is a venture-backed private company.",
+    "headquarters": "San Francisco, United States",
+    "segments": [
+      "Medical imaging AI",
+      "Clinical AI"
+    ],
+    "products": [
+      "Viz.ai One care coordination platform",
+      "Stroke and neurovascular triage and notification algorithms",
+      "Cardiology, pulmonary embolism and vascular modules",
+      "Mobile image viewing and care-team communication"
+    ],
+    "targetCustomers": [
+      "Hospitals and stroke centers",
+      "Neurovascular, cardiology and vascular care teams",
+      "Life sciences and medical device companies"
+    ],
+    "domainIds": [
+      "d06",
+      "d14",
+      "d07",
+      "d09"
+    ],
+    "technologies": [
+      "Deep learning for CT and other imaging analysis",
+      "Mobile clinical communication",
+      "DICOM integration"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-aidoc",
+      "co-rad-ai",
+      "co-qure-ai",
+      "co-heartflow"
+    ],
+    "sourceUrls": [
+      "https://www.viz.ai/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Cleared or authorized indications differ by module; not all modules are diagnostic devices."
+  },
+  {
+    "id": "co-lunit",
+    "name": "Lunit",
+    "website": "https://www.lunit.io/",
+    "description": "Lunit is a South Korean medical AI company focused on cancer. Its radiology products analyze chest radiographs and mammography or breast tomosynthesis images to detect and mark suspicious findings, and are distributed directly and through imaging equipment and PACS partners in many countries. A second product line applies AI to digitized pathology slides to quantify biomarkers and characterize the tumor microenvironment, mainly for research and drug-development collaborations with biopharmaceutical companies. In 2024 Lunit acquired Volpara Health Technologies, a New Zealand company specializing in breast-density assessment and breast-screening software.",
+    "headquarters": "Seoul, South Korea",
+    "segments": [
+      "Medical imaging AI"
+    ],
+    "products": [
+      "Lunit INSIGHT CXR (chest X-ray analysis)",
+      "Lunit INSIGHT MMG and DBT (breast imaging analysis)",
+      "Lunit SCOPE (AI pathology biomarker analysis)",
+      "Volpara breast-density and screening-workflow software"
+    ],
+    "targetCustomers": [
+      "Hospitals and radiology practices",
+      "National and regional cancer-screening programmes",
+      "Imaging equipment and PACS vendors",
+      "Biopharmaceutical companies"
+    ],
+    "domainIds": [
+      "d06",
+      "d09",
+      "d02"
+    ],
+    "technologies": [
+      "Deep learning for radiograph and mammography analysis",
+      "Whole-slide image analysis for digital pathology"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "KOSDAQ: 328130",
+    "relatedCompanyIds": [
+      "co-qure-ai",
+      "co-harrison-ai",
+      "co-aidoc",
+      "co-paige",
+      "co-pathai",
+      "co-hologic",
+      "co-ge-healthcare"
+    ],
+    "sourceUrls": [
+      "https://www.lunit.io/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Regulatory status varies by product and country (several products hold FDA 510(k) clearance and CE marking; pathology products are largely research use)."
+  },
+  {
+    "id": "co-rad-ai",
+    "name": "Rad AI",
+    "website": "https://www.radai.com/",
+    "description": "Rad AI builds generative AI software for radiology reporting and follow-up. Its first product drafts the impression section of a radiology report from the findings the radiologist has dictated, adapting to the individual's style. The company has since released a reporting system with speech recognition and structured-report automation, and a product that tracks follow-up recommendations for significant incidental findings and coordinates communication with patients and referring clinicians. Its tools address radiologist workload and reporting consistency rather than image interpretation. Customers are private radiology groups, teleradiology providers and health systems in the United States. Rad AI is a venture-backed private company.",
+    "headquarters": "San Francisco, United States",
+    "segments": [
+      "Medical imaging AI",
+      "Clinical AI"
+    ],
+    "products": [
+      "Rad AI Impressions (automated report impressions)",
+      "Rad AI Reporting (radiology reporting system)",
+      "Rad AI Continuity (follow-up recommendation tracking)"
+    ],
+    "targetCustomers": [
+      "Private radiology practices",
+      "Teleradiology providers",
+      "Health system radiology departments"
+    ],
+    "domainIds": [
+      "d06",
+      "d08"
+    ],
+    "technologies": [
+      "Large language models",
+      "Automatic speech recognition",
+      "Natural language processing of radiology reports"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-microsoft",
+      "co-aidoc",
+      "co-viz-ai",
+      "co-harrison-ai"
+    ],
+    "sourceUrls": [
+      "https://www.radai.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Product names as of 2025."
+  },
+  {
+    "id": "co-heartflow",
+    "name": "HeartFlow",
+    "website": "https://www.heartflow.com/",
+    "description": "HeartFlow provides non-invasive analysis of coronary artery disease from coronary CT angiography (CCTA) images. Hospitals send CCTA studies to the company, which uses deep learning for image segmentation together with computational fluid dynamics to build a patient-specific three-dimensional model of the coronary arteries and estimate fractional flow reserve, a measure of whether narrowings limit blood flow. A further product quantifies and characterizes coronary plaque. Results are returned to physicians to inform decisions about invasive angiography and treatment. The company's analyses are US FDA cleared, and it became a NASDAQ-listed public company in August 2025.",
+    "headquarters": "Mountain View, United States",
+    "segments": [
+      "Medical imaging AI",
+      "Medical devices"
+    ],
+    "products": [
+      "Heartflow FFRCT Analysis",
+      "Heartflow Plaque Analysis",
+      "Heartflow One platform"
+    ],
+    "targetCustomers": [
+      "Cardiologists and radiologists",
+      "Hospitals and outpatient imaging centers",
+      "Health systems with cardiac CT programmes"
+    ],
+    "domainIds": [
+      "d06",
+      "d09",
+      "d15"
+    ],
+    "technologies": [
+      "Deep learning image segmentation",
+      "Computational fluid dynamics",
+      "Patient-specific physiological modeling from CCTA"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NASDAQ: HTFL",
+    "relatedCompanyIds": [
+      "co-viz-ai",
+      "co-aidoc",
+      "co-siemens-healthineers",
+      "co-ge-healthcare",
+      "co-philips"
+    ],
+    "sourceUrls": [
+      "https://www.heartflow.com/",
+      "https://www.sec.gov/Archives/edgar/data/1464521/000162828025039265/heartflowinc-424b4.htm"
+    ],
+    "lastVerified": "2026-12-09",
+    "verificationStatus": "verified",
+    "notes": "Checked December 2026 against the company's SEC IPO filings: principal executive offices in Mountain View, California; shares listed on NASDAQ under HTFL since August 2025."
+  },
+  {
+    "id": "co-paige",
+    "name": "Paige",
+    "website": "https://www.paige.ai/",
+    "description": "Paige develops AI software for digital pathology, with a focus on cancer. The company originated from work at Memorial Sloan Kettering Cancer Center and in 2021 received the first US FDA De Novo marketing authorization for an AI product in pathology, a tool that assists pathologists in detecting prostate cancer on digitized biopsy slides. Its portfolio includes a whole-slide image viewer and case-management platform, AI applications for several tissue types, and pathology foundation models trained on large slide collections. In August 2025 Tempus AI announced its acquisition of Paige, citing the company's slide dataset and models as the main rationale.",
+    "headquarters": "New York, United States",
+    "segments": [
+      "Medical imaging AI"
+    ],
+    "products": [
+      "Paige Prostate Detect",
+      "FullFocus whole-slide image viewer",
+      "AI applications for breast and other cancer types",
+      "Pathology foundation models (Virchow family; Paige Alba)"
+    ],
+    "targetCustomers": [
+      "Pathology laboratories and hospital pathology departments",
+      "Academic medical centers",
+      "Biopharmaceutical companies"
+    ],
+    "domainIds": [
+      "d06",
+      "d09",
+      "d02"
+    ],
+    "technologies": [
+      "Whole-slide image analysis",
+      "Self-supervised vision foundation models",
+      "Multiple-instance learning for computational pathology"
+    ],
+    "ownership": "subsidiary",
+    "parentOrTicker": "Tempus AI (NASDAQ: TEM)",
+    "relatedCompanyIds": [
+      "co-tempus",
+      "co-pathai",
+      "co-lunit",
+      "co-microsoft",
+      "co-harrison-ai"
+    ],
+    "sourceUrls": [
+      "https://www.paige.ai/"
+    ],
+    "lastVerified": "2026-12-09",
+    "verificationStatus": "verified",
+    "notes": "Checked December 2026: multiple trade-press reports and the Tempus press release confirm Tempus announced the acquisition of Paige in August 2025. Whether the Paige brand and website continue independently should be rechecked."
+  },
+  {
+    "id": "co-pathai",
+    "name": "PathAI",
+    "website": "https://www.pathai.com/",
+    "description": "PathAI develops AI-based technology for pathology. For laboratories it offers a cloud-based digital pathology image management system that hosts its own and third-party algorithms for case review. For biopharmaceutical companies it provides AI-driven histopathology analysis used in drug development and clinical trials, such as quantifying tissue biomarkers and scoring disease features in oncology and liver disease, together with companion diagnostic development collaborations. The company previously operated a clinical pathology laboratory, which it agreed to sell to Quest Diagnostics in 2024 as part of a broader collaboration. PathAI is a venture-backed private company.",
+    "headquarters": "Boston, United States",
+    "segments": [
+      "Medical imaging AI",
+      "Clinical trials"
+    ],
+    "products": [
+      "AISight digital pathology image management system",
+      "AI histopathology algorithms for oncology and liver disease",
+      "Biopharma translational research and clinical trial services",
+      "PLUTO pathology foundation model (company-announced)"
+    ],
+    "targetCustomers": [
+      "Anatomic pathology laboratories",
+      "Biopharmaceutical companies",
+      "Academic and research institutions"
+    ],
+    "domainIds": [
+      "d06",
+      "d05",
+      "d01",
+      "d09"
+    ],
+    "technologies": [
+      "Whole-slide image analysis with deep learning",
+      "Pathology foundation models",
+      "Cloud-based image management"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-paige",
+      "co-lunit",
+      "co-quest-diagnostics",
+      "co-tempus",
+      "co-roche"
+    ],
+    "sourceUrls": [
+      "https://www.pathai.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Many algorithms are for research use only; regulatory status varies by product. Laboratory sale to Quest Diagnostics announced in 2024."
+  },
+  {
+    "id": "co-qure-ai",
+    "name": "Qure.ai",
+    "website": "https://www.qure.ai/",
+    "description": "Qure.ai is a medical imaging AI company founded in India. Its software interprets chest radiographs, head CT scans and other studies to detect findings associated with tuberculosis, lung nodules and possible lung cancer, stroke and head injury, and musculoskeletal conditions. A distinctive part of its footprint is in public health and low-resource settings, where chest X-ray AI is used for tuberculosis screening in line with World Health Organization guidance on computer-aided detection. It also sells to hospitals and imaging providers in Europe, the United States and elsewhere, and partners with pharmaceutical and device companies on early-detection programmes. It is privately held.",
+    "headquarters": "Mumbai, India",
+    "segments": [
+      "Medical imaging AI"
+    ],
+    "products": [
+      "qXR (chest X-ray analysis)",
+      "qER (head CT analysis)",
+      "qCT (lung nodule analysis)",
+      "qTrack (screening and care-pathway management)"
+    ],
+    "targetCustomers": [
+      "Hospitals and radiology providers",
+      "National tuberculosis programmes and public health agencies",
+      "Non-governmental organizations",
+      "Pharmaceutical and medical-device partners"
+    ],
+    "domainIds": [
+      "d06",
+      "d26",
+      "d14"
+    ],
+    "technologies": [
+      "Deep learning for radiograph and CT analysis",
+      "DICOM integration",
+      "Offline and edge deployment for low-connectivity sites"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-lunit",
+      "co-harrison-ai",
+      "co-aidoc",
+      "co-viz-ai"
+    ],
+    "sourceUrls": [
+      "https://www.qure.ai/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Regulatory clearances differ by product and jurisdiction. A public listing has been discussed in press reports; ownership stated as private as of 2025."
+  },
+  {
+    "id": "co-harrison-ai",
+    "name": "Harrison.ai",
+    "website": "https://harrison.ai/",
+    "description": "Harrison.ai is an Australian healthcare AI company that develops diagnostic-support software for radiology and pathology. Its radiology products, marketed under the Annalise brand, are designed as comprehensive tools that evaluate chest radiographs and non-contrast head CT scans for a large number of findings at once, rather than a single condition, and include triage functions. A pathology venture, Franklin.ai, was formed with the laboratory group Sonic Healthcare. The company has also announced a radiology-specific vision-language foundation model. Products are deployed in Australia, the United Kingdom, Asia and the United States, subject to local regulatory clearances.",
+    "headquarters": "Sydney, Australia",
+    "segments": [
+      "Medical imaging AI"
+    ],
+    "products": [
+      "Annalise Enterprise CXR (chest X-ray decision support)",
+      "Annalise Enterprise CTB (head CT decision support)",
+      "Annalise triage modules",
+      "Franklin.ai digital pathology tools",
+      "Harrison.rad.1 radiology foundation model (company-announced)"
+    ],
+    "targetCustomers": [
+      "Radiology practices and hospital imaging departments",
+      "Public health services",
+      "Pathology laboratories"
+    ],
+    "domainIds": [
+      "d06",
+      "d14"
+    ],
+    "technologies": [
+      "Deep learning for multi-finding image classification",
+      "Vision-language foundation models",
+      "Whole-slide image analysis"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-lunit",
+      "co-qure-ai",
+      "co-aidoc",
+      "co-rad-ai",
+      "co-paige"
+    ],
+    "sourceUrls": [
+      "https://harrison.ai/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-unreachable",
+    "notes": "Scope of cleared findings differs between jurisdictions (US FDA clearances cover a subset of the findings available elsewhere)."
+  },
+  {
+    "id": "co-medtronic",
+    "name": "Medtronic",
+    "website": "https://www.medtronic.com/",
+    "description": "Medtronic is one of the largest medical device companies. Its businesses span cardiac rhythm management and heart failure devices, structural heart and aortic products, coronary and peripheral vascular devices, cardiac ablation, neurovascular and neuromodulation therapies, spine and cranial surgery technologies with navigation and robotics, surgical instruments and staplers, a soft-tissue robotic surgery system, and patient monitoring and respiratory products. Many implants are connected to remote monitoring services. The company separated its diabetes business (insulin pumps and continuous glucose monitors) as MiniMed Group, which listed on NASDAQ in March 2026; Medtronic completed the split-off in October 2026.",
+    "headquarters": "Galway, Ireland (operational headquarters in Minneapolis, United States)",
+    "segments": [
+      "Medical devices",
+      "Medical robotics",
+      "Remote patient monitoring"
+    ],
+    "products": [
+      "Pacemakers, implantable defibrillators and cardiac monitors (e.g., Micra leadless pacemaker, LINQ insertable monitors)",
+      "Transcatheter heart valves (Evolut)",
+      "Pulsed field ablation systems (PulseSelect, Affera)",
+      "Hugo robotic-assisted surgery system",
+      "Mazor spine robotics and StealthStation navigation",
+      "Deep brain and spinal cord stimulation systems",
+      "Surgical stapling and energy devices",
+      "Pulse oximetry and capnography monitoring (Nellcor, Microstream)",
+      "CareLink remote monitoring network"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Cardiologists, electrophysiologists and surgeons",
+      "Ambulatory surgery centers",
+      "Government health systems"
+    ],
+    "domainIds": [
+      "d11",
+      "d12",
+      "d13",
+      "d09",
+      "d14"
+    ],
+    "technologies": [
+      "Implantable electronics and leads",
+      "Robotic-assisted surgery",
+      "Surgical navigation",
+      "Closed-loop neuromodulation",
+      "Remote device monitoring"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: MDT",
+    "relatedCompanyIds": [
+      "co-abbott",
+      "co-boston-scientific",
+      "co-johnson-and-johnson",
+      "co-intuitive-surgical",
+      "co-stryker",
+      "co-insulet",
+      "co-tandem-diabetes-care",
+      "co-dexcom",
+      "co-globus-medical"
+    ],
+    "sourceUrls": [
+      "https://www.medtronic.com/",
+      "https://news.medtronic.com/2026-03-05-MiniMed-announces-pricing-of-initial-public-offering"
+    ],
+    "lastVerified": "2026-12-09",
+    "verificationStatus": "verified",
+    "notes": "Checked December 2026: Medtronic newsroom and SEC filings show the MiniMed IPO (NASDAQ: MMED) in March 2026 and completion of the exchange-offer split-off in October 2026, after which Medtronic held no MiniMed stock (some diabetes operations remained with Medtronic in jurisdictions pending transfer). Medtronic plc is domiciled in Ireland."
+  },
+  {
+    "id": "co-abbott",
+    "name": "Abbott",
+    "website": "https://www.abbott.com/",
+    "description": "Abbott is a diversified healthcare company with four main businesses: medical devices, diagnostics, nutrition and established (branded generic) pharmaceuticals sold outside the United States. Its device portfolio covers continuous glucose monitoring, cardiac rhythm management, electrophysiology, structural heart repair and replacement, heart failure devices including ventricular assist and implantable pressure sensors, vascular intervention and neuromodulation. The diagnostics business supplies core laboratory analyzers and assays, molecular and point-of-care testing, and rapid tests. Abbott's former research-based pharmaceutical business was separated as AbbVie in 2013.",
+    "headquarters": "Abbott Park, United States",
+    "segments": [
+      "Medical devices",
+      "Remote patient monitoring",
+      "Care delivery and laboratories"
+    ],
+    "products": [
+      "FreeStyle Libre continuous glucose monitoring systems",
+      "MitraClip and TriClip transcatheter edge-to-edge repair devices",
+      "Navitor transcatheter aortic valve",
+      "HeartMate left ventricular assist device",
+      "CardioMEMS pulmonary artery pressure monitoring",
+      "AVEIR leadless pacemakers",
+      "Alinity laboratory diagnostic systems",
+      "i-STAT point-of-care analyzers",
+      "BinaxNOW and ID NOW rapid tests",
+      "Nutrition products"
+    ],
+    "targetCustomers": [
+      "Hospitals and cardiac centers",
+      "Clinical laboratories",
+      "People with diabetes and their clinicians",
+      "Pharmacies and consumers"
+    ],
+    "domainIds": [
+      "d11",
+      "d06",
+      "d13",
+      "d09",
+      "d27"
+    ],
+    "technologies": [
+      "Electrochemical glucose sensing",
+      "Transcatheter structural heart devices",
+      "Immunoassay and molecular diagnostics",
+      "Point-of-care testing"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: ABT",
+    "relatedCompanyIds": [
+      "co-medtronic",
+      "co-boston-scientific",
+      "co-dexcom",
+      "co-roche",
+      "co-edwards-lifesciences",
+      "co-abbvie",
+      "co-exact-sciences",
+      "co-danaher"
+    ],
+    "sourceUrls": [
+      "https://www.abbott.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "An agreement to acquire Exact Sciences was announced in late 2025; completion status not confirmed here."
+  },
+  {
+    "id": "co-ge-healthcare",
+    "name": "GE HealthCare",
+    "website": "https://www.gehealthcare.com/",
+    "description": "GE HealthCare Technologies is a medical technology company that became independent when General Electric spun it off in January 2023. It designs and manufactures diagnostic imaging systems, including CT, MRI, X-ray, mammography, nuclear medicine and PET, and interventional systems; ultrasound devices from cart-based to handheld; and patient care equipment such as monitors, anesthesia machines, ventilators, and maternal-infant care devices. A pharmaceutical diagnostics unit produces contrast media and radiopharmaceuticals used in imaging. The company also sells imaging informatics, hospital command-center software and AI applications embedded in or alongside its devices.",
+    "headquarters": "Chicago, United States",
+    "segments": [
+      "Medical devices",
+      "Medical imaging AI",
+      "Healthcare analytics"
+    ],
+    "products": [
+      "CT, MRI, PET and molecular imaging systems",
+      "X-ray and mammography systems",
+      "Vivid, Voluson, LOGIQ and Vscan ultrasound systems",
+      "CARESCAPE patient monitors",
+      "Anesthesia delivery and maternal-infant care equipment",
+      "Contrast agents and radiopharmaceuticals",
+      "Imaging informatics and Command Center software",
+      "Deep-learning image reconstruction (AIR Recon DL)"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Imaging centers",
+      "Clinics and physician offices",
+      "Research institutions"
+    ],
+    "domainIds": [
+      "d11",
+      "d06",
+      "d14",
+      "d21"
+    ],
+    "technologies": [
+      "Magnetic resonance, CT and PET imaging physics",
+      "Ultrasound",
+      "Deep-learning image reconstruction",
+      "DICOM imaging informatics"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NASDAQ: GEHC",
+    "relatedCompanyIds": [
+      "co-siemens-healthineers",
+      "co-philips",
+      "co-hologic",
+      "co-masimo",
+      "co-nvidia",
+      "co-amazon-web-services"
+    ],
+    "sourceUrls": [
+      "https://www.gehealthcare.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Spun off from General Electric in January 2023."
+  },
+  {
+    "id": "co-siemens-healthineers",
+    "name": "Siemens Healthineers",
+    "website": "https://www.siemens-healthineers.com/",
+    "description": "Siemens Healthineers is a German medical technology company listed in Frankfurt since 2018. Its imaging business produces MRI, CT (including photon-counting CT), X-ray, molecular imaging and ultrasound systems; its diagnostics business supplies laboratory analyzers and assays; and its advanced therapies business makes angiography and image-guidance systems for minimally invasive procedures. Through Varian, acquired in 2021, it is also a major supplier of radiation oncology systems and treatment-planning software. The company sells imaging IT, AI-based reading assistants and fleet and performance management software alongside its equipment.",
+    "headquarters": "Erlangen, Germany",
+    "segments": [
+      "Medical devices",
+      "Medical imaging AI",
+      "Care delivery and laboratories"
+    ],
+    "products": [
+      "MAGNETOM MRI systems",
+      "SOMATOM and NAEOTOM CT systems",
+      "Biograph PET/CT systems",
+      "ARTIS angiography systems",
+      "ACUSON ultrasound systems",
+      "Atellica laboratory diagnostics",
+      "Varian linear accelerators and treatment-planning software",
+      "syngo imaging software and teamplay digital health platform",
+      "AI-Rad Companion reading assistants"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Imaging centers",
+      "Clinical laboratories",
+      "Cancer centers"
+    ],
+    "domainIds": [
+      "d11",
+      "d06",
+      "d09",
+      "d15"
+    ],
+    "technologies": [
+      "Photon-counting CT detectors",
+      "Magnetic resonance imaging",
+      "Radiotherapy delivery and planning",
+      "Deep learning for image analysis",
+      "Clinical chemistry and immunoassay automation"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "Frankfurt (XETRA): SHL",
+    "relatedCompanyIds": [
+      "co-ge-healthcare",
+      "co-philips",
+      "co-roche",
+      "co-danaher",
+      "co-abbott",
+      "co-heartflow"
+    ],
+    "sourceUrls": [
+      "https://www.siemens-healthineers.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Siemens AG has historically been the majority shareholder; in 2025 it announced plans to reduce its stake substantially, so the current ownership structure should be confirmed."
+  },
+  {
+    "id": "co-philips",
+    "name": "Philips",
+    "website": "https://www.philips.com/",
+    "description": "Royal Philips is a Dutch health technology company. After divesting its lighting and domestic appliance businesses it concentrates on diagnosis and treatment (MRI, CT, X-ray, ultrasound and image-guided therapy systems and devices), connected care (hospital patient monitoring, enterprise imaging and clinical informatics, and sleep and respiratory care) and personal health products such as oral care and grooming. Its patient monitoring and image-guided therapy lines are widely installed in hospitals. Since 2021 its sleep and respiratory business has been shaped by a large recall of ventilators and positive airway pressure devices and a resulting US consent decree.",
+    "headquarters": "Amsterdam, Netherlands",
+    "segments": [
+      "Medical devices",
+      "Medical imaging AI",
+      "Remote patient monitoring"
+    ],
+    "products": [
+      "IntelliVue patient monitors and central stations",
+      "Azurion image-guided therapy systems",
+      "EPIQ and Affiniti ultrasound systems",
+      "MRI and CT systems (including helium-free-operation BlueSeal MR magnets)",
+      "Enterprise imaging and clinical informatics software",
+      "Sleep and respiratory care devices",
+      "Sonicare and other personal health products"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Imaging centers",
+      "Cardiology and interventional departments",
+      "Home care providers",
+      "Consumers"
+    ],
+    "domainIds": [
+      "d11",
+      "d06",
+      "d14",
+      "d13",
+      "d27"
+    ],
+    "technologies": [
+      "Ultrasound",
+      "Magnetic resonance and CT imaging",
+      "Physiological monitoring",
+      "Imaging informatics (PACS/DICOM)",
+      "Interventional X-ray guidance"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "Euronext Amsterdam: PHIA; NYSE: PHG",
+    "relatedCompanyIds": [
+      "co-ge-healthcare",
+      "co-siemens-healthineers",
+      "co-resmed",
+      "co-masimo",
+      "co-medtronic"
+    ],
+    "sourceUrls": [
+      "https://www.philips.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "The Respironics recall began in 2021 and a US consent decree was finalized in 2024; availability of affected product lines varies by country."
+  },
+  {
+    "id": "co-boston-scientific",
+    "name": "Boston Scientific",
+    "website": "https://www.bostonscientific.com/",
+    "description": "Boston Scientific develops and manufactures medical devices used in minimally invasive procedures. Its cardiovascular businesses cover interventional cardiology, electrophysiology (including pulsed field ablation), left atrial appendage closure, cardiac rhythm management and peripheral vascular interventions. Its medical-surgical businesses cover endoscopy, urology and neuromodulation, including spinal cord and deep brain stimulation. Devices are mostly single-use catheters, stents, balloons and scopes or long-term implants sold to hospitals and outpatient procedural facilities worldwide. The company has grown substantially through acquisitions of smaller device developers.",
+    "headquarters": "Marlborough, United States",
+    "segments": [
+      "Medical devices"
+    ],
+    "products": [
+      "FARAPULSE pulsed field ablation system",
+      "WATCHMAN left atrial appendage closure device",
+      "Drug-eluting coronary stents and imaging catheters",
+      "Pacemakers and implantable defibrillators (including the EMBLEM subcutaneous ICD)",
+      "Single-use endoscopes and endoscopy devices",
+      "Urology and kidney-stone treatment devices",
+      "Spinal cord and deep brain stimulation systems"
+    ],
+    "targetCustomers": [
+      "Hospitals and cardiac catheterization labs",
+      "Electrophysiologists and interventional cardiologists",
+      "Gastroenterologists and urologists",
+      "Ambulatory surgery centers"
+    ],
+    "domainIds": [
+      "d11",
+      "d09"
+    ],
+    "technologies": [
+      "Catheter-based interventional devices",
+      "Pulsed field ablation",
+      "Implantable cardiac electronics",
+      "Neuromodulation"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: BSX",
+    "relatedCompanyIds": [
+      "co-medtronic",
+      "co-abbott",
+      "co-johnson-and-johnson",
+      "co-edwards-lifesciences",
+      "co-olympus"
+    ],
+    "sourceUrls": [
+      "https://www.bostonscientific.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Acquisition activity is frequent; portfolio as of 2025."
+  },
+  {
+    "id": "co-bd",
+    "name": "BD (Becton, Dickinson and Company)",
+    "website": "https://www.bd.com/",
+    "description": "BD is a medical technology company best known for high-volume products used in everyday care: needles, syringes, intravenous catheters, blood-collection tubes and prefilled drug-delivery devices. It also supplies infusion pumps, automated medication dispensing cabinets and pharmacy automation, surgical and interventional devices, urology and critical care products, and hemodynamic monitoring acquired from Edwards Lifesciences in 2024. In February 2026 BD completed the separation of its Biosciences and Diagnostic Solutions business, which combined with Waters Corporation, leaving BD focused on medical essentials, connected care, biopharma drug-delivery systems and interventional products.",
+    "headquarters": "Franklin Lakes, United States",
+    "segments": [
+      "Medical devices",
+      "Pharmacy",
+      "Healthcare supply chain"
+    ],
+    "products": [
+      "Syringes, needles and IV catheters",
+      "BD Vacutainer blood-collection systems",
+      "BD Alaris infusion system",
+      "BD Pyxis automated dispensing systems",
+      "BD Rowa pharmacy automation",
+      "Prefillable syringes and drug-delivery systems for biopharma",
+      "PureWick urine-management products",
+      "Advanced patient (hemodynamic) monitoring",
+      "Peripheral intervention and surgical products"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Hospital and retail pharmacies",
+      "Clinical laboratories",
+      "Pharmaceutical companies",
+      "Government health programmes"
+    ],
+    "domainIds": [
+      "d11",
+      "d25",
+      "d22",
+      "d14"
+    ],
+    "technologies": [
+      "Infusion pump interoperability with EHRs",
+      "Automated dispensing",
+      "Drug-delivery device manufacturing",
+      "Hemodynamic monitoring algorithms"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: BDX",
+    "relatedCompanyIds": [
+      "co-baxter-international",
+      "co-omnicell",
+      "co-swisslog-healthcare",
+      "co-edwards-lifesciences",
+      "co-medtronic",
+      "co-cardinal-health"
+    ],
+    "sourceUrls": [
+      "https://www.bd.com/",
+      "https://news.bd.com/2026-02-09-BD-Completes-Combination-of-Biosciences-Diagnostic-Solutions-Business-with-Waters-Corporation"
+    ],
+    "lastVerified": "2026-12-09",
+    "verificationStatus": "verified",
+    "notes": "Checked December 2026: BD's newsroom confirms the Biosciences and Diagnostic Solutions business combined with Waters Corporation on 9 February 2026; some transferred products may carry BD branding during a transition period."
+  },
+  {
+    "id": "co-baxter-international",
+    "name": "Baxter International",
+    "website": "https://www.baxter.com/",
+    "description": "Baxter International supplies hospital products and therapies. Its portfolio includes intravenous solutions and administration sets, infusion pumps, parenteral nutrition, injectable generic pharmaceuticals, anesthesia agents, pharmacy compounding technology, surgical hemostats and sealants, and, since acquiring Hillrom in 2021, smart hospital beds, patient monitoring and diagnostic devices, and clinical communication software. Baxter was long a major dialysis supplier, but it sold its Kidney Care business to the investment firm Carlyle in January 2025; that business now operates independently as Vantive. Baxter reports three segments: medical products and therapies, healthcare systems and technologies, and pharmaceuticals.",
+    "headquarters": "Deerfield, United States",
+    "segments": [
+      "Medical devices",
+      "Healthcare supply chain",
+      "Pharmacy"
+    ],
+    "products": [
+      "IV solutions and administration sets",
+      "Novum IQ and Spectrum IQ infusion systems",
+      "Parenteral nutrition products",
+      "Injectable pharmaceuticals and inhaled anesthetics",
+      "Hillrom smart beds and patient support surfaces",
+      "Welch Allyn diagnostic and monitoring devices",
+      "Voalte clinical communication software",
+      "Surgical hemostats and sealants"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Hospital pharmacies",
+      "Ambulatory and long-term care facilities",
+      "Physician offices"
+    ],
+    "domainIds": [
+      "d11",
+      "d14",
+      "d22",
+      "d25",
+      "d21"
+    ],
+    "technologies": [
+      "Infusion pump dose-error-reduction software and EHR interoperability",
+      "Connected bed and patient-monitoring sensors",
+      "Sterile fluid manufacturing"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: BAX",
+    "relatedCompanyIds": [
+      "co-bd",
+      "co-fresenius-medical-care",
+      "co-stryker",
+      "co-outset-medical",
+      "co-medtronic"
+    ],
+    "sourceUrls": [
+      "https://www.baxter.com/",
+      "https://www.sec.gov/Archives/edgar/data/10456/000162828026007733/bax-20251231.htm"
+    ],
+    "lastVerified": "2026-12-09",
+    "verificationStatus": "verified",
+    "notes": "Checked December 2026 against Baxter's SEC annual report for fiscal 2025: Kidney Care sale to Carlyle completed 31 January 2025 (now Vantive); three reportable segments. Headquarters city (Deerfield, Illinois) was not re-confirmed in this check."
+  },
+  {
+    "id": "co-fresenius-medical-care",
+    "name": "Fresenius Medical Care",
+    "website": "https://www.freseniusmedicalcare.com/",
+    "description": "Fresenius Medical Care is a German company that is both a leading provider of dialysis services and a leading manufacturer of dialysis products. Its care delivery business operates outpatient dialysis clinics in many countries and supports home dialysis, while its care enablement business makes hemodialysis machines, dialyzers, bloodlines, concentrates, peritoneal dialysis systems, home hemodialysis equipment, acute and critical care therapies and renal pharmaceuticals. The vertical integration of products and services distinguishes it from most device companies. The healthcare group Fresenius SE, formerly its controlling shareholder, deconsolidated the company in 2023 and remains a significant shareholder.",
+    "headquarters": "Bad Homburg, Germany",
+    "segments": [
+      "Medical devices",
+      "Care delivery and laboratories"
+    ],
+    "products": [
+      "Outpatient and home dialysis services",
+      "Hemodialysis machines (5008 and 6008 series; 2008 series in the US)",
+      "Dialyzers and bloodlines",
+      "Peritoneal dialysis systems",
+      "NxStage home hemodialysis systems",
+      "Acute dialysis and critical care therapies",
+      "Renal pharmaceuticals"
+    ],
+    "targetCustomers": [
+      "People with chronic kidney failure",
+      "Dialysis clinics and nephrologists",
+      "Hospitals",
+      "Public and private health insurers"
+    ],
+    "domainIds": [
+      "d11",
+      "d09",
+      "d28",
+      "d13"
+    ],
+    "technologies": [
+      "Hemodialysis and hemodiafiltration",
+      "Membrane (dialyzer) technology",
+      "Peritoneal dialysis cyclers",
+      "Connected home-dialysis monitoring"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "Frankfurt (XETRA): FME; NYSE: FMS",
+    "relatedCompanyIds": [
+      "co-davita",
+      "co-baxter-international",
+      "co-outset-medical"
+    ],
+    "sourceUrls": [
+      "https://www.freseniusmedicalcare.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Changed legal form and was deconsolidated from Fresenius SE in 2023; Fresenius SE's shareholding has since been reduced and should be confirmed."
+  },
+  {
+    "id": "co-edwards-lifesciences",
+    "name": "Edwards Lifesciences",
+    "website": "https://www.edwards.com/",
+    "description": "Edwards Lifesciences specializes in technologies for structural heart disease. It pioneered transcatheter aortic valve replacement, in which a prosthetic valve is delivered by catheter rather than open-heart surgery, and also produces transcatheter repair and replacement devices for the mitral and tricuspid valves and surgical tissue heart valves and repair products. In 2024 the company sold its critical care business, which made hemodynamic monitoring systems, to BD in order to concentrate on structural heart, and it has acquired developers of implantable heart failure sensors and newer valve technologies. Customers are cardiac surgeons, interventional cardiologists and hospital heart teams.",
+    "headquarters": "Irvine, United States",
+    "segments": [
+      "Medical devices"
+    ],
+    "products": [
+      "SAPIEN transcatheter aortic heart valves",
+      "PASCAL transcatheter valve repair system",
+      "EVOQUE tricuspid valve replacement system",
+      "SAPIEN M3 transcatheter mitral valve replacement system",
+      "Surgical tissue valves (INSPIRIS RESILIA, MITRIS RESILIA)",
+      "Annuloplasty and surgical repair products"
+    ],
+    "targetCustomers": [
+      "Hospitals with structural heart programmes",
+      "Interventional cardiologists",
+      "Cardiac surgeons"
+    ],
+    "domainIds": [
+      "d11",
+      "d09"
+    ],
+    "technologies": [
+      "Transcatheter heart valve delivery",
+      "Bovine pericardial tissue processing",
+      "Echocardiography- and fluoroscopy-guided implantation"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: EW",
+    "relatedCompanyIds": [
+      "co-medtronic",
+      "co-abbott",
+      "co-boston-scientific",
+      "co-bd"
+    ],
+    "sourceUrls": [
+      "https://www.edwards.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Critical Care divestiture to BD completed in 2024. Device approvals vary by country."
+  },
+  {
+    "id": "co-stryker",
+    "name": "Stryker",
+    "website": "https://www.stryker.com/",
+    "description": "Stryker is a medical technology company with two broad groups of businesses. Its orthopaedics businesses supply hip, knee and shoulder implants, trauma and extremities products, and a robotic-arm system for joint replacement. Its medical-surgical and neurotechnology businesses supply powered surgical instruments, endoscopy and visualization systems, operating-room equipment, hospital beds and stretchers, emergency care equipment such as defibrillators and powered cots, neurovascular devices for stroke, and clinical communication technology from its 2022 acquisition of Vocera. In 2025 it added peripheral vascular devices through Inari Medical and sold its spinal implant business.",
+    "headquarters": "Portage, United States",
+    "segments": [
+      "Medical devices",
+      "Medical robotics"
+    ],
+    "products": [
+      "Mako SmartRobotics robotic-arm assisted surgery system",
+      "Hip, knee and shoulder reconstructive implants",
+      "Trauma and extremities implants",
+      "Powered surgical instruments and endoscopy systems (1788 platform)",
+      "LIFEPAK defibrillators and LUCAS chest-compression devices",
+      "Hospital beds and powered stretchers (ProCuity, Power-PRO)",
+      "Neurovascular thrombectomy and coiling devices",
+      "Vocera clinical communication",
+      "Inari venous thrombectomy devices"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Orthopaedic and neurosurgeons",
+      "Ambulatory surgery centers",
+      "Emergency medical services"
+    ],
+    "domainIds": [
+      "d11",
+      "d12",
+      "d14",
+      "d09",
+      "d21"
+    ],
+    "technologies": [
+      "CT-based surgical planning and haptic robotic guidance",
+      "Surgical visualization and fluorescence imaging",
+      "Wireless clinical communication"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: SYK",
+    "relatedCompanyIds": [
+      "co-zimmer-biomet",
+      "co-johnson-and-johnson",
+      "co-globus-medical",
+      "co-medtronic",
+      "co-baxter-international",
+      "co-intuitive-surgical"
+    ],
+    "sourceUrls": [
+      "https://www.stryker.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Portfolio changes (Inari acquisition, US spinal implants divestiture) stated as of 2025."
+  },
+  {
+    "id": "co-zimmer-biomet",
+    "name": "Zimmer Biomet",
+    "website": "https://www.zimmerbiomet.com/",
+    "description": "Zimmer Biomet is a medical technology company focused on musculoskeletal health. Its largest businesses are knee and hip reconstruction implants, complemented by sports medicine, extremities, trauma, craniomaxillofacial and thoracic products and surgical accessories. Around its implants the company sells a robotic surgical assistant, navigation and planning tools, a patient-engagement app paired with consumer wearables, and data analytics for surgeons and hospitals. The company was formed by the 2015 merger of Zimmer and Biomet, and spun off its spine and dental businesses as a separate company in 2022. Customers include hospitals, ambulatory surgery centers and orthopaedic surgeons worldwide.",
+    "headquarters": "Warsaw, United States",
+    "segments": [
+      "Medical devices",
+      "Medical robotics"
+    ],
+    "products": [
+      "Persona knee system",
+      "Oxford partial knee",
+      "Hip reconstruction systems (e.g., Taperloc, G7)",
+      "ROSA robotic surgical assistant",
+      "ZBEdge digital and robotic technology suite",
+      "mymobility patient-engagement platform",
+      "Sports medicine, trauma and craniomaxillofacial products"
+    ],
+    "targetCustomers": [
+      "Orthopaedic surgeons",
+      "Hospitals and health systems",
+      "Ambulatory surgery centers"
+    ],
+    "domainIds": [
+      "d11",
+      "d12",
+      "d09"
+    ],
+    "technologies": [
+      "Robotic-assisted orthopaedic surgery",
+      "Implant biomaterials",
+      "Sensor-enabled implants and wearable-linked recovery tracking"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: ZBH",
+    "relatedCompanyIds": [
+      "co-stryker",
+      "co-johnson-and-johnson",
+      "co-globus-medical",
+      "co-medtronic",
+      "co-apple"
+    ],
+    "sourceUrls": [
+      "https://www.zimmerbiomet.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Acquisitions announced in 2025 expanded foot-and-ankle and orthopaedic robotics offerings; portfolio as of 2025."
+  },
+  {
+    "id": "co-resmed",
+    "name": "ResMed",
+    "website": "https://www.resmed.com/",
+    "description": "ResMed designs and manufactures devices and software for sleep apnea, chronic obstructive pulmonary disease and other respiratory conditions. Its hardware consists of positive airway pressure devices, masks and non-invasive ventilators that are largely cloud-connected, sending therapy data to platforms used by clinicians and home medical equipment providers to monitor adherence and by patients to track their own treatment. A second business provides software for out-of-hospital care settings, including home medical equipment, home health, hospice and skilled nursing providers, through its Brightree and MatrixCare subsidiaries. The company was founded in Australia and is now based in California.",
+    "headquarters": "San Diego, United States",
+    "segments": [
+      "Medical devices",
+      "Remote patient monitoring",
+      "Senior care technology"
+    ],
+    "products": [
+      "AirSense and AirCurve positive airway pressure devices",
+      "AirFit and AirTouch masks",
+      "Non-invasive ventilators",
+      "AirView clinician monitoring platform",
+      "myAir patient app",
+      "Brightree software for home medical equipment providers",
+      "MatrixCare software for post-acute and long-term care"
+    ],
+    "targetCustomers": [
+      "People with sleep apnea and respiratory disease",
+      "Sleep physicians and respiratory clinicians",
+      "Home medical equipment providers",
+      "Post-acute and long-term care operators"
+    ],
+    "domainIds": [
+      "d11",
+      "d13",
+      "d28",
+      "d27"
+    ],
+    "technologies": [
+      "Cloud-connected therapy devices with cellular telemetry",
+      "Adaptive positive airway pressure algorithms",
+      "SaaS for out-of-hospital care"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: RMD; ASX: RMD",
+    "relatedCompanyIds": [
+      "co-matrixcare",
+      "co-philips",
+      "co-pointclickcare",
+      "co-wellsky",
+      "co-homecare-homebase"
+    ],
+    "sourceUrls": [
+      "https://www.resmed.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved"
+  },
+  {
+    "id": "co-insulet",
+    "name": "Insulet",
+    "website": "https://www.insulet.com/",
+    "description": "Insulet develops and manufactures the Omnipod family of tubeless insulin pumps. The product is a small, disposable, waterproof pod worn on the body that delivers insulin for up to three days and is controlled wirelessly from a controller or smartphone app. Its current system integrates with compatible continuous glucose monitors to automatically adjust insulin delivery, a form of automated insulin delivery, and has been cleared in the United States for people with type 1 diabetes and for adults with type 2 diabetes. Unlike most durable pumps, the product is distributed largely through the pharmacy channel. The company also adapts its pod for delivering other drugs.",
+    "headquarters": "Acton, United States",
+    "segments": [
+      "Medical devices",
+      "Remote patient monitoring"
+    ],
+    "products": [
+      "Omnipod 5 Automated Insulin Delivery System",
+      "Omnipod DASH Insulin Management System",
+      "Omnipod drug-delivery pods for non-insulin therapies"
+    ],
+    "targetCustomers": [
+      "People with insulin-requiring diabetes",
+      "Endocrinologists and diabetes care teams",
+      "Pharmacies and pharmacy benefit managers",
+      "Pharmaceutical partners"
+    ],
+    "domainIds": [
+      "d11",
+      "d13",
+      "d09",
+      "d27"
+    ],
+    "technologies": [
+      "Tubeless patch-pump insulin delivery",
+      "Automated insulin delivery control algorithms",
+      "Bluetooth connectivity with continuous glucose monitors and smartphones"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NASDAQ: PODD",
+    "relatedCompanyIds": [
+      "co-tandem-diabetes-care",
+      "co-medtronic",
+      "co-dexcom",
+      "co-abbott"
+    ],
+    "sourceUrls": [
+      "https://www.insulet.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Compatible sensors and cleared indications vary by country."
+  },
+  {
+    "id": "co-masimo",
+    "name": "Masimo",
+    "website": "https://www.masimo.com/",
+    "description": "Masimo develops non-invasive patient monitoring technologies. It is best known for pulse oximetry designed to measure through motion and low perfusion, and for extending optical sensing to additional blood constituents such as total hemoglobin. Its hospital portfolio also includes brain-function and capnography monitoring, patient monitoring hubs, wearable sensors for continuous surveillance on general wards and at home, and hospital automation and connectivity software; its measurement technologies are licensed into other manufacturers' monitors. Masimo sold its consumer audio business in 2025. Danaher announced an agreement to acquire Masimo in February 2026 and reported completing the acquisition in June 2026.",
+    "headquarters": "Irvine, United States",
+    "segments": [
+      "Medical devices",
+      "Remote patient monitoring"
+    ],
+    "products": [
+      "Masimo SET pulse oximetry",
+      "rainbow SET Pulse CO-Oximetry",
+      "Root patient monitoring and connectivity hub",
+      "Radius wearable tetherless sensors",
+      "SedLine brain function monitoring",
+      "Capnography and gas monitoring",
+      "Patient SafetyNet remote monitoring and Hospital Automation software"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Anesthesiology, critical care and neonatal units",
+      "Monitoring-equipment manufacturers licensing its technology",
+      "Home-care and telehealth programmes"
+    ],
+    "domainIds": [
+      "d11",
+      "d14",
+      "d13"
+    ],
+    "technologies": [
+      "Signal-extraction pulse oximetry",
+      "Multi-wavelength optical sensing",
+      "Processed electroencephalography",
+      "Wireless wearable sensors"
+    ],
+    "ownership": "subsidiary",
+    "parentOrTicker": "Danaher Corporation (NYSE: DHR)",
+    "relatedCompanyIds": [
+      "co-danaher",
+      "co-medtronic",
+      "co-philips",
+      "co-ge-healthcare",
+      "co-apple"
+    ],
+    "sourceUrls": [
+      "https://www.masimo.com/",
+      "https://investors.danaher.com/2026-02-17-Danaher-To-Acquire-Masimo-Corporation"
+    ],
+    "lastVerified": "2026-12-09",
+    "verificationStatus": "verified",
+    "notes": "Checked December 2026: Danaher's investor site confirms the February 2026 agreement, shareholder approval was reported in May 2026, and a press release hosted on masimo.com is titled as announcing completion of the acquisition in June 2026. Completion rests on that single source in this check; reconfirm before relying on subsidiary status. Masimo was previously listed as NASDAQ: MASI."
+  },
+  {
+    "id": "co-tandem-diabetes-care",
+    "name": "Tandem Diabetes Care",
+    "website": "https://www.tandemdiabetes.com/",
+    "description": "Tandem Diabetes Care designs and sells insulin pumps and associated software for people with diabetes who use insulin. Its pumps feature touchscreen or smartphone control and run an automated insulin delivery algorithm that uses readings from compatible continuous glucose monitors to predict glucose levels and adjust basal insulin and deliver correction doses. The company's software can be updated remotely, allowing new features to reach existing pumps, and a companion platform lets users and clinicians review therapy data. Tandem sells in the United States and through distributors or direct operations in other countries, and is developing further pump form factors.",
+    "headquarters": "San Diego, United States",
+    "segments": [
+      "Medical devices",
+      "Remote patient monitoring"
+    ],
+    "products": [
+      "t:slim X2 insulin pump",
+      "Tandem Mobi insulin pump",
+      "Control-IQ+ automated insulin delivery technology",
+      "Tandem Source data-management platform",
+      "Mobile apps for pump control and bolus delivery"
+    ],
+    "targetCustomers": [
+      "People with type 1 and insulin-requiring type 2 diabetes",
+      "Endocrinologists and diabetes educators",
+      "Durable medical equipment and pharmacy channels"
+    ],
+    "domainIds": [
+      "d11",
+      "d13",
+      "d09",
+      "d27"
+    ],
+    "technologies": [
+      "Automated insulin delivery (model-based predictive control algorithms)",
+      "Remote software updates for pumps",
+      "Bluetooth integration with continuous glucose monitors"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NASDAQ: TNDM",
+    "relatedCompanyIds": [
+      "co-insulet",
+      "co-medtronic",
+      "co-dexcom",
+      "co-abbott"
+    ],
+    "sourceUrls": [
+      "https://www.tandemdiabetes.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Compatible sensors and cleared indications vary by country and change with new clearances."
+  },
+  {
+    "id": "co-olympus",
+    "name": "Olympus",
+    "website": "https://www.olympus-global.com/",
+    "description": "Olympus is a Japanese medical technology company and the long-standing leader in gastrointestinal endoscopy. It makes flexible endoscopes and video processing systems for examining the digestive tract and airways, rigid endoscopes and surgical imaging for minimally invasive surgery, and a wide range of single-use therapeutic devices for endoscopic procedures in gastroenterology, urology and respiratory medicine. It also supplies energy devices and reprocessing equipment for cleaning reusable endoscopes. Having divested its camera business in 2021 and its scientific and industrial instruments business in 2023, Olympus is now focused on medical technology and has introduced AI-assisted detection and cloud-connected endoscopy offerings.",
+    "headquarters": "Tokyo, Japan",
+    "segments": [
+      "Medical devices",
+      "Medical imaging AI"
+    ],
+    "products": [
+      "EVIS X1 endoscopy system",
+      "Gastrointestinal endoscopes and bronchoscopes",
+      "Surgical endoscopy and visualization systems (VISERA ELITE)",
+      "Endotherapy devices",
+      "Urology and respiratory treatment devices",
+      "Endoscope reprocessors",
+      "AI-assisted endoscopy detection software"
+    ],
+    "targetCustomers": [
+      "Hospitals and endoscopy units",
+      "Gastroenterologists, pulmonologists, urologists and surgeons",
+      "Ambulatory endoscopy and surgery centers"
+    ],
+    "domainIds": [
+      "d11",
+      "d06",
+      "d09"
+    ],
+    "technologies": [
+      "Flexible video endoscopy",
+      "Narrow band imaging and related optical enhancement",
+      "Computer-aided detection for colonoscopy"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "Tokyo Stock Exchange: 7733",
+    "relatedCompanyIds": [
+      "co-boston-scientific",
+      "co-medtronic",
+      "co-stryker",
+      "co-johnson-and-johnson"
+    ],
+    "sourceUrls": [
+      "https://www.olympus-global.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Availability of AI detection products differs by market."
+  },
+  {
+    "id": "co-roche",
+    "name": "Roche",
+    "website": "https://www.roche.com/",
+    "description": "Roche is a Swiss healthcare group with two divisions, Pharmaceuticals and Diagnostics. The Diagnostics division is among the largest suppliers of in vitro diagnostics: high-throughput laboratory analyzers for clinical chemistry and immunoassays, molecular testing systems, tissue pathology staining and digital pathology, point-of-care devices, sequencing technology and diabetes-care products including glucose meters and continuous glucose monitoring. The Pharmaceuticals division, which includes Genentech, develops medicines in oncology, neuroscience, immunology, ophthalmology and other areas. Roche pairs diagnostics with therapeutics through companion tests and owns the genomic profiling company Foundation Medicine and the oncology data company Flatiron Health.",
+    "headquarters": "Basel, Switzerland",
+    "segments": [
+      "Medical devices",
+      "Pharmaceutical research",
+      "Care delivery and laboratories",
+      "Genomics"
+    ],
+    "products": [
+      "cobas laboratory analyzers and molecular systems",
+      "Elecsys immunoassays",
+      "VENTANA tissue diagnostics and digital pathology",
+      "Accu-Chek diabetes-care products",
+      "navify digital health and laboratory software",
+      "Prescription medicines (Genentech and Roche Pharma)",
+      "Companion diagnostics"
+    ],
+    "targetCustomers": [
+      "Hospital and reference laboratories",
+      "Pathology laboratories",
+      "Physicians and hospitals",
+      "People with diabetes",
+      "Payers and national health systems"
+    ],
+    "domainIds": [
+      "d06",
+      "d11",
+      "d02",
+      "d01",
+      "d05"
+    ],
+    "technologies": [
+      "Electrochemiluminescence immunoassay",
+      "PCR-based molecular diagnostics",
+      "Immunohistochemistry and digital pathology",
+      "Monoclonal antibody and small-molecule drug development",
+      "Nanopore-based sequencing (announced technology)"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "SIX Swiss Exchange: ROG / RO",
+    "relatedCompanyIds": [
+      "co-foundation-medicine",
+      "co-flatiron-health",
+      "co-abbott",
+      "co-siemens-healthineers",
+      "co-danaher",
+      "co-novartis",
+      "co-pathai"
+    ],
+    "sourceUrls": [
+      "https://www.roche.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Registry classifies Roche under medical devices because of its diagnostics division; it is equally a pharmaceutical company."
+  },
+  {
+    "id": "co-danaher",
+    "name": "Danaher",
+    "website": "https://www.danaher.com/",
+    "description": "Danaher is a science and technology group that operates through largely autonomous operating companies in three segments: biotechnology, life sciences and diagnostics. Its diagnostics companies supply clinical laboratory analyzers, rapid molecular testing systems, anatomic pathology instruments and digital pathology scanners, and blood gas and acute-care testing. Its biotechnology and life sciences companies supply bioprocessing equipment and consumables for manufacturing biologic drugs, analytical instruments, genomic reagents and research antibodies. Danaher is known for growing by acquisition and for a shared operating method, the Danaher Business System. In 2026 it expanded into patient monitoring by acquiring Masimo.",
+    "headquarters": "Washington, D.C., United States",
+    "segments": [
+      "Medical devices",
+      "Care delivery and laboratories",
+      "Biotechnology",
+      "Genomics"
+    ],
+    "products": [
+      "Beckman Coulter Diagnostics laboratory analyzers",
+      "Cepheid GeneXpert molecular testing systems",
+      "Leica Biosystems pathology instruments and digital pathology",
+      "Radiometer acute-care diagnostics",
+      "Cytiva and Pall bioprocessing equipment and consumables",
+      "Integrated DNA Technologies and Aldevron genomic reagents",
+      "SCIEX mass spectrometers and Leica Microsystems microscopes",
+      "Masimo patient monitoring"
+    ],
+    "targetCustomers": [
+      "Hospital and reference laboratories",
+      "Pathology laboratories",
+      "Biopharmaceutical manufacturers",
+      "Academic and research institutions"
+    ],
+    "domainIds": [
+      "d06",
+      "d11",
+      "d03",
+      "d25",
+      "d02"
+    ],
+    "technologies": [
+      "Clinical chemistry and immunoassay automation",
+      "Cartridge-based PCR testing",
+      "Whole-slide imaging",
+      "Bioprocess chromatography and filtration",
+      "Mass spectrometry"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: DHR",
+    "relatedCompanyIds": [
+      "co-masimo",
+      "co-thermo-fisher-scientific",
+      "co-roche",
+      "co-abbott",
+      "co-siemens-healthineers"
+    ],
+    "sourceUrls": [
+      "https://www.danaher.com/",
+      "https://investors.danaher.com/2026-02-17-Danaher-To-Acquire-Masimo-Corporation"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Masimo acquisition: agreement confirmed on Danaher's investor site (February 2026); completion in June 2026 reported via a press release hosted on masimo.com. Other details not re-verified; entry marked unverified overall."
+  },
+  {
+    "id": "co-thermo-fisher-scientific",
+    "name": "Thermo Fisher Scientific",
+    "website": "https://www.thermofisher.com/",
+    "description": "Thermo Fisher Scientific supplies instruments, reagents, consumables, software and services to laboratories and to the pharmaceutical industry. Its analytical instruments include mass spectrometers and electron microscopes; its life sciences business provides genetic analysis systems, PCR and sequencing products, cell culture media and bioproduction materials; and its specialty diagnostics business provides immunodiagnostic, transplant, microbiology and clinical chemistry tests. Through its laboratory products and biopharma services segment it distributes laboratory supplies and operates contract drug development and manufacturing (Patheon) and clinical research services (PPD, acquired in 2021), making it a participant in clinical trials as well as research tools.",
+    "headquarters": "Waltham, United States",
+    "segments": [
+      "Medical devices",
+      "Clinical trials",
+      "Genomics",
+      "Biotechnology"
+    ],
+    "products": [
+      "Orbitrap mass spectrometers",
+      "Cryo-electron microscopes",
+      "Applied Biosystems PCR and genetic analysis instruments",
+      "Ion Torrent next-generation sequencing systems",
+      "Gibco cell culture and bioproduction products",
+      "Specialty diagnostics (allergy, autoimmunity, transplant, microbiology)",
+      "PPD clinical research services",
+      "Patheon contract development and manufacturing",
+      "Fisher Scientific laboratory supply distribution"
+    ],
+    "targetCustomers": [
+      "Pharmaceutical and biotechnology companies",
+      "Academic and government research laboratories",
+      "Clinical and public health laboratories",
+      "Hospitals"
+    ],
+    "domainIds": [
+      "d03",
+      "d06",
+      "d05",
+      "d02",
+      "d25"
+    ],
+    "technologies": [
+      "Mass spectrometry",
+      "Cryo-electron microscopy",
+      "PCR and capillary electrophoresis",
+      "Semiconductor sequencing",
+      "Bioprocessing"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: TMO",
+    "relatedCompanyIds": [
+      "co-danaher",
+      "co-illumina",
+      "co-roche",
+      "co-iqvia",
+      "co-icon-plc",
+      "co-10x-genomics"
+    ],
+    "sourceUrls": [
+      "https://www.thermofisher.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Frequent acquirer; further acquisitions were announced in 2025 whose completion is not confirmed here."
+  },
+  {
+    "id": "co-hologic",
+    "name": "Hologic",
+    "website": "https://www.hologic.com/",
+    "description": "Hologic is a medical technology company focused on women's health. Its breast health business makes digital mammography and breast tomosynthesis (3D mammography) systems, AI-based detection software, breast biopsy and localization devices and bone densitometers. Its diagnostics business supplies a high-throughput molecular testing platform with assays for sexually transmitted infections, cervical cancer screening including HPV testing, respiratory and other infections, along with liquid-based cytology. Its surgical business provides minimally invasive gynecological devices. Hologic was listed on NASDAQ until April 2026, when funds managed by Blackstone and TPG completed an acquisition taking the company private.",
+    "headquarters": "Marlborough, United States",
+    "segments": [
+      "Medical devices",
+      "Medical imaging AI",
+      "Care delivery and laboratories"
+    ],
+    "products": [
+      "3Dimensions and Selenia Dimensions mammography systems",
+      "Genius AI Detection software",
+      "Brevera and other breast biopsy systems",
+      "Horizon DXA bone densitometry systems",
+      "Panther molecular diagnostics system and Aptima assays",
+      "ThinPrep Pap test and Genius Digital Diagnostics cytology",
+      "NovaSure and MyoSure gynecological surgical devices"
+    ],
+    "targetCustomers": [
+      "Hospitals and breast imaging centers",
+      "Clinical and reference laboratories",
+      "Obstetrician-gynecologists",
+      "Public screening programmes"
+    ],
+    "domainIds": [
+      "d11",
+      "d06",
+      "d09",
+      "d27"
+    ],
+    "technologies": [
+      "Digital breast tomosynthesis",
+      "Deep learning for mammography and digital cytology",
+      "Transcription-mediated amplification molecular assays",
+      "Dual-energy X-ray absorptiometry"
+    ],
+    "ownership": "private",
+    "parentOrTicker": "Owned by funds managed by Blackstone and TPG (since April 2026)",
+    "relatedCompanyIds": [
+      "co-ge-healthcare",
+      "co-siemens-healthineers",
+      "co-lunit",
+      "co-roche",
+      "co-abbott",
+      "co-danaher"
+    ],
+    "sourceUrls": [
+      "https://www.hologic.com/",
+      "https://www.businesswire.com/news/home/20260406579333/en/blackstone-and-tpg-complete-acquisition-of-hologic/"
+    ],
+    "lastVerified": "2026-12-09",
+    "verificationStatus": "verified",
+    "notes": "Checked December 2026: Hologic's own press release and wire coverage confirm Blackstone and TPG completed the acquisition in April 2026 and that the shares (formerly NASDAQ: HOLX) were delisted."
+  },
+  {
+    "id": "co-outset-medical",
+    "name": "Outset Medical",
+    "website": "https://www.outsetmedical.com/",
+    "description": "Outset Medical develops the Tablo Hemodialysis System, a compact, mobile dialysis machine intended to simplify dialysis delivery. Tablo purifies ordinary tap water and produces dialysate on demand within a single unit, removing the need for separate water-treatment infrastructure, and guides the operator through set-up and treatment on a touchscreen. It transmits treatment data wirelessly to a cloud platform for documentation and fleet management. The system is cleared in the United States for use in hospitals, clinics and the home; its main market is acute and sub-acute settings where hospitals run their own inpatient dialysis programmes instead of outsourcing them.",
+    "headquarters": "San Jose, United States",
+    "segments": [
+      "Medical devices",
+      "Remote patient monitoring"
+    ],
+    "products": [
+      "Tablo Hemodialysis System",
+      "Tablo consumables (cartridges)",
+      "TabloHub and Tablo Data Ecosystem cloud software"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems running inpatient dialysis",
+      "Sub-acute and skilled nursing facilities",
+      "Home dialysis patients and providers"
+    ],
+    "domainIds": [
+      "d11",
+      "d09",
+      "d13",
+      "d28"
+    ],
+    "technologies": [
+      "Integrated water purification and on-demand dialysate production",
+      "Two-way wireless data transmission to the cloud",
+      "Sensor-based treatment automation"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NASDAQ: OM",
+    "relatedCompanyIds": [
+      "co-fresenius-medical-care",
+      "co-baxter-international",
+      "co-davita"
+    ],
+    "sourceUrls": [
+      "https://www.outsetmedical.com/",
+      "https://investors.outsetmedical.com/news-releases/news-release-details/next-generation-tablo-hemodialysis-system-receives-fda-clearance"
+    ],
+    "lastVerified": "2026-12-09",
+    "verificationStatus": "verified",
+    "notes": "Checked December 2026: investor-relations releases from 2026 show the company remains NASDAQ-listed (OM) and announced FDA 510(k) clearance of a next-generation Tablo platform in January 2026."
+  },
+  {
+    "id": "co-intuitive-surgical",
+    "name": "Intuitive Surgical",
+    "website": "https://www.intuitive.com/",
+    "description": "Intuitive Surgical develops robotic-assisted systems for minimally invasive care and created the modern market for soft-tissue surgical robotics with its da Vinci system, first cleared by the US FDA in 2000. A surgeon at a console controls wristed instruments and a three-dimensional endoscope held by patient-side robotic arms; procedures span urology, gynecology, general, thoracic and colorectal surgery. The company also makes a robotic bronchoscopy system that navigates a flexible catheter into the peripheral lung for biopsy. Revenue comes from systems, instruments and accessories used in each procedure, and services, supported by simulation, training and procedure-analytics software.",
+    "headquarters": "Sunnyvale, United States",
+    "segments": [
+      "Medical robotics",
+      "Medical devices"
+    ],
+    "products": [
+      "da Vinci 5 surgical system",
+      "da Vinci Xi and X multiport systems",
+      "da Vinci SP single-port system",
+      "Ion endoluminal system for robotic bronchoscopy",
+      "EndoWrist instruments and SureForm staplers",
+      "SimNow simulation and My Intuitive analytics app"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Surgeons in urology, gynecology, general and thoracic surgery",
+      "Pulmonologists",
+      "Ambulatory surgery centers"
+    ],
+    "domainIds": [
+      "d12",
+      "d11",
+      "d09"
+    ],
+    "technologies": [
+      "Teleoperated (master-slave) surgical robotics",
+      "Stereoscopic endoscopic vision",
+      "Force-feedback instruments",
+      "Shape-sensing catheter navigation",
+      "Fluorescence imaging"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NASDAQ: ISRG",
+    "relatedCompanyIds": [
+      "co-cmr-surgical",
+      "co-medtronic",
+      "co-johnson-and-johnson",
+      "co-stryker",
+      "co-procept-biorobotics"
+    ],
+    "sourceUrls": [
+      "https://www.intuitive.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Cleared procedures and system availability vary by country."
+  },
+  {
+    "id": "co-cmr-surgical",
+    "name": "CMR Surgical",
+    "website": "https://cmrsurgical.com/",
+    "description": "CMR Surgical is a British company that develops the Versius surgical robotic system for minimally invasive (laparoscopic) surgery. Versius differs from single-cart designs by using small, independent bedside units, each carrying one wristed robotic arm, which can be positioned around the operating table and moved between rooms; the surgeon operates from an open console with three-dimensional visualization. The system is used in general, colorectal, gynecological, urological and thoracic procedures in Europe, Asia, Latin America, Australia and the Middle East, and received US FDA marketing authorization for a first indication in 2024. The company also offers training and a data-driven surgical insights programme.",
+    "headquarters": "Cambridge, United Kingdom",
+    "segments": [
+      "Medical robotics"
+    ],
+    "products": [
+      "Versius Surgical Robotic System",
+      "Versius instruments and accessories",
+      "Training programmes and surgical data and analytics services"
+    ],
+    "targetCustomers": [
+      "Hospitals",
+      "Laparoscopic surgeons",
+      "Public health systems such as the UK National Health Service"
+    ],
+    "domainIds": [
+      "d12",
+      "d11"
+    ],
+    "technologies": [
+      "Modular teleoperated surgical robotics",
+      "Three-dimensional HD visualization",
+      "Wristed laparoscopic instruments"
+    ],
+    "ownership": "private",
+    "parentOrTicker": null,
+    "relatedCompanyIds": [
+      "co-intuitive-surgical",
+      "co-medtronic",
+      "co-johnson-and-johnson"
+    ],
+    "sourceUrls": [
+      "https://cmrsurgical.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "US authorization (2024) covered a limited initial indication; confirm current US indications and commercial availability. Ownership private as of 2025."
+  },
+  {
+    "id": "co-johnson-and-johnson",
+    "name": "Johnson & Johnson",
+    "website": "https://www.jnj.com/",
+    "description": "Johnson & Johnson is a healthcare company with two segments, Innovative Medicine (pharmaceuticals) and MedTech, following the 2023 separation of its consumer health business as Kenvue. J&J MedTech covers surgery (sutures, staplers, energy devices), orthopaedics (DePuy Synthes), cardiovascular technologies (electrophysiology, heart pumps and intravascular lithotripsy, the latter two via the Abiomed and Shockwave Medical acquisitions) and vision. Its robotics activity includes a robotic-assisted knee solution, a robotic bronchoscopy and urology platform, and a soft-tissue surgical robot in clinical development. In October 2025 the company announced its intent to separate the orthopaedics business.",
+    "headquarters": "New Brunswick, United States",
+    "segments": [
+      "Medical robotics",
+      "Medical devices",
+      "Pharmaceutical research"
+    ],
+    "products": [
+      "VELYS Robotic-Assisted Solution (orthopaedics)",
+      "MONARCH robotic platform (bronchoscopy and urology)",
+      "OTTAVA soft-tissue robotic surgical system (in development)",
+      "Ethicon sutures, staplers and energy devices",
+      "DePuy Synthes joint, trauma and spine implants",
+      "Biosense Webster electrophysiology mapping and ablation systems",
+      "Impella heart pumps",
+      "Shockwave intravascular lithotripsy",
+      "Prescription medicines in oncology, immunology and neuroscience",
+      "Vision care products"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Surgeons and interventional specialists",
+      "Ambulatory surgery centers",
+      "Physicians, payers and patients (medicines)"
+    ],
+    "domainIds": [
+      "d12",
+      "d11",
+      "d09",
+      "d01",
+      "d25"
+    ],
+    "technologies": [
+      "Robotic-assisted surgery",
+      "Electroanatomical cardiac mapping",
+      "Percutaneous mechanical circulatory support",
+      "Biologic and cell-therapy drug development"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: JNJ",
+    "relatedCompanyIds": [
+      "co-intuitive-surgical",
+      "co-medtronic",
+      "co-stryker",
+      "co-zimmer-biomet",
+      "co-boston-scientific",
+      "co-abbott",
+      "co-pfizer",
+      "co-merck-and-co"
+    ],
+    "sourceUrls": [
+      "https://www.jnj.com/",
+      "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-intent-to-separate-its-orthopaedics-business"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "A December 2026 web search confirmed the October 2025 announcement of the intended DePuy Synthes orthopaedics separation (expected to take 18 to 24 months) but did not establish its current status, nor the regulatory status of OTTAVA; entry therefore left unverified. Registry classifies J&J under medical robotics; it is primarily a diversified pharmaceutical and medical technology company."
+  },
+  {
+    "id": "co-globus-medical",
+    "name": "Globus Medical",
+    "website": "https://www.globusmedical.com/",
+    "description": "Globus Medical is a musculoskeletal technology company centered on spine surgery. It supplies spinal implants such as pedicle screw systems, interbody spacers, expandable implants and motion-preserving devices, together with orthopaedic trauma and joint reconstruction products. Its enabling-technologies business makes a robotic navigation platform that positions a rigid arm to guide screw and implant placement according to a surgical plan, an intraoperative imaging system, and a robotic system for knee replacement. Globus merged with NuVasive in 2023, combining two of the larger spine companies, and in 2025 acquired Nevro, a developer of spinal cord stimulation for chronic pain.",
+    "headquarters": "Audubon, United States",
+    "segments": [
+      "Medical robotics",
+      "Medical devices"
+    ],
+    "products": [
+      "ExcelsiusGPS robotic navigation platform",
+      "Excelsius3D intraoperative imaging system",
+      "ExcelsiusFlex robotic knee system",
+      "ExcelsiusHub navigation",
+      "Spinal fixation, interbody and expandable implant systems",
+      "Orthopaedic trauma and joint reconstruction implants",
+      "Spinal cord stimulation systems (from Nevro)",
+      "Intraoperative neuromonitoring services (from NuVasive)"
+    ],
+    "targetCustomers": [
+      "Spine and orthopaedic surgeons",
+      "Hospitals",
+      "Ambulatory surgery centers"
+    ],
+    "domainIds": [
+      "d12",
+      "d11",
+      "d09"
+    ],
+    "technologies": [
+      "Robot-guided trajectory alignment with optical navigation",
+      "Intraoperative 3D imaging",
+      "High-frequency spinal cord stimulation"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NYSE: GMED",
+    "relatedCompanyIds": [
+      "co-medtronic",
+      "co-stryker",
+      "co-zimmer-biomet",
+      "co-johnson-and-johnson"
+    ],
+    "sourceUrls": [
+      "https://www.globusmedical.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "NuVasive merger completed 2023; Nevro acquisition completed 2025."
+  },
+  {
+    "id": "co-procept-biorobotics",
+    "name": "PROCEPT BioRobotics",
+    "website": "https://www.procept-biorobotics.com/",
+    "description": "PROCEPT BioRobotics is a surgical robotics company focused on urology. Its systems deliver Aquablation therapy, a treatment for lower urinary tract symptoms caused by benign prostatic hyperplasia in which a robotically controlled, heat-free waterjet removes prostate tissue. The surgeon plans the resection contour using real-time ultrasound imaging combined with cystoscopic visualization, and the robot then executes the plan automatically, an example of image-guided, partially autonomous tissue removal. The company sells capital systems and single-use handpieces to hospitals and is studying the technology in prostate cancer. It is listed on NASDAQ.",
+    "headquarters": "San Jose, United States",
+    "segments": [
+      "Medical robotics",
+      "Medical devices"
+    ],
+    "products": [
+      "HYDROS Robotic System",
+      "AquaBeam Robotic System",
+      "Single-use Aquablation handpieces and consumables"
+    ],
+    "targetCustomers": [
+      "Urologists",
+      "Hospitals",
+      "Ambulatory surgery centers"
+    ],
+    "domainIds": [
+      "d12",
+      "d11",
+      "d09"
+    ],
+    "technologies": [
+      "Robotically controlled waterjet ablation",
+      "Transrectal ultrasound image guidance",
+      "AI-assisted treatment planning (company-described)"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NASDAQ: PRCT",
+    "relatedCompanyIds": [
+      "co-intuitive-surgical",
+      "co-boston-scientific",
+      "co-olympus",
+      "co-johnson-and-johnson"
+    ],
+    "sourceUrls": [
+      "https://www.procept-biorobotics.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Use in prostate cancer is investigational as of 2025. Headquarters moved from Redwood City to San Jose, California around 2024; confirm on official site."
+  },
+  {
+    "id": "co-diligent-robotics",
+    "name": "Diligent Robotics",
+    "website": "https://www.diligentrobots.com/",
+    "description": "Diligent Robotics builds Moxi, a mobile manipulator robot that works alongside hospital staff. Moxi combines a wheeled autonomous base with a robotic arm and gripper, allowing it to navigate corridors, open doors and use elevators while carrying out routine fetch-and-deliver tasks such as transporting medications from pharmacy, laboratory specimens, supplies and equipment. Its purpose is to reduce the time nurses and other clinical staff spend away from patients on logistics. The company was founded in Austin, Texas, by robotics researchers and offers the robots to health systems as a service. In January 2026 it was acquired by Serve Robotics and operates as a wholly owned subsidiary.",
+    "headquarters": "Austin, United States",
+    "segments": [
+      "Medical robotics",
+      "Healthcare supply chain"
+    ],
+    "products": [
+      "Moxi hospital delivery robot",
+      "Robots-as-a-service deployment and fleet support"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Nursing, pharmacy and laboratory departments"
+    ],
+    "domainIds": [
+      "d12",
+      "d21",
+      "d22"
+    ],
+    "technologies": [
+      "Autonomous mobile navigation",
+      "Mobile manipulation",
+      "Machine learning from human demonstration and fleet data"
+    ],
+    "ownership": "subsidiary",
+    "parentOrTicker": "Serve Robotics (NASDAQ: SERV)",
+    "relatedCompanyIds": [
+      "co-swisslog-healthcare",
+      "co-omnicell",
+      "co-nvidia"
+    ],
+    "sourceUrls": [
+      "https://www.diligentrobots.com/",
+      "https://www.diligentrobots.com/blog/welcoming-diligent-robotics-bringing-our-autonomy-platform-into-hospitals",
+      "https://investors.serverobotics.com/news-releases/news-release-details/serve-robotics-acquire-diligent-robotics-expanding-physical-ai"
+    ],
+    "lastVerified": "2026-12-09",
+    "verificationStatus": "verified",
+    "notes": "Checked December 2026: Serve Robotics announced the acquisition on 20 January 2026 and its SEC filing reports completion on 27 January 2026, with Diligent continuing as a wholly owned subsidiary."
+  },
+  {
+    "id": "co-ekso-bionics",
+    "name": "Ekso Bionics",
+    "website": "https://eksobionics.com/",
+    "description": "Ekso Bionics develops wearable robotic exoskeletons for rehabilitation and personal mobility. Its clinical device is used by physical therapists in rehabilitation centers to support gait training for people recovering from stroke, spinal cord injury and acquired brain injury and for people with multiple sclerosis; a lighter personal device, acquired with a product line from Parker Hannifin in 2022, is intended for home and community use by eligible people with spinal cord injury. After a 2026 transaction in which its former listed parent became the cloud-computing company ChronoScale, the exoskeleton business was acquired in October 2026 by the French exoskeleton developer Wandercraft.",
+    "headquarters": "San Rafael, United States",
+    "segments": [
+      "Medical robotics",
+      "Medical devices",
+      "Senior care technology"
+    ],
+    "products": [
+      "EksoNR rehabilitation exoskeleton",
+      "Ekso Indego Personal exoskeleton",
+      "Ekso Indego Therapy exoskeleton"
+    ],
+    "targetCustomers": [
+      "Inpatient and outpatient rehabilitation centers",
+      "Physical therapists",
+      "People with spinal cord injury or neurological gait impairment",
+      "Veterans' health facilities"
+    ],
+    "domainIds": [
+      "d12",
+      "d28",
+      "d11",
+      "d09"
+    ],
+    "technologies": [
+      "Powered lower-limb exoskeletons",
+      "Sensor-driven adaptive gait assistance"
+    ],
+    "ownership": "subsidiary",
+    "parentOrTicker": "Wandercraft (private, France)",
+    "relatedCompanyIds": [
+      "co-cmr-surgical",
+      "co-diligent-robotics"
+    ],
+    "sourceUrls": [
+      "https://eksobionics.com/"
+    ],
+    "lastVerified": "2026-12-09",
+    "verificationStatus": "verified",
+    "notes": "Checked December 2026: the official site states that Wandercraft and Ekso Bionics have joined forces and links a release titled 'Wandercraft Acquires Ekso Bionics'; trade press dates the deal to early October 2026, with the seller a subsidiary of ChronoScale (the renamed former Ekso Bionics Holdings, previously NASDAQ: EKSO). Exact legal structure post-acquisition not confirmed. The site lists a San Rafael, California address."
+  },
+  {
+    "id": "co-swisslog-healthcare",
+    "name": "Swisslog Healthcare",
+    "website": "https://www.swisslog-healthcare.com/",
+    "description": "Swisslog Healthcare supplies automation for moving and managing materials and medications inside hospitals and pharmacies. Its transport automation business installs pneumatic tube systems that carry laboratory specimens, drugs and small supplies between departments. Its pharmacy automation business provides robotic storage and retrieval systems, unit-dose packaging and dispensing robots, automated packaging for long-term care pharmacies, and medication management software that tracks inventory from central pharmacy to the point of care. Swisslog Healthcare has been part of the Swisslog group owned by the industrial robotics company KUKA, which in turn is owned by the Chinese appliance maker Midea Group.",
+    "headquarters": null,
+    "segments": [
+      "Medical robotics",
+      "Pharmacy",
+      "Healthcare supply chain"
+    ],
+    "products": [
+      "TransLogic pneumatic tube systems",
+      "BoxPicker automated pharmacy storage system",
+      "PillPick and TheraPick unit-dose packaging and dispensing robots",
+      "Medication management and inventory software",
+      "Automation for long-term care and outpatient pharmacies"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Hospital pharmacies",
+      "Long-term care and central-fill pharmacies",
+      "Clinical laboratories"
+    ],
+    "domainIds": [
+      "d12",
+      "d22",
+      "d25",
+      "d21"
+    ],
+    "technologies": [
+      "Pneumatic tube transport",
+      "Robotic storage and retrieval",
+      "Barcode-based unit-dose tracking"
+    ],
+    "ownership": "subsidiary",
+    "parentOrTicker": "KUKA AG (owned by Midea Group)",
+    "relatedCompanyIds": [
+      "co-omnicell",
+      "co-bd",
+      "co-diligent-robotics"
+    ],
+    "sourceUrls": [
+      "https://www.swisslog-healthcare.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Ownership stated as of 2024; a possible sale or separation of the healthcare unit has been reported in the press, so current ownership should be confirmed. Operates from Switzerland and from US offices; headquarters city left null."
+  },
+  {
+    "id": "co-omnicell",
+    "name": "Omnicell",
+    "website": "https://www.omnicell.com/",
+    "description": "Omnicell provides medication management automation and related services for hospitals, health systems and pharmacies. Its core products are automated dispensing cabinets that secure and track medications and supplies on nursing units and in operating rooms, together with central pharmacy automation: robotic systems for storing, picking and restocking medications, robots for compounding sterile intravenous preparations, and inventory-optimization software. For retail and institutional pharmacies it offers medication-adherence packaging automation and patient-engagement software. The company increasingly bundles equipment, software analytics and expert services into subscription offerings aimed at reducing manual pharmacy work, drug waste and diversion.",
+    "headquarters": "Fort Worth, United States",
+    "segments": [
+      "Medical robotics",
+      "Pharmacy",
+      "Healthcare supply chain"
+    ],
+    "products": [
+      "XT automated dispensing cabinets and XT Amplify enhancements",
+      "XR2 automated central pharmacy system",
+      "IVX Station robotic IV compounding",
+      "Central pharmacy dispensing and inventory optimization services",
+      "Controlled-substance management and diversion-monitoring tools",
+      "EnlivenHealth patient-engagement software for pharmacies",
+      "Medication-adherence packaging automation",
+      "Specialty pharmacy services"
+    ],
+    "targetCustomers": [
+      "Hospitals and health systems",
+      "Hospital pharmacies and nursing units",
+      "Retail and institutional pharmacies"
+    ],
+    "domainIds": [
+      "d25",
+      "d12",
+      "d22",
+      "d21"
+    ],
+    "technologies": [
+      "Automated dispensing cabinets with EHR and pharmacy-system interfaces",
+      "Pharmacy robotics",
+      "Robotic sterile compounding",
+      "Inventory analytics"
+    ],
+    "ownership": "public",
+    "parentOrTicker": "NASDAQ: OMCL",
+    "relatedCompanyIds": [
+      "co-bd",
+      "co-swisslog-healthcare",
+      "co-mckesson",
+      "co-cardinal-health"
+    ],
+    "sourceUrls": [
+      "https://www.omnicell.com/"
+    ],
+    "lastVerified": null,
+    "verificationStatus": "url-resolved",
+    "notes": "Product branding as of 2025."
+  }
+]

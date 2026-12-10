@@ -1,0 +1,164 @@
+{
+  "id": "d17",
+  "summary": "Healthcare interoperability is the set of standards, networks, identity services and agreements that let hospitals, laboratories, pharmacies, devices, insurers and public agencies exchange information and use it without manual re-entry. This domain covers HL7 v2 messaging, C-CDA documents, FHIR REST APIs, SMART on FHIR, USCDI, terminology services, interface engines, master patient indexes, health information exchanges and TEFCA.",
+  "relatedDomainIds": ["d16", "d18", "d19", "d23", "d24", "d25", "d26", "d29", "d30", "d06", "d20"],
+  "technologyIds": [
+    "tech-distributed-systems",
+    "tech-semantic-reasoning",
+    "tech-knowledge-graphs",
+    "tech-natural-language-processing",
+    "tech-machine-learning",
+    "tech-privacy-preserving-computation"
+  ],
+  "stakeholderIds": [
+    "stk-healthcare-interoperability-companies",
+    "stk-ehr-vendors",
+    "stk-hospitals",
+    "stk-diagnostic-laboratories",
+    "stk-imaging-centers",
+    "stk-retail-and-specialty-pharmacies",
+    "stk-commercial-insurers",
+    "stk-government-insurance-programs",
+    "stk-astp-onc",
+    "stk-cms",
+    "stk-cdc",
+    "stk-patients-and-caregivers"
+  ],
+  "companyIds": [
+    "co-intersystems",
+    "co-redox",
+    "co-health-gorilla",
+    "co-particle-health",
+    "co-rhapsody",
+    "co-1uphealth",
+    "co-surescripts",
+    "co-commonwell-health-alliance",
+    "co-epic-systems",
+    "co-oracle-health"
+  ],
+  "standardIds": [
+    "std-hl7-fhir",
+    "std-hl7-v2",
+    "std-c-cda",
+    "std-smart-on-fhir",
+    "std-uscdi",
+    "std-dicom",
+    "std-snomed-ct",
+    "std-loinc",
+    "std-rxnorm",
+    "std-ncpdp-script",
+    "std-x12-837",
+    "std-x12-270-271",
+    "std-x12-278"
+  ],
+  "datasetIds": ["ds-hl7-fhir-docs", "ds-synthea", "ds-umls", "ds-nppes"],
+  "regulationIds": [
+    "reg-21st-century-cures-act",
+    "reg-information-blocking",
+    "reg-onc-hti-1",
+    "reg-cms-interoperability-rules",
+    "reg-cms-administrative-simplification",
+    "reg-hipaa-privacy-rule",
+    "reg-hipaa-security-rule",
+    "reg-hitech-act",
+    "reg-ehds"
+  ],
+  "workflowIds": [
+    "wf-healthcare-data-exchange",
+    "wf-laboratory-testing-lifecycle",
+    "wf-medical-imaging-lifecycle",
+    "wf-electronic-prescription-lifecycle",
+    "wf-insurance-claims-lifecycle",
+    "wf-public-health-surveillance"
+  ],
+  "keyTakeaways": [
+    "Interoperability has layers: transport (how bytes move), syntax (how a message is structured), semantics (what the codes mean) and organizational trust (who may ask for what, and why). A failure at any layer breaks exchange.",
+    "HL7 v2 messages pushed over interfaces still carry much of the event-driven traffic inside hospitals, C-CDA documents carry summaries between organizations, and FHIR REST APIs increasingly serve apps, patients and payers. The three coexist.",
+    "A FHIR resource is a small, addressable unit of data with a defined structure; profiles such as US Core constrain it so that independent systems agree on which elements and codes to expect.",
+    "SMART on FHIR layers OAuth 2.0 authorization and launch context on top of FHIR so that third-party apps can connect to different EHRs without custom integration for each one.",
+    "Exchange is only safe when records are attached to the right person. In the absence of a universal patient identifier in the United States, master patient indexes use deterministic and probabilistic matching on demographics.",
+    "TEFCA is a US governance framework for nationwide exchange through Qualified Health Information Networks; participation is voluntary, and it defines permitted exchange purposes and common rules rather than a single database."
+  ],
+  "keyTerms": [
+    {
+      "term": "Semantic interoperability",
+      "definition": "The ability of a receiving system to interpret exchanged data with the same meaning the sender intended, which requires shared terminologies and value sets in addition to a shared message format."
+    },
+    {
+      "term": "FHIR resource",
+      "definition": "A modular unit of health data in the HL7 FHIR standard, such as Patient, Observation or MedicationRequest, with a defined set of elements, a logical id and a URL through which it can be read or updated."
+    },
+    {
+      "term": "Interface engine",
+      "definition": "Middleware that receives messages from one healthcare system, then filters, transforms, routes and queues them for delivery to others, so that each system needs one connection to the engine instead of one to every partner."
+    },
+    {
+      "term": "Master patient index (MPI)",
+      "definition": "A service that maintains a single enterprise identity for each person by linking the local identifiers and demographic records that different systems hold for the same individual."
+    },
+    {
+      "term": "USCDI",
+      "definition": "The United States Core Data for Interoperability, a list of data classes and data elements published by ASTP/ONC that defines a baseline set of health data expected to be exchangeable by certified health IT in the US."
+    },
+    {
+      "term": "TEFCA",
+      "definition": "The Trusted Exchange Framework and Common Agreement, a US framework of principles and a common legal agreement under which Qualified Health Information Networks connect to one another for nationwide exchange."
+    },
+    {
+      "term": "Terminology service",
+      "definition": "A server that hosts code systems, value sets and concept maps and answers operations such as code validation, value set expansion, subsumption testing and translation between code systems."
+    },
+    {
+      "term": "Implementation guide (IG)",
+      "definition": "A published set of profiles, value sets, examples and rules that constrains a base standard such as FHIR or CDA for a specific use case or jurisdiction so that conformance can be tested."
+    }
+  ],
+  "knowledgeChecks": [
+    {
+      "question": "In an HL7 v2 message, what is the role of the MSH segment?",
+      "options": [
+        "It carries the laboratory result values.",
+        "It is the message header that identifies sender, receiver, message type, control id and version.",
+        "It stores the patient's insurance policy.",
+        "It encrypts the rest of the message."
+      ],
+      "answerIndex": 1,
+      "explanation": "MSH is always the first segment. It declares the delimiters and carries routing and typing information such as the sending application, the message type and trigger event, a message control id and the v2 version."
+    },
+    {
+      "question": "What does SMART on FHIR add on top of the base FHIR REST API?",
+      "options": [
+        "A new clinical terminology that replaces SNOMED CT.",
+        "A binary imaging format.",
+        "An OAuth 2.0-based authorization and app-launch framework with scopes and launch context.",
+        "A national patient identifier."
+      ],
+      "answerIndex": 2,
+      "explanation": "SMART App Launch defines how an app discovers a server's authorization endpoints, requests scopes, receives launch context such as the current patient, and obtains an access token to call the FHIR API."
+    },
+    {
+      "question": "Two hospitals exchange a laboratory result successfully, but the receiving system cannot trend it with its own results because the test is identified by a local code. Which layer has failed?",
+      "options": [
+        "Transport",
+        "Syntactic interoperability",
+        "Semantic interoperability",
+        "Physical network"
+      ],
+      "answerIndex": 2,
+      "explanation": "The message arrived and parsed, so transport and syntax worked. The receiver cannot interpret the meaning because no shared code such as LOINC was used or mapped, which is a semantic failure."
+    },
+    {
+      "question": "Which statement about TEFCA is accurate?",
+      "options": [
+        "It is a single federal database of all US patient records.",
+        "It is a voluntary US framework under which Qualified Health Information Networks agree to common rules for exchange.",
+        "It is an international treaty that replaces GDPR.",
+        "It requires every hospital in the world to use FHIR."
+      ],
+      "answerIndex": 1,
+      "explanation": "TEFCA establishes principles and a Common Agreement, administered by a Recognized Coordinating Entity, that networks may choose to sign. It is US-specific and does not create a central repository."
+    }
+  ],
+  "reviewStatus": "ai-drafted-unreviewed",
+  "lastReviewedAt": null
+}

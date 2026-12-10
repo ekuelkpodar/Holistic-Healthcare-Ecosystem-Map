@@ -1,0 +1,81 @@
+{
+  "id": "d21",
+  "summary": "Hospital operations intelligence applies queueing theory, simulation, forecasting and optimisation to how patients move through emergency departments, operating rooms, wards and discharge, in order to manage beds, staff and other limited capacity under variable demand.",
+  "relatedDomainIds": ["d14", "d15", "d16", "d22", "d23", "d28", "d26", "d17", "d10", "d12"],
+  "technologyIds": [
+    "tech-operations-research",
+    "tech-optimization-algorithms",
+    "tech-time-series-forecasting",
+    "tech-machine-learning",
+    "tech-agent-based-modeling",
+    "tech-system-dynamics",
+    "tech-digital-twins",
+    "tech-uncertainty-quantification",
+    "tech-reinforcement-learning"
+  ],
+  "stakeholderIds": [
+    "stk-hospitals",
+    "stk-academic-medical-centers",
+    "stk-nurses",
+    "stk-physicians",
+    "stk-patients-and-caregivers",
+    "stk-skilled-nursing-facilities",
+    "stk-rehabilitation-centers",
+    "stk-home-health-agencies",
+    "stk-ambulatory-surgical-centers",
+    "stk-ehr-vendors",
+    "stk-cms",
+    "stk-ahrq"
+  ],
+  "companyIds": ["co-qventus", "co-leantaas", "co-epic-systems", "co-oracle-health", "co-mayo-clinic", "co-health-catalyst"],
+  "standardIds": ["std-hl7-v2", "std-hl7-fhir"],
+  "datasetIds": ["ds-ahrq-data", "ds-cms-open-data", "ds-medicare-public-use-files", "ds-mimic-iv", "ds-synthea"],
+  "regulationIds": ["reg-hipaa-privacy-rule", "reg-hipaa-security-rule"],
+  "workflowIds": ["wf-patient-care-journey", "wf-hospital-cybersecurity-incident", "wf-healthcare-supply-chain"],
+  "keyTakeaways": [
+    "Hospital delays are a system property: a crowded emergency department is usually caused by blocked inpatient beds downstream, so fixes must target the actual bottleneck.",
+    "Waiting grows non-linearly with utilisation; in the basic queueing model the average wait is proportional to utilisation divided by one minus utilisation, so delays escalate sharply as a unit approaches full.",
+    "Variability drives the need for spare capacity, and some of it is artificial, created by how elective admissions and surgery are scheduled, and can therefore be reduced.",
+    "Larger pooled units can run at higher occupancy than small specialised ones for the same risk of being full, so no single occupancy target suits every unit.",
+    "Staffed, clean and clinically suitable beds, not physical beds, are the real unit of capacity, and observational studies associate lower nurse staffing with worse patient outcomes.",
+    "Forecasts should be probabilistic and tied to explicit actions, and most predictive flow tools still lack prospective evidence of benefit."
+  ],
+  "keyTerms": [
+    { "term": "Throughput", "definition": "The rate at which patients complete a process or pass through a unit, determined by the capacity of its most constrained step." },
+    { "term": "Occupancy", "definition": "The proportion of available beds that are in use at a given time or on average over a period, a standard measure of how heavily inpatient capacity is loaded." },
+    { "term": "Queueing theory", "definition": "The mathematical study of waiting lines, relating arrival patterns, service times and the number of servers to delays and the probability of congestion." },
+    { "term": "Artificial variability", "definition": "Fluctuation in demand that is created by an organisation's own scheduling practices, such as concentrating elective surgery on certain weekdays, rather than by patients' illnesses." },
+    { "term": "Ambulance diversion", "definition": "A status in which a hospital asks emergency medical services to take incoming patients elsewhere because its emergency department or inpatient capacity is saturated." },
+    { "term": "Discharge planning", "definition": "The process, begun early in a hospital stay, of identifying and arranging the services, equipment, medication and placement a patient needs in order to leave safely." },
+    { "term": "Capacity command centre", "definition": "A staffed hub where bed, transfer and staffing coordinators use shared real-time displays and predictions to manage patient flow across a hospital or health system." },
+    { "term": "Input-throughput-output model", "definition": "A conceptual framework for emergency department crowding that separates demand for care, the department's internal processes and the ability to move patients onward." }
+  ],
+  "knowledgeChecks": [
+    {
+      "question": "In the basic single-server queueing model, raising utilisation from 80% to 90% changes the average queueing delay by roughly what factor?",
+      "options": ["It rises by about 12%", "It roughly doubles", "It stays the same", "It falls slightly"],
+      "answerIndex": 1,
+      "explanation": "Average wait is proportional to ρ/(1−ρ): 4 service times at 80% and 9 at 90%, a little more than double. Small increases in utilisation near capacity cause large increases in waiting."
+    },
+    {
+      "question": "An emergency department has many admitted patients waiting hours for inpatient beds. In the input-throughput-output model, which component is the primary constraint?",
+      "options": ["Input", "Throughput", "Output", "Triage accuracy"],
+      "answerIndex": 2,
+      "explanation": "Boarding reflects an inability to move patients onward to inpatient beds, which is an output problem. Adding emergency department staff or space does not resolve exit block."
+    },
+    {
+      "question": "Why can a large pooled ward safely operate at a higher average occupancy than a small specialised unit?",
+      "options": ["Large wards have shorter lengths of stay", "Random peaks in demand average out over more beds", "Large wards have fewer emergencies", "Regulations require it"],
+      "answerIndex": 1,
+      "explanation": "Pooling reduces relative variability, so the same probability of having a bed available is achieved with proportionally less spare capacity. This is why a single occupancy target does not fit all units."
+    },
+    {
+      "question": "Which is an example of artificial variability in hospital demand?",
+      "options": ["A winter rise in respiratory infections", "Random timing of heart attacks", "Elective surgical admissions clustered early in the week", "Differences in recovery time between patients"],
+      "answerIndex": 2,
+      "explanation": "Clustering of elective cases is created by scheduling choices and can be smoothed. The other options are natural variability arising from illness itself."
+    }
+  ],
+  "reviewStatus": "ai-drafted-unreviewed",
+  "lastReviewedAt": null
+}

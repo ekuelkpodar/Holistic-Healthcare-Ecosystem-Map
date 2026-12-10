@@ -1,0 +1,152 @@
+{
+  "id": "d14",
+  "summary": "Emergency and critical care technology covers the systems used by emergency medical services, emergency departments and intensive care units to measure patient acuity, sustain failing organs with life-support equipment, monitor physiology continuously, raise alarms and escalate care, together with the predictive tools layered on top and their mixed evidence.",
+  "relatedDomainIds": ["d13", "d11", "d07", "d21", "d15", "d09", "d06", "d16", "d29", "d30"],
+  "technologyIds": [
+    "tech-medical-signal-processing",
+    "tech-machine-learning",
+    "tech-time-series-forecasting",
+    "tech-anomaly-detection",
+    "tech-deep-learning",
+    "tech-causal-inference",
+    "tech-reinforcement-learning",
+    "tech-operations-research"
+  ],
+  "stakeholderIds": [
+    "stk-hospitals",
+    "stk-academic-medical-centers",
+    "stk-physicians",
+    "stk-nurses",
+    "stk-pharmacists",
+    "stk-patients-and-caregivers",
+    "stk-medical-device-manufacturers",
+    "stk-ehr-vendors",
+    "stk-fda",
+    "stk-cms"
+  ],
+  "companyIds": [
+    "co-philips",
+    "co-ge-healthcare",
+    "co-masimo",
+    "co-medtronic",
+    "co-edwards-lifesciences",
+    "co-bd",
+    "co-baxter-international",
+    "co-stryker",
+    "co-epic-systems",
+    "co-oracle-health",
+    "co-bayesian-health",
+    "co-viz-ai",
+    "co-aidoc"
+  ],
+  "standardIds": ["std-hl7-v2", "std-hl7-fhir", "std-smart-on-fhir", "std-loinc", "std-snomed-ct"],
+  "datasetIds": ["ds-mimic-iv", "ds-physionet", "ds-fda-ai-device-list", "ds-ahrq-data"],
+  "regulationIds": [
+    "reg-fda-medical-device-oversight",
+    "reg-fda-cds-guidance",
+    "reg-samd",
+    "reg-iec-60601",
+    "reg-iso-14971",
+    "reg-iso-13485",
+    "reg-iec-62366-1",
+    "reg-eu-mdr",
+    "reg-nist-ai-rmf"
+  ],
+  "workflowIds": [
+    "wf-patient-care-journey",
+    "wf-laboratory-testing-lifecycle",
+    "wf-medical-imaging-lifecycle",
+    "wf-hospital-cybersecurity-incident",
+    "wf-medical-device-lifecycle"
+  ],
+  "keyTakeaways": [
+    "Emergency medical services, emergency departments and intensive care units form one time-critical chain; information lost at handoffs between them directly harms care.",
+    "Patient acuity is quantified with triage scales, early warning scores and ICU severity scores, each built for a different decision and not interchangeable.",
+    "Most bedside monitor alarms are false or non-actionable, and the resulting alarm fatigue is a recognised patient-safety hazard, not a mere nuisance.",
+    "A deterioration or sepsis model helps patients only if its alerts reach a clinician who can act in time; the response pathway matters as much as the algorithm.",
+    "Real-world evidence for sepsis prediction is mixed: one widely deployed model performed poorly on external validation, while other systems have shown outcome associations in non-randomised studies.",
+    "Critical care depends on power, medical gases, networks and device integration, so infrastructure failures and cyber incidents have immediate clinical consequences."
+  ],
+  "keyTerms": [
+    {
+      "term": "Patient acuity",
+      "definition": "A measure of how severely ill a patient is and how urgently and intensively they need care, used to prioritise patients and allocate staff and beds."
+    },
+    {
+      "term": "Alarm fatigue",
+      "definition": "Desensitisation of clinicians to device alarms caused by exposure to large numbers of false or non-actionable alarms, leading to delayed or missed responses to real events."
+    },
+    {
+      "term": "Early warning score",
+      "definition": "A composite score that assigns points for deviations of routine vital signs from normal ranges and triggers predefined escalation when thresholds are crossed."
+    },
+    {
+      "term": "Rapid response team",
+      "definition": "A group of clinicians with critical care skills who can be summoned to the bedside of a deteriorating patient outside the intensive care unit."
+    },
+    {
+      "term": "Sequential Organ Failure Assessment (SOFA)",
+      "definition": "A score that grades dysfunction of six organ systems using clinical and laboratory measures; an acute rise of two or more points in the setting of infection is the Sepsis-3 clinical criterion for sepsis."
+    },
+    {
+      "term": "Boarding",
+      "definition": "The holding of patients in the emergency department after the decision to admit because no inpatient bed is available, a principal driver of emergency department crowding."
+    },
+    {
+      "term": "Mechanical ventilation",
+      "definition": "Life support in which a machine delivers breaths at controlled pressure or volume through a tube or mask to patients who cannot breathe adequately on their own."
+    },
+    {
+      "term": "Tele-ICU",
+      "definition": "A care model in which critical care clinicians at a remote centre monitor intensive care patients through data feeds and audio-video links and support bedside teams."
+    }
+  ],
+  "knowledgeChecks": [
+    {
+      "question": "According to the Sepsis-3 consensus definition, sepsis is best described as:",
+      "options": [
+        "Any infection accompanied by fever",
+        "Life-threatening organ dysfunction caused by a dysregulated host response to infection",
+        "The presence of bacteria in the bloodstream",
+        "Two or more abnormal vital signs in a hospitalised patient"
+      ],
+      "answerIndex": 1,
+      "explanation": "The 2016 Sepsis-3 definition moved the emphasis from inflammation criteria to organ dysfunction arising from the body's dysregulated response to infection, operationalised as an acute rise in the SOFA score."
+    },
+    {
+      "question": "Why is alarm fatigue considered a patient-safety problem?",
+      "options": [
+        "Alarms consume too much electricity",
+        "Frequent false or non-actionable alarms desensitise staff, so true emergencies may be missed or answered late",
+        "Alarms are not permitted in intensive care units",
+        "Alarm sounds damage monitoring equipment"
+      ],
+      "answerIndex": 1,
+      "explanation": "When the large majority of alarms need no action, clinicians learn to tune them out, silence them or widen limits unsafely, which increases the chance that a real event goes unnoticed."
+    },
+    {
+      "question": "A hospital deploys a sepsis prediction model reported to work well elsewhere. What is the most appropriate expectation?",
+      "options": [
+        "It will perform identically because sepsis biology is universal",
+        "It needs no monitoring once switched on",
+        "Its discrimination, calibration and alert burden should be validated locally, because performance depends on population, data practices and workflow",
+        "It replaces clinical judgement about antibiotics"
+      ],
+      "answerIndex": 2,
+      "explanation": "External validations have shown large gaps between developer-reported and real-world performance. Local validation and ongoing monitoring of alert volume and usefulness are needed."
+    },
+    {
+      "question": "In a track-and-trigger system, what is the 'efferent limb'?",
+      "options": [
+        "The sensors that measure vital signs",
+        "The clinical response, such as a rapid response team, that acts once deterioration is detected",
+        "The network cable connecting the monitor to the EHR",
+        "The algorithm that calculates the early warning score"
+      ],
+      "answerIndex": 1,
+      "explanation": "The afferent limb detects deterioration and triggers a call; the efferent limb is the response team and its interventions. Detection without an effective response does not improve outcomes."
+    }
+  ],
+  "reviewStatus": "ai-drafted-unreviewed",
+  "lastReviewedAt": null
+}

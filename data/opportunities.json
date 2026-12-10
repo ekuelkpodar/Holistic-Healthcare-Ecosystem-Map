@@ -1,0 +1,1304 @@
+[
+  {
+    "id": "opp-medical-receptionist-automation",
+    "name": "Medical receptionist automation",
+    "problem": "Front-desk staff in clinics answer telephones, book and reschedule visits, verify insurance, collect intake forms, route clinical messages and handle refill and referral requests, all at once and often with high turnover. Calls go unanswered at peak times, patients abandon attempts to book, and routine questions consume staff who are also checking patients in. The work is repetitive and rule-bound but touches protected health information and occasionally conceals an urgent clinical problem.",
+    "potentialCustomers": [
+      "Primary care and specialty clinics",
+      "Multi-site physician groups and management services organisations",
+      "Federally qualified health centres",
+      "Dental, behavioural health and physical therapy practices",
+      "Hospital outpatient departments and central scheduling centres"
+    ],
+    "existingWorkflow": "Patients telephone the practice or send portal messages. Receptionists or a call centre answer in order, look up the patient in the practice management system, check provider templates for open slots, confirm insurance by payer portal or an eligibility transaction, and write messages to clinical staff for anything beyond their scope. After hours, calls go to voicemail or an answering service that relays messages the next morning.",
+    "proposedTechnology": "A conversational voice and text agent built on speech recognition and a large language model, constrained by retrieval from the practice's own policies (hours, visit types, accepted insurance, preparation instructions) and connected through tools to the scheduling system, eligibility checks and the messaging inbox. The agent completes bounded tasks end to end, identifies itself as automated, and hands off to a human with a structured summary when a request is outside its remit or when symptom language suggests urgency. Deterministic rules, not the language model alone, should govern escalation.",
+    "requiredData": [
+      "Scheduling templates, visit types and provider rules",
+      "Patient demographics and appointment history",
+      "Insurance eligibility and benefit responses",
+      "Practice policies, frequently asked questions and preparation instructions",
+      "Call recordings and transcripts for quality review (with consent and retention controls)"
+    ],
+    "technicalDependencies": [
+      "Telephony and contact-centre platform integration",
+      "Low-latency speech-to-text and text-to-speech",
+      "Large language model with tool calling and retrieval",
+      "Practice management or EHR scheduling interfaces",
+      "Identity verification before disclosing or changing patient information",
+      "Monitoring, audit logging and human escalation queue"
+    ],
+    "regulatoryConsiderations": "US-specific: the vendor is a business associate under HIPAA and needs a business associate agreement; minimum-necessary and identity-verification practices apply before disclosures. Automated calls and texts are subject to telephone consumer protection rules, and some jurisdictions require disclosure that the caller is an AI or regulate call recording. Purely administrative functions are generally outside FDA device oversight, but any feature that assesses symptoms or gives individual clinical advice could change that analysis. This is not legal advice.",
+    "clinicalRisk": "moderate",
+    "clinicalRiskNote": "The task is administrative, but a patient may describe chest pain or suicidal thoughts while trying to book a visit; missed or delayed escalation is the principal hazard, followed by booking the wrong visit type or giving incorrect preparation instructions.",
+    "integrationRequirements": [
+      "Bidirectional scheduling integration (FHIR Appointment, Slot and Schedule resources or vendor APIs)",
+      "Eligibility checking via X12 270/271 or a clearinghouse API",
+      "Phone system (SIP trunk or contact-centre platform) integration",
+      "Write-back of messages and call summaries to the EHR inbox",
+      "Single sign-on and audit log export for compliance teams"
+    ],
+    "integrationComplexity": "moderate",
+    "businessModels": [
+      "Subscription per provider or per location",
+      "Usage-based pricing per call, minute or completed task",
+      "Bundled module sold through an EHR or practice management vendor",
+      "Managed service combining automation with a staffed overflow call centre"
+    ],
+    "existingCompanyIds": [
+      "co-hippocratic-ai"
+    ],
+    "adoptionBarriers": [
+      "Patient acceptance of automated agents, particularly among older patients and people with limited English proficiency or hearing impairment",
+      "Idiosyncratic scheduling rules that live in staff members' heads rather than in the system",
+      "Limited or costly write access to scheduling in some EHR and practice management systems",
+      "Liability concern about missed urgent symptoms",
+      "Staff concern about job displacement"
+    ],
+    "evaluationMetrics": [
+      "Call answer rate and abandonment rate",
+      "Proportion of requests completed without human hand-off (containment) and hand-off appropriateness",
+      "Scheduling error rate (wrong visit type, provider or duration)",
+      "Sensitivity of urgent-symptom escalation on audited transcripts",
+      "No-show rate and schedule fill rate",
+      "Patient satisfaction and staff time released"
+    ],
+    "domainIds": [
+      "d10",
+      "d16",
+      "d21",
+      "d23"
+    ],
+    "regulationIds": [
+      "reg-hipaa-privacy-rule",
+      "reg-hipaa-security-rule",
+      "reg-nist-ai-rmf"
+    ],
+    "standardIds": [
+      "std-hl7-fhir",
+      "std-smart-on-fhir",
+      "std-x12-270-271"
+    ]
+  },
+  {
+    "id": "opp-clinical-documentation",
+    "name": "Clinical documentation",
+    "problem": "Clinicians spend a large part of the working day, and often evenings, writing notes, entering orders and completing forms in the electronic health record. Documentation serves several masters at once (clinical communication, billing support, quality reporting and legal record), which makes notes long and repetitive. The burden is consistently linked in surveys and time-motion studies to burnout and to reduced attention to the patient during the visit.",
+    "potentialCustomers": [
+      "Health systems and academic medical centres",
+      "Ambulatory physician groups",
+      "Emergency departments and hospitalist programmes",
+      "Behavioural health, home health and post-acute providers",
+      "Nursing leadership seeking to reduce flowsheet and handover documentation"
+    ],
+    "existingWorkflow": "The clinician types or dictates during or after the encounter, uses templates and copy-forward text, or works with a human scribe. Dictation may be transcribed by speech recognition and edited. The clinician then selects diagnosis and visit-level codes, enters orders, writes patient instructions, and signs the note; coders and documentation specialists may query the clinician later for clarification.",
+    "proposedTechnology": "Ambient documentation: with patient consent, a microphone on a phone or room device captures the conversation; automatic speech recognition with speaker separation produces a transcript; a large language model drafts a structured note in the clinician's preferred format, with each statement linked back to the transcript segment that supports it; the clinician reviews, edits and signs. Extensions include draft orders, patient-friendly summaries, referral letters and suggested codes. Evidence so far, from early deployments and pragmatic studies, mostly concerns clinician experience and time; effects on note accuracy and patient outcomes are still being established.",
+    "requiredData": [
+      "Encounter audio and transcripts",
+      "Existing chart context (problem list, medications, prior notes, results)",
+      "Specialty-specific note templates and clinician style preferences",
+      "Clinician edits to drafts, as a quality signal",
+      "Coding guidelines and payer documentation requirements"
+    ],
+    "technicalDependencies": [
+      "Medical-domain speech recognition robust to accents, overlapping speech and noise",
+      "Large language model with clinical summarisation capability and grounding to source text",
+      "EHR integration for chart context and note write-back",
+      "Secure audio capture on mobile or in-room devices",
+      "Evaluation tooling for omissions, fabrications and attribution errors"
+    ],
+    "regulatoryConsiderations": "US-specific: audio and transcripts are protected health information under HIPAA; patient consent to recording is governed by state law and institutional policy. Software that only transcribes and summarises for clinician review is generally treated as outside FDA device regulation, but features that generate diagnostic or treatment suggestions must be assessed against the clinical decision support criteria in the 21st Century Cures Act and FDA guidance. Health IT certification transparency requirements for predictive decision support and, in the EU, the AI Act and GDPR may also be relevant.",
+    "clinicalRisk": "moderate",
+    "clinicalRiskNote": "Draft notes can omit findings, attribute statements to the wrong speaker or include content that was never said; errors that pass clinician review enter the legal record and propagate through copy-forward, so review quality is the critical control.",
+    "integrationRequirements": [
+      "Embedded launch inside the EHR (SMART on FHIR or vendor-specific framework)",
+      "Read access to chart context and write-back of notes as discrete sections or DocumentReference/C-CDA content",
+      "Encounter and schedule context so recordings attach to the correct visit",
+      "Mobile device management and secure audio handling",
+      "Enterprise identity, consent capture and retention policy configuration"
+    ],
+    "integrationComplexity": "moderate",
+    "businessModels": [
+      "Per-clinician monthly subscription",
+      "Enterprise licence priced by encounter volume",
+      "Bundled feature of an EHR vendor",
+      "Tiered pricing with add-on modules for coding or order drafting"
+    ],
+    "existingCompanyIds": [
+      "co-abridge",
+      "co-ambience-healthcare",
+      "co-suki",
+      "co-nabla",
+      "co-microsoft"
+    ],
+    "adoptionBarriers": [
+      "Uncertain financial return when time saved is not converted into visits or reduced attrition",
+      "Variable performance across specialties, languages and care settings",
+      "Clinician over-reliance and declining review vigilance over time",
+      "Patient and clinician discomfort with recording",
+      "Dependence on EHR vendor integration terms"
+    ],
+    "evaluationMetrics": [
+      "Documentation time per encounter and after-hours EHR time from audit logs",
+      "Rate of clinically significant omissions and unsupported statements on blinded chart review",
+      "Extent of clinician editing before signature",
+      "Clinician burnout and satisfaction measured with validated instruments",
+      "Patient experience scores",
+      "Note closure timeliness and downstream coding query rate"
+    ],
+    "domainIds": [
+      "d08",
+      "d16",
+      "d07"
+    ],
+    "regulationIds": [
+      "reg-hipaa-privacy-rule",
+      "reg-hipaa-security-rule",
+      "reg-fda-cds-guidance",
+      "reg-21st-century-cures-act",
+      "reg-onc-hti-1",
+      "reg-nist-ai-rmf",
+      "reg-eu-ai-act"
+    ],
+    "standardIds": [
+      "std-hl7-fhir",
+      "std-smart-on-fhir",
+      "std-c-cda",
+      "std-snomed-ct",
+      "std-icd-10-cm"
+    ]
+  },
+  {
+    "id": "opp-patient-scheduling",
+    "name": "Patient scheduling",
+    "problem": "Appointment capacity is a perishable resource that is routinely wasted. Patients fail to attend or cancel late, slots are blocked by rigid templates, referrals wait in queues, and demand is poorly matched to the right clinician and visit length. The result is long waits for new patients alongside unused clinic, imaging, infusion and operating room time.",
+    "potentialCustomers": [
+      "Health systems and multispecialty groups",
+      "Imaging centres and infusion centres",
+      "Surgical departments and ambulatory surgery centres",
+      "Community health centres",
+      "Access centres and referral management teams"
+    ],
+    "existingWorkflow": "Each clinician has a schedule template of slot types defined months ahead. Schedulers book by telephone using decision trees or personal knowledge of each clinician's preferences; referrals arrive by fax or electronic order and are worked from a queue. Reminders are sent by text or call. Cancellations are back-filled manually from a waitlist if staff have time, and overbooking, where used, follows fixed rules of thumb.",
+    "proposedTechnology": "A scheduling optimisation layer that combines machine-learned predictions (probability of non-attendance or late cancellation, likely visit duration, expected demand by service line) with mathematical optimisation to recommend template changes, targeted overbooking, automated waitlist offers and sequencing of procedures. Patient self-scheduling is governed by explicit clinical routing rules. Predictions should be used to add support, such as transport help or flexible slots, rather than to push patients predicted to miss visits into worse access.",
+    "requiredData": [
+      "Historical appointment records with outcomes (attended, cancelled, no-show, lead time)",
+      "Provider templates, visit types and room or equipment resources",
+      "Referral and order queues",
+      "Patient contact preferences and reminder interaction history",
+      "Procedure durations and case-mix for surgical and infusion scheduling"
+    ],
+    "technicalDependencies": [
+      "Scheduling data feeds from the EHR or practice management system",
+      "Forecasting and classification models with regular recalibration",
+      "Constraint-based or integer optimisation solver",
+      "Messaging channels for reminders and waitlist offers",
+      "Rules engine for clinical routing and provider preferences"
+    ],
+    "regulatoryConsiderations": "US-specific: scheduling data are protected health information under HIPAA, and text or call outreach must follow telephone consumer protection rules and patient communication preferences. Operational scheduling tools are generally not medical devices. Because non-attendance correlates with social circumstances, overbooking or deprioritisation driven by predictions can produce disparate impact; civil rights non-discrimination provisions applicable to patient care decision support tools and organisational AI governance policies should be considered.",
+    "clinicalRisk": "low",
+    "clinicalRiskNote": "Risk is indirect: delayed access for time-sensitive conditions if routing rules are wrong, and inequitable access if predictions systematically disadvantage patients with transport, work or language barriers.",
+    "integrationRequirements": [
+      "Read and write access to schedules (FHIR Scheduling resources or vendor APIs; HL7 v2 SIU messages remain common)",
+      "Patient portal and messaging integration",
+      "Referral and order feeds",
+      "Operating room or infusion chair management systems",
+      "Reporting integration for access metrics"
+    ],
+    "integrationComplexity": "moderate",
+    "businessModels": [
+      "Subscription priced by provider, location or resource (room, chair, scanner)",
+      "Module within an EHR or patient engagement platform",
+      "Performance-linked pricing tied to utilisation improvement",
+      "Implementation and template redesign consulting"
+    ],
+    "existingCompanyIds": [
+      "co-epic-systems",
+      "co-athenahealth",
+      "co-leantaas",
+      "co-qventus"
+    ],
+    "adoptionBarriers": [
+      "Clinician resistance to changes in their templates and to overbooking",
+      "Scheduling rules that are undocumented and inconsistent across departments",
+      "Limited API write access in some scheduling systems",
+      "Difficulty attributing improvements to the tool rather than to concurrent operational changes",
+      "Equity concerns about prediction-driven scheduling"
+    ],
+    "evaluationMetrics": [
+      "Third next available appointment and new-patient lag time",
+      "No-show and late-cancellation rates",
+      "Slot, room, chair or block utilisation",
+      "Proportion of cancelled slots refilled",
+      "Access metrics stratified by language, insurance type and neighbourhood to detect disparities",
+      "Overtime and patient waiting time on the day of service"
+    ],
+    "domainIds": [
+      "d21",
+      "d16",
+      "d10"
+    ],
+    "regulationIds": [
+      "reg-hipaa-privacy-rule",
+      "reg-hipaa-security-rule",
+      "reg-nist-ai-rmf"
+    ],
+    "standardIds": [
+      "std-hl7-fhir",
+      "std-hl7-v2",
+      "std-smart-on-fhir"
+    ]
+  },
+  {
+    "id": "opp-prior-authorization-automation",
+    "name": "Prior authorization automation",
+    "problem": "Prior authorization requires a provider to obtain a payer's approval before delivering certain services, drugs or devices. Requirements differ by payer, plan and product and change frequently; submissions are made by fax, telephone and dozens of separate portals; and decisions depend on clinical documentation that staff must locate and attach manually. The process delays care, consumes staff on both sides and generates denials that are often overturned on appeal.",
+    "potentialCustomers": [
+      "Hospitals and health systems (patient access and utilization management departments)",
+      "Specialty practices such as oncology, cardiology, orthopaedics and imaging",
+      "Health plans and utilization management vendors",
+      "Specialty pharmacies and infusion providers",
+      "Revenue cycle management companies"
+    ],
+    "existingWorkflow": "After an order is placed, staff determine whether authorization is required by checking payer lists or portals, complete a payer-specific form, attach chart notes, and submit by portal or fax. They then check status repeatedly. At the payer, intake staff key the request, nurses compare documentation with medical policy criteria, and only a physician reviewer may issue a clinical denial, which may be preceded by a peer-to-peer call. Outcomes are re-keyed into the provider's system.",
+    "proposedTechnology": "On the provider side: an engine that determines at order time whether authorization is required, retrieves the payer's documentation requirements, extracts supporting evidence from the chart using language models with links to the source text, assembles and submits the request electronically, and tracks status. On the payer side: structured intake and automated approval of requests that clearly satisfy published criteria, with every potential denial routed to a qualified human reviewer. The HL7 Da Vinci implementation guides for coverage requirements discovery, documentation templates and rules, and prior authorization support define a FHIR-based version of this exchange.",
+    "requiredData": [
+      "Orders and referrals with diagnosis and procedure codes",
+      "Clinical notes, results and prior treatment history",
+      "Payer medical policies and authorization requirement lists by plan",
+      "Eligibility and benefit information",
+      "Historical authorization outcomes, denial reasons and appeal results"
+    ],
+    "technicalDependencies": [
+      "Payer connectivity (FHIR APIs, X12 278 via clearinghouse, or portal automation where no API exists)",
+      "Clinical natural language processing or language models with evidence citation",
+      "Maintained, machine-readable library of payer rules",
+      "EHR workflow integration at order entry",
+      "Work queues, audit trail and human review tooling"
+    ],
+    "regulatoryConsiderations": "US-specific: the X12 278 transaction is the HIPAA-adopted standard for authorization requests, though its real-world use has been limited. The CMS Interoperability and Prior Authorization final rule requires affected payers (Medicare Advantage, Medicaid and CHIP programmes and managed care plans, and federally facilitated exchange issuers) to shorten decision time frames, give specific denial reasons, report metrics and implement FHIR-based prior authorization APIs on a phased schedule; readers should confirm current compliance dates. Medicare Advantage rules and several state laws restrict the use of algorithms to deny care without individualised clinician review.",
+    "clinicalRisk": "moderate",
+    "clinicalRiskNote": "Wrongful or delayed denial can postpone necessary treatment; automation that only accelerates approvals carries less risk than automation that influences denials, which should remain a human clinical decision with documented reasoning.",
+    "integrationRequirements": [
+      "Order-entry integration in the EHR (CDS Hooks or vendor equivalent)",
+      "FHIR-based payer APIs following the Da Vinci CRD, DTR and PAS implementation guides where available",
+      "X12 278 and 275 attachments through clearinghouses",
+      "Eligibility checks via X12 270/271",
+      "Status write-back to scheduling and billing systems so services are not delivered or billed without approval"
+    ],
+    "integrationComplexity": "high",
+    "businessModels": [
+      "Subscription for provider organisations priced by order volume",
+      "Per-transaction fees",
+      "Payer-funded utilization management platform or delegated service",
+      "Feature within clearinghouse or revenue cycle suites",
+      "Contingency pricing tied to reduction in authorization-related denials"
+    ],
+    "existingCompanyIds": [
+      "co-cohere-health",
+      "co-availity",
+      "co-surescripts",
+      "co-waystar",
+      "co-akasa",
+      "co-optum"
+    ],
+    "adoptionBarriers": [
+      "Heterogeneous, frequently changing payer rules that are often not published in computable form",
+      "Uneven payer API availability, leaving portal and fax as fallbacks",
+      "Misaligned incentives, since friction itself reduces utilization for payers",
+      "Provider distrust of payer-side algorithms and regulatory scrutiny of automated denials",
+      "EHR integration effort and competing IT priorities"
+    ],
+    "evaluationMetrics": [
+      "Time from order to authorization decision",
+      "Proportion of requests submitted and decided without manual touch",
+      "Initial approval rate, denial rate and overturn-on-appeal rate",
+      "Staff time per authorization",
+      "Care delays or abandonment attributable to authorization",
+      "Agreement between automated determinations and clinician reviewers on audited samples"
+    ],
+    "domainIds": [
+      "d24",
+      "d23",
+      "d16",
+      "d17"
+    ],
+    "regulationIds": [
+      "reg-cms-interoperability-rules",
+      "reg-cms-administrative-simplification",
+      "reg-hipaa-privacy-rule",
+      "reg-hipaa-security-rule",
+      "reg-nist-ai-rmf"
+    ],
+    "standardIds": [
+      "std-x12-278",
+      "std-x12-270-271",
+      "std-hl7-fhir",
+      "std-smart-on-fhir",
+      "std-cpt",
+      "std-hcpcs",
+      "std-icd-10-cm"
+    ]
+  },
+  {
+    "id": "opp-medical-coding",
+    "name": "Medical coding",
+    "problem": "Every billable encounter must be translated from clinical documentation into standardised diagnosis and procedure codes that determine payment, risk scores and quality statistics. The code sets are large and revised regularly, guidelines are intricate, experienced coders are in short supply, and errors in either direction have consequences: undercoding loses revenue, while overcoding creates compliance exposure and repayment risk.",
+    "potentialCustomers": [
+      "Hospitals and health systems (health information management departments)",
+      "Physician groups and specialty practices",
+      "Revenue cycle and coding outsourcing companies",
+      "Health plans and risk-bearing provider organisations (risk adjustment coding)",
+      "Emergency medicine, radiology and pathology billing companies"
+    ],
+    "existingWorkflow": "Certified coders read the signed documentation and assign ICD-10-CM diagnosis codes, ICD-10-PCS procedure codes for hospital inpatient stays, and CPT or HCPCS codes for professional and outpatient services, using encoder software and published guidelines. Computer-assisted coding tools suggest codes from text. Unclear documentation generates a query to the clinician. Claims pass through edits before submission, and a sample is audited internally or externally.",
+    "proposedTechnology": "Autonomous coding for high-volume, well-structured encounter types (for example radiology, pathology, emergency department and routine office visits), with confidence-based routing of everything else to human coders supported by suggested codes and highlighted evidence. Models, including transformer-based classifiers and large language models, must output the documentation text that supports each code so that the decision is auditable. Autonomous coding is deployed commercially in some specialties; reported accuracy figures are largely vendor-supplied and should be validated locally.",
+    "requiredData": [
+      "Signed clinical notes, operative reports, and radiology and pathology reports",
+      "Historical coded encounters and claims as training labels",
+      "Payer edits, denial and audit outcomes",
+      "Code set files, official guidelines and payer policies (subject to licensing)",
+      "Charge and order data"
+    ],
+    "technicalDependencies": [
+      "Clinical language models fine-tuned for code assignment",
+      "Licensed, versioned code sets and edit logic updated on the official release cycle",
+      "Confidence calibration and routing logic",
+      "EHR and billing system interfaces",
+      "Audit trail linking each code to supporting text"
+    ],
+    "regulatoryConsiderations": "US-specific: ICD-10-CM/PCS, CPT and HCPCS are HIPAA-adopted code sets; CPT is copyrighted by the American Medical Association and requires a licence. Coding accuracy is a compliance matter: submitting unsupported codes to federal programmes can create False Claims Act liability, and the provider remains responsible for claims regardless of the tool used. Risk adjustment coding is subject to federal audit. Coding software is administrative and generally outside FDA device oversight.",
+    "clinicalRisk": "low",
+    "clinicalRiskNote": "Coding does not direct treatment, but coded data flow into problem lists, risk scores, registries and research datasets, so systematic errors can distort later clinical and population-level decisions; the dominant risk is financial and legal.",
+    "integrationRequirements": [
+      "Document and encounter feeds from the EHR (HL7 v2, FHIR or vendor APIs)",
+      "Encoder, charge capture and billing system integration",
+      "Coder work queues and clinician query workflow",
+      "Claim scrubber and clearinghouse connection for X12 837 output",
+      "Audit and compliance reporting exports"
+    ],
+    "integrationComplexity": "moderate",
+    "businessModels": [
+      "Per-encounter or per-chart pricing",
+      "Subscription by specialty or facility",
+      "Outsourced coding service augmented by automation",
+      "Contingency fees tied to revenue or denial improvement (with attendant compliance concerns)"
+    ],
+    "existingCompanyIds": [
+      "co-solventum",
+      "co-optum",
+      "co-akasa",
+      "co-r1-rcm",
+      "co-finthrive"
+    ],
+    "adoptionBarriers": [
+      "Compliance officers' caution about unreviewed autonomous coding",
+      "Variable documentation quality across clinicians and specialties",
+      "Annual code set and guideline changes that require retraining and revalidation",
+      "Incentive conflict where vendors are paid on revenue uplift",
+      "Coder workforce concerns and change management"
+    ],
+    "evaluationMetrics": [
+      "Agreement with expert coder audit at code and claim level, reported separately for over- and under-coding",
+      "Proportion of encounters coded without human touch",
+      "Coding-related denial rate",
+      "Days from discharge or visit to final bill",
+      "Coder productivity on the residual human-reviewed work",
+      "External audit findings"
+    ],
+    "domainIds": [
+      "d23",
+      "d08",
+      "d24"
+    ],
+    "regulationIds": [
+      "reg-cms-administrative-simplification",
+      "reg-hipaa-privacy-rule",
+      "reg-hipaa-security-rule"
+    ],
+    "standardIds": [
+      "std-icd-10-cm",
+      "std-icd-10-pcs",
+      "std-cpt",
+      "std-hcpcs",
+      "std-x12-837",
+      "std-snomed-ct"
+    ]
+  },
+  {
+    "id": "opp-claims-analytics",
+    "name": "Claims analytics",
+    "problem": "Claims are the most complete record of what was billed and paid in US health care, but the insight in them is underused. Providers lose revenue to denials and underpayments they cannot trace to root causes; payers and self-funded employers pay claims that are erroneous, duplicated or abusive and have difficulty separating waste from legitimate variation. Data arrive late, in inconsistent formats, with payer-specific reason codes.",
+    "potentialCustomers": [
+      "Health plans and third-party administrators (payment integrity and special investigations units)",
+      "Hospital and physician revenue cycle departments",
+      "Self-funded employers and their benefits consultants",
+      "State Medicaid agencies and other government programme integrity units",
+      "Accountable care organisations and other risk-bearing providers"
+    ],
+    "existingWorkflow": "Providers submit X12 837 claims through a clearinghouse and receive X12 835 remittance advice with adjustment reason codes; analysts review denial reports in spreadsheets and staff rework individual claims. Payers apply rule-based pre-payment edits and select claims for post-payment audit and recovery, often through contingency-fee vendors, and investigate suspected fraud from tips and simple outlier reports.",
+    "proposedTechnology": "A claims analytics platform that normalises claim, remittance and contract data, then applies (a) supervised models that predict denial or underpayment before submission and identify the correctable cause, (b) anomaly and network-based methods that surface unusual billing patterns among providers for human investigation, and (c) contract modelling that compares expected with actual payment. Outputs are prioritised work queues with explanations rather than automated decisions. Flags from unsupervised methods are leads, not findings of fraud.",
+    "requiredData": [
+      "Institutional, professional and pharmacy claims",
+      "Remittance advice and denial reason codes",
+      "Payer contracts and fee schedules",
+      "Provider enrolment and reference data (for example the National Provider Identifier registry)",
+      "Eligibility and authorization records",
+      "Public benchmarks such as Medicare utilisation files"
+    ],
+    "technicalDependencies": [
+      "Scalable data platform with X12 parsing and code set reference data",
+      "Gradient-boosted or deep learning classifiers and anomaly detection",
+      "Graph analytics for provider, patient and referral relationships",
+      "Entity resolution for providers and patients",
+      "Case management and work-queue tooling with audit trail"
+    ],
+    "regulatoryConsiderations": "US-specific: claims are protected health information under HIPAA and their use by vendors requires a business associate agreement; secondary use beyond payment and operations needs separate analysis, and de-identification must meet the HIPAA standard. Payment integrity activity is bounded by prompt-pay laws, provider appeal rights and state rules on the use of algorithms in claim decisions. Fraud referrals engage federal and state anti-fraud statutes; analytic output is evidence for investigation, not proof.",
+    "clinicalRisk": "low",
+    "clinicalRiskNote": "Financial workflow, but false-positive flags can delay or withhold payment for necessary services and strain small providers; utilization patterns flagged as outliers may reflect a sicker patient panel rather than abuse.",
+    "integrationRequirements": [
+      "Clearinghouse and claims system feeds (X12 837, 835 and 276/277)",
+      "Contract management and patient accounting systems",
+      "Provider data management systems",
+      "Case management or special investigations tools",
+      "Data warehouse or lakehouse integration, optionally in the OMOP or a proprietary claims model"
+    ],
+    "integrationComplexity": "moderate",
+    "businessModels": [
+      "Software subscription priced by claim volume or covered lives",
+      "Contingency fee as a share of recovered or prevented payments",
+      "Per-member-per-month analytics service",
+      "Data-as-a-service using de-identified, aggregated claims"
+    ],
+    "existingCompanyIds": [
+      "co-cotiviti",
+      "co-inovalon",
+      "co-optum",
+      "co-waystar",
+      "co-finthrive",
+      "co-experian-health"
+    ],
+    "adoptionBarriers": [
+      "Data latency and inconsistent denial reason coding across payers",
+      "Contingency-fee models that reward volume of recoveries over accuracy",
+      "Provider abrasion and regulatory attention to algorithmic claim decisions",
+      "Difficulty obtaining labelled fraud outcomes for model training",
+      "Data-sharing restrictions between payers and providers"
+    ],
+    "evaluationMetrics": [
+      "Precision of flags (confirmed findings per case reviewed) and appeal overturn rate",
+      "Denial rate and first-pass payment rate",
+      "Underpayment recovered relative to contract-expected payment",
+      "Days in accounts receivable",
+      "Investigator or analyst time per confirmed finding",
+      "Provider dispute volume as a counter-measure"
+    ],
+    "domainIds": [
+      "d23",
+      "d24",
+      "d18"
+    ],
+    "regulationIds": [
+      "reg-hipaa-privacy-rule",
+      "reg-hipaa-security-rule",
+      "reg-cms-administrative-simplification",
+      "reg-nist-ai-rmf"
+    ],
+    "standardIds": [
+      "std-x12-837",
+      "std-x12-835",
+      "std-x12-276-277",
+      "std-icd-10-cm",
+      "std-cpt",
+      "std-hcpcs",
+      "std-omop-cdm"
+    ]
+  },
+  {
+    "id": "opp-clinical-trial-matching",
+    "name": "Clinical trial matching",
+    "problem": "Many clinical trials enrol slowly or fail to reach their target, while most eligible patients are never told that a relevant study exists. Eligibility criteria are long, written in free text and depend on details, such as prior lines of therapy, biomarkers and laboratory thresholds, that are scattered across structured fields and narrative notes. Manual screening by research coordinators is slow and misses patients seen outside research-active clinics.",
+    "potentialCustomers": [
+      "Academic medical centres and cancer centres",
+      "Community oncology and specialty practices seeking to offer trials",
+      "Pharmaceutical and biotechnology sponsors",
+      "Contract research organisations",
+      "Site networks and patient advocacy organisations"
+    ],
+    "existingWorkflow": "Research coordinators review clinic schedules, tumour board lists and referrals, then read charts against a printed eligibility checklist for each open study. Sponsors estimate site enrolment from feasibility questionnaires. Patients and referring clinicians search public registries by keyword. Pre-screening logs are kept manually, and screen failures are discovered late, after consent and screening procedures.",
+    "proposedTechnology": "A matching system that converts each protocol's inclusion and exclusion criteria into structured, computable logic (with human verification), extracts the corresponding patient facts from structured data and clinical text using language models, and ranks patient-trial pairs with a criterion-by-criterion explanation showing which criteria are met, unmet or unknown. It can run trial-centric (find patients for a study) or patient-centric (find studies for a patient). Published evaluations are mostly retrospective; prospective evidence of improved enrolment is limited and site-dependent.",
+    "requiredData": [
+      "Trial protocols and registry records from ClinicalTrials.gov",
+      "Structured EHR data (diagnoses, medications, laboratory results, procedures)",
+      "Clinical notes, pathology and radiology reports",
+      "Genomic and biomarker test results",
+      "Site-level trial status and enrolment slots",
+      "Coordinator screening decisions as feedback labels"
+    ],
+    "technicalDependencies": [
+      "Clinical natural language processing and large language models with source-linked evidence",
+      "Terminology mapping across diagnosis, drug and laboratory vocabularies",
+      "Criteria representation and reasoning engine",
+      "EHR or research data warehouse access",
+      "Coordinator review interface and screening log"
+    ],
+    "regulatoryConsiderations": "US-specific: reviewing records to identify candidates is typically handled under HIPAA provisions for reviews preparatory to research or a waiver of authorization approved by an institutional review board, and recruitment methods and materials are subject to IRB oversight under the Common Rule and FDA regulations. Investigators remain responsible for confirming eligibility under good clinical practice. A tool used to manage recruitment is generally not a medical device; one that selects therapy would require separate analysis. In the EU, GDPR governs processing of health data for recruitment.",
+    "clinicalRisk": "low",
+    "clinicalRiskNote": "The tool nominates candidates and a qualified investigator confirms eligibility before enrolment; the main harms are missed opportunities for patients and biased identification that worsens under-representation in trials.",
+    "integrationRequirements": [
+      "Read access to EHR data via FHIR, bulk export or a research warehouse (for example OMOP)",
+      "Clinical trial management system integration",
+      "Molecular test result feeds",
+      "Clinician notification within the EHR workflow",
+      "De-identified feasibility reporting to sponsors under appropriate agreements"
+    ],
+    "integrationComplexity": "high",
+    "businessModels": [
+      "Site or health-system subscription",
+      "Sponsor-paid recruitment services or per-referral or per-enrolled-patient fees",
+      "Feasibility and site-selection analytics sold to sponsors and contract research organisations",
+      "Network model connecting sponsors with participating sites"
+    ],
+    "existingCompanyIds": [
+      "co-tempus",
+      "co-trinetx",
+      "co-iqvia",
+      "co-flatiron-health"
+    ],
+    "adoptionBarriers": [
+      "Key eligibility facts recorded only in free text or in outside records",
+      "Limited coordinator capacity to act on matches, so identification is not the only bottleneck",
+      "Institutional governance over research use of clinical data",
+      "Protocol amendments that require criteria to be re-encoded",
+      "Clinician reluctance to refer patients away from their own care"
+    ],
+    "evaluationMetrics": [
+      "Sensitivity and precision against coordinator-adjudicated eligibility",
+      "Pre-screening time per patient",
+      "Screen-failure rate",
+      "Enrolment rate and time to first patient at participating sites",
+      "Demographic representativeness of identified and enrolled patients",
+      "Proportion of matches reviewed and acted upon"
+    ],
+    "domainIds": [
+      "d05",
+      "d16",
+      "d19",
+      "d09",
+      "d02"
+    ],
+    "regulationIds": [
+      "reg-common-rule",
+      "reg-fda-clinical-trial-requirements",
+      "reg-ich-e6-gcp",
+      "reg-hipaa-privacy-rule",
+      "reg-gdpr"
+    ],
+    "standardIds": [
+      "std-hl7-fhir",
+      "std-omop-cdm",
+      "std-cdisc",
+      "std-snomed-ct",
+      "std-loinc",
+      "std-rxnorm"
+    ]
+  },
+  {
+    "id": "opp-regulatory-intelligence",
+    "name": "Regulatory intelligence",
+    "problem": "Health care and life sciences organisations must track a continuous stream of statutes, regulations, guidance documents, standards revisions, enforcement actions and payer policies from many authorities and jurisdictions, and translate each change into obligations for specific products and processes. The material is voluminous, unstructured and published in inconsistent formats, and missing a change can mean delayed approvals, non-compliance findings or wasted development work.",
+    "potentialCustomers": [
+      "Regulatory affairs teams at medical device, diagnostics and pharmaceutical companies",
+      "Digital health and clinical AI developers",
+      "Hospital compliance, privacy and quality departments",
+      "Health plans' compliance functions",
+      "Law firms and regulatory consultancies"
+    ],
+    "existingWorkflow": "Specialists subscribe to agency mailing lists, the Federal Register and trade newsletters, read new documents, write internal summaries, and update spreadsheets or a regulatory information management system. Impact assessment is done in meetings. Precedent research, such as finding comparable device clearances or prior agency positions, relies on manual searches of public databases and personal experience.",
+    "proposedTechnology": "A monitoring and analysis service that ingests official sources on a schedule, detects new and changed documents, classifies them by topic, product type and jurisdiction, and uses retrieval-augmented generation to answer questions with citations to the exact passages of the primary source. A knowledge graph links requirements to products, processes and internal controls so that a change can be traced to what it affects. Document comparison highlights differences between draft and final versions. Outputs are decision support for qualified professionals, with instrument type (statute, regulation, guidance, voluntary standard) labelled explicitly.",
+    "requiredData": [
+      "Official publications from regulators and legislatures (for example FDA guidance, Federal Register notices, EU Official Journal)",
+      "Public regulatory databases such as device clearance and approval records and openFDA",
+      "Standards metadata (full standards texts are usually licensed)",
+      "The organisation's product portfolio, classifications and internal procedures",
+      "Historical submissions and correspondence (confidential)"
+    ],
+    "technicalDependencies": [
+      "Reliable source ingestion with change detection and versioning",
+      "Retrieval-augmented generation with passage-level citation",
+      "Document classification and entity extraction",
+      "Knowledge graph or ontology of regulatory concepts",
+      "Access control for confidential internal content"
+    ],
+    "regulatoryConsiderations": "A regulatory intelligence tool is not itself regulated as a medical device, but it informs regulated decisions, so accuracy, currency and traceability to primary sources matter. Providing legal conclusions may raise unauthorised-practice-of-law concerns in some jurisdictions; outputs should be framed as research support. Standards from ISO and IEC are copyrighted and cannot be redistributed without licence. If used within a quality management system, the tool may itself need validation proportionate to its intended use under applicable quality system requirements.",
+    "clinicalRisk": "low",
+    "clinicalRiskNote": "No direct patient contact; the risk is indirect, arising if an inaccurate or outdated summary leads to a deficient submission, a missed obligation or an unsafe product decision that human review fails to catch.",
+    "integrationRequirements": [
+      "Connectors to agency websites, APIs and gazettes",
+      "Integration with regulatory information management, quality management and document management systems",
+      "Alerting through email and collaboration tools",
+      "Single sign-on and role-based permissions",
+      "Export of traceability matrices for audits"
+    ],
+    "integrationComplexity": "low",
+    "businessModels": [
+      "Subscription by seat or by jurisdiction and product-area module",
+      "Enterprise licence with private deployment for confidential documents",
+      "Add-on to regulatory information management or quality management software",
+      "Analyst-reviewed premium tier and advisory services"
+    ],
+    "existingCompanyIds": [
+      "co-veeva-systems",
+      "co-iqvia"
+    ],
+    "adoptionBarriers": [
+      "Low tolerance for error and reluctance to rely on generated summaries",
+      "Need for expert validation of every material output, which limits time saved",
+      "Coverage gaps for smaller jurisdictions and non-English sources",
+      "Licensing restrictions on standards content",
+      "Established relationships with consultancies and incumbent information providers"
+    ],
+    "evaluationMetrics": [
+      "Recall of relevant changes against an expert-curated list, and time from publication to alert",
+      "Citation accuracy (proportion of statements supported by the cited passage)",
+      "Rate of unsupported or outdated statements on expert review",
+      "Analyst time per impact assessment",
+      "User-reported missed changes or audit findings linked to regulatory tracking"
+    ],
+    "domainIds": [
+      "d30",
+      "d19",
+      "d11",
+      "d01"
+    ],
+    "regulationIds": [
+      "reg-fda-medical-device-oversight",
+      "reg-samd",
+      "reg-fda-qmsr",
+      "reg-eu-mdr",
+      "reg-eu-ivdr",
+      "reg-eu-ai-act",
+      "reg-imdrf",
+      "reg-iso-13485",
+      "reg-hipaa-privacy-rule"
+    ],
+    "standardIds": [
+      "std-rdf",
+      "std-owl",
+      "std-sparql"
+    ]
+  },
+  {
+    "id": "opp-biomedical-knowledge-graphs",
+    "name": "Biomedical knowledge graphs",
+    "problem": "Biomedical knowledge is spread across millions of publications and hundreds of databases that use different identifiers and vocabularies for genes, proteins, diseases, drugs, phenotypes and pathways. Researchers cannot easily ask questions that span sources, such as which approved drugs act on targets genetically associated with a disease, and language models answering such questions without grounding may produce plausible but unsupported claims.",
+    "potentialCustomers": [
+      "Pharmaceutical and biotechnology research and development groups",
+      "Academic research institutes and consortia",
+      "Clinical decision support and medical information vendors",
+      "Diagnostic and genomics laboratories interpreting variants",
+      "Health systems building research data platforms"
+    ],
+    "existingWorkflow": "Scientists search the literature and individual databases by hand, download files, reconcile identifiers in spreadsheets or scripts, and assemble evidence for a hypothesis project by project. Curated commercial databases fill some gaps. Institutional knowledge about targets and mechanisms lives in slide decks and reports that are hard to query.",
+    "proposedTechnology": "A knowledge graph that integrates public resources and proprietary data under shared ontologies, with every edge carrying its source, evidence type and date. Entities are normalised to standard identifiers; relations are loaded from structured databases and extracted from literature with language models and then scored or curated. The graph supports queries, graph machine learning for link prediction (for example target or repurposing hypotheses) and graph-based retrieval-augmented generation that grounds language model answers in cited paths. Predicted links are hypotheses that require experimental validation, not established facts.",
+    "requiredData": [
+      "Public databases such as Open Targets, UniProt, ChEMBL, Reactome, STRING, ClinVar and Gene Ontology annotations",
+      "Ontologies such as Mondo, the Human Phenotype Ontology and the UMLS Metathesaurus (licence required)",
+      "PubMed abstracts and open-access full text",
+      "ClinicalTrials.gov records and drug labels",
+      "Proprietary assay, omics and real-world data"
+    ],
+    "technicalDependencies": [
+      "Entity recognition and normalisation pipelines",
+      "Ontology alignment and identifier mapping",
+      "Graph database or RDF triple store with query language support",
+      "Graph neural networks or embedding methods",
+      "Provenance model and curation tooling",
+      "Retrieval orchestration for language models"
+    ],
+    "regulatoryConsiderations": "A research knowledge graph is not regulated as a product, but its inputs carry licences and terms of use that restrict redistribution and commercial use (for example UMLS, SNOMED CT and some curated databases), and publisher terms govern text mining. If patient-level data are included, HIPAA, the Common Rule and GDPR apply. If the graph drives patient-specific recommendations in a clinical product, clinical decision support and software-as-a-medical-device frameworks become relevant, and the EU AI Act may classify such use as high risk.",
+    "clinicalRisk": "low",
+    "clinicalRiskNote": "For research use the risk is wasted effort on spurious hypotheses; risk rises substantially if graph-derived inferences are surfaced at the point of care without validation, because errors in extraction or outdated edges could mislead clinicians.",
+    "integrationRequirements": [
+      "Scheduled ingestion from source databases with version tracking",
+      "Programmatic access through SPARQL, Cypher or GraphQL APIs",
+      "Connection to internal data platforms and electronic laboratory notebooks",
+      "Identity and access control for proprietary subgraphs",
+      "Interfaces for language model applications and analysis notebooks"
+    ],
+    "integrationComplexity": "high",
+    "businessModels": [
+      "Platform subscription with managed public-data graph",
+      "Enterprise deployment integrating proprietary data",
+      "Research partnerships with milestone payments",
+      "Internal capability supporting a company's own pipeline",
+      "Open-core model with paid curation, hosting or support"
+    ],
+    "existingCompanyIds": [],
+    "adoptionBarriers": [
+      "Continuous curation and maintenance cost as sources change",
+      "Difficulty demonstrating return on investment for discovery-stage tools",
+      "Literature-derived edges inherit publication bias and irreproducible findings",
+      "Source licence incompatibilities",
+      "Scarcity of staff skilled in both ontology engineering and biology"
+    ],
+    "evaluationMetrics": [
+      "Entity normalisation and relation extraction precision and recall against curated benchmarks",
+      "Proportion of edges with complete provenance",
+      "Time-split evaluation of link prediction (predicting later-discovered relations from earlier data)",
+      "Faithfulness of language model answers to cited graph evidence",
+      "Coverage and freshness relative to source releases",
+      "Researcher time to answer cross-source questions"
+    ],
+    "domainIds": [
+      "d19",
+      "d04",
+      "d01",
+      "d03",
+      "d02"
+    ],
+    "regulationIds": [
+      "reg-gdpr",
+      "reg-hipaa-privacy-rule",
+      "reg-common-rule",
+      "reg-fda-cds-guidance",
+      "reg-eu-ai-act"
+    ],
+    "standardIds": [
+      "std-rdf",
+      "std-owl",
+      "std-sparql",
+      "std-snomed-ct",
+      "std-loinc",
+      "std-rxnorm",
+      "std-omop-cdm"
+    ]
+  },
+  {
+    "id": "opp-hospital-operations-optimization",
+    "name": "Hospital operations optimization",
+    "problem": "Hospitals run close to capacity with highly variable demand. Patients wait in the emergency department for inpatient beds, elective surgery is cancelled for lack of staffed beds, discharges cluster late in the day, and staffing is set from historical averages. Because costs are largely fixed and staff are scarce, small mismatches between capacity and demand produce both crowding and idle resources.",
+    "potentialCustomers": [
+      "Acute care hospitals and health systems",
+      "Operations and capacity command centres",
+      "Perioperative services",
+      "Nursing administration and staffing offices",
+      "Emergency departments"
+    ],
+    "existingWorkflow": "Bed managers hold several daily huddles, telephone units to learn of pending discharges, and assign beds from an EHR bed board. Nurse staffing is planned weeks ahead from census averages and adjusted each shift using float pools, overtime and agency staff. Operating room time is allocated in fixed blocks to surgeons, with unused time released shortly before the day. Analysts produce retrospective reports.",
+    "proposedTechnology": "A capacity management system that forecasts emergency arrivals, admissions, census and discharges by unit over hours to days; predicts individual patients' likely discharge timing and barriers; and feeds these into optimisation models for bed assignment, surgical scheduling and staffing. Discrete-event simulation or a digital twin of patient flow allows managers to test policies, such as discharge lounges or smoothing the elective schedule, before changing practice. Recommendations are presented to accountable human managers rather than executed automatically.",
+    "requiredData": [
+      "Admission, discharge and transfer event streams",
+      "Emergency department tracking data",
+      "Surgical schedules and case durations",
+      "Staffing rosters, skills and acuity measures",
+      "Orders and milestones that indicate discharge readiness",
+      "Bed and unit configuration"
+    ],
+    "technicalDependencies": [
+      "Real-time event integration (commonly HL7 v2 ADT feeds)",
+      "Time-series forecasting with uncertainty estimates",
+      "Optimisation and simulation engines",
+      "Operational dashboards and alerting",
+      "Model monitoring for drift after operational or seasonal change"
+    ],
+    "regulatoryConsiderations": "US-specific: operational data contain protected health information and fall under HIPAA. Capacity tools are generally not medical devices, but functions that predict individual clinical deterioration or recommend discharge of specific patients move toward clinical decision support and should be assessed under FDA guidance. Staffing recommendations must respect state nurse-staffing requirements and labour agreements, and emergency department flow changes must remain consistent with emergency treatment obligations.",
+    "clinicalRisk": "moderate",
+    "clinicalRiskNote": "Operational decisions affect patients indirectly but materially: pressure to discharge early, placement on a unit without the appropriate skills, or thin staffing can cause harm, so clinical judgement must be able to override recommendations.",
+    "integrationRequirements": [
+      "ADT and bed management integration with the EHR",
+      "Operating room scheduling and perioperative systems",
+      "Workforce management and time-and-attendance systems",
+      "Transfer centre, environmental services and patient transport systems",
+      "Data warehouse feeds for model training and reporting"
+    ],
+    "integrationComplexity": "high",
+    "businessModels": [
+      "Enterprise subscription priced by bed count or facility",
+      "Performance-linked contracts tied to length of stay or throughput",
+      "Module of an EHR vendor's operations suite",
+      "Combined software and operational consulting engagement"
+    ],
+    "existingCompanyIds": [
+      "co-qventus",
+      "co-leantaas",
+      "co-palantir",
+      "co-epic-systems",
+      "co-ge-healthcare"
+    ],
+    "adoptionBarriers": [
+      "Process and culture change required for predictions to alter behaviour",
+      "Bottlenecks outside the hospital's control, such as post-acute placement and insurer authorization",
+      "Data timeliness and inconsistent recording of operational milestones",
+      "Frontline distrust of opaque recommendations",
+      "Difficulty attributing outcomes to the tool amid many concurrent initiatives"
+    ],
+    "evaluationMetrics": [
+      "Emergency department boarding time and left-without-being-seen rate",
+      "Length of stay relative to expected, with readmission rate as a balancing measure",
+      "Forecast error for census and admissions",
+      "Operating room utilisation and elective cancellations",
+      "Overtime and agency staffing hours",
+      "Discharge-before-noon rate and transfer acceptance rate"
+    ],
+    "domainIds": [
+      "d21",
+      "d15",
+      "d14",
+      "d16"
+    ],
+    "regulationIds": [
+      "reg-hipaa-privacy-rule",
+      "reg-hipaa-security-rule",
+      "reg-fda-cds-guidance",
+      "reg-nist-ai-rmf"
+    ],
+    "standardIds": [
+      "std-hl7-v2",
+      "std-hl7-fhir"
+    ]
+  },
+  {
+    "id": "opp-healthcare-interoperability",
+    "name": "Healthcare interoperability",
+    "problem": "A patient's health information is held in separate systems run by different hospitals, clinics, laboratories, pharmacies and payers that do not readily exchange or understand each other's data. Even when a transport exists, differences in local codes, document structure and patient identifiers mean that received data are often unusable without manual work. The consequences are repeated tests, missing histories at the point of care, administrative delay and barriers for patients and for new software entering the market.",
+    "potentialCustomers": [
+      "Hospitals and health systems",
+      "Digital health and health technology companies needing EHR connectivity",
+      "Health plans subject to data-exchange requirements",
+      "Health information exchanges and public health agencies",
+      "Laboratories, pharmacies and post-acute providers",
+      "Life sciences companies seeking real-world data"
+    ],
+    "existingWorkflow": "Organisations maintain an interface engine with many point-to-point HL7 v2 feeds, each customised. Documents are exchanged as C-CDA through national networks or regional exchanges, and frequently by fax. New applications undergo months of integration work per customer site. Patient matching relies on demographic algorithms, and records requests are often fulfilled manually by release-of-information staff.",
+    "proposedTechnology": "An interoperability platform that offers one modern interface, typically FHIR APIs, over the varied systems behind it: connectors to EHRs and networks, transformation among HL7 v2, C-CDA, X12 and FHIR, terminology mapping to standard vocabularies, record location and patient identity resolution, consent and purpose-of-use enforcement, and bulk data export for populations. Emerging uses of language models to assist mapping and to summarise retrieved records should be treated as assistive and validated, since mapping errors silently corrupt clinical meaning.",
+    "requiredData": [
+      "Clinical data in source formats (HL7 v2 messages, C-CDA documents, FHIR resources)",
+      "Patient demographics for matching",
+      "Provider and endpoint directories",
+      "Terminology maps and value sets",
+      "Consent and authorization records",
+      "Payer claims and coverage data"
+    ],
+    "technicalDependencies": [
+      "Integration engine and scalable API gateway",
+      "FHIR server with support for US Core profiles where applicable",
+      "Terminology services",
+      "Patient matching or master patient index",
+      "OAuth 2.0-based authorization (SMART on FHIR, backend services)",
+      "Audit, monitoring and data-quality tooling"
+    ],
+    "regulatoryConsiderations": "US-specific: the 21st Century Cures Act prohibits information blocking by providers, certified health IT developers and health information networks, subject to defined exceptions; ONC certification criteria require standardised FHIR APIs supporting the USCDI data set; CMS rules require patient-access, provider-access and payer-to-payer APIs from affected payers; and the Trusted Exchange Framework and Common Agreement sets a voluntary framework for nationwide exchange. HIPAA governs permitted disclosures and security. In the EU, the European Health Data Space regulation sets exchange obligations on a phased timeline. Compliance dates change, so current rules should be confirmed.",
+    "clinicalRisk": "moderate",
+    "clinicalRiskNote": "Mismatched patients, mis-mapped units or codes, and missing or duplicated data can lead directly to clinical error; exchange also widens the exposure of sensitive information if consent and access controls are wrong.",
+    "integrationRequirements": [
+      "Connections to each EHR's APIs and legacy interfaces",
+      "Participation in national networks or frameworks and regional exchanges",
+      "Identity proofing and authorization services",
+      "Terminology and mapping maintenance",
+      "Security review, business associate agreements and data-use agreements with each participant"
+    ],
+    "integrationComplexity": "very high",
+    "businessModels": [
+      "API platform fees per connection, per patient record or per transaction",
+      "Annual subscription for integration infrastructure",
+      "Network membership or participation fees",
+      "Data services built on aggregated records, subject to permitted purposes",
+      "Professional services for interface build and mapping"
+    ],
+    "existingCompanyIds": [
+      "co-redox",
+      "co-health-gorilla",
+      "co-particle-health",
+      "co-rhapsody",
+      "co-1uphealth",
+      "co-intersystems",
+      "co-commonwell-health-alliance",
+      "co-epic-systems",
+      "co-oracle-health"
+    ],
+    "adoptionBarriers": [
+      "Weak commercial incentive for incumbents to make data portable",
+      "Inconsistent implementation of the same standard across vendors and sites",
+      "Poor data quality and local codes in source systems",
+      "No national patient identifier in the US, so matching is probabilistic",
+      "Disputes over permitted purposes for network queries and the cost of per-site integration"
+    ],
+    "evaluationMetrics": [
+      "Query success rate and proportion of queries returning usable clinical content",
+      "Conformance to implementation guide profiles on validation",
+      "Patient match precision and recall on adjudicated samples",
+      "Time and cost to add a new connection",
+      "Data completeness, timeliness and correct terminology mapping rate",
+      "Clinician use of external data and reduction in duplicate testing"
+    ],
+    "domainIds": [
+      "d17",
+      "d16",
+      "d18",
+      "d20"
+    ],
+    "regulationIds": [
+      "reg-21st-century-cures-act",
+      "reg-information-blocking",
+      "reg-onc-hti-1",
+      "reg-cms-interoperability-rules",
+      "reg-hipaa-privacy-rule",
+      "reg-hipaa-security-rule",
+      "reg-ehds",
+      "reg-gdpr"
+    ],
+    "standardIds": [
+      "std-hl7-fhir",
+      "std-hl7-v2",
+      "std-c-cda",
+      "std-smart-on-fhir",
+      "std-uscdi",
+      "std-dicom",
+      "std-snomed-ct",
+      "std-loinc",
+      "std-rxnorm",
+      "std-x12-270-271"
+    ]
+  },
+  {
+    "id": "opp-medical-supply-chain-analytics",
+    "name": "Medical supply chain analytics",
+    "problem": "Hospitals depend on thousands of supply items and drugs, many made by a few manufacturers in concentrated locations and delivered just in time. Item master data are inconsistent, actual usage at the bedside is poorly captured, and visibility upstream of the distributor is minimal. The results are stock-outs and shortages that disrupt care, expired and wasted inventory, wide unexplained price variation, and slow, incomplete responses to product recalls.",
+    "potentialCustomers": [
+      "Hospital and health-system supply chain and pharmacy departments",
+      "Group purchasing organisations",
+      "Medical-surgical and pharmaceutical distributors",
+      "Device and pharmaceutical manufacturers",
+      "Government preparedness and stockpile agencies"
+    ],
+    "existingWorkflow": "Storerooms and unit supply rooms are replenished to fixed par levels counted manually or by cabinet. Buyers place orders through the enterprise resource planning system and electronic data interchange with distributors. Value analysis committees review new products. Shortages are managed reactively by telephone and manual substitution lists, and recalls are handled by searching purchase records and physically checking shelves.",
+    "proposedTechnology": "An analytics layer over purchasing, inventory and clinical usage data that cleans and classifies the item master; forecasts demand at item and location level, including for procedure-driven items linked to the surgical schedule; optimises par levels and reorder points; scores supply risk using supplier concentration, geography, lead-time trends and public shortage and recall notices; recommends clinically equivalent substitutes for review; and benchmarks prices. Capturing unique device identifiers at the point of use links products to patients for recall tracing and to cost-per-case analysis.",
+    "requiredData": [
+      "Item master, purchase orders, invoices and contracts",
+      "Inventory transactions and point-of-use consumption",
+      "Surgical schedules and physician preference cards",
+      "Supplier and manufacturing-site reference data",
+      "Public data such as FDA recalls, drug and device shortage lists and the Global Unique Device Identification Database",
+      "Cold-chain sensor readings where relevant"
+    ],
+    "technicalDependencies": [
+      "Enterprise resource planning and inventory system integration",
+      "Product classification and entity resolution (GTIN and UDI, UNSPSC or similar)",
+      "Time-series forecasting and inventory optimisation",
+      "Supplier risk modelling and scenario simulation",
+      "Barcode or RFID capture at the point of use"
+    ],
+    "regulatoryConsiderations": "US-specific: FDA's Unique Device Identification rule requires device labels to carry a UDI and data to be submitted to a public database; the Drug Supply Chain Security Act requires electronic, interoperable tracing of prescription drugs at package level among trading partners. Analytics that touch patient-level usage are subject to HIPAA. Substitution of clinical products requires clinical governance and must respect device labelling. Price benchmarking that pools competitors' data should be structured with antitrust guidance in mind.",
+    "clinicalRisk": "moderate",
+    "clinicalRiskNote": "Supply decisions affect patients indirectly: a stock-out, an unsuitable substitute or a temperature excursion in a cold-chain product can compromise care, so substitution logic requires clinical review.",
+    "integrationRequirements": [
+      "Enterprise resource planning, materials management and pharmacy inventory systems",
+      "Automated dispensing and supply cabinets",
+      "EHR procedure documentation and implant logs for UDI capture",
+      "Distributor and manufacturer data exchange (EDI and GS1 standards)",
+      "Contract and group purchasing organisation price files"
+    ],
+    "integrationComplexity": "high",
+    "businessModels": [
+      "Software subscription priced by facility or spend under management",
+      "Services bundled with group purchasing organisation or distributor relationships",
+      "Gainshare on documented savings",
+      "Risk-intelligence data subscription"
+    ],
+    "existingCompanyIds": [
+      "co-ghx",
+      "co-premier-inc",
+      "co-vizient",
+      "co-cardinal-health",
+      "co-medline",
+      "co-mckesson"
+    ],
+    "adoptionBarriers": [
+      "Poor item master and unit-of-measure data quality",
+      "Incomplete capture of bedside and operating room usage",
+      "Supplier reluctance to share upstream manufacturing and inventory information",
+      "Clinician preference and attachment to specific products",
+      "Savings that are hard to verify and fragmented budget ownership"
+    ],
+    "evaluationMetrics": [
+      "Stock-out frequency and fill rate",
+      "Expired and wasted inventory",
+      "Inventory turns and days on hand",
+      "Demand forecast error at item-location level",
+      "Lead time from shortage or recall notice to action, and completeness of affected-patient tracing",
+      "Price variance against benchmark for equivalent items"
+    ],
+    "domainIds": [
+      "d22",
+      "d21",
+      "d25",
+      "d11"
+    ],
+    "regulationIds": [
+      "reg-hipaa-privacy-rule",
+      "reg-fda-medical-device-oversight"
+    ],
+    "standardIds": [
+      "std-hl7-fhir",
+      "std-hcpcs"
+    ]
+  },
+  {
+    "id": "opp-medical-device-cybersecurity",
+    "name": "Medical device cybersecurity",
+    "problem": "Hospitals operate very large numbers of networked medical devices, such as infusion pumps, patient monitors, imaging systems and laboratory analysers, many of which run outdated operating systems, cannot host security agents, cannot be patched without manufacturer approval and remain in service for a decade or more. Security teams often lack a complete inventory. A compromised or unavailable device is a patient safety problem as well as a data protection problem.",
+    "potentialCustomers": [
+      "Hospitals and health systems (information security and clinical engineering departments)",
+      "Medical device manufacturers (product security teams)",
+      "Managed security service providers serving health care",
+      "Group purchasing and procurement teams assessing device risk before purchase",
+      "Regulators and information-sharing organisations"
+    ],
+    "existingWorkflow": "Clinical engineering keeps an asset list in a maintenance management system focused on servicing rather than security. IT security tools see devices only as unidentified network addresses. Vulnerability advisories arrive as documents and are matched to inventory manually. Patches wait for manufacturer validation. Network segmentation is coarse, and pre-purchase security review relies on a manufacturer disclosure form.",
+    "proposedTechnology": "Defensive platforms that passively analyse network traffic to discover and classify every connected device by make, model and software version without interfering with it; correlate the inventory with vulnerability advisories and software bills of materials; score risk using exploitability, network exposure and clinical criticality; recommend and help enforce network segmentation policies; and detect behaviour that deviates from a device's normal communication pattern. For manufacturers, complementary tooling supports threat modelling, secure update mechanisms, software bill of materials generation and post-market vulnerability monitoring.",
+    "requiredData": [
+      "Passive network traffic metadata and protocol information (including DICOM and HL7 traffic patterns)",
+      "Device inventory and maintenance records",
+      "Vulnerability databases and manufacturer security advisories",
+      "Software bills of materials",
+      "Manufacturer security disclosure documents",
+      "Device utilisation data to schedule remediation safely"
+    ],
+    "technicalDependencies": [
+      "Network sensors with deep packet inspection of medical protocols",
+      "Device fingerprinting models and a maintained device knowledge base",
+      "Anomaly detection",
+      "Integration with network access control, firewalls and security monitoring platforms",
+      "Vulnerability and software bill of materials management"
+    ],
+    "regulatoryConsiderations": "US-specific: section 524B of the Federal Food, Drug, and Cosmetic Act and FDA premarket cybersecurity guidance require manufacturers of cyber devices to submit a plan for monitoring and addressing vulnerabilities, maintain secure development processes and provide a software bill of materials; FDA postmarket guidance addresses coordinated vulnerability management. Hospitals must meet the HIPAA Security Rule, and voluntary frameworks such as the NIST Cybersecurity Framework are widely used. Internationally, IEC 81001-5-1 addresses secure health software life cycles and the EU MDR includes security requirements. Hospitals generally may not modify device software without the manufacturer.",
+    "clinicalRisk": "high",
+    "clinicalRiskNote": "Device compromise or loss of availability can interrupt therapy or monitoring, and poorly planned security controls, such as active scanning or blocking legitimate traffic, can themselves disrupt clinical devices; changes need clinical engineering involvement.",
+    "integrationRequirements": [
+      "Network infrastructure access (SPAN ports, taps or flow data)",
+      "Computerised maintenance management system synchronisation",
+      "Security information and event management and ticketing integration",
+      "Network access control and firewall policy orchestration",
+      "Manufacturer advisory and software bill of materials feeds"
+    ],
+    "integrationComplexity": "high",
+    "businessModels": [
+      "Subscription priced by number of devices, beds or sites",
+      "Managed detection and response service",
+      "Risk assessment and pre-procurement evaluation services",
+      "Product security tooling and services sold to device manufacturers"
+    ],
+    "existingCompanyIds": [
+      "co-claroty",
+      "co-armis",
+      "co-cynerio",
+      "co-medcrypt",
+      "co-asimily",
+      "co-ordr",
+      "co-fortified-health-security"
+    ],
+    "adoptionBarriers": [
+      "Split ownership between IT security and clinical engineering",
+      "Limited ability to patch or modify regulated devices, so findings outpace remediation",
+      "Constrained hospital security budgets and staffing",
+      "Alert volume and prioritisation difficulty",
+      "Inconsistent quality of manufacturer software bills of materials and advisories"
+    ],
+    "evaluationMetrics": [
+      "Proportion of connected devices discovered and correctly classified against a physical audit",
+      "Time from advisory publication to identification of affected devices and to mitigation",
+      "Share of high-risk devices placed in enforced network segments",
+      "Detection performance and false-positive rate in tabletop or controlled exercises",
+      "Clinical downtime attributable to security controls (balancing measure)"
+    ],
+    "domainIds": [
+      "d29",
+      "d11",
+      "d13",
+      "d20"
+    ],
+    "regulationIds": [
+      "reg-fda-device-cybersecurity",
+      "reg-hipaa-security-rule",
+      "reg-nist-csf",
+      "reg-iec-81001-5-1",
+      "reg-eu-mdr",
+      "reg-iso-14971",
+      "reg-iso-27001",
+      "reg-fda-medical-device-oversight"
+    ],
+    "standardIds": [
+      "std-dicom",
+      "std-hl7-v2"
+    ]
+  },
+  {
+    "id": "opp-healthcare-market-intelligence",
+    "name": "Healthcare market intelligence",
+    "problem": "Companies selling into health care, and providers planning services, need to know who the relevant organisations and clinicians are, how they are affiliated, what volumes they treat, which technologies they use and how patients move between them. The information is scattered across public files, claims data, licensure records and websites, uses inconsistent identifiers, and goes out of date quickly as organisations merge and clinicians move.",
+    "potentialCustomers": [
+      "Medical device, diagnostics and pharmaceutical commercial teams",
+      "Health technology vendors",
+      "Health-system strategy and business development departments",
+      "Payers building networks",
+      "Investors, consultancies and researchers"
+    ],
+    "existingWorkflow": "Analysts combine purchased datasets with public files, such as provider enrolment and utilisation files, and manual web research in spreadsheets and a customer relationship management system. Sales territories are drawn from historical relationships. Health-system strategists rely on state discharge data and consultants' reports. Affiliation data are corrected one record at a time when a representative notices an error.",
+    "proposedTechnology": "A market intelligence platform that resolves organisations, facilities and clinicians into a single reference graph with affiliations and ownership; links de-identified claims-derived activity (procedure and diagnosis volumes, referral patterns, payer mix) to those entities; extracts signals from public documents such as price transparency files, quality ratings and regulatory filings; and exposes the result through search, analytics and CRM integration. Language models assist entity resolution and summarisation, with provenance shown for each attribute. Outputs describe markets and organisations, not identifiable patients.",
+    "requiredData": [
+      "National Provider Identifier registry and provider enrolment files",
+      "Medicare public use files and other open CMS data",
+      "De-identified commercial and government claims (licensed)",
+      "Hospital price transparency and payer transparency-in-coverage files",
+      "Quality ratings, cost reports and public financial filings",
+      "Clinical trial registries and publication data for expertise mapping"
+    ],
+    "technicalDependencies": [
+      "Entity resolution and master data management",
+      "Large-scale data engineering for claims and transparency files",
+      "Knowledge graph of organisations, clinicians and affiliations",
+      "De-identification and expert-determination processes",
+      "APIs and CRM connectors"
+    ],
+    "regulatoryConsiderations": "US-specific: claims data must be de-identified under HIPAA's safe harbor or expert determination methods before commercial use, and re-identification risk must be managed, including through small-cell suppression. State consumer health data and privacy laws increasingly restrict health-related data use. Marketing to clinicians is shaped by anti-kickback and transparency (Open Payments) rules. Use of aggregated competitor information in provider or payer strategy should respect antitrust guidance. In the EU, GDPR sets a higher bar for secondary use of health data and for professional data.",
+    "clinicalRisk": "low",
+    "clinicalRiskNote": "No clinical decisions are involved; the principal risks are privacy harm from re-identification of individuals in supposedly de-identified data and commercially motivated targeting that does not serve patients' interests.",
+    "integrationRequirements": [
+      "Customer relationship management system connectors",
+      "Data-warehouse delivery (cloud data sharing or files)",
+      "Identity keys or tokenisation services for linking de-identified datasets",
+      "Business intelligence tool integration",
+      "Refresh pipelines for public source files"
+    ],
+    "integrationComplexity": "low",
+    "businessModels": [
+      "Data and software subscription by seat or module",
+      "Data licensing by dataset or therapeutic area",
+      "Custom analytics and consulting projects",
+      "API or usage-based access"
+    ],
+    "existingCompanyIds": [
+      "co-definitive-healthcare",
+      "co-iqvia",
+      "co-komodo-health",
+      "co-clarify-health",
+      "co-healthverity",
+      "co-datavant"
+    ],
+    "adoptionBarriers": [
+      "Data accuracy and freshness are hard to guarantee and easy for users to disprove",
+      "Tightening privacy regulation and data-source restrictions",
+      "Claims coverage gaps and lag",
+      "Entrenched incumbents and multi-year data contracts",
+      "Buyer difficulty comparing the quality of competing datasets"
+    ],
+    "evaluationMetrics": [
+      "Accuracy of affiliation and contact attributes against manual verification samples",
+      "Entity-resolution precision and recall",
+      "Coverage of claims activity relative to a known benchmark",
+      "Data latency from event to availability",
+      "Re-identification risk assessment results",
+      "User adoption within sales or strategy workflows"
+    ],
+    "domainIds": [
+      "d18",
+      "d19",
+      "d24",
+      "d23"
+    ],
+    "regulationIds": [
+      "reg-hipaa-privacy-rule",
+      "reg-gdpr"
+    ],
+    "standardIds": [
+      "std-icd-10-cm",
+      "std-cpt",
+      "std-hcpcs",
+      "std-x12-837"
+    ]
+  },
+  {
+    "id": "opp-healthcare-infrastructure-resilience",
+    "name": "Healthcare infrastructure resilience",
+    "problem": "Care delivery depends on layered infrastructure, including electrical power, water, medical gases, heating and cooling, telecommunications, cloud services, core clinical applications and third-party vendors, whose interdependencies are poorly mapped. Failures cascade: a ransomware incident at a shared service provider, a regional outage or extreme weather can force a hospital to divert ambulances, cancel procedures and revert to paper. Downtime plans exist but are often untested against prolonged, multi-system outages.",
+    "potentialCustomers": [
+      "Hospitals and health systems (emergency management, facilities, IT and security leadership)",
+      "Regional health-care coalitions and public health emergency preparedness agencies",
+      "Critical third-party service providers and clearinghouses",
+      "Health-care insurers and cyber-insurance underwriters",
+      "Government critical-infrastructure agencies"
+    ],
+    "existingWorkflow": "Emergency managers maintain a hazard vulnerability analysis and continuity plans as documents, reviewed annually. Facilities teams test generators on a schedule. IT maintains disaster recovery plans and backup systems per application, and each department keeps downtime forms. Vendor risk is assessed by questionnaire at contracting. Exercises are occasional tabletop discussions, and dependencies between systems are known mainly to long-tenured staff.",
+    "proposedTechnology": "A resilience platform that builds a living dependency graph linking clinical services to the applications, data flows, facilities systems, utilities, suppliers and staff they require; simulates cascading failure scenarios (for example loss of the EHR, a clearinghouse, a cloud region or grid power) to estimate which services degrade and when; identifies single points of failure and prioritises mitigation; monitors leading indicators from building systems, networks and vendors; and supports downtime operations with tested offline access to essential patient information and structured recovery sequencing. Content is defensive planning; scenario outputs are estimates that should be validated through exercises.",
+    "requiredData": [
+      "Application and infrastructure inventory with interface maps",
+      "Facilities and utility system data (power, water, medical gas, HVAC)",
+      "Vendor and fourth-party dependency information",
+      "Clinical service lines and their minimum operating requirements",
+      "Historical incident, downtime and exercise records",
+      "External hazard data such as weather and grid alerts"
+    ],
+    "technicalDependencies": [
+      "Configuration management database and asset discovery",
+      "Graph database and network modelling",
+      "Agent-based, discrete-event or system-dynamics simulation",
+      "Building management and network monitoring integration",
+      "Immutable backups and isolated recovery environments",
+      "Offline-capable downtime tools"
+    ],
+    "regulatoryConsiderations": "US-specific: the HIPAA Security Rule requires a contingency plan, including data backup, disaster recovery and emergency-mode operation plans; the CMS Emergency Preparedness Rule sets conditions of participation for planning, communication, training and testing; accreditation standards add emergency management requirements; and HHS has published voluntary health-care cybersecurity performance goals. The NIST Cybersecurity Framework and ISO 27001 are commonly used voluntary references. Rules for cyber-incident reporting by critical infrastructure entities are evolving and should be checked for current status.",
+    "clinicalRisk": "high",
+    "clinicalRiskNote": "Infrastructure failure directly threatens patient safety through loss of monitoring, medication records, diagnostics or life-support utilities; the tool itself does not treat patients, but inaccurate assurance about readiness is hazardous.",
+    "integrationRequirements": [
+      "Configuration and IT service management systems",
+      "Building management and facilities monitoring systems",
+      "Security monitoring and backup platforms",
+      "EHR downtime and read-only access solutions",
+      "Third-party risk management and contract systems",
+      "Regional coordination and incident-management tools"
+    ],
+    "integrationComplexity": "very high",
+    "businessModels": [
+      "Enterprise subscription",
+      "Assessment and exercise services",
+      "Managed resilience or recovery service",
+      "Offerings aligned with cyber-insurance underwriting requirements"
+    ],
+    "existingCompanyIds": [
+      "co-fortified-health-security",
+      "co-censinet"
+    ],
+    "adoptionBarriers": [
+      "Resilience investment competes with revenue-generating projects and its benefit is invisible until a crisis",
+      "Ownership fragmented across IT, security, facilities, clinical operations and emergency management",
+      "Incomplete and stale dependency data",
+      "Limited transparency from vendors about their own dependencies",
+      "Exercise fatigue and difficulty simulating prolonged outages realistically"
+    ],
+    "evaluationMetrics": [
+      "Proportion of critical clinical services with mapped dependencies and a tested downtime procedure",
+      "Recovery time and recovery point achieved in exercises compared with objectives",
+      "Number of unmitigated single points of failure",
+      "Time to detect and to restore essential functions in exercises or real incidents",
+      "Frequency and realism of exercises, and closure rate of resulting corrective actions",
+      "Third-party concentration risk indicators"
+    ],
+    "domainIds": [
+      "d29",
+      "d20",
+      "d21",
+      "d22",
+      "d26"
+    ],
+    "regulationIds": [
+      "reg-hipaa-security-rule",
+      "reg-nist-csf",
+      "reg-iso-27001",
+      "reg-hipaa-breach-notification-rule"
+    ],
+    "standardIds": [
+      "std-hl7-v2",
+      "std-hl7-fhir"
+    ]
+  }
+]

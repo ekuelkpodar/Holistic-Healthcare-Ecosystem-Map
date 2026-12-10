@@ -1,0 +1,78 @@
+{
+  "id": "d20",
+  "summary": "Healthcare cloud and computing covers the data centres, cloud platforms, storage, GPU and high-performance compute, distributed databases and edge devices that run digital health, together with the reliability, disaster recovery and privacy-preserving machine learning practices that keep them safe and available.",
+  "relatedDomainIds": ["d18", "d29", "d17", "d16", "d11", "d13", "d02", "d06", "d30", "d15"],
+  "technologyIds": [
+    "tech-distributed-systems",
+    "tech-edge-ai",
+    "tech-federated-learning",
+    "tech-privacy-preserving-computation",
+    "tech-deep-learning",
+    "tech-machine-learning",
+    "tech-anomaly-detection",
+    "tech-bioinformatics",
+    "tech-biomedical-foundation-models"
+  ],
+  "stakeholderIds": [
+    "stk-healthcare-cloud-providers",
+    "stk-hospitals",
+    "stk-academic-medical-centers",
+    "stk-ehr-vendors",
+    "stk-medical-device-manufacturers",
+    "stk-academic-research-institutions",
+    "stk-healthcare-cybersecurity-vendors",
+    "stk-hhs",
+    "stk-patients-and-caregivers"
+  ],
+  "companyIds": ["co-amazon-web-services", "co-microsoft", "co-google-cloud", "co-nvidia", "co-snowflake", "co-databricks", "co-dnanexus", "co-epic-systems", "co-oracle-health"],
+  "standardIds": ["std-hl7-fhir", "std-hl7-v2", "std-dicom", "std-smart-on-fhir", "std-omop-cdm"],
+  "datasetIds": ["ds-mimic-iv", "ds-physionet", "ds-tcia", "ds-gdc-tcga", "ds-synthea"],
+  "regulationIds": ["reg-hipaa-security-rule", "reg-hipaa-privacy-rule", "reg-gdpr", "reg-iso-27001", "reg-nist-csf", "reg-fda-device-cybersecurity", "reg-iec-62304", "reg-ehds"],
+  "workflowIds": ["wf-hospital-cybersecurity-incident", "wf-healthcare-data-exchange", "wf-medical-imaging-lifecycle", "wf-patient-care-journey"],
+  "keyTakeaways": [
+    "Most health systems run a hybrid estate that combines their own data centres, vendor-hosted systems, public cloud services and computing embedded in devices at the bedside.",
+    "Reliability is designed around explicit targets, chiefly availability, recovery time objective and recovery point objective, and redundancy only helps when the redundant parts share no hidden dependency and failover is rehearsed.",
+    "Replication is not backup: destructive changes and ransomware replicate too, so recoverable systems keep point-in-time, offline or immutable copies and practised downtime procedures.",
+    "Under US HIPAA guidance a cloud provider holding electronic protected health information is a business associate even if the data are encrypted, and the customer remains responsible for its own configurations under the shared responsibility model.",
+    "GPUs serve two distinct patterns, long multi-GPU training runs and latency-bound inference, while edge computing places time-critical processing on or near devices.",
+    "Federated learning lets institutions train a shared model without pooling records, but model updates can still leak information, so it is usually combined with differential privacy, secure aggregation or related techniques."
+  ],
+  "keyTerms": [
+    { "term": "Cloud computing", "definition": "A model for on-demand network access to a shared pool of configurable computing resources that can be rapidly provisioned and released with minimal management effort, as defined by NIST." },
+    { "term": "Availability", "definition": "The proportion of time a system is operational and usable, commonly expressed as a percentage such as 99.9 percent and translated into permitted downtime per year." },
+    { "term": "Availability zone", "definition": "One of several physically separate data centre facilities within a cloud region, with independent power and networking, used to tolerate the failure of a single facility." },
+    { "term": "Disaster recovery", "definition": "The plans, replicated infrastructure and rehearsed procedures an organisation uses to restore systems and data after a major disruption such as a site loss or ransomware attack." },
+    { "term": "Downtime procedure", "definition": "A documented manual or read-only method, such as paper order forms and printed patient summaries, that clinical staff use to continue care while electronic systems are unavailable." },
+    { "term": "Hybrid cloud", "definition": "An architecture that combines on-premises or privately hosted infrastructure with public cloud services, connected so that workloads and data can be placed in either." },
+    { "term": "Immutable backup", "definition": "A backup copy stored so that it cannot be altered or deleted for a set retention period, protecting recovery data from accidental or malicious destruction." },
+    { "term": "Confidential computing", "definition": "The protection of data while it is being processed, using hardware-based trusted execution environments that isolate the computation from the host system and its operator." }
+  ],
+  "knowledgeChecks": [
+    {
+      "question": "A hospital sets a recovery point objective (RPO) of fifteen minutes for a system. What does this specify?",
+      "options": ["The system must be restored within fifteen minutes", "No more than fifteen minutes of recent data may be lost on recovery", "Backups run every fifteen hours", "The system may be down fifteen minutes per year"],
+      "answerIndex": 1,
+      "explanation": "RPO bounds data loss measured in time. The limit on how long restoration may take is the recovery time objective (RTO)."
+    },
+    {
+      "question": "Why is database replication alone not an adequate defence against ransomware?",
+      "options": ["Replication is too slow", "Replicas faithfully copy destructive changes, including encrypted data", "Replication is prohibited by HIPAA", "Replicas cannot be read"],
+      "answerIndex": 1,
+      "explanation": "Replication protects against hardware and site failure but propagates corruption and malicious encryption. Recovery requires point-in-time, offline or immutable backups."
+    },
+    {
+      "question": "According to HHS guidance, a cloud provider stores a hospital's encrypted patient data and does not hold the decryption key. Under HIPAA the provider is:",
+      "options": ["Not regulated, because it cannot read the data", "A covered entity", "A business associate, so a business associate agreement is required", "A conduit exempt from the rules"],
+      "answerIndex": 2,
+      "explanation": "HHS guidance states that a cloud service provider maintaining electronic protected health information is a business associate even without the encryption key. This is a US-specific rule."
+    },
+    {
+      "question": "In federated averaging, what do participating sites send to the coordinating server?",
+      "options": ["De-identified patient records", "Model parameters or updates computed on local data", "Raw images with names removed", "Nothing; the server visits each site"],
+      "answerIndex": 1,
+      "explanation": "Sites train locally and share only model updates, which the server averages. Updates can still leak information, which is why additional privacy protections are often applied."
+    }
+  ],
+  "reviewStatus": "ai-drafted-unreviewed",
+  "lastReviewedAt": null
+}

@@ -1,0 +1,121 @@
+{
+  "id": "d29",
+  "summary": "Healthcare cybersecurity is the defensive discipline of keeping clinical systems, connected medical devices and patient data confidential, accurate and, above all, available, so that a digital failure or intrusion does not interrupt patient care. It combines identity management, network segmentation, device security, backup and recovery architecture, supplier risk management, incident response and clinical business continuity.",
+  "relatedDomainIds": ["d11", "d13", "d14", "d16", "d17", "d18", "d20", "d21", "d22", "d23", "d30"],
+  "technologyIds": [
+    "tech-anomaly-detection",
+    "tech-machine-learning",
+    "tech-distributed-systems",
+    "tech-network-science",
+    "tech-privacy-preserving-computation",
+    "tech-edge-ai",
+    "tech-knowledge-graphs",
+    "tech-system-dynamics"
+  ],
+  "stakeholderIds": [
+    "stk-hospitals",
+    "stk-healthcare-cybersecurity-vendors",
+    "stk-medical-device-manufacturers",
+    "stk-ehr-vendors",
+    "stk-healthcare-cloud-providers",
+    "stk-hhs",
+    "stk-fda",
+    "stk-claims-clearinghouses",
+    "stk-nurses",
+    "stk-physicians",
+    "stk-patients-and-caregivers"
+  ],
+  "companyIds": [
+    "co-claroty",
+    "co-armis",
+    "co-cynerio",
+    "co-asimily",
+    "co-ordr",
+    "co-medcrypt",
+    "co-fortified-health-security",
+    "co-imprivata",
+    "co-censinet",
+    "co-microsoft"
+  ],
+  "standardIds": ["std-smart-on-fhir", "std-hl7-fhir", "std-hl7-v2", "std-dicom"],
+  "datasetIds": ["ds-fda-device-databases", "ds-openfda"],
+  "regulationIds": [
+    "reg-hipaa-security-rule",
+    "reg-hipaa-breach-notification-rule",
+    "reg-hipaa-privacy-rule",
+    "reg-hitech-act",
+    "reg-fda-device-cybersecurity",
+    "reg-iec-81001-5-1",
+    "reg-iso-27001",
+    "reg-nist-csf",
+    "reg-gdpr",
+    "reg-iso-14971"
+  ],
+  "workflowIds": ["wf-hospital-cybersecurity-incident", "wf-medical-device-lifecycle", "wf-healthcare-data-exchange"],
+  "keyTakeaways": [
+    "In healthcare, availability and integrity are patient-safety properties: when records, laboratory, imaging or pharmacy systems go down, care slows, is diverted or proceeds with less information.",
+    "Hospitals are hard to defend because they run thousands of heterogeneous, long-lived systems and devices that must stay reachable to clinicians around the clock and often cannot be patched quickly.",
+    "Defensive architecture rests on a few durable ideas: know your assets, verify identity strongly, give least privilege, segment networks so a problem cannot spread, and keep tested backups that an intruder cannot alter.",
+    "Rehearsed downtime procedures (paper forms, read-only record copies, manual communication) are what keep patients safe during an outage; technology recovery alone is not enough.",
+    "Much risk sits outside the organization's walls, in software suppliers, device manufacturers, cloud services and clearinghouses, so supplier assessment and contractual security obligations matter.",
+    "Laws such as the HIPAA Security Rule set required outcomes, while frameworks such as the NIST Cybersecurity Framework are voluntary organizing tools; neither guarantees security."
+  ],
+  "keyTerms": [
+    { "term": "Network segmentation", "definition": "Dividing a network into zones with controlled traffic between them so that a fault or intrusion in one zone cannot freely reach systems in another." },
+    { "term": "Multi-factor authentication (MFA)", "definition": "Verifying a user's identity with two or more independent factors, such as a password plus a device or biometric, before granting access." },
+    { "term": "Least privilege", "definition": "The principle that each user, device or program should have only the access needed for its task and no more, limiting the effect of any compromise." },
+    { "term": "Recovery time objective (RTO)", "definition": "The maximum acceptable time for restoring a system or service after an outage, agreed in advance for planning recovery." },
+    { "term": "Recovery point objective (RPO)", "definition": "The maximum acceptable amount of data loss measured in time, which determines how frequently data must be backed up or replicated." },
+    { "term": "Downtime procedure", "definition": "A documented, rehearsed manual process that lets clinical work continue safely when an information system is unavailable." },
+    { "term": "Software bill of materials (SBOM)", "definition": "A structured inventory of the software components and dependencies inside a product, used to assess exposure when a component flaw is disclosed." },
+    { "term": "Business associate", "definition": "Under US HIPAA, a person or organization that handles protected health information on behalf of a covered entity and must safeguard it under contract and regulation." }
+  ],
+  "knowledgeChecks": [
+    {
+      "question": "Why is availability often treated as the most safety-critical security property in a hospital?",
+      "options": [
+        "Because availability is the only property mentioned in privacy law",
+        "Because clinicians depend on records, orders, results and devices in real time, so an outage directly delays or degrades care",
+        "Because confidentiality breaches never harm patients",
+        "Because backups make integrity irrelevant"
+      ],
+      "answerIndex": 1,
+      "explanation": "Loss of access to orders, results, medication records or imaging forces manual workarounds, delays and sometimes diversion of patients. Confidentiality and integrity still matter, but outages have the most immediate clinical effect."
+    },
+    {
+      "question": "What is the defensive purpose of network segmentation?",
+      "options": [
+        "To make the network faster",
+        "To remove the need for user authentication",
+        "To limit how far a fault or intrusion can spread by controlling traffic between zones",
+        "To guarantee that devices never need updates"
+      ],
+      "answerIndex": 2,
+      "explanation": "Segmentation places systems into zones and allows only necessary traffic between them, so a problem in one area, such as office workstations, is less able to reach clinical devices or backups."
+    },
+    {
+      "question": "Which statement about backups is most accurate from a resilience standpoint?",
+      "options": [
+        "A backup is adequate as long as it exists somewhere on the same network",
+        "Backups only matter for regulatory audits",
+        "Backups should be isolated from alteration and restoration should be tested regularly against agreed recovery objectives",
+        "Cloud-hosted systems never need backups"
+      ],
+      "answerIndex": 2,
+      "explanation": "A backup that can be altered by whoever compromises the main systems, or that has never been test-restored, may not be usable. Isolation, immutability and rehearsal make recovery credible."
+    },
+    {
+      "question": "How does a voluntary framework such as the NIST Cybersecurity Framework differ from the HIPAA Security Rule?",
+      "options": [
+        "The framework is a US federal regulation and HIPAA is optional",
+        "The framework is a voluntary way to organize and communicate a security programme, while the Security Rule is a legally binding US regulation for covered entities and business associates",
+        "They are identical documents",
+        "Only the framework applies to hospitals"
+      ],
+      "answerIndex": 1,
+      "explanation": "The HIPAA Security Rule is enforceable regulation with required safeguards. The NIST CSF is a voluntary framework that many organizations use to structure their programme and that can be mapped to regulatory requirements."
+    }
+  ],
+  "reviewStatus": "ai-drafted-unreviewed",
+  "lastReviewedAt": null
+}
